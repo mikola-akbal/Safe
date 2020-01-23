@@ -4,6 +4,7 @@ using System.Drawing;
 using System.IO;
 using System.IO.Compression;
 using System.Text;
+using EmmiSoft.Cryptography;
 using Newtonsoft.Json;
 
 namespace Secrets
@@ -189,8 +190,22 @@ namespace Secrets
 					PasswordField = value;
 
 					/* Генерируем из пароля ключи шифрования */
-					AES.Key = SHA256.Hash(Password);
-					AES256.KeyExpansion(AES.Key, out AES.Expansion, out AES.InverseExpansion);
+
+					/* Берём 64-байтный хэш SHA512
+					*/
+					byte[] SHA512Hash = SHA512.Hash(PasswordField);
+
+					/* Вторую половину хэша при-XOR-иваем к первой
+					*/
+					for (int Index = 0; Index < 32; Index++)
+					{
+						SHA512Hash[Index] ^= SHA512Hash[Index + 32];
+					}
+
+					/* Первую половину хэша считаем ключом шифрования AES256
+					*/
+					AES256Key = new byte[32];
+					Array.Copy(SHA512Hash, 0, AES256Key, 0, 32);
 
 					Modified = true;
 
@@ -198,19 +213,11 @@ namespace Secrets
 				}
 			}
 
-			/* Генерируемые из пароля ключи шифрования
+			/* Генерируемый из пароля ключ шифрования
+			 * 
+			 * 32 байта ключа шифрования для AES256RandomDelta
 			*/
-			public static class AES
-			{
-				/* 32 байта хэша SHA2-256 от строки пароля - это ключ шифрования для AES256 Random Delta
-				*/
-				public static byte[] Key;
-
-				/* Расширение и обратное расширение ключа для раундов шифрования AES
-				*/
-				public static byte[] Expansion;
-				public static byte[] InverseExpansion;
-			}
+			public static byte[] AES256Key;
 		}
 
 		/* Файл-хранилище
@@ -225,7 +232,7 @@ namespace Secrets
 			*/
 			public static void Save()
 			{
-				byte[] JsonBytes = Encoding.Unicode.GetBytes(Entries.Json);
+				byte[] JsonBytes = Encoding.UTF8.GetBytes(Entries.Json);
 
 				byte[] CompressedArray;
 
@@ -242,25 +249,33 @@ namespace Secrets
 					}
 				}
 
-				byte[] CompressedArrayMultipleTo16 = MakeArrayMultipleTo16(CompressedArray);
+				byte[] CompressedArrayMultipleTo16 = Padding.ToArrayMultipleTo16(CompressedArray);
 
-				byte[] CompressedArrayMultipleTo16Hash = SHA256.Hash(CompressedArrayMultipleTo16);
+				byte[] Together = new byte[16 /* Initial */ + CompressedArrayMultipleTo16.Length + 32 /* Hash */];
 
-				byte[] Together = new byte[CompressedArrayMultipleTo16Hash.Length + CompressedArrayMultipleTo16.Length];
+				/* В самом начале - Initial
+				*/
+				RandomNumberGenerator.GetBytes(Together, 0, 16);
 
-				CompressedArrayMultipleTo16Hash.CopyTo(Together, 0);
-				CompressedArrayMultipleTo16.CopyTo(Together, CompressedArrayMultipleTo16Hash.Length);
+				/* Потом - сжатый массив
+				*/
+				CompressedArrayMultipleTo16.CopyTo(Together, 16);
 
-				byte[] Initial;
-				byte[] Encrypted;
-				AES256.EncryptRandomDelta(out Initial, Together, Encryption.AES.Expansion, out Encrypted);
+				/* В конце - хэш
+				*/
+				byte[] CompressedArrayMultipleTo16Hash = SHA256.Hash(Together, 0, 16 + CompressedArrayMultipleTo16.Length);
+				CompressedArrayMultipleTo16Hash.CopyTo(Together, 16 + CompressedArrayMultipleTo16.Length);
+
+				using (var AES256RandomDelta = new AES256RandomDelta(Encryption.AES256Key))
+				{
+					AES256RandomDelta.Encrypt(Together);
+				}
 
 				using (var FileStream = new FileStream(Path, FileMode.Create, FileAccess.Write, FileShare.None))
 				{
 					using (var BinaryWriter = new BinaryWriter(FileStream))
 					{
-						BinaryWriter.Write(Initial);
-						BinaryWriter.Write(Encrypted);
+						BinaryWriter.Write(Together);
 					}
 				}
 
@@ -316,37 +331,29 @@ namespace Secrets
 			*/
 			public static OpenResult Open()
 			{
-				byte[] EntireFile;
+				byte[] FileContent;
 
 				using (var FileStream = new FileStream(Path, FileMode.Open, FileAccess.Read, FileShare.None))
 				{
 					using (var BinaryReader = new BinaryReader(FileStream))
 					{
-						EntireFile = BinaryReader.ReadBytes((int)FileStream.Length);
+						FileContent = BinaryReader.ReadBytes((int)FileStream.Length);
 					}
 				}
 
-				var Initial = new byte[16];
-				var Encrypted = new byte[EntireFile.Length - 16];
+				using (var AES256RandomDelta = new AES256RandomDelta(Encryption.AES256Key))
+				{
+					AES256RandomDelta.Decrypt(FileContent);
+				}
 
-				Array.Copy(EntireFile, 0, Initial, 0, 16);
-				Array.Copy(EntireFile, 16, Encrypted, 0, EntireFile.Length - 16);
-
-				byte[] Decrypted;
-				AES256.DecryptRandomDelta(Initial, Encrypted, Encryption.AES.InverseExpansion, out Decrypted);
-
-				var CompressedArrayMultipleTo16Hash = new byte[32];
-				var CompressedArrayMultipleTo16 = new byte[Encrypted.Length - 32];
-
-				Array.Copy(Decrypted, 0, CompressedArrayMultipleTo16Hash, 0, 32);
-				Array.Copy(Decrypted, 32, CompressedArrayMultipleTo16, 0, Encrypted.Length - 32);
-
-				var HashOfDecryptedCompressedArrayMultipleTo16 = SHA256.Hash(CompressedArrayMultipleTo16);
+				/* Проверяем хэш
+				*/
+				var HashOfDecrypted = SHA256.Hash(FileContent, 0, FileContent.Length - 32);
 
 				bool HashesAreEqual = true;
 				for (int Index = 0; Index < 32; Index++)
 				{
-					if (HashOfDecryptedCompressedArrayMultipleTo16[Index] != CompressedArrayMultipleTo16Hash[Index])
+					if (HashOfDecrypted[Index] != FileContent[FileContent.Length - 32 + Index])
 					{
 						HashesAreEqual = false;
 						break;
@@ -358,7 +365,7 @@ namespace Secrets
 					return OpenResult.WrongPassword;
 				}
 
-				byte[] CompressedArray = RestoreFromArrayMultipleTo16(CompressedArrayMultipleTo16);
+				byte[] CompressedArray = Padding.FromArrayMultipleTo16(FileContent, 16, FileContent.Length - 16 - 32);
 
 				using (var CompressedArrayMemoryStream = new MemoryStream(CompressedArray))
 				{
@@ -369,43 +376,13 @@ namespace Secrets
 							GZipStream.CopyTo(DecompressedMemoryStream);
 						}
 
-						Entries.Json = Encoding.Unicode.GetString(DecompressedMemoryStream.GetBuffer());
+						Entries.Json = Encoding.UTF8.GetString(DecompressedMemoryStream.GetBuffer());
 					}
 				}
 
 				Modified = false;
 
 				return OpenResult.Success;
-			}
-
-			/* Дополнить массив до длины, кратной 16
-			 * Дополняем в конце нулевыми байтами
-			 * В последний байт кладём количество добавленных байтов
-			 * Это позволит удалить их при обратном преобразовании
-			*/
-			private static byte[] MakeArrayMultipleTo16(byte[] Array)
-			{
-				int TrailingCount = 16 - Array.Length % 16; // 1...16
-				byte[] Trailing = new byte[TrailingCount];
-				Trailing[TrailingCount - 1] = (byte)TrailingCount;
-
-				byte[] Together = new byte[Array.Length + TrailingCount];
-
-				Array.CopyTo(Together, 0);
-				Trailing.CopyTo(Together, Array.Length);
-
-				return Together;
-			}
-
-			/* Функция, обратная MakeArrayMultipleTo16()
-			 * Массив байтов с длиной, кратной 16 байтам, преобразуецца в строку
-			 * Дополняющие байты удаляюцца 
-			*/
-			private static byte[] RestoreFromArrayMultipleTo16(byte[] Array)
-			{
-				int TrailingCount = Array[Array.Length - 1];
-				System.Array.Resize(ref Array, Array.Length - TrailingCount);
-				return Array;
 			}
 		}
 	}

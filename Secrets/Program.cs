@@ -16,7 +16,28 @@ namespace Secrets
 		{
 			Application.EnableVisualStyles();
 			Application.SetCompatibleTextRenderingDefault(false);
-			Application.Run(new MainForm());
+
+			if (Storage.File.Exists())
+			{
+				var LoginForm = new LoginForm();
+				LoginForm.Show();
+			}
+			else
+			{
+				var Answer = MessageBox.Show("Fayl-shovis̈e ne isnue. Stvoriti puste shovis̈e z pustȋm parolem?", "Pitannă", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+
+				if (Answer != DialogResult.Yes)
+				{
+					return;
+				}
+
+				Storage.File.Create();
+
+				var MainForm = new MainForm();
+				MainForm.Show();
+			}
+
+			Application.Run();
 		}
 	}
 }
