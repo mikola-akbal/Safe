@@ -32,6 +32,8 @@
 			this.FileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
 			this.FileJsonToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
 			this.Separator1ToolStripMenuItem = new System.Windows.Forms.ToolStripSeparator();
+			this.ReloadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
 			this.FileSaveToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
 			this.FileCloseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
 			this.PasswordToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -67,8 +69,6 @@
 			this.CopyLoginButton = new System.Windows.Forms.Button();
 			this.RemoveEntryButton = new System.Windows.Forms.Button();
 			this.AddEntryButton = new System.Windows.Forms.Button();
-			this.ReloadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
 			this.MainFormMenuStrip.SuspendLayout();
 			this.SuspendLayout();
 			// 
@@ -81,7 +81,7 @@
 			this.MainFormMenuStrip.Location = new System.Drawing.Point(2, 2);
 			this.MainFormMenuStrip.Name = "MainFormMenuStrip";
 			this.MainFormMenuStrip.Padding = new System.Windows.Forms.Padding(9, 3, 0, 3);
-			this.MainFormMenuStrip.Size = new System.Drawing.Size(915, 25);
+			this.MainFormMenuStrip.Size = new System.Drawing.Size(992, 25);
 			this.MainFormMenuStrip.TabIndex = 0;
 			this.MainFormMenuStrip.Text = "MainFormMenuStrip";
 			// 
@@ -101,26 +101,38 @@
 			// FileJsonToolStripMenuItem
 			// 
 			this.FileJsonToolStripMenuItem.Name = "FileJsonToolStripMenuItem";
-			this.FileJsonToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.FileJsonToolStripMenuItem.Size = new System.Drawing.Size(152, 22);
 			this.FileJsonToolStripMenuItem.Text = "U vidi Json";
 			this.FileJsonToolStripMenuItem.Click += new System.EventHandler(this.FileJsonToolStripMenuItem_Click);
 			// 
 			// Separator1ToolStripMenuItem
 			// 
 			this.Separator1ToolStripMenuItem.Name = "Separator1ToolStripMenuItem";
-			this.Separator1ToolStripMenuItem.Size = new System.Drawing.Size(177, 6);
+			this.Separator1ToolStripMenuItem.Size = new System.Drawing.Size(149, 6);
+			// 
+			// ReloadToolStripMenuItem
+			// 
+			this.ReloadToolStripMenuItem.Name = "ReloadToolStripMenuItem";
+			this.ReloadToolStripMenuItem.Size = new System.Drawing.Size(152, 22);
+			this.ReloadToolStripMenuItem.Text = "Perezavantaz̈iti";
+			this.ReloadToolStripMenuItem.Click += new System.EventHandler(this.ReloadToolStripMenuItem_Click);
+			// 
+			// toolStripMenuItem1
+			// 
+			this.toolStripMenuItem1.Name = "toolStripMenuItem1";
+			this.toolStripMenuItem1.Size = new System.Drawing.Size(149, 6);
 			// 
 			// FileSaveToolStripMenuItem
 			// 
 			this.FileSaveToolStripMenuItem.Name = "FileSaveToolStripMenuItem";
-			this.FileSaveToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.FileSaveToolStripMenuItem.Size = new System.Drawing.Size(152, 22);
 			this.FileSaveToolStripMenuItem.Text = "Zberegti";
 			this.FileSaveToolStripMenuItem.Click += new System.EventHandler(this.FileSaveToolStripMenuItem_Click);
 			// 
 			// FileCloseToolStripMenuItem
 			// 
 			this.FileCloseToolStripMenuItem.Name = "FileCloseToolStripMenuItem";
-			this.FileCloseToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.FileCloseToolStripMenuItem.Size = new System.Drawing.Size(152, 22);
 			this.FileCloseToolStripMenuItem.Text = "Zakrȋti";
 			this.FileCloseToolStripMenuItem.Click += new System.EventHandler(this.FileCloseToolStripMenuItem_Click);
 			// 
@@ -162,7 +174,7 @@
 			this.EntriesListBox.Location = new System.Drawing.Point(5, 58);
 			this.EntriesListBox.Name = "EntriesListBox";
 			this.EntriesListBox.ScrollAlwaysVisible = true;
-			this.EntriesListBox.Size = new System.Drawing.Size(301, 344);
+			this.EntriesListBox.Size = new System.Drawing.Size(388, 344);
 			this.EntriesListBox.Sorted = true;
 			this.EntriesListBox.TabIndex = 1;
 			this.EntriesListBox.SelectedIndexChanged += new System.EventHandler(this.EntriesListBox_SelectedIndexChanged);
@@ -171,7 +183,7 @@
 			// 
 			this.FilterTextBox.Location = new System.Drawing.Point(5, 28);
 			this.FilterTextBox.Name = "FilterTextBox";
-			this.FilterTextBox.Size = new System.Drawing.Size(271, 24);
+			this.FilterTextBox.Size = new System.Drawing.Size(358, 24);
 			this.FilterTextBox.TabIndex = 2;
 			this.FilterTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
 			this.FilterTextBox.TextChanged += new System.EventHandler(this.FilterTextBox_TextChanged);
@@ -179,7 +191,7 @@
 			// ClearFilterButton
 			// 
 			this.ClearFilterButton.Image = global::Secrets.Resources.Clear;
-			this.ClearFilterButton.Location = new System.Drawing.Point(282, 28);
+			this.ClearFilterButton.Location = new System.Drawing.Point(369, 28);
 			this.ClearFilterButton.Name = "ClearFilterButton";
 			this.ClearFilterButton.Size = new System.Drawing.Size(24, 24);
 			this.ClearFilterButton.TabIndex = 3;
@@ -191,7 +203,7 @@
 			this.NameTextBox.BackColor = System.Drawing.Color.LightGreen;
 			this.NameTextBox.Enabled = false;
 			this.NameTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.NameTextBox.Location = new System.Drawing.Point(332, 58);
+			this.NameTextBox.Location = new System.Drawing.Point(408, 58);
 			this.NameTextBox.Name = "NameTextBox";
 			this.NameTextBox.Size = new System.Drawing.Size(582, 24);
 			this.NameTextBox.TabIndex = 6;
@@ -202,7 +214,7 @@
 			// NameLabel
 			// 
 			this.NameLabel.AutoSize = true;
-			this.NameLabel.Location = new System.Drawing.Point(329, 38);
+			this.NameLabel.Location = new System.Drawing.Point(405, 38);
 			this.NameLabel.Name = "NameLabel";
 			this.NameLabel.Size = new System.Drawing.Size(53, 17);
 			this.NameLabel.TabIndex = 7;
@@ -213,7 +225,7 @@
 			this.LoginTextBox.BackColor = System.Drawing.Color.LightGreen;
 			this.LoginTextBox.Enabled = false;
 			this.LoginTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.LoginTextBox.Location = new System.Drawing.Point(363, 111);
+			this.LoginTextBox.Location = new System.Drawing.Point(439, 111);
 			this.LoginTextBox.Name = "LoginTextBox";
 			this.LoginTextBox.Size = new System.Drawing.Size(238, 24);
 			this.LoginTextBox.TabIndex = 8;
@@ -224,7 +236,7 @@
 			// LoginLabel
 			// 
 			this.LoginLabel.AutoSize = true;
-			this.LoginLabel.Location = new System.Drawing.Point(330, 91);
+			this.LoginLabel.Location = new System.Drawing.Point(406, 91);
 			this.LoginLabel.Name = "LoginLabel";
 			this.LoginLabel.Size = new System.Drawing.Size(62, 17);
 			this.LoginLabel.TabIndex = 9;
@@ -235,7 +247,7 @@
 			this.PasswordTextBox.BackColor = System.Drawing.Color.LightGreen;
 			this.PasswordTextBox.Enabled = false;
 			this.PasswordTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.PasswordTextBox.Location = new System.Drawing.Point(676, 112);
+			this.PasswordTextBox.Location = new System.Drawing.Point(752, 112);
 			this.PasswordTextBox.Name = "PasswordTextBox";
 			this.PasswordTextBox.PasswordChar = '●';
 			this.PasswordTextBox.Size = new System.Drawing.Size(209, 24);
@@ -247,7 +259,7 @@
 			// PasswordLabel
 			// 
 			this.PasswordLabel.AutoSize = true;
-			this.PasswordLabel.Location = new System.Drawing.Point(643, 93);
+			this.PasswordLabel.Location = new System.Drawing.Point(719, 93);
 			this.PasswordLabel.Name = "PasswordLabel";
 			this.PasswordLabel.Size = new System.Drawing.Size(71, 17);
 			this.PasswordLabel.TabIndex = 11;
@@ -257,7 +269,7 @@
 			// 
 			this.ShowPasswordButton.Enabled = false;
 			this.ShowPasswordButton.Image = global::Secrets.Resources.Eye;
-			this.ShowPasswordButton.Location = new System.Drawing.Point(890, 112);
+			this.ShowPasswordButton.Location = new System.Drawing.Point(966, 112);
 			this.ShowPasswordButton.Name = "ShowPasswordButton";
 			this.ShowPasswordButton.Size = new System.Drawing.Size(24, 24);
 			this.ShowPasswordButton.TabIndex = 15;
@@ -267,7 +279,7 @@
 			// EmailLabel
 			// 
 			this.EmailLabel.AutoSize = true;
-			this.EmailLabel.Location = new System.Drawing.Point(330, 148);
+			this.EmailLabel.Location = new System.Drawing.Point(406, 148);
 			this.EmailLabel.Name = "EmailLabel";
 			this.EmailLabel.Size = new System.Drawing.Size(62, 17);
 			this.EmailLabel.TabIndex = 16;
@@ -278,7 +290,7 @@
 			this.EmailTextBox.BackColor = System.Drawing.Color.LightGreen;
 			this.EmailTextBox.Enabled = false;
 			this.EmailTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.EmailTextBox.Location = new System.Drawing.Point(363, 168);
+			this.EmailTextBox.Location = new System.Drawing.Point(439, 168);
 			this.EmailTextBox.Name = "EmailTextBox";
 			this.EmailTextBox.Size = new System.Drawing.Size(238, 24);
 			this.EmailTextBox.TabIndex = 17;
@@ -289,7 +301,7 @@
 			// SerialLabel
 			// 
 			this.SerialLabel.AutoSize = true;
-			this.SerialLabel.Location = new System.Drawing.Point(643, 150);
+			this.SerialLabel.Location = new System.Drawing.Point(719, 150);
 			this.SerialLabel.Name = "SerialLabel";
 			this.SerialLabel.Size = new System.Drawing.Size(71, 17);
 			this.SerialLabel.TabIndex = 21;
@@ -300,7 +312,7 @@
 			this.SerialTextBox.BackColor = System.Drawing.Color.LightGreen;
 			this.SerialTextBox.Enabled = false;
 			this.SerialTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.SerialTextBox.Location = new System.Drawing.Point(676, 169);
+			this.SerialTextBox.Location = new System.Drawing.Point(752, 169);
 			this.SerialTextBox.Name = "SerialTextBox";
 			this.SerialTextBox.Size = new System.Drawing.Size(238, 24);
 			this.SerialTextBox.TabIndex = 20;
@@ -313,7 +325,7 @@
 			this.PhoneTextBox.BackColor = System.Drawing.Color.LightGreen;
 			this.PhoneTextBox.Enabled = false;
 			this.PhoneTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.PhoneTextBox.Location = new System.Drawing.Point(363, 226);
+			this.PhoneTextBox.Location = new System.Drawing.Point(439, 226);
 			this.PhoneTextBox.Name = "PhoneTextBox";
 			this.PhoneTextBox.Size = new System.Drawing.Size(238, 24);
 			this.PhoneTextBox.TabIndex = 25;
@@ -324,7 +336,7 @@
 			// PhoneLabel
 			// 
 			this.PhoneLabel.AutoSize = true;
-			this.PhoneLabel.Location = new System.Drawing.Point(330, 206);
+			this.PhoneLabel.Location = new System.Drawing.Point(406, 206);
 			this.PhoneLabel.Name = "PhoneLabel";
 			this.PhoneLabel.Size = new System.Drawing.Size(80, 17);
 			this.PhoneLabel.TabIndex = 24;
@@ -335,7 +347,7 @@
 			this.URLTextBox.BackColor = System.Drawing.Color.LightGreen;
 			this.URLTextBox.Enabled = false;
 			this.URLTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.URLTextBox.Location = new System.Drawing.Point(676, 226);
+			this.URLTextBox.Location = new System.Drawing.Point(752, 226);
 			this.URLTextBox.Name = "URLTextBox";
 			this.URLTextBox.Size = new System.Drawing.Size(238, 24);
 			this.URLTextBox.TabIndex = 25;
@@ -346,7 +358,7 @@
 			// URLLabel
 			// 
 			this.URLLabel.AutoSize = true;
-			this.URLLabel.Location = new System.Drawing.Point(643, 206);
+			this.URLLabel.Location = new System.Drawing.Point(719, 206);
 			this.URLLabel.Name = "URLLabel";
 			this.URLLabel.Size = new System.Drawing.Size(44, 17);
 			this.URLLabel.TabIndex = 24;
@@ -357,7 +369,7 @@
 			this.InfoTextBox.BackColor = System.Drawing.Color.LightGreen;
 			this.InfoTextBox.Enabled = false;
 			this.InfoTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.InfoTextBox.Location = new System.Drawing.Point(363, 286);
+			this.InfoTextBox.Location = new System.Drawing.Point(439, 286);
 			this.InfoTextBox.Multiline = true;
 			this.InfoTextBox.Name = "InfoTextBox";
 			this.InfoTextBox.ScrollBars = System.Windows.Forms.ScrollBars.Both;
@@ -370,7 +382,7 @@
 			// InfoLabel
 			// 
 			this.InfoLabel.AutoSize = true;
-			this.InfoLabel.Location = new System.Drawing.Point(330, 266);
+			this.InfoLabel.Location = new System.Drawing.Point(406, 266);
 			this.InfoLabel.Name = "InfoLabel";
 			this.InfoLabel.Size = new System.Drawing.Size(53, 17);
 			this.InfoLabel.TabIndex = 28;
@@ -380,7 +392,7 @@
 			// 
 			this.CopyInfoButton.Enabled = false;
 			this.CopyInfoButton.Image = global::Secrets.Resources.Copy;
-			this.CopyInfoButton.Location = new System.Drawing.Point(333, 286);
+			this.CopyInfoButton.Location = new System.Drawing.Point(409, 286);
 			this.CopyInfoButton.Name = "CopyInfoButton";
 			this.CopyInfoButton.Size = new System.Drawing.Size(24, 24);
 			this.CopyInfoButton.TabIndex = 30;
@@ -391,7 +403,7 @@
 			// 
 			this.CopyPhoneButton.Enabled = false;
 			this.CopyPhoneButton.Image = global::Secrets.Resources.Copy;
-			this.CopyPhoneButton.Location = new System.Drawing.Point(333, 226);
+			this.CopyPhoneButton.Location = new System.Drawing.Point(409, 226);
 			this.CopyPhoneButton.Name = "CopyPhoneButton";
 			this.CopyPhoneButton.Size = new System.Drawing.Size(24, 24);
 			this.CopyPhoneButton.TabIndex = 26;
@@ -402,7 +414,7 @@
 			// 
 			this.CopyURLButton.Enabled = false;
 			this.CopyURLButton.Image = global::Secrets.Resources.Copy;
-			this.CopyURLButton.Location = new System.Drawing.Point(646, 226);
+			this.CopyURLButton.Location = new System.Drawing.Point(722, 226);
 			this.CopyURLButton.Name = "CopyURLButton";
 			this.CopyURLButton.Size = new System.Drawing.Size(24, 24);
 			this.CopyURLButton.TabIndex = 120;
@@ -413,7 +425,7 @@
 			// 
 			this.CopySerialButton.Enabled = false;
 			this.CopySerialButton.Image = global::Secrets.Resources.Copy;
-			this.CopySerialButton.Location = new System.Drawing.Point(646, 168);
+			this.CopySerialButton.Location = new System.Drawing.Point(722, 168);
 			this.CopySerialButton.Name = "CopySerialButton";
 			this.CopySerialButton.Size = new System.Drawing.Size(24, 24);
 			this.CopySerialButton.TabIndex = 22;
@@ -424,7 +436,7 @@
 			// 
 			this.CopyEmailButton.Enabled = false;
 			this.CopyEmailButton.Image = global::Secrets.Resources.Copy;
-			this.CopyEmailButton.Location = new System.Drawing.Point(333, 168);
+			this.CopyEmailButton.Location = new System.Drawing.Point(409, 168);
 			this.CopyEmailButton.Name = "CopyEmailButton";
 			this.CopyEmailButton.Size = new System.Drawing.Size(24, 24);
 			this.CopyEmailButton.TabIndex = 18;
@@ -435,7 +447,7 @@
 			// 
 			this.CopyPasswordButton.Enabled = false;
 			this.CopyPasswordButton.Image = global::Secrets.Resources.Copy;
-			this.CopyPasswordButton.Location = new System.Drawing.Point(646, 111);
+			this.CopyPasswordButton.Location = new System.Drawing.Point(722, 111);
 			this.CopyPasswordButton.Name = "CopyPasswordButton";
 			this.CopyPasswordButton.Size = new System.Drawing.Size(24, 24);
 			this.CopyPasswordButton.TabIndex = 14;
@@ -446,7 +458,7 @@
 			// 
 			this.CopyLoginButton.Enabled = false;
 			this.CopyLoginButton.Image = global::Secrets.Resources.Copy;
-			this.CopyLoginButton.Location = new System.Drawing.Point(333, 111);
+			this.CopyLoginButton.Location = new System.Drawing.Point(409, 111);
 			this.CopyLoginButton.Name = "CopyLoginButton";
 			this.CopyLoginButton.Size = new System.Drawing.Size(24, 24);
 			this.CopyLoginButton.TabIndex = 12;
@@ -456,7 +468,7 @@
 			// RemoveEntryButton
 			// 
 			this.RemoveEntryButton.Image = global::Secrets.Resources.Minus;
-			this.RemoveEntryButton.Location = new System.Drawing.Point(160, 408);
+			this.RemoveEntryButton.Location = new System.Drawing.Point(191, 408);
 			this.RemoveEntryButton.Name = "RemoveEntryButton";
 			this.RemoveEntryButton.Size = new System.Drawing.Size(32, 32);
 			this.RemoveEntryButton.TabIndex = 5;
@@ -466,30 +478,18 @@
 			// AddEntryButton
 			// 
 			this.AddEntryButton.Image = global::Secrets.Resources.Plus;
-			this.AddEntryButton.Location = new System.Drawing.Point(122, 408);
+			this.AddEntryButton.Location = new System.Drawing.Point(153, 408);
 			this.AddEntryButton.Name = "AddEntryButton";
 			this.AddEntryButton.Size = new System.Drawing.Size(32, 32);
 			this.AddEntryButton.TabIndex = 4;
 			this.AddEntryButton.UseVisualStyleBackColor = true;
 			this.AddEntryButton.Click += new System.EventHandler(this.AddEntryButton_Click);
 			// 
-			// ReloadToolStripMenuItem
-			// 
-			this.ReloadToolStripMenuItem.Name = "ReloadToolStripMenuItem";
-			this.ReloadToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
-			this.ReloadToolStripMenuItem.Text = "Perezavantaz̈iti";
-			this.ReloadToolStripMenuItem.Click += new System.EventHandler(this.ReloadToolStripMenuItem_Click);
-			// 
-			// toolStripMenuItem1
-			// 
-			this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-			this.toolStripMenuItem1.Size = new System.Drawing.Size(177, 6);
-			// 
 			// MainForm
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(919, 445);
+			this.ClientSize = new System.Drawing.Size(996, 445);
 			this.Controls.Add(this.CopyInfoButton);
 			this.Controls.Add(this.InfoTextBox);
 			this.Controls.Add(this.InfoLabel);
