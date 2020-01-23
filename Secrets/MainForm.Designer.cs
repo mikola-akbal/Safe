@@ -67,6 +67,8 @@
 			this.CopyLoginButton = new System.Windows.Forms.Button();
 			this.RemoveEntryButton = new System.Windows.Forms.Button();
 			this.AddEntryButton = new System.Windows.Forms.Button();
+			this.ReloadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
 			this.MainFormMenuStrip.SuspendLayout();
 			this.SuspendLayout();
 			// 
@@ -88,6 +90,8 @@
 			this.FileToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.FileJsonToolStripMenuItem,
             this.Separator1ToolStripMenuItem,
+            this.ReloadToolStripMenuItem,
+            this.toolStripMenuItem1,
             this.FileSaveToolStripMenuItem,
             this.FileCloseToolStripMenuItem});
 			this.FileToolStripMenuItem.Name = "FileToolStripMenuItem";
@@ -97,26 +101,26 @@
 			// FileJsonToolStripMenuItem
 			// 
 			this.FileJsonToolStripMenuItem.Name = "FileJsonToolStripMenuItem";
-			this.FileJsonToolStripMenuItem.Size = new System.Drawing.Size(130, 22);
+			this.FileJsonToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
 			this.FileJsonToolStripMenuItem.Text = "U vidi Json";
 			this.FileJsonToolStripMenuItem.Click += new System.EventHandler(this.FileJsonToolStripMenuItem_Click);
 			// 
 			// Separator1ToolStripMenuItem
 			// 
 			this.Separator1ToolStripMenuItem.Name = "Separator1ToolStripMenuItem";
-			this.Separator1ToolStripMenuItem.Size = new System.Drawing.Size(127, 6);
+			this.Separator1ToolStripMenuItem.Size = new System.Drawing.Size(177, 6);
 			// 
 			// FileSaveToolStripMenuItem
 			// 
 			this.FileSaveToolStripMenuItem.Name = "FileSaveToolStripMenuItem";
-			this.FileSaveToolStripMenuItem.Size = new System.Drawing.Size(130, 22);
+			this.FileSaveToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
 			this.FileSaveToolStripMenuItem.Text = "Zberegti";
 			this.FileSaveToolStripMenuItem.Click += new System.EventHandler(this.FileSaveToolStripMenuItem_Click);
 			// 
 			// FileCloseToolStripMenuItem
 			// 
 			this.FileCloseToolStripMenuItem.Name = "FileCloseToolStripMenuItem";
-			this.FileCloseToolStripMenuItem.Size = new System.Drawing.Size(130, 22);
+			this.FileCloseToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
 			this.FileCloseToolStripMenuItem.Text = "Zakrȋti";
 			this.FileCloseToolStripMenuItem.Click += new System.EventHandler(this.FileCloseToolStripMenuItem_Click);
 			// 
@@ -469,6 +473,18 @@
 			this.AddEntryButton.UseVisualStyleBackColor = true;
 			this.AddEntryButton.Click += new System.EventHandler(this.AddEntryButton_Click);
 			// 
+			// ReloadToolStripMenuItem
+			// 
+			this.ReloadToolStripMenuItem.Name = "ReloadToolStripMenuItem";
+			this.ReloadToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.ReloadToolStripMenuItem.Text = "Perezavantaz̈iti";
+			this.ReloadToolStripMenuItem.Click += new System.EventHandler(this.ReloadToolStripMenuItem_Click);
+			// 
+			// toolStripMenuItem1
+			// 
+			this.toolStripMenuItem1.Name = "toolStripMenuItem1";
+			this.toolStripMenuItem1.Size = new System.Drawing.Size(177, 6);
+			// 
 			// MainForm
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
@@ -567,6 +583,8 @@
 		private System.Windows.Forms.Button CopyInfoButton;
 		public System.Windows.Forms.TextBox InfoTextBox;
 		private System.Windows.Forms.Label InfoLabel;
+		private System.Windows.Forms.ToolStripMenuItem ReloadToolStripMenuItem;
+		private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
 	}
 }
 

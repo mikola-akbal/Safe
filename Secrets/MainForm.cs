@@ -473,5 +473,12 @@ namespace Secrets
 				InfoTextBox.BackColor = Color.LightGreen;
 			}
 		}
+
+		private void ReloadToolStripMenuItem_Click(object sender, EventArgs e)
+		{
+			EntriesListBox.Items.Clear();
+			Storage.Entries.UpdateListBox();
+			EntriesListBox_SelectedIndexChanged(null, null);
+		}
 	}
 }
