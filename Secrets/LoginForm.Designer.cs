@@ -28,9 +28,6 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			this.components = new System.ComponentModel.Container();
-
-			this.Icon = global::Secrets.PublicResources.ApplicationIcon;
 			this.EnterPasswordLabel = new System.Windows.Forms.Label();
 			this.PasswordTextBox = new System.Windows.Forms.TextBox();
 			this.EnterButton = new System.Windows.Forms.Button();
@@ -68,6 +65,7 @@
 			// 
 			// CloseButton
 			// 
+			this.CloseButton.DialogResult = System.Windows.Forms.DialogResult.Cancel;
 			this.CloseButton.Location = new System.Drawing.Point(136, 66);
 			this.CloseButton.Name = "CloseButton";
 			this.CloseButton.Size = new System.Drawing.Size(112, 32);
@@ -89,6 +87,7 @@
 			this.Controls.Add(this.CloseButton);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+			this.Icon = global::Secrets.PublicResources.ApplicationIcon;
 			this.MaximizeBox = false;
 			this.Name = "LoginForm";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
@@ -96,6 +95,7 @@
 			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.LoginForm_FormClosed);
 			this.ResumeLayout(false);
 			this.PerformLayout();
+
 		}
 
 		#endregion

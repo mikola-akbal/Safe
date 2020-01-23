@@ -28,9 +28,6 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			this.components = new System.ComponentModel.Container();
-
-			this.Icon = global::Secrets.PublicResources.ApplicationIcon;
 			this.PreviousLabel = new System.Windows.Forms.Label();
 			this.PreviousTextBox = new System.Windows.Forms.TextBox();
 			this.NewLabel = new System.Windows.Forms.Label();
@@ -133,15 +130,17 @@
 			this.Controls.Add(this.PreviousLabel);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-			this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+			this.Icon = global::Secrets.PublicResources.ApplicationIcon;
+			this.Margin = new System.Windows.Forms.Padding(4);
 			this.MaximizeBox = false;
 			this.MinimizeBox = false;
 			this.Name = "ChangePasswordForm";
-			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.ShowInTaskbar = false;
+			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.Text = "Zminiti parol̆";
 			this.ResumeLayout(false);
 			this.PerformLayout();
+
 		}
 
 		#endregion

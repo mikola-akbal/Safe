@@ -28,9 +28,6 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			this.components = new System.ComponentModel.Container();
-
-			this.Icon = global::Secrets.PublicResources.ApplicationIcon;
 			this.LockerPictureBox = new System.Windows.Forms.PictureBox();
 			this.AboutLabel = new System.Windows.Forms.Label();
 			this.OKButton = new System.Windows.Forms.Button();
@@ -53,8 +50,8 @@
 			this.AboutLabel.Name = "AboutLabel";
 			this.AboutLabel.Size = new System.Drawing.Size(314, 85);
 			this.AboutLabel.TabIndex = 1;
-			this.AboutLabel.Text = "SHA2-256 — generuvannă héṡa parolă\r\n\r\nAES-256 Random Delta — ṡȋfruvannă\r\n\r" +
-	"\n© EmmiSoft, 2020";
+			this.AboutLabel.Text = "SHA2-512 — generuvannă héṡa parolă\r\n\r\nAES-256 Random Delta — ṡȋfruvannă\r\n\r" +
+    "\n© EmmiSoft, 2020";
 			// 
 			// OKButton
 			// 
@@ -76,16 +73,18 @@
 			this.Controls.Add(this.LockerPictureBox);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+			this.Icon = global::Secrets.PublicResources.ApplicationIcon;
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.MaximizeBox = false;
 			this.MinimizeBox = false;
 			this.Name = "AboutForm";
-			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.ShowInTaskbar = false;
+			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.Text = "Pro Sekretȋ";
 			((System.ComponentModel.ISupportInitialize)(this.LockerPictureBox)).EndInit();
 			this.ResumeLayout(false);
 			this.PerformLayout();
+
 		}
 
 		#endregion
