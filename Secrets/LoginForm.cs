@@ -33,9 +33,9 @@ namespace Secrets
 
 			var OpenResult = Storage.File.Open();
 
-			if (OpenResult == Storage.File.OpenResult.WrongPassword)
+			if (OpenResult == Storage.File.OpenResult.Error)
 			{
-				MessageBox.Show("Parol̆ nevirnȋy", "Pomilka", MessageBoxButtons.OK, MessageBoxIcon.Error);
+				MessageBox.Show("Mae but̆ pomilkovȋy parol̆", "Kriptografic̩na pomilka", MessageBoxButtons.OK, MessageBoxIcon.Error);
 				return;
 			}
 

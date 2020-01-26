@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.IO;
 using System.IO.Compression;
+using System.Security.Cryptography;
 using System.Text;
 using EmmiSoft.Cryptography;
 using Newtonsoft.Json;
@@ -216,13 +217,19 @@ namespace Secrets
 
 					/* Берём 64-байтный хэш SHA512
 					*/
-					byte[] SHA512Hash = SHA512.Hash(PasswordField);
+					byte[] SHA512Hash = EmmiSoft.Cryptography.SHA512.Hash(PasswordField);
 
 					/* Вторую половину хэша при-XOR-иваем к первой
 					*/
-					for (int Index = 0; Index < 32; Index++)
+					unsafe
 					{
-						SHA512Hash[Index] ^= SHA512Hash[Index + 32];
+						fixed (byte * SHA512HashPointer = SHA512Hash)
+						{
+							for (int Index = 0; Index < 4; Index++)
+							{
+								*((UInt64 *)SHA512HashPointer + Index) ^= *((UInt64 *)SHA512HashPointer + Index + 4);
+							}
+						}
 					}
 
 					/* Первую половину хэша считаем ключом шифрования AES256
@@ -249,7 +256,7 @@ namespace Secrets
 		{
 			/* Имя файла-хранилища
 			*/
-			private const string Path = "Secrets.aes";
+			private const string Path = "Secrets.encrypted";
 
 			/* Сохранить элементы хранилища на диск с использованием текущих ключей шифрования
 			*/
@@ -257,7 +264,7 @@ namespace Secrets
 			{
 				byte[] JsonBytes = Encoding.UTF8.GetBytes(Entries.Json);
 
-				byte[] CompressedArray;
+				byte[] Compressed;
 
 				using (var JsonMemoryStream = new MemoryStream(JsonBytes))
 				{
@@ -268,37 +275,21 @@ namespace Secrets
 							JsonMemoryStream.CopyTo(GZipStream);
 						}
 
-						CompressedArray = CompressedMemoryStream.GetBuffer();
+						Compressed = CompressedMemoryStream.GetBuffer();
 					}
 				}
 
-				byte[] CompressedArrayMultipleTo16 = Padding.ToArrayMultipleTo16(CompressedArray);
-
-				byte[] Together = new byte[16 /* Initial */ + CompressedArrayMultipleTo16.Length + 32 /* Hash */];
-
-				/* В самом начале - Initial
-				*/
-				RandomNumberGenerator.GetBytes(Together, 0, 16);
-
-				/* Потом - сжатый массив
-				*/
-				CompressedArrayMultipleTo16.CopyTo(Together, 16);
-
-				/* В конце - хэш
-				*/
-				byte[] CompressedArrayMultipleTo16Hash = SHA256.Hash(Together, 0, 16 + CompressedArrayMultipleTo16.Length);
-				CompressedArrayMultipleTo16Hash.CopyTo(Together, 16 + CompressedArrayMultipleTo16.Length);
-
-				using (var AES256RandomDelta = new AES256RandomDelta(Encryption.AES256Key))
+				byte[] singleUniquePacket;
+				using (var singleuniquepacket = new SingleUniquePacket(Encryption.AES256Key, SingleUniquePacket.Hash.SHA512))
 				{
-					AES256RandomDelta.Encrypt(Together);
+					singleUniquePacket = singleuniquepacket.Encrypt(Compressed);
 				}
 
 				using (var FileStream = new FileStream(Path, FileMode.Create, FileAccess.Write, FileShare.None))
 				{
 					using (var BinaryWriter = new BinaryWriter(FileStream))
 					{
-						BinaryWriter.Write(Together);
+						BinaryWriter.Write(singleUniquePacket);
 					}
 				}
 
@@ -347,7 +338,7 @@ namespace Secrets
 			public enum OpenResult
 			{
 				Success,
-				WrongPassword
+				Error
 			}
 
 			/* Открыть хранилище из файла с использованием текущих ключей шифрования
@@ -364,33 +355,20 @@ namespace Secrets
 					}
 				}
 
-				using (var AES256RandomDelta = new AES256RandomDelta(Encryption.AES256Key))
+				byte[] Compressed;
+				using (var singleUniquePacket = new SingleUniquePacket(Encryption.AES256Key, SingleUniquePacket.Hash.SHA512))
 				{
-					AES256RandomDelta.Decrypt(FileContent);
-				}
-
-				/* Проверяем хэш
-				*/
-				var HashOfDecrypted = SHA256.Hash(FileContent, 0, FileContent.Length - 32);
-
-				bool HashesAreEqual = true;
-				for (int Index = 0; Index < 32; Index++)
-				{
-					if (HashOfDecrypted[Index] != FileContent[FileContent.Length - 32 + Index])
+					try
 					{
-						HashesAreEqual = false;
-						break;
+						Compressed = singleUniquePacket.Decrypt(FileContent);
+					}
+					catch (CryptographicException)
+					{
+						return OpenResult.Error;
 					}
 				}
 
-				if (!HashesAreEqual)
-				{
-					return OpenResult.WrongPassword;
-				}
-
-				byte[] CompressedArray = Padding.FromArrayMultipleTo16(FileContent, 16, FileContent.Length - 16 - 32);
-
-				using (var CompressedArrayMemoryStream = new MemoryStream(CompressedArray))
+				using (var CompressedArrayMemoryStream = new MemoryStream(Compressed))
 				{
 					using (var DecompressedMemoryStream = new MemoryStream())
 					{
