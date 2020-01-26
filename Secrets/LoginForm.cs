@@ -4,6 +4,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -31,11 +32,13 @@ namespace Secrets
 		{
 			Storage.Encryption.Password = PasswordTextBox.Text;
 
-			var OpenResult = Storage.File.Open();
-
-			if (OpenResult == Storage.File.OpenResult.Error)
+			try
 			{
-				MessageBox.Show("Mae but̆ pomilkovȋy parol̆", "Kriptografic̩na pomilka", MessageBoxButtons.OK, MessageBoxIcon.Error);
+				Storage.File.Open();
+			}
+			catch (CryptographicException CryptographicException)
+			{
+				MessageBox.Show(CryptographicException.Message, "Kriptografic̩ne vȋklŭc̩ennă", MessageBoxButtons.OK, MessageBoxIcon.Error);
 				return;
 			}
 

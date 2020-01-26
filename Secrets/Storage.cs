@@ -213,7 +213,7 @@ namespace Secrets
 				{
 					PasswordField = value;
 
-					/* Генерируем из пароля ключи шифрования */
+					/* Генерируем из пароля ключ шифрования */
 
 					/* Берём 64-байтный хэш SHA512
 					*/
@@ -280,7 +280,7 @@ namespace Secrets
 				}
 
 				byte[] singleUniquePacket;
-				using (var singleuniquepacket = new SingleUniquePacket(Encryption.AES256Key, SingleUniquePacket.Hash.SHA512))
+				using (var singleuniquepacket = new SingleUniquePacket(Encryption.AES256Key))
 				{
 					singleUniquePacket = singleuniquepacket.Encrypt(Compressed);
 				}
@@ -335,15 +335,9 @@ namespace Secrets
 				Save();
 			}
 
-			public enum OpenResult
-			{
-				Success,
-				Error
-			}
-
 			/* Открыть хранилище из файла с использованием текущих ключей шифрования
 			*/
-			public static OpenResult Open()
+			public static void Open()
 			{
 				byte[] FileContent;
 
@@ -356,16 +350,9 @@ namespace Secrets
 				}
 
 				byte[] Compressed;
-				using (var singleUniquePacket = new SingleUniquePacket(Encryption.AES256Key, SingleUniquePacket.Hash.SHA512))
+				using (var singleUniquePacket = new SingleUniquePacket(Encryption.AES256Key))
 				{
-					try
-					{
-						Compressed = singleUniquePacket.Decrypt(FileContent);
-					}
-					catch (CryptographicException)
-					{
-						return OpenResult.Error;
-					}
+					Compressed = singleUniquePacket.Decrypt(FileContent);
 				}
 
 				using (var CompressedArrayMemoryStream = new MemoryStream(Compressed))
@@ -382,8 +369,6 @@ namespace Secrets
 				}
 
 				Modified = false;
-
-				return OpenResult.Success;
 			}
 		}
 	}
