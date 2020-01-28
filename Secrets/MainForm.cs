@@ -474,5 +474,16 @@ namespace Secrets
 			Storage.Entries.UpdateListBox();
 			EntriesListBox_SelectedIndexChanged(null, null);
 		}
+
+		private void GeneratePasswordButton_Click(object sender, EventArgs e)
+		{
+			var GeneratePasswordForm = new GeneratePasswordForm();
+			var DialogResult = GeneratePasswordForm.ShowDialog();
+
+			if (DialogResult == DialogResult.OK)
+			{
+
+			}
+		}
 	}
 }
