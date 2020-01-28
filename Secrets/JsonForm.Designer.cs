@@ -60,7 +60,7 @@
 			this.Padding = new System.Windows.Forms.Padding(2, 0, 2, 2);
 			this.ShowInTaskbar = false;
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Sekretȋ - redaguvannă";
+			this.Text = "Секреты — редактирование";
 			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.JsonForm_FormClosing);
 			this.Load += new System.EventHandler(this.JsonForm_Load);
 			this.ResumeLayout(false);

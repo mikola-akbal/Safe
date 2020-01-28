@@ -44,9 +44,9 @@
 			this.PreviousLabel.AutoSize = true;
 			this.PreviousLabel.Location = new System.Drawing.Point(12, 9);
 			this.PreviousLabel.Name = "PreviousLabel";
-			this.PreviousLabel.Size = new System.Drawing.Size(170, 17);
+			this.PreviousLabel.Size = new System.Drawing.Size(143, 17);
 			this.PreviousLabel.TabIndex = 0;
-			this.PreviousLabel.Text = "Poperedniy parol̆:";
+			this.PreviousLabel.Text = "Текущий пароль:";
 			// 
 			// PreviousTextBox
 			// 
@@ -65,7 +65,7 @@
 			this.NewLabel.Name = "NewLabel";
 			this.NewLabel.Size = new System.Drawing.Size(125, 17);
 			this.NewLabel.TabIndex = 2;
-			this.NewLabel.Text = "Novȋy parol̆:";
+			this.NewLabel.Text = "Новый пароль:";
 			// 
 			// NewTextBox
 			// 
@@ -82,9 +82,9 @@
 			this.ConfirmLabel.AutoSize = true;
 			this.ConfirmLabel.Location = new System.Drawing.Point(12, 123);
 			this.ConfirmLabel.Name = "ConfirmLabel";
-			this.ConfirmLabel.Size = new System.Drawing.Size(116, 17);
+			this.ConfirmLabel.Size = new System.Drawing.Size(134, 17);
 			this.ConfirmLabel.TabIndex = 4;
-			this.ConfirmLabel.Text = "Pidtverdit̆:";
+			this.ConfirmLabel.Text = "Подтверждение:";
 			// 
 			// ConfirmTextBox
 			// 
@@ -102,7 +102,7 @@
 			this.ChangeButton.Name = "ChangeButton";
 			this.ChangeButton.Size = new System.Drawing.Size(115, 32);
 			this.ChangeButton.TabIndex = 6;
-			this.ChangeButton.Text = "Zminiti";
+			this.ChangeButton.Text = "Сменить";
 			this.ChangeButton.UseVisualStyleBackColor = true;
 			this.ChangeButton.Click += new System.EventHandler(this.ChangeButton_Click);
 			// 
@@ -112,7 +112,7 @@
 			this.CloseButton.Name = "CloseButton";
 			this.CloseButton.Size = new System.Drawing.Size(115, 32);
 			this.CloseButton.TabIndex = 7;
-			this.CloseButton.Text = "Vidmina";
+			this.CloseButton.Text = "Отмена";
 			this.CloseButton.UseVisualStyleBackColor = true;
 			this.CloseButton.Click += new System.EventHandler(this.CloseButton_Click);
 			// 
@@ -138,7 +138,7 @@
 			this.Name = "ChangePasswordForm";
 			this.ShowInTaskbar = false;
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-			this.Text = "Zminiti parol̆";
+			this.Text = "Сменить пароль";
 			this.ResumeLayout(false);
 			this.PerformLayout();
 

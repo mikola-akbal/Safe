@@ -19,13 +19,13 @@ namespace Secrets
 		{
 			if (Storage.Encryption.Password != PreviousTextBox.Text)
 			{
-				MessageBox.Show("Poperedniy parol̆ ne spivpadae", "Pomilka", MessageBoxButtons.OK, MessageBoxIcon.Error);
+				MessageBox.Show("Текущий пароль не совпадает", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
 				return;
 			}
 
 			if (ConfirmTextBox.Text != NewTextBox.Text)
 			{
-				MessageBox.Show("Pidtverdz̈ennă ta novȋy parol̆ ne spivpadaŭt̆", "Pomilka", MessageBoxButtons.OK, MessageBoxIcon.Error);
+				MessageBox.Show("Подтверждение не совпадает с новым паролем", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
 				return;
 			}
 

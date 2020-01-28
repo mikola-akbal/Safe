@@ -24,7 +24,7 @@ namespace Secrets
 				return;
 			}
 
-			var Answer = MessageBox.Show("Vnesti zminȋ?", "Pitannă", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
+			var Answer = MessageBox.Show("Внести изменения?", "Вопрос", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
 
 			if (Answer == DialogResult.Cancel)
 			{

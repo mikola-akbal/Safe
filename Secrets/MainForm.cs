@@ -36,7 +36,7 @@ namespace Secrets
 				return;
 			}
 
-			var Answer = MessageBox.Show("Zberegti?", "Pitannă", MessageBoxButtons.OKCancel, MessageBoxIcon.Question);
+			var Answer = MessageBox.Show("Сохранить?", "Вопрос", MessageBoxButtons.OKCancel, MessageBoxIcon.Question);
 
 			if (Answer != DialogResult.OK)
 			{
@@ -54,7 +54,7 @@ namespace Secrets
 				return;
 			}
 
-			var Answer = MessageBox.Show("Zberegti pered zakrȋttăm?", "Pitannă", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
+			var Answer = MessageBox.Show("Сохранить перед закрытием?", "Вопрос", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
 
 			if (Answer == DialogResult.Cancel)
 			{
@@ -88,7 +88,7 @@ namespace Secrets
 				return;
 			}
 
-			var Answer = MessageBox.Show("Zberegti pered zakrȋttăm?", "Pitannă", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
+			var Answer = MessageBox.Show("Сохранить перед закрытием?", "Вопрос", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
 
 			if (Answer == DialogResult.Cancel)
 			{
@@ -247,7 +247,7 @@ namespace Secrets
 		{
 			if (SelectedEntry != null)
 			{
-				var Answer = MessageBox.Show($"Vȋdaliti zapis \"{SelectedEntry.Name}\"?", "Pitannă", MessageBoxButtons.OKCancel, MessageBoxIcon.Question);
+				var Answer = MessageBox.Show($"Удалить запись \"{SelectedEntry.Name}\"?", "Вопрос", MessageBoxButtons.OKCancel, MessageBoxIcon.Question);
 
 				if (Answer != DialogResult.OK)
 				{

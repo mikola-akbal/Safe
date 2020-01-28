@@ -96,45 +96,45 @@
             this.FileSaveToolStripMenuItem,
             this.FileCloseToolStripMenuItem});
 			this.FileToolStripMenuItem.Name = "FileToolStripMenuItem";
-			this.FileToolStripMenuItem.Size = new System.Drawing.Size(40, 19);
-			this.FileToolStripMenuItem.Text = "Fayl";
+			this.FileToolStripMenuItem.Size = new System.Drawing.Size(48, 19);
+			this.FileToolStripMenuItem.Text = "Файл";
 			// 
 			// FileJsonToolStripMenuItem
 			// 
 			this.FileJsonToolStripMenuItem.Name = "FileJsonToolStripMenuItem";
-			this.FileJsonToolStripMenuItem.Size = new System.Drawing.Size(152, 22);
-			this.FileJsonToolStripMenuItem.Text = "U vidi Json";
+			this.FileJsonToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.FileJsonToolStripMenuItem.Text = "В виде Json";
 			this.FileJsonToolStripMenuItem.Click += new System.EventHandler(this.FileJsonToolStripMenuItem_Click);
 			// 
 			// Separator1ToolStripMenuItem
 			// 
 			this.Separator1ToolStripMenuItem.Name = "Separator1ToolStripMenuItem";
-			this.Separator1ToolStripMenuItem.Size = new System.Drawing.Size(149, 6);
+			this.Separator1ToolStripMenuItem.Size = new System.Drawing.Size(177, 6);
 			// 
 			// ReloadToolStripMenuItem
 			// 
 			this.ReloadToolStripMenuItem.Name = "ReloadToolStripMenuItem";
-			this.ReloadToolStripMenuItem.Size = new System.Drawing.Size(152, 22);
-			this.ReloadToolStripMenuItem.Text = "Perezavantaz̈iti";
+			this.ReloadToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.ReloadToolStripMenuItem.Text = "Перезагрузить";
 			this.ReloadToolStripMenuItem.Click += new System.EventHandler(this.ReloadToolStripMenuItem_Click);
 			// 
 			// toolStripMenuItem1
 			// 
 			this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-			this.toolStripMenuItem1.Size = new System.Drawing.Size(149, 6);
+			this.toolStripMenuItem1.Size = new System.Drawing.Size(177, 6);
 			// 
 			// FileSaveToolStripMenuItem
 			// 
 			this.FileSaveToolStripMenuItem.Name = "FileSaveToolStripMenuItem";
-			this.FileSaveToolStripMenuItem.Size = new System.Drawing.Size(152, 22);
-			this.FileSaveToolStripMenuItem.Text = "Zberegti";
+			this.FileSaveToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.FileSaveToolStripMenuItem.Text = "Сохранить";
 			this.FileSaveToolStripMenuItem.Click += new System.EventHandler(this.FileSaveToolStripMenuItem_Click);
 			// 
 			// FileCloseToolStripMenuItem
 			// 
 			this.FileCloseToolStripMenuItem.Name = "FileCloseToolStripMenuItem";
-			this.FileCloseToolStripMenuItem.Size = new System.Drawing.Size(152, 22);
-			this.FileCloseToolStripMenuItem.Text = "Zakrȋti";
+			this.FileCloseToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.FileCloseToolStripMenuItem.Text = "Закрыть";
 			this.FileCloseToolStripMenuItem.Click += new System.EventHandler(this.FileCloseToolStripMenuItem_Click);
 			// 
 			// PasswordToolStripMenuItem
@@ -142,14 +142,14 @@
 			this.PasswordToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.ChangePasswordToolStripMenuItem});
 			this.PasswordToolStripMenuItem.Name = "PasswordToolStripMenuItem";
-			this.PasswordToolStripMenuItem.Size = new System.Drawing.Size(46, 19);
-			this.PasswordToolStripMenuItem.Text = "Parol̆";
+			this.PasswordToolStripMenuItem.Size = new System.Drawing.Size(61, 19);
+			this.PasswordToolStripMenuItem.Text = "Пароль";
 			// 
 			// ChangePasswordToolStripMenuItem
 			// 
 			this.ChangePasswordToolStripMenuItem.Name = "ChangePasswordToolStripMenuItem";
-			this.ChangePasswordToolStripMenuItem.Size = new System.Drawing.Size(139, 22);
-			this.ChangePasswordToolStripMenuItem.Text = "Zminit̆ parol̆";
+			this.ChangePasswordToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.ChangePasswordToolStripMenuItem.Text = "Сменить пароль";
 			this.ChangePasswordToolStripMenuItem.Click += new System.EventHandler(this.ChangePasswordToolStripMenuItem_Click);
 			// 
 			// HelpToolStripMenuItem
@@ -157,14 +157,14 @@
 			this.HelpToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.AboutToolStripMenuItem});
 			this.HelpToolStripMenuItem.Name = "HelpToolStripMenuItem";
-			this.HelpToolStripMenuItem.Size = new System.Drawing.Size(79, 19);
-			this.HelpToolStripMenuItem.Text = "Dopomoga";
+			this.HelpToolStripMenuItem.Size = new System.Drawing.Size(68, 19);
+			this.HelpToolStripMenuItem.Text = "Помощь";
 			// 
 			// AboutToolStripMenuItem
 			// 
 			this.AboutToolStripMenuItem.Name = "AboutToolStripMenuItem";
-			this.AboutToolStripMenuItem.Size = new System.Drawing.Size(130, 22);
-			this.AboutToolStripMenuItem.Text = "Pro Sekretȋ";
+			this.AboutToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.AboutToolStripMenuItem.Text = "Про Секреты";
 			this.AboutToolStripMenuItem.Click += new System.EventHandler(this.AboutToolStripMenuItem_Click);
 			// 
 			// EntriesListBox
@@ -217,9 +217,9 @@
 			this.NameLabel.AutoSize = true;
 			this.NameLabel.Location = new System.Drawing.Point(405, 38);
 			this.NameLabel.Name = "NameLabel";
-			this.NameLabel.Size = new System.Drawing.Size(53, 17);
+			this.NameLabel.Size = new System.Drawing.Size(44, 17);
 			this.NameLabel.TabIndex = 7;
-			this.NameLabel.Text = "Im̆ă:";
+			this.NameLabel.Text = "Имя:";
 			// 
 			// LoginTextBox
 			// 
@@ -241,7 +241,7 @@
 			this.LoginLabel.Name = "LoginLabel";
 			this.LoginLabel.Size = new System.Drawing.Size(62, 17);
 			this.LoginLabel.TabIndex = 9;
-			this.LoginLabel.Text = "Login:";
+			this.LoginLabel.Text = "Логин:";
 			// 
 			// PasswordTextBox
 			// 
@@ -264,7 +264,7 @@
 			this.PasswordLabel.Name = "PasswordLabel";
 			this.PasswordLabel.Size = new System.Drawing.Size(71, 17);
 			this.PasswordLabel.TabIndex = 11;
-			this.PasswordLabel.Text = "Parol̆:";
+			this.PasswordLabel.Text = "Пароль:";
 			// 
 			// ShowPasswordButton
 			// 
@@ -341,7 +341,7 @@
 			this.PhoneLabel.Name = "PhoneLabel";
 			this.PhoneLabel.Size = new System.Drawing.Size(80, 17);
 			this.PhoneLabel.TabIndex = 24;
-			this.PhoneLabel.Text = "Telefon:";
+			this.PhoneLabel.Text = "Телефон:";
 			// 
 			// URLTextBox
 			// 
@@ -385,9 +385,9 @@
 			this.InfoLabel.AutoSize = true;
 			this.InfoLabel.Location = new System.Drawing.Point(406, 266);
 			this.InfoLabel.Name = "InfoLabel";
-			this.InfoLabel.Size = new System.Drawing.Size(53, 17);
+			this.InfoLabel.Size = new System.Drawing.Size(107, 17);
 			this.InfoLabel.TabIndex = 28;
-			this.InfoLabel.Text = "Info:";
+			this.InfoLabel.Text = "Информация:";
 			// 
 			// CopyInfoButton
 			// 
@@ -529,7 +529,7 @@
 			this.Name = "MainForm";
 			this.Padding = new System.Windows.Forms.Padding(2);
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Sekretȋ - redaguvannă";
+			this.Text = "Секреты — редактирование";
 			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.MainForm_FormClosing);
 			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.MainForm_FormClosed);
 			this.Load += new System.EventHandler(this.MainForm_Load);

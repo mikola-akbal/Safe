@@ -31,7 +31,7 @@ namespace Secrets
 			}
 			catch (CryptographicException CryptographicException)
 			{
-				MessageBox.Show(CryptographicException.Message, "Kriptografic̩ne vȋklŭc̩ennă", MessageBoxButtons.OK, MessageBoxIcon.Error);
+				MessageBox.Show(CryptographicException.Message, "Криптографическое исключение", MessageBoxButtons.OK, MessageBoxIcon.Error);
 				return;
 			}
 

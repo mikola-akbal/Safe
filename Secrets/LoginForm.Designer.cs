@@ -42,7 +42,7 @@
 			this.EnterPasswordLabel.Name = "EnterPasswordLabel";
 			this.EnterPasswordLabel.Size = new System.Drawing.Size(143, 17);
 			this.EnterPasswordLabel.TabIndex = 0;
-			this.EnterPasswordLabel.Text = "Vvedit̆ parol̆:";
+			this.EnterPasswordLabel.Text = "Введите пароль:";
 			// 
 			// PasswordTextBox
 			// 
@@ -60,7 +60,7 @@
 			this.EnterButton.Name = "EnterButton";
 			this.EnterButton.Size = new System.Drawing.Size(112, 32);
 			this.EnterButton.TabIndex = 2;
-			this.EnterButton.Text = "Uviyti";
+			this.EnterButton.Text = "Войти";
 			this.EnterButton.UseVisualStyleBackColor = true;
 			this.EnterButton.Click += new System.EventHandler(this.EnterButton_Click);
 			// 
@@ -71,7 +71,7 @@
 			this.CloseButton.Name = "CloseButton";
 			this.CloseButton.Size = new System.Drawing.Size(112, 32);
 			this.CloseButton.TabIndex = 3;
-			this.CloseButton.Text = "Vidmina";
+			this.CloseButton.Text = "Закрыть";
 			this.CloseButton.UseVisualStyleBackColor = true;
 			this.CloseButton.Click += new System.EventHandler(this.CloseButton_Click);
 			// 
@@ -92,7 +92,7 @@
 			this.MaximizeBox = false;
 			this.Name = "LoginForm";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Sekretȋ - vhid";
+			this.Text = "Секреты — Вход";
 			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.LoginForm_FormClosed);
 			this.ResumeLayout(false);
 			this.PerformLayout();
