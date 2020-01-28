@@ -193,41 +193,11 @@ namespace Secrets
 				{
 					PasswordField = value;
 
-					/* Генерируем из пароля ключ шифрования */
-
-					/* Берём 64-байтный хэш SHA512
-					*/
-					byte[] SHA512Hash = EmmiSoft.Cryptography.SHA512.Hash(PasswordField);
-
-					/* Вторую половину хэша при-XOR-иваем к первой
-					*/
-					unsafe
-					{
-						fixed (byte * SHA512HashPointer = SHA512Hash)
-						{
-							for (int Index = 0; Index < 4; Index++)
-							{
-								*((UInt64 *)SHA512HashPointer + Index) ^= *((UInt64 *)SHA512HashPointer + Index + 4);
-							}
-						}
-					}
-
-					/* Первую половину хэша считаем ключом шифрования AES256
-					*/
-					AES256Key = new byte[32];
-					Array.Copy(SHA512Hash, 0, AES256Key, 0, 32);
-
 					Modified = true;
 
 					Entries.UpdateListBox();
 				}
 			}
-
-			/* Генерируемый из пароля ключ шифрования
-			 * 
-			 * 32 байта ключа шифрования для AES256RandomDelta
-			*/
-			public static byte[] AES256Key;
 		}
 
 		/* Файл-хранилище
@@ -260,7 +230,7 @@ namespace Secrets
 				}
 
 				byte[] singleUniquePacket;
-				using (var singleuniquepacket = new SingleUniquePacket(Encryption.AES256Key))
+				using (var singleuniquepacket = new SingleUniquePacket(Encryption.Password))
 				{
 					singleUniquePacket = singleuniquepacket.Encrypt(Compressed);
 				}
@@ -330,7 +300,7 @@ namespace Secrets
 				}
 
 				byte[] Compressed;
-				using (var singleUniquePacket = new SingleUniquePacket(Encryption.AES256Key))
+				using (var singleUniquePacket = new SingleUniquePacket(Encryption.Password))
 				{
 					Compressed = singleUniquePacket.Decrypt(FileContent);
 				}
