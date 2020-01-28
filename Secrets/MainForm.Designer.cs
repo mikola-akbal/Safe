@@ -191,7 +191,7 @@
 			// 
 			// ClearFilterButton
 			// 
-			this.ClearFilterButton.Image = global::Secrets.Resources.Clear;
+			this.ClearFilterButton.Image = Properties.Resources.Clear;
 			this.ClearFilterButton.Location = new System.Drawing.Point(369, 28);
 			this.ClearFilterButton.Name = "ClearFilterButton";
 			this.ClearFilterButton.Size = new System.Drawing.Size(24, 24);
@@ -269,7 +269,7 @@
 			// ShowPasswordButton
 			// 
 			this.ShowPasswordButton.Enabled = false;
-			this.ShowPasswordButton.Image = global::Secrets.Resources.Eye;
+			this.ShowPasswordButton.Image = Properties.Resources.Eye;
 			this.ShowPasswordButton.Location = new System.Drawing.Point(966, 112);
 			this.ShowPasswordButton.Name = "ShowPasswordButton";
 			this.ShowPasswordButton.Size = new System.Drawing.Size(24, 24);
@@ -392,7 +392,7 @@
 			// CopyInfoButton
 			// 
 			this.CopyInfoButton.Enabled = false;
-			this.CopyInfoButton.Image = global::Secrets.Resources.Copy;
+			this.CopyInfoButton.Image = Properties.Resources.Copy;
 			this.CopyInfoButton.Location = new System.Drawing.Point(409, 286);
 			this.CopyInfoButton.Name = "CopyInfoButton";
 			this.CopyInfoButton.Size = new System.Drawing.Size(24, 24);
@@ -403,7 +403,7 @@
 			// CopyPhoneButton
 			// 
 			this.CopyPhoneButton.Enabled = false;
-			this.CopyPhoneButton.Image = global::Secrets.Resources.Copy;
+			this.CopyPhoneButton.Image = Properties.Resources.Copy;
 			this.CopyPhoneButton.Location = new System.Drawing.Point(409, 226);
 			this.CopyPhoneButton.Name = "CopyPhoneButton";
 			this.CopyPhoneButton.Size = new System.Drawing.Size(24, 24);
@@ -414,7 +414,7 @@
 			// CopyURLButton
 			// 
 			this.CopyURLButton.Enabled = false;
-			this.CopyURLButton.Image = global::Secrets.Resources.Copy;
+			this.CopyURLButton.Image = Properties.Resources.Copy;
 			this.CopyURLButton.Location = new System.Drawing.Point(722, 226);
 			this.CopyURLButton.Name = "CopyURLButton";
 			this.CopyURLButton.Size = new System.Drawing.Size(24, 24);
@@ -425,7 +425,7 @@
 			// CopySerialButton
 			// 
 			this.CopySerialButton.Enabled = false;
-			this.CopySerialButton.Image = global::Secrets.Resources.Copy;
+			this.CopySerialButton.Image = Properties.Resources.Copy;
 			this.CopySerialButton.Location = new System.Drawing.Point(722, 168);
 			this.CopySerialButton.Name = "CopySerialButton";
 			this.CopySerialButton.Size = new System.Drawing.Size(24, 24);
@@ -436,7 +436,7 @@
 			// CopyEmailButton
 			// 
 			this.CopyEmailButton.Enabled = false;
-			this.CopyEmailButton.Image = global::Secrets.Resources.Copy;
+			this.CopyEmailButton.Image = Properties.Resources.Copy;
 			this.CopyEmailButton.Location = new System.Drawing.Point(409, 168);
 			this.CopyEmailButton.Name = "CopyEmailButton";
 			this.CopyEmailButton.Size = new System.Drawing.Size(24, 24);
@@ -447,7 +447,7 @@
 			// CopyPasswordButton
 			// 
 			this.CopyPasswordButton.Enabled = false;
-			this.CopyPasswordButton.Image = global::Secrets.Resources.Copy;
+			this.CopyPasswordButton.Image = Properties.Resources.Copy;
 			this.CopyPasswordButton.Location = new System.Drawing.Point(722, 111);
 			this.CopyPasswordButton.Name = "CopyPasswordButton";
 			this.CopyPasswordButton.Size = new System.Drawing.Size(24, 24);
@@ -458,7 +458,7 @@
 			// CopyLoginButton
 			// 
 			this.CopyLoginButton.Enabled = false;
-			this.CopyLoginButton.Image = global::Secrets.Resources.Copy;
+			this.CopyLoginButton.Image = Properties.Resources.Copy;
 			this.CopyLoginButton.Location = new System.Drawing.Point(409, 111);
 			this.CopyLoginButton.Name = "CopyLoginButton";
 			this.CopyLoginButton.Size = new System.Drawing.Size(24, 24);
@@ -468,7 +468,7 @@
 			// 
 			// RemoveEntryButton
 			// 
-			this.RemoveEntryButton.Image = global::Secrets.Resources.Minus;
+			this.RemoveEntryButton.Image = Properties.Resources.Minus;
 			this.RemoveEntryButton.Location = new System.Drawing.Point(191, 408);
 			this.RemoveEntryButton.Name = "RemoveEntryButton";
 			this.RemoveEntryButton.Size = new System.Drawing.Size(32, 32);
@@ -478,7 +478,7 @@
 			// 
 			// AddEntryButton
 			// 
-			this.AddEntryButton.Image = global::Secrets.Resources.Plus;
+			this.AddEntryButton.Image = Properties.Resources.Plus;
 			this.AddEntryButton.Location = new System.Drawing.Point(153, 408);
 			this.AddEntryButton.Name = "AddEntryButton";
 			this.AddEntryButton.Size = new System.Drawing.Size(32, 32);

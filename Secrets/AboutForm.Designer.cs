@@ -37,7 +37,7 @@
 			// 
 			// LockerPictureBox
 			// 
-			this.LockerPictureBox.Image = global::Secrets.PublicResources.ApplicationImage;
+			this.LockerPictureBox.Image = Properties.Resources.ApplicationImage;
 			this.LockerPictureBox.Location = new System.Drawing.Point(12, 12);
 			this.LockerPictureBox.Name = "LockerPictureBox";
 			this.LockerPictureBox.Size = new System.Drawing.Size(64, 64);
