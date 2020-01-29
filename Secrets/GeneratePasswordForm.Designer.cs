@@ -188,6 +188,8 @@
 			this.Name = "GeneratePasswordForm";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.Text = "Генерирование пароля";
+			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.GeneratePasswordForm_FormClosed);
+			this.Load += new System.EventHandler(this.GeneratePasswordForm_Load);
 			this.SymbolsGroupBox.ResumeLayout(false);
 			this.SymbolsGroupBox.PerformLayout();
 			this.ResumeLayout(false);

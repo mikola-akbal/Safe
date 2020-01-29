@@ -4,7 +4,8 @@
 	*/
 	public class Entry
 	{
-		// Guid
+		/* Guid
+		*/
 		public string Id { get; set; }
 
 		public string Name { get; set; }
@@ -22,5 +23,24 @@
 		public string Phone { get; set; }
 
 		public string Info { get; set; }
+
+		public GeneratePasswordParameters GeneratePasswordParameters { get; set; }
+	}
+
+	/* Параметры генерирования паролей
+	*/
+	public class GeneratePasswordParameters
+	{
+		public int Length { get; set; }
+
+		public bool LatinUpper { get; set; }
+
+		public bool LatinLower { get; set; }
+
+		public bool Numbers { get; set; }
+
+		public bool Underline { get; set; }
+
+		public bool Special { get; set; }
 	}
 }

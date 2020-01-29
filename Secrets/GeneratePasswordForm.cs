@@ -154,5 +154,53 @@ namespace Secrets
 			*/
 			e.Handled = true;
 		}
+
+		private void GeneratePasswordForm_Load(object sender, EventArgs e)
+		{
+			var EntriesListBox = MainForm.Instance.EntriesListBox;
+			var SelectedEntry = EntriesListBox.SelectedItem as Entry;
+
+			if (SelectedEntry.GeneratePasswordParameters == null)
+			{
+				LengthTextBox.Text = "100";
+				LatinUpperCheckBox.Checked = true;
+				LatinLowerCheckBox.Checked = true;
+				NumbersCheckBox.Checked = true;
+				UnderlineCheckBox.Checked = true;
+				SpecialCheckBox.Checked = true;
+
+				return;
+			}
+
+			LengthTextBox.Text = SelectedEntry.GeneratePasswordParameters.Length.ToString();
+			LatinUpperCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.LatinUpper;
+			LatinLowerCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.LatinLower;
+			NumbersCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.Numbers;
+			UnderlineCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.Underline;
+			SpecialCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.Special;
+		}
+
+		private void GeneratePasswordForm_FormClosed(object sender, FormClosedEventArgs e)
+		{
+			if (DialogResult != DialogResult.OK)
+			{
+				return;
+			}
+
+			var EntriesListBox = MainForm.Instance.EntriesListBox;
+			var SelectedEntry = EntriesListBox.SelectedItem as Entry;
+
+			if (SelectedEntry.GeneratePasswordParameters == null)
+			{
+				SelectedEntry.GeneratePasswordParameters = new GeneratePasswordParameters();
+			}
+
+			SelectedEntry.GeneratePasswordParameters.Length     = int.Parse(LengthTextBox.Text);
+			SelectedEntry.GeneratePasswordParameters.LatinUpper = LatinUpperCheckBox.Checked;
+			SelectedEntry.GeneratePasswordParameters.LatinLower = LatinLowerCheckBox.Checked;
+			SelectedEntry.GeneratePasswordParameters.Numbers    = NumbersCheckBox.Checked;
+			SelectedEntry.GeneratePasswordParameters.Underline  = UnderlineCheckBox.Checked;
+			SelectedEntry.GeneratePasswordParameters.Special    = SpecialCheckBox.Checked;
+		}
 	}
 }
