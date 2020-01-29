@@ -127,6 +127,7 @@ namespace Secrets
 			CopyInfoButton.Enabled = Enable;
 
 			ShowPasswordButton.Enabled = Enable;
+			GeneratePasswordButton.Enabled = Enable;
 		}
 
 		/* Выбранный элемент, отображаемый в поля редактирования
@@ -482,7 +483,7 @@ namespace Secrets
 
 			if (DialogResult == DialogResult.OK)
 			{
-
+				PasswordTextBox.Text = GeneratePasswordForm.PasswordTextBox.Text;
 			}
 		}
 	}
