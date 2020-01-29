@@ -484,6 +484,7 @@ namespace Secrets
 			if (DialogResult == DialogResult.OK)
 			{
 				PasswordTextBox.Text = GeneratePasswordForm.PasswordTextBox.Text;
+				PasswordTextBox.Modified = true;
 			}
 		}
 	}
