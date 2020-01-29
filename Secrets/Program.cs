@@ -24,7 +24,7 @@ namespace Secrets
 			}
 			else
 			{
-				var Answer = MessageBox.Show("Fayl-shovis̈e ne isnue. Stvoriti puste shovis̈e z pustȋm parolem?", "Pitannă", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+				var Answer = MessageBox.Show("Файл-хранилище не существует. Создать пустое хранилище с пустым паролем?", "Вопрос", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
 
 				if (Answer != DialogResult.Yes)
 				{

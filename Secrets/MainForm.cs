@@ -128,6 +128,7 @@ namespace Secrets
 
 			ShowPasswordButton.Enabled = Enable;
 			GeneratePasswordButton.Enabled = Enable;
+			ShowPasswordLengthButton.Enabled = Enable;
 		}
 
 		/* Выбранный элемент, отображаемый в поля редактирования
@@ -179,10 +180,16 @@ namespace Secrets
 			if (PasswordTextBox.Text.Length > 0)
 			{
 				PasswordTextBox.PasswordChar = PasswordChar;
+
+				PasswordLengthTextBox.Enabled = false;
+				PasswordLengthTextBox.Text = null;
 			}
 			else
 			{
 				PasswordTextBox.PasswordChar = (char)0;
+
+				PasswordLengthTextBox.Enabled = true;
+				PasswordLengthTextBox.Text = "0";
 			}
 
 			SelectedEntry = selectedEntry;
@@ -297,6 +304,11 @@ namespace Secrets
 
 		private void PasswordTextBox_TextChanged(object sender, EventArgs e)
 		{
+			if (PasswordLengthTextBox.Enabled)
+			{
+				PasswordLengthTextBox.Text = PasswordTextBox.Text.Length.ToString();
+			}
+
 			if (SelectedEntry != null)
 			{
 				if (SelectedEntry.Password != PasswordTextBox.Text)
@@ -485,6 +497,20 @@ namespace Secrets
 			{
 				PasswordTextBox.Text = GeneratePasswordForm.PasswordTextBox.Text;
 				PasswordTextBox.Modified = true;
+			}
+		}
+
+		private void ShowPasswordLengthButton_Click(object sender, EventArgs e)
+		{
+			if (PasswordLengthTextBox.Enabled)
+			{
+				PasswordLengthTextBox.Enabled = false;
+				PasswordLengthTextBox.Text = null;
+			}
+			else
+			{
+				PasswordLengthTextBox.Enabled = true;
+				PasswordLengthTextBox.Text = PasswordTextBox.Text.Length.ToString();
 			}
 		}
 	}

@@ -71,6 +71,9 @@
 			this.RemoveEntryButton = new System.Windows.Forms.Button();
 			this.AddEntryButton = new System.Windows.Forms.Button();
 			this.GeneratePasswordButton = new System.Windows.Forms.Button();
+			this.PasswordLengthLabel = new System.Windows.Forms.Label();
+			this.PasswordLengthTextBox = new System.Windows.Forms.TextBox();
+			this.ShowPasswordLengthButton = new System.Windows.Forms.Button();
 			this.MainFormMenuStrip.SuspendLayout();
 			this.SuspendLayout();
 			// 
@@ -327,7 +330,7 @@
 			this.PhoneTextBox.BackColor = System.Drawing.Color.LightGreen;
 			this.PhoneTextBox.Enabled = false;
 			this.PhoneTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.PhoneTextBox.Location = new System.Drawing.Point(440, 226);
+			this.PhoneTextBox.Location = new System.Drawing.Point(752, 226);
 			this.PhoneTextBox.Name = "PhoneTextBox";
 			this.PhoneTextBox.Size = new System.Drawing.Size(238, 24);
 			this.PhoneTextBox.TabIndex = 25;
@@ -338,7 +341,7 @@
 			// PhoneLabel
 			// 
 			this.PhoneLabel.AutoSize = true;
-			this.PhoneLabel.Location = new System.Drawing.Point(407, 206);
+			this.PhoneLabel.Location = new System.Drawing.Point(719, 206);
 			this.PhoneLabel.Name = "PhoneLabel";
 			this.PhoneLabel.Size = new System.Drawing.Size(80, 17);
 			this.PhoneLabel.TabIndex = 24;
@@ -349,7 +352,7 @@
 			this.URLTextBox.BackColor = System.Drawing.Color.LightGreen;
 			this.URLTextBox.Enabled = false;
 			this.URLTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.URLTextBox.Location = new System.Drawing.Point(752, 226);
+			this.URLTextBox.Location = new System.Drawing.Point(752, 284);
 			this.URLTextBox.Name = "URLTextBox";
 			this.URLTextBox.Size = new System.Drawing.Size(238, 24);
 			this.URLTextBox.TabIndex = 25;
@@ -360,7 +363,7 @@
 			// URLLabel
 			// 
 			this.URLLabel.AutoSize = true;
-			this.URLLabel.Location = new System.Drawing.Point(719, 206);
+			this.URLLabel.Location = new System.Drawing.Point(719, 264);
 			this.URLLabel.Name = "URLLabel";
 			this.URLLabel.Size = new System.Drawing.Size(44, 17);
 			this.URLLabel.TabIndex = 24;
@@ -405,7 +408,7 @@
 			// 
 			this.CopyPhoneButton.Enabled = false;
 			this.CopyPhoneButton.Image = global::Secrets.Properties.Resources.Copy;
-			this.CopyPhoneButton.Location = new System.Drawing.Point(410, 226);
+			this.CopyPhoneButton.Location = new System.Drawing.Point(722, 226);
 			this.CopyPhoneButton.Name = "CopyPhoneButton";
 			this.CopyPhoneButton.Size = new System.Drawing.Size(24, 24);
 			this.CopyPhoneButton.TabIndex = 26;
@@ -416,7 +419,7 @@
 			// 
 			this.CopyURLButton.Enabled = false;
 			this.CopyURLButton.Image = global::Secrets.Properties.Resources.Copy;
-			this.CopyURLButton.Location = new System.Drawing.Point(722, 226);
+			this.CopyURLButton.Location = new System.Drawing.Point(722, 284);
 			this.CopyURLButton.Name = "CopyURLButton";
 			this.CopyURLButton.Size = new System.Drawing.Size(24, 24);
 			this.CopyURLButton.TabIndex = 120;
@@ -498,11 +501,44 @@
 			this.GeneratePasswordButton.UseVisualStyleBackColor = true;
 			this.GeneratePasswordButton.Click += new System.EventHandler(this.GeneratePasswordButton_Click);
 			// 
+			// PasswordLengthLabel
+			// 
+			this.PasswordLengthLabel.AutoSize = true;
+			this.PasswordLengthLabel.Location = new System.Drawing.Point(492, 206);
+			this.PasswordLengthLabel.Name = "PasswordLengthLabel";
+			this.PasswordLengthLabel.Size = new System.Drawing.Size(125, 17);
+			this.PasswordLengthLabel.TabIndex = 122;
+			this.PasswordLengthLabel.Text = "Длина пароля:";
+			// 
+			// PasswordLengthTextBox
+			// 
+			this.PasswordLengthTextBox.Enabled = false;
+			this.PasswordLengthTextBox.Location = new System.Drawing.Point(495, 226);
+			this.PasswordLengthTextBox.Name = "PasswordLengthTextBox";
+			this.PasswordLengthTextBox.ReadOnly = true;
+			this.PasswordLengthTextBox.Size = new System.Drawing.Size(86, 24);
+			this.PasswordLengthTextBox.TabIndex = 123;
+			this.PasswordLengthTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			// 
+			// ShowPasswordLengthButton
+			// 
+			this.ShowPasswordLengthButton.Enabled = false;
+			this.ShowPasswordLengthButton.Image = global::Secrets.Properties.Resources.Eye;
+			this.ShowPasswordLengthButton.Location = new System.Drawing.Point(587, 226);
+			this.ShowPasswordLengthButton.Name = "ShowPasswordLengthButton";
+			this.ShowPasswordLengthButton.Size = new System.Drawing.Size(24, 24);
+			this.ShowPasswordLengthButton.TabIndex = 124;
+			this.ShowPasswordLengthButton.UseVisualStyleBackColor = true;
+			this.ShowPasswordLengthButton.Click += new System.EventHandler(this.ShowPasswordLengthButton_Click);
+			// 
 			// MainForm
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(996, 513);
+			this.Controls.Add(this.ShowPasswordLengthButton);
+			this.Controls.Add(this.PasswordLengthTextBox);
+			this.Controls.Add(this.PasswordLengthLabel);
 			this.Controls.Add(this.GeneratePasswordButton);
 			this.Controls.Add(this.CopyInfoButton);
 			this.Controls.Add(this.InfoTextBox);
@@ -600,6 +636,9 @@
 		private System.Windows.Forms.ToolStripMenuItem ReloadToolStripMenuItem;
 		private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
 		private System.Windows.Forms.Button GeneratePasswordButton;
+		private System.Windows.Forms.Label PasswordLengthLabel;
+		private System.Windows.Forms.TextBox PasswordLengthTextBox;
+		private System.Windows.Forms.Button ShowPasswordLengthButton;
 	}
 }
 
