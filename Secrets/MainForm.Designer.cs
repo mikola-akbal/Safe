@@ -74,6 +74,7 @@
 			this.PasswordLengthLabel = new System.Windows.Forms.Label();
 			this.PasswordLengthTextBox = new System.Windows.Forms.TextBox();
 			this.ShowPasswordLengthButton = new System.Windows.Forms.Button();
+			this.URLLinkLabel = new System.Windows.Forms.LinkLabel();
 			this.MainFormMenuStrip.SuspendLayout();
 			this.SuspendLayout();
 			// 
@@ -531,11 +532,27 @@
 			this.ShowPasswordLengthButton.UseVisualStyleBackColor = true;
 			this.ShowPasswordLengthButton.Click += new System.EventHandler(this.ShowPasswordLengthButton_Click);
 			// 
+			// URLLinkLabel
+			// 
+			this.URLLinkLabel.ActiveLinkColor = System.Drawing.Color.Blue;
+			this.URLLinkLabel.AutoSize = true;
+			this.URLLinkLabel.LinkBehavior = System.Windows.Forms.LinkBehavior.NeverUnderline;
+			this.URLLinkLabel.LinkColor = System.Drawing.Color.Blue;
+			this.URLLinkLabel.Location = new System.Drawing.Point(790, 311);
+			this.URLLinkLabel.Name = "URLLinkLabel";
+			this.URLLinkLabel.Size = new System.Drawing.Size(170, 17);
+			this.URLLinkLabel.TabIndex = 125;
+			this.URLLinkLabel.TabStop = true;
+			this.URLLinkLabel.Text = "Открыть в браузере";
+			this.URLLinkLabel.VisitedLinkColor = System.Drawing.Color.Blue;
+			this.URLLinkLabel.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.URLLinkLabel_LinkClicked);
+			// 
 			// MainForm
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(996, 513);
+			this.Controls.Add(this.URLLinkLabel);
 			this.Controls.Add(this.ShowPasswordLengthButton);
 			this.Controls.Add(this.PasswordLengthTextBox);
 			this.Controls.Add(this.PasswordLengthLabel);
@@ -639,6 +656,7 @@
 		private System.Windows.Forms.Label PasswordLengthLabel;
 		private System.Windows.Forms.TextBox PasswordLengthTextBox;
 		private System.Windows.Forms.Button ShowPasswordLengthButton;
+		private System.Windows.Forms.LinkLabel URLLinkLabel;
 	}
 }
 

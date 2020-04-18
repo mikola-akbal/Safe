@@ -369,6 +369,15 @@ namespace Secrets
 					Storage.Entries.UpdateListBox();
 				}
 			}
+
+			if (URLTextBox.Text.Length > 0)
+			{
+				URLLinkLabel.Enabled = true;
+			}
+			else
+			{
+				URLLinkLabel.Enabled = false;
+			}
 		}
 
 		private void InfoTextBox_TextChanged(object sender, EventArgs e)
@@ -510,6 +519,42 @@ namespace Secrets
 			{
 				PasswordLengthTextBox.Enabled = true;
 				PasswordLengthTextBox.Text = PasswordTextBox.Text.Length.ToString();
+			}
+		}
+
+		private void URLLinkLabel_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+		{
+			// Если в поле URL что-то присуцтвует
+			if (URLTextBox.Text.Length > 0)
+			{
+				string URL = URLTextBox.Text;
+
+				bool URLCorrect = false;
+
+				if (URL.IndexOf("www.") == 0)
+				{
+					URLCorrect = true;
+				}
+				else if (URL.IndexOf("https://") == 0)
+				{
+					URLCorrect = true;
+				}
+				else if (URL.IndexOf("http://") == 0)
+				{
+					URLCorrect = true;
+				}
+				else if (URL.IndexOf("file://") == 0)
+				{
+					URLCorrect = true;
+				}
+
+				if (!URLCorrect)
+				{
+					URL = "https://" + URL;
+				}
+
+				// Открываем ссылку
+				System.Diagnostics.Process.Start(URL);
 			}
 		}
 	}
