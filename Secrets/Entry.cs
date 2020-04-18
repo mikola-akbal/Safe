@@ -1,11 +1,11 @@
 ﻿namespace Secrets
 {
-	/* Элемент хранилища паролей
-	*/
+	/// <summary>
+	/// Элемент хранилища паролей
+	/// </summary>
 	public class Entry
 	{
-		/* Guid
-		*/
+		// Guid
 		public string Id { get; set; }
 
 		public string Name { get; set; }
@@ -27,8 +27,9 @@
 		public GeneratePasswordParameters GeneratePasswordParameters { get; set; }
 	}
 
-	/* Параметры генерирования паролей
-	*/
+	/// <summary>
+	/// Параметры генерирования паролей
+	/// </summary>
 	public class GeneratePasswordParameters
 	{
 		public int Length { get; set; }

@@ -11,22 +11,26 @@ namespace Secrets
 {
 	public static class Storage
 	{
-		/* Флаг, показывающий, что в хранилище есть изменения - либо в элементах, либо изменился пароль
-		 * Т.е., чтобы внесённые изменения не потерялись, нужно выполнить сохранение в файл
-		*/
+		/// <summary>
+		/// Флаг, показывающий, что в хранилище есть изменения - либо в элементах, либо изменился пароль.
+		/// Т.е., чтобы внесённые изменения не потерялись, нужно выполнить сохранение в файл.
+		/// </summary>
 		public static bool Modified { get; set; }
 
-		/* Элементы хранилища
-		*/
+		/// <summary>
+		/// Элементы хранилища
+		/// </summary>
 		public static class Entries
 		{
-			/* Аутентичное хранилище
-			*/
+			/// <summary>
+			/// Аутентичное хранилище
+			/// </summary>
 			public static List<Entry> List { get; set; }
 
-			/* Все элементы хранилища как строка в формате Json
-			 * В открытом (дешифрованном) несжатом виде
-			*/
+			/// <summary>
+			/// Все элементы хранилища как строка в формате Json.
+			/// В открытом (дешифрованном) несжатом виде.
+			/// </summary>
 			public static string Json
 			{
 				get
@@ -43,8 +47,9 @@ namespace Secrets
 				}
 			}
 
-			/* Новая запись
-			*/
+			/// <summary>
+			/// Новая запись
+			/// </summary>
 			public static void New()
 			{
 				var NewEntry = new Entry();
@@ -67,8 +72,7 @@ namespace Secrets
 
 			public static void UpdateListBox()
 			{
-				/* Если MainForm ещё не создана
-				*/
+				// Если MainForm ещё не создана
 				if (MainForm.Instance == null)
 				{
 					return;
@@ -99,16 +103,13 @@ namespace Secrets
 					{
 						Remove = true;
 					}
-					/* Если имя элемента отбрасываецца фильтром
-					*/
+					// Если имя элемента отбрасываецца фильтром
 					else if (!Entry.Name.ToLower().Contains(FilterTextBox.Text.ToLower()))
 					{
-						/* И этот элемент не являецца выбранным,
-						*/
+						// И этот элемент не являецца выбранным,
 						if (Entry != SelectedEntry)
 						{
-							/* Тоже удаляем его из ListBox-а
-							*/
+							// Тоже удаляем его из ListBox-а
 							Remove = true;
 						}
 					}
@@ -122,8 +123,7 @@ namespace Secrets
 					}
 				}
 
-				/* Теперь удаляем эти элементы из списка
-				*/
+				// Теперь удаляем эти элементы из списка
 				foreach (var Entry in RemoveList)
 				{
 					EntriesListBox.Items.Remove(Entry);
@@ -135,12 +135,10 @@ namespace Secrets
 				*/
 				foreach (var Entry in List)
 				{
-					/* Если имя соотвецтвует фильтру
-					*/
+					// Если имя соотвецтвует фильтру
 					if (Entry.Name.Contains(FilterTextBox.Text))
 					{
-						/* Если такого элемента ещё нет в ListBox-е
-						*/
+						// Если такого элемента ещё нет в ListBox-е
 						if (!EntriesListBox.Items.Contains(Entry))
 						{
 							EntriesListBox.Items.Add(Entry);
@@ -162,8 +160,7 @@ namespace Secrets
 
 			public static void Select(Entry Entry)
 			{
-				/* Если MainForm ещё не создана
-				*/
+				// Если MainForm ещё не создана
 				if (MainForm.Instance == null)
 				{
 					return;
@@ -175,14 +172,16 @@ namespace Secrets
 			}
 		}
 
-		/* Шифрование, используемое при хранении в файле
-		*/
+		/// <summary>
+		/// Шифрование, используемое при хранении в файле
+		/// </summary>
 		public static class Encryption
 		{
 			private static string PasswordField;
 
-			/* Пароль - свойство, которое устанавливает пользователь
-			*/
+			/// <summary>
+			/// Пароль - свойство, которое устанавливает пользователь
+			/// </summary>
 			public static string Password
 			{
 				get
@@ -200,16 +199,17 @@ namespace Secrets
 			}
 		}
 
-		/* Файл-хранилище
-		*/
+		/// <summary>
+		/// Файл-хранилище
+		/// </summary>
 		public static class File
 		{
-			/* Имя файла-хранилища
-			*/
+			// Имя файла-хранилища
 			private const string Path = "Secrets.encrypted";
 
-			/* Сохранить элементы хранилища на диск с использованием текущих ключей шифрования
-			*/
+			/// <summary>
+			/// Сохранить элементы хранилища на диск с использованием текущих ключей шифрования
+			/// </summary>
 			public static void Save()
 			{
 				byte[] JsonBytes = Encoding.UTF8.GetBytes(Entries.Json);
@@ -247,8 +247,7 @@ namespace Secrets
 
 				Entries.UpdateListBox();
 
-				/* Если MainForm ещё не создана
-				*/
+				// Если MainForm ещё не создана
 				if (MainForm.Instance == null)
 				{
 					return;
@@ -264,8 +263,9 @@ namespace Secrets
 				MainForm.Instance.InfoTextBox.Modified = false;
 			}
 
-			/* Существует ли файл хранилища?
-			*/
+			/// <summary>
+			/// Существует ли файл хранилища?
+			/// </summary>
 			public static bool Exists()
 			{
 				if (System.IO.File.Exists(Path))
@@ -276,8 +276,9 @@ namespace Secrets
 				return false;
 			}
 
-			/* Создать пустое хранилище с пустым паролем
-			*/
+			/// <summary>
+			/// Создать пустое хранилище с пустым паролем
+			/// </summary>
 			public static void Create()
 			{
 				Encryption.Password = "";
@@ -285,8 +286,9 @@ namespace Secrets
 				Save();
 			}
 
-			/* Открыть хранилище из файла с использованием текущих ключей шифрования
-			*/
+			/// <summary>
+			/// Открыть хранилище из файла с использованием текущих ключей шифрования
+			/// </summary>
 			public static void Open()
 			{
 				byte[] FileContent;

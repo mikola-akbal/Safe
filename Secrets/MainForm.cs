@@ -131,8 +131,7 @@ namespace Secrets
 			ShowPasswordLengthButton.Enabled = Enable;
 		}
 
-		/* Выбранный элемент, отображаемый в поля редактирования
-		*/
+		// Выбранный элемент, отображаемый в поля редактирования
 		private Entry SelectedEntry { get; set; }
 
 		private void EntriesListBox_SelectedIndexChanged(object sender, EventArgs e)

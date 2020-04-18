@@ -12,8 +12,7 @@ namespace Secrets
 			InitializeComponent();
 		}
 
-		/* 95 символов - для обращения к элементу достаточно одного байта
-		*/
+		// 95 символов - для обращения к элементу достаточно одного байта
 		private static List<char> LatinUpper = new List<char> { 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z' };
 		private static List<char> LatinLower = new List<char> { 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z' };
 		private static List<char> Numbers    = new List<char> { '0', '1', '2', '3', '4', '5', '6', '7', '8', '9' };
@@ -136,22 +135,19 @@ namespace Secrets
 
 		private void LengthTextBox_KeyPress(object sender, KeyPressEventArgs e)
 		{
-			/* Разрешаем ввод цифр
-			*/
+			// Разрешаем ввод цифр
 			if (e.KeyChar >= '0' && e.KeyChar <= '9')
 			{
 				return;
 			}
 
-			/* BackSpace
-			*/
+			// BackSpace
 			if (e.KeyChar == 8)
 			{
 				return;
 			}
 
-			/* Другие символы в этом поле вводить нельзя
-			*/
+			// Другие символы в этом поле вводить нельзя
 			e.Handled = true;
 		}
 
