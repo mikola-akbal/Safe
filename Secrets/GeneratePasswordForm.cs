@@ -16,8 +16,24 @@ namespace Secrets
 		private static List<char> LatinUpper = new List<char> { 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z' };
 		private static List<char> LatinLower = new List<char> { 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z' };
 		private static List<char> Numbers    = new List<char> { '0', '1', '2', '3', '4', '5', '6', '7', '8', '9' };
-		private static      char  Underline  = '_';
-		private static List<char> Special    = new List<char> { '~', '`', '!', '@', '#', '№', '$', '%', '^', '&', '*', '(', ')', '-', '+', '=', '|', '\\', '/', '.', '{', '}', '[', ']', ':', ';', '"', '\'', ',', '<', '>', '?' };
+		private const       char  Underline  = '_';
+		private static List<char> Special    = new List<char> { '~', '`', '!', '@', '#', '№', '$', '%', '^', '&', '*', '(', ')', '-', '+', '=', '|', '/', '.', '{', '}', '[', ']', ':', ';', ',', '<', '>', '?' };
+
+		/* Двойная кавычка - " - отдельно
+		 * Она может воспринимацца как символ окончания строки
+		*/
+		private const       char  DoubleQuote = '"';
+
+		/* Одинарная кавычка - ' - отдельно
+		 * Она может воспринимацца как символ окончания строки
+		*/
+		private const       char  SingleQuote = '\'';
+
+		/* Обратный слэш - \ - отдельно
+		 * В C, C++, C# - это экранирующий символ, т.е. при вставке в код будет экранирование следующего символа
+		 * WordPress не разрешает, чтобы он присуцтвовал в пароле
+		*/
+		private const       char  BackSlash = '\\';
 
 		private List<char> GetSource()
 		{
@@ -46,6 +62,21 @@ namespace Secrets
 			if (SpecialCheckBox.Checked)
 			{
 				Source.AddRange(Special);
+			}
+
+			if (DoubleQuoteCheckBox.Checked)
+			{
+				Source.Add(DoubleQuote);
+			}
+
+			if (SingleQuoteCheckBox.Checked)
+			{
+				Source.Add(SingleQuote);
+			}
+
+			if (BackSlashCheckBox.Checked)
+			{
+				Source.Add(BackSlash);
 			}
 
 			return Source;
@@ -156,24 +187,41 @@ namespace Secrets
 			var EntriesListBox = MainForm.Instance.EntriesListBox;
 			var SelectedEntry = EntriesListBox.SelectedItem as Entry;
 
-			if (SelectedEntry.GeneratePasswordParameters == null)
+			// Если у выбранного элемента параметры присуцтвуют - берём их
+			if (SelectedEntry.GeneratePasswordParameters != null)
 			{
-				LengthTextBox.Text = "100";
+				LengthTextBox.Text = SelectedEntry.GeneratePasswordParameters.Length.ToString();
+				LatinUpperCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.LatinUpper;
+				LatinLowerCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.LatinLower;
+				NumbersCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.Numbers;
+				UnderlineCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.Underline;
+				SpecialCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.Special;
+				DoubleQuoteCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.DoubleQuote;
+				SingleQuoteCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.SingleQuote;
+				BackSlashCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.BackSlash;
+			}
+			// Если параметры отсуцтвуют - ставим по умолчанию
+			else
+			{
+				/* 80 случайных знаков достаточно
+				 * 95 ^ 80 = 1.7 * 10^158 - вариаций больше, чем в 512-ти битах
+				*/
+				LengthTextBox.Text = "80";
+
+				// Как правило используемые по умолчанию включены
 				LatinUpperCheckBox.Checked = true;
 				LatinLowerCheckBox.Checked = true;
 				NumbersCheckBox.Checked = true;
 				UnderlineCheckBox.Checked = true;
 				SpecialCheckBox.Checked = true;
 
+				// Проблемные по умолчанию отключены
+				DoubleQuoteCheckBox.Checked = false;
+				SingleQuoteCheckBox.Checked = false;
+				BackSlashCheckBox.Checked = false;
+
 				return;
 			}
-
-			LengthTextBox.Text = SelectedEntry.GeneratePasswordParameters.Length.ToString();
-			LatinUpperCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.LatinUpper;
-			LatinLowerCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.LatinLower;
-			NumbersCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.Numbers;
-			UnderlineCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.Underline;
-			SpecialCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.Special;
 		}
 
 		private void GeneratePasswordForm_FormClosed(object sender, FormClosedEventArgs e)
@@ -186,17 +234,26 @@ namespace Secrets
 			var EntriesListBox = MainForm.Instance.EntriesListBox;
 			var SelectedEntry = EntriesListBox.SelectedItem as Entry;
 
+			// Если объекта параметров ещё нет - создаём его
 			if (SelectedEntry.GeneratePasswordParameters == null)
 			{
 				SelectedEntry.GeneratePasswordParameters = new GeneratePasswordParameters();
 			}
 
+			// Устанавливаем параметры
 			SelectedEntry.GeneratePasswordParameters.Length     = int.Parse(LengthTextBox.Text);
 			SelectedEntry.GeneratePasswordParameters.LatinUpper = LatinUpperCheckBox.Checked;
 			SelectedEntry.GeneratePasswordParameters.LatinLower = LatinLowerCheckBox.Checked;
 			SelectedEntry.GeneratePasswordParameters.Numbers    = NumbersCheckBox.Checked;
 			SelectedEntry.GeneratePasswordParameters.Underline  = UnderlineCheckBox.Checked;
-			SelectedEntry.GeneratePasswordParameters.Special    = SpecialCheckBox.Checked;
+			SelectedEntry.GeneratePasswordParameters.Special = SpecialCheckBox.Checked;
+			SelectedEntry.GeneratePasswordParameters.DoubleQuote = DoubleQuoteCheckBox.Checked;
+			SelectedEntry.GeneratePasswordParameters.SingleQuote = SingleQuoteCheckBox.Checked;
+			SelectedEntry.GeneratePasswordParameters.BackSlash = BackSlashCheckBox.Checked;
+
+			// Устанавливаем признак модификации
+			Storage.Modified = true;
+			Storage.Entries.UpdateListBox();
 		}
 	}
 }

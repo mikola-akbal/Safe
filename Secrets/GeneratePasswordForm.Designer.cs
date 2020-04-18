@@ -41,14 +41,17 @@
 			this.SpecialCheckBox = new System.Windows.Forms.CheckBox();
 			this.LatinLowerCheckBox = new System.Windows.Forms.CheckBox();
 			this.UnderlineCheckBox = new System.Windows.Forms.CheckBox();
+			this.DoubleQuoteCheckBox = new System.Windows.Forms.CheckBox();
+			this.SingleQuoteCheckBox = new System.Windows.Forms.CheckBox();
+			this.BackSlashCheckBox = new System.Windows.Forms.CheckBox();
 			this.SymbolsGroupBox.SuspendLayout();
 			this.SuspendLayout();
 			// 
 			// OKButton
 			// 
-			this.OKButton.Location = new System.Drawing.Point(14, 162);
+			this.OKButton.Location = new System.Drawing.Point(14, 191);
 			this.OKButton.Name = "OKButton";
-			this.OKButton.Size = new System.Drawing.Size(116, 30);
+			this.OKButton.Size = new System.Drawing.Size(117, 30);
 			this.OKButton.TabIndex = 0;
 			this.OKButton.Text = "OK";
 			this.OKButton.UseVisualStyleBackColor = true;
@@ -57,9 +60,9 @@
 			// CloseButton
 			// 
 			this.CloseButton.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-			this.CloseButton.Location = new System.Drawing.Point(144, 162);
+			this.CloseButton.Location = new System.Drawing.Point(144, 191);
 			this.CloseButton.Name = "CloseButton";
-			this.CloseButton.Size = new System.Drawing.Size(116, 30);
+			this.CloseButton.Size = new System.Drawing.Size(117, 30);
 			this.CloseButton.TabIndex = 1;
 			this.CloseButton.Text = "Отмена";
 			this.CloseButton.UseVisualStyleBackColor = true;
@@ -104,6 +107,9 @@
 			// 
 			// SymbolsGroupBox
 			// 
+			this.SymbolsGroupBox.Controls.Add(this.BackSlashCheckBox);
+			this.SymbolsGroupBox.Controls.Add(this.SingleQuoteCheckBox);
+			this.SymbolsGroupBox.Controls.Add(this.DoubleQuoteCheckBox);
 			this.SymbolsGroupBox.Controls.Add(this.PasswordTextBox);
 			this.SymbolsGroupBox.Controls.Add(this.NumbersCheckBox);
 			this.SymbolsGroupBox.Controls.Add(this.SpecialCheckBox);
@@ -112,19 +118,19 @@
 			this.SymbolsGroupBox.Controls.Add(this.LatinUpperCheckBox);
 			this.SymbolsGroupBox.Location = new System.Drawing.Point(15, 42);
 			this.SymbolsGroupBox.Name = "SymbolsGroupBox";
-			this.SymbolsGroupBox.Size = new System.Drawing.Size(245, 107);
+			this.SymbolsGroupBox.Size = new System.Drawing.Size(245, 136);
 			this.SymbolsGroupBox.TabIndex = 6;
 			this.SymbolsGroupBox.TabStop = false;
 			this.SymbolsGroupBox.Text = "Символы";
 			// 
 			// PasswordTextBox
 			// 
-			this.PasswordTextBox.Location = new System.Drawing.Point(104, 74);
+			this.PasswordTextBox.Location = new System.Drawing.Point(168, 61);
 			this.PasswordTextBox.Name = "PasswordTextBox";
 			this.PasswordTextBox.ReadOnly = true;
-			this.PasswordTextBox.Size = new System.Drawing.Size(135, 24);
+			this.PasswordTextBox.Size = new System.Drawing.Size(140, 24);
 			this.PasswordTextBox.TabIndex = 10;
-			this.PasswordTextBox.Text = "Скрытое поле";
+			this.PasswordTextBox.Text = "Скрытый пароль";
 			this.PasswordTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
 			this.PasswordTextBox.Visible = false;
 			// 
@@ -141,7 +147,7 @@
 			// SpecialCheckBox
 			// 
 			this.SpecialCheckBox.AutoSize = true;
-			this.SpecialCheckBox.Location = new System.Drawing.Point(104, 50);
+			this.SpecialCheckBox.Location = new System.Drawing.Point(104, 23);
 			this.SpecialCheckBox.Name = "SpecialCheckBox";
 			this.SpecialCheckBox.Size = new System.Drawing.Size(135, 21);
 			this.SpecialCheckBox.TabIndex = 8;
@@ -161,18 +167,48 @@
 			// UnderlineCheckBox
 			// 
 			this.UnderlineCheckBox.AutoSize = true;
-			this.UnderlineCheckBox.Location = new System.Drawing.Point(104, 23);
+			this.UnderlineCheckBox.Location = new System.Drawing.Point(14, 104);
 			this.UnderlineCheckBox.Name = "UnderlineCheckBox";
 			this.UnderlineCheckBox.Size = new System.Drawing.Size(36, 21);
 			this.UnderlineCheckBox.TabIndex = 6;
 			this.UnderlineCheckBox.Text = "_";
 			this.UnderlineCheckBox.UseVisualStyleBackColor = true;
 			// 
+			// DoubleQuoteCheckBox
+			// 
+			this.DoubleQuoteCheckBox.AutoSize = true;
+			this.DoubleQuoteCheckBox.Location = new System.Drawing.Point(104, 50);
+			this.DoubleQuoteCheckBox.Name = "DoubleQuoteCheckBox";
+			this.DoubleQuoteCheckBox.Size = new System.Drawing.Size(36, 21);
+			this.DoubleQuoteCheckBox.TabIndex = 11;
+			this.DoubleQuoteCheckBox.Text = "\"";
+			this.DoubleQuoteCheckBox.UseVisualStyleBackColor = true;
+			// 
+			// SingleQuoteCheckBox
+			// 
+			this.SingleQuoteCheckBox.AutoSize = true;
+			this.SingleQuoteCheckBox.Location = new System.Drawing.Point(104, 77);
+			this.SingleQuoteCheckBox.Name = "SingleQuoteCheckBox";
+			this.SingleQuoteCheckBox.Size = new System.Drawing.Size(36, 21);
+			this.SingleQuoteCheckBox.TabIndex = 12;
+			this.SingleQuoteCheckBox.Text = "\'";
+			this.SingleQuoteCheckBox.UseVisualStyleBackColor = true;
+			// 
+			// BackSlashCheckBox
+			// 
+			this.BackSlashCheckBox.AutoSize = true;
+			this.BackSlashCheckBox.Location = new System.Drawing.Point(104, 104);
+			this.BackSlashCheckBox.Name = "BackSlashCheckBox";
+			this.BackSlashCheckBox.Size = new System.Drawing.Size(36, 21);
+			this.BackSlashCheckBox.TabIndex = 13;
+			this.BackSlashCheckBox.Text = "\\";
+			this.BackSlashCheckBox.UseVisualStyleBackColor = true;
+			// 
 			// GeneratePasswordForm
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(276, 207);
+			this.ClientSize = new System.Drawing.Size(275, 235);
 			this.Controls.Add(this.SymbolsGroupBox);
 			this.Controls.Add(this.SymbolsLabel);
 			this.Controls.Add(this.LengthLabel);
@@ -211,5 +247,8 @@
 		private System.Windows.Forms.CheckBox LatinLowerCheckBox;
 		private System.Windows.Forms.CheckBox UnderlineCheckBox;
 		public System.Windows.Forms.TextBox PasswordTextBox;
+		private System.Windows.Forms.CheckBox BackSlashCheckBox;
+		private System.Windows.Forms.CheckBox SingleQuoteCheckBox;
+		private System.Windows.Forms.CheckBox DoubleQuoteCheckBox;
 	}
 }

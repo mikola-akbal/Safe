@@ -43,5 +43,11 @@
 		public bool Underline { get; set; }
 
 		public bool Special { get; set; }
+
+		public bool DoubleQuote { get; set; }
+
+		public bool SingleQuote { get; set; }
+
+		public bool BackSlash { get; set; }
 	}
 }

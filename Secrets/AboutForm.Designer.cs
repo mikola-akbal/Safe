@@ -37,7 +37,7 @@
 			// 
 			// LockerPictureBox
 			// 
-			this.LockerPictureBox.Image = Properties.Resources.ApplicationImage;
+			this.LockerPictureBox.Image = global::Secrets.Properties.Resources.ApplicationImage;
 			this.LockerPictureBox.Location = new System.Drawing.Point(12, 12);
 			this.LockerPictureBox.Name = "LockerPictureBox";
 			this.LockerPictureBox.Size = new System.Drawing.Size(64, 64);
@@ -63,8 +63,7 @@
 			this.AboutTextBox.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
 			this.AboutTextBox.Size = new System.Drawing.Size(404, 161);
 			this.AboutTextBox.TabIndex = 4;
-			this.AboutTextBox.Text = "Secrets, EmmiSoft © 2020\r\n\r\nИспользуецца EmmiSoft.Cryptography.SingleUniquePacket" +
-    " (SHA2-512 — генерирование хэша пароля, AES-256 Random Delta — шифрование)";
+			this.AboutTextBox.Text = resources.GetString("AboutTextBox.Text");
 			// 
 			// AboutForm
 			// 
