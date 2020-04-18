@@ -108,38 +108,38 @@
 			// FileJsonToolStripMenuItem
 			// 
 			this.FileJsonToolStripMenuItem.Name = "FileJsonToolStripMenuItem";
-			this.FileJsonToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.FileJsonToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
 			this.FileJsonToolStripMenuItem.Text = "В виде Json";
 			this.FileJsonToolStripMenuItem.Click += new System.EventHandler(this.FileJsonToolStripMenuItem_Click);
 			// 
 			// Separator1ToolStripMenuItem
 			// 
 			this.Separator1ToolStripMenuItem.Name = "Separator1ToolStripMenuItem";
-			this.Separator1ToolStripMenuItem.Size = new System.Drawing.Size(177, 6);
+			this.Separator1ToolStripMenuItem.Size = new System.Drawing.Size(151, 6);
 			// 
 			// ReloadToolStripMenuItem
 			// 
 			this.ReloadToolStripMenuItem.Name = "ReloadToolStripMenuItem";
-			this.ReloadToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.ReloadToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
 			this.ReloadToolStripMenuItem.Text = "Перезагрузить";
 			this.ReloadToolStripMenuItem.Click += new System.EventHandler(this.ReloadToolStripMenuItem_Click);
 			// 
 			// toolStripMenuItem1
 			// 
 			this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-			this.toolStripMenuItem1.Size = new System.Drawing.Size(177, 6);
+			this.toolStripMenuItem1.Size = new System.Drawing.Size(151, 6);
 			// 
 			// FileSaveToolStripMenuItem
 			// 
 			this.FileSaveToolStripMenuItem.Name = "FileSaveToolStripMenuItem";
-			this.FileSaveToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.FileSaveToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
 			this.FileSaveToolStripMenuItem.Text = "Сохранить";
 			this.FileSaveToolStripMenuItem.Click += new System.EventHandler(this.FileSaveToolStripMenuItem_Click);
 			// 
 			// FileCloseToolStripMenuItem
 			// 
 			this.FileCloseToolStripMenuItem.Name = "FileCloseToolStripMenuItem";
-			this.FileCloseToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.FileCloseToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
 			this.FileCloseToolStripMenuItem.Text = "Закрыть";
 			this.FileCloseToolStripMenuItem.Click += new System.EventHandler(this.FileCloseToolStripMenuItem_Click);
 			// 
@@ -154,7 +154,7 @@
 			// ChangePasswordToolStripMenuItem
 			// 
 			this.ChangePasswordToolStripMenuItem.Name = "ChangePasswordToolStripMenuItem";
-			this.ChangePasswordToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.ChangePasswordToolStripMenuItem.Size = new System.Drawing.Size(165, 22);
 			this.ChangePasswordToolStripMenuItem.Text = "Сменить пароль";
 			this.ChangePasswordToolStripMenuItem.Click += new System.EventHandler(this.ChangePasswordToolStripMenuItem_Click);
 			// 
@@ -169,7 +169,7 @@
 			// AboutToolStripMenuItem
 			// 
 			this.AboutToolStripMenuItem.Name = "AboutToolStripMenuItem";
-			this.AboutToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+			this.AboutToolStripMenuItem.Size = new System.Drawing.Size(147, 22);
 			this.AboutToolStripMenuItem.Text = "Про Секреты";
 			this.AboutToolStripMenuItem.Click += new System.EventHandler(this.AboutToolStripMenuItem_Click);
 			// 
@@ -475,7 +475,7 @@
 			// RemoveEntryButton
 			// 
 			this.RemoveEntryButton.Image = global::Secrets.Properties.Resources.Minus;
-			this.RemoveEntryButton.Location = new System.Drawing.Point(186, 476);
+			this.RemoveEntryButton.Location = new System.Drawing.Point(43, 476);
 			this.RemoveEntryButton.Name = "RemoveEntryButton";
 			this.RemoveEntryButton.Size = new System.Drawing.Size(32, 32);
 			this.RemoveEntryButton.TabIndex = 5;
@@ -485,7 +485,7 @@
 			// AddEntryButton
 			// 
 			this.AddEntryButton.Image = global::Secrets.Properties.Resources.Plus;
-			this.AddEntryButton.Location = new System.Drawing.Point(148, 476);
+			this.AddEntryButton.Location = new System.Drawing.Point(5, 476);
 			this.AddEntryButton.Name = "AddEntryButton";
 			this.AddEntryButton.Size = new System.Drawing.Size(32, 32);
 			this.AddEntryButton.TabIndex = 4;
@@ -552,7 +552,7 @@
 			// LastSaveLabel
 			// 
 			this.LastSaveLabel.AutoSize = true;
-			this.LastSaveLabel.Location = new System.Drawing.Point(237, 484);
+			this.LastSaveLabel.Location = new System.Drawing.Point(81, 484);
 			this.LastSaveLabel.Name = "LastSaveLabel";
 			this.LastSaveLabel.Size = new System.Drawing.Size(80, 17);
 			this.LastSaveLabel.TabIndex = 126;

@@ -154,7 +154,7 @@ namespace Secrets
 
 			if (Data.LastSave != null)
 			{
-				LastSaveLabel.Text = "Последнее сохранение: " + ((DateTime)Data.LastSave).ToString("yyyy.MM.dd hh:mm:ss");
+				LastSaveLabel.Text = "Послед. сохр.: " + ((DateTime)Data.LastSave).ToString("yyyy.MM.dd HH:mm:ss");
 			}
 			else
 			{
