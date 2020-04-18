@@ -536,6 +536,7 @@
 			// 
 			this.URLLinkLabel.ActiveLinkColor = System.Drawing.Color.Blue;
 			this.URLLinkLabel.AutoSize = true;
+			this.URLLinkLabel.Enabled = false;
 			this.URLLinkLabel.LinkBehavior = System.Windows.Forms.LinkBehavior.NeverUnderline;
 			this.URLLinkLabel.LinkColor = System.Drawing.Color.Blue;
 			this.URLLinkLabel.Location = new System.Drawing.Point(790, 311);
