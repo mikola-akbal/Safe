@@ -75,6 +75,7 @@
 			this.PasswordLengthTextBox = new System.Windows.Forms.TextBox();
 			this.ShowPasswordLengthButton = new System.Windows.Forms.Button();
 			this.URLLinkLabel = new System.Windows.Forms.LinkLabel();
+			this.LastSaveLabel = new System.Windows.Forms.Label();
 			this.MainFormMenuStrip.SuspendLayout();
 			this.SuspendLayout();
 			// 
@@ -548,11 +549,21 @@
 			this.URLLinkLabel.VisitedLinkColor = System.Drawing.Color.Blue;
 			this.URLLinkLabel.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.URLLinkLabel_LinkClicked);
 			// 
+			// LastSaveLabel
+			// 
+			this.LastSaveLabel.AutoSize = true;
+			this.LastSaveLabel.Location = new System.Drawing.Point(237, 484);
+			this.LastSaveLabel.Name = "LastSaveLabel";
+			this.LastSaveLabel.Size = new System.Drawing.Size(80, 17);
+			this.LastSaveLabel.TabIndex = 126;
+			this.LastSaveLabel.Text = "LastSave";
+			// 
 			// MainForm
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(996, 513);
+			this.Controls.Add(this.LastSaveLabel);
 			this.Controls.Add(this.URLLinkLabel);
 			this.Controls.Add(this.ShowPasswordLengthButton);
 			this.Controls.Add(this.PasswordLengthTextBox);
@@ -658,6 +669,7 @@
 		private System.Windows.Forms.TextBox PasswordLengthTextBox;
 		private System.Windows.Forms.Button ShowPasswordLengthButton;
 		private System.Windows.Forms.LinkLabel URLLinkLabel;
+		public System.Windows.Forms.Label LastSaveLabel;
 	}
 }
 

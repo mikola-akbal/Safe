@@ -21,6 +21,7 @@ namespace Secrets
 			EntriesListBox.ValueMember = "Id";
 
 			State.UpdateListBox();
+			State.UpdateLastSave();
 		}
 
 		private void FileJsonToolStripMenuItem_Click(object sender, EventArgs e)

@@ -138,5 +138,28 @@ namespace Secrets
 
 			EntriesListBox.SelectedItem = Entry;
 		}
+
+		/// <summary>
+		/// Обновить LastSaveLabel
+		/// </summary>
+		public static void UpdateLastSave()
+		{
+			// Если MainForm ещё не создана
+			if (MainForm.Instance == null)
+			{
+				return;
+			}
+
+			var LastSaveLabel = MainForm.Instance.LastSaveLabel;
+
+			if (Data.LastSave != null)
+			{
+				LastSaveLabel.Text = "Последнее сохранение: " + ((DateTime)Data.LastSave).ToString("yyyy.MM.dd hh:mm:ss");
+			}
+			else
+			{
+				LastSaveLabel.Text = null;
+			}
+		}
 	}
 }

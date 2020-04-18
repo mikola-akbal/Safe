@@ -56,6 +56,7 @@ namespace Secrets
 			State.Modified = false;
 
 			State.UpdateListBox();
+			State.UpdateLastSave();
 
 			// Если MainForm ещё не создана
 			if (MainForm.Instance == null)
@@ -132,7 +133,6 @@ namespace Secrets
 			}
 
 			Data.SetJson(Json);
-			State.UpdateListBox();
 		}
 	}
 }
