@@ -177,20 +177,10 @@ namespace Secrets
 			URLTextBox.Modified = false;
 			InfoTextBox.Modified = false;
 
-			if (PasswordTextBox.Text.Length > 0)
-			{
-				PasswordTextBox.PasswordChar = PasswordChar;
+			PasswordTextBox.PasswordChar = PasswordChar;
 
-				PasswordLengthTextBox.Enabled = false;
-				PasswordLengthTextBox.Text = null;
-			}
-			else
-			{
-				PasswordTextBox.PasswordChar = (char)0;
-
-				PasswordLengthTextBox.Enabled = true;
-				PasswordLengthTextBox.Text = "0";
-			}
+			PasswordLengthTextBox.Enabled = false;
+			PasswordLengthTextBox.Text = null;
 
 			SelectedEntry = selectedEntry;
 
