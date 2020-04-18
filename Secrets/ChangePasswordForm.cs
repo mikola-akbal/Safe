@@ -17,7 +17,7 @@ namespace Secrets
 
 		private void ChangeButton_Click(object sender, EventArgs e)
 		{
-			if (Storage.Encryption.Password != PreviousTextBox.Text)
+			if (Encryption.Password != PreviousTextBox.Text)
 			{
 				MessageBox.Show("Текущий пароль не совпадает", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
 				return;
@@ -29,7 +29,7 @@ namespace Secrets
 				return;
 			}
 
-			Storage.Encryption.Password = NewTextBox.Text;
+			Encryption.Password = NewTextBox.Text;
 
 			Close();
 		}

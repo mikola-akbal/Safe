@@ -14,7 +14,7 @@ namespace Secrets
 			Application.EnableVisualStyles();
 			Application.SetCompatibleTextRenderingDefault(false);
 
-			if (Storage.File.Exists())
+			if (File.Exists())
 			{
 				var LoginForm = new LoginForm();
 				LoginForm.Show();
@@ -28,7 +28,7 @@ namespace Secrets
 					return;
 				}
 
-				Storage.File.Create();
+				File.Create();
 
 				var MainForm = new MainForm();
 				MainForm.Show();

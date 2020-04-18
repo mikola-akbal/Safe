@@ -43,7 +43,7 @@ namespace Secrets
 				return;
 			}
 
-			Storage.File.Save();
+			File.Save();
 		}
 
 		private void FileCloseToolStripMenuItem_Click(object sender, EventArgs e)
@@ -63,7 +63,7 @@ namespace Secrets
 
 			if (Answer == DialogResult.Yes)
 			{
-				Storage.File.Save();
+				File.Save();
 			}
 
 			Close();
@@ -98,7 +98,7 @@ namespace Secrets
 
 			if (Answer == DialogResult.Yes)
 			{
-				Storage.File.Save();
+				File.Save();
 			}
 		}
 

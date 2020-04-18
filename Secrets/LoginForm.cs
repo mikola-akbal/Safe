@@ -23,11 +23,11 @@ namespace Secrets
 
 		private void EnterButton_Click(object sender, EventArgs e)
 		{
-			Storage.Encryption.Password = PasswordTextBox.Text;
+			Encryption.Password = PasswordTextBox.Text;
 
 			try
 			{
-				Storage.File.Open();
+				File.Open();
 			}
 			catch (CryptographicException CryptographicException)
 			{
