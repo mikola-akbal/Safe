@@ -12,7 +12,7 @@ namespace Secrets
 	public static class File
 	{
 		// Имя файла-хранилища
-		private const string Path = "Secrets.encrypted";
+		private static readonly string Name = Program.ExecutableDirectory + "\\Secrets.encrypted";
 
 		/// <summary>
 		/// Сохранить элементы хранилища на диск с использованием текущих ключей шифрования
@@ -42,7 +42,7 @@ namespace Secrets
 				singleUniquePacket = singleuniquepacket.Encrypt(Compressed);
 			}
 
-			using (var FileStream = new FileStream(Path, FileMode.Create, FileAccess.Write, FileShare.None))
+			using (var FileStream = new FileStream(Name, FileMode.Create, FileAccess.Write, FileShare.None))
 			{
 				using (var BinaryWriter = new BinaryWriter(FileStream))
 				{
@@ -75,7 +75,7 @@ namespace Secrets
 		/// </summary>
 		public static bool Exists()
 		{
-			if (System.IO.File.Exists(Path))
+			if (System.IO.File.Exists(Name))
 			{
 				return true;
 			}
@@ -100,7 +100,7 @@ namespace Secrets
 		{
 			byte[] FileContent;
 
-			using (var FileStream = new FileStream(Path, FileMode.Open, FileAccess.Read, FileShare.None))
+			using (var FileStream = new FileStream(Name, FileMode.Open, FileAccess.Read, FileShare.None))
 			{
 				using (var BinaryReader = new BinaryReader(FileStream))
 				{
