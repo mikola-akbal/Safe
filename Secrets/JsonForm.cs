@@ -13,7 +13,7 @@ namespace Secrets
 
 		private void JsonForm_Load(object sender, EventArgs e)
 		{
-			JsonTextBox.Text = State.Entries.Json;
+			JsonTextBox.Text = Data.GetJson();
 			JsonTextBox.Select(0, 0);
 		}
 
@@ -34,7 +34,9 @@ namespace Secrets
 
 			if (Answer == DialogResult.Yes)
 			{
-				State.Entries.Json = JsonTextBox.Text;
+				Data.SetJson(JsonTextBox.Text);
+				State.Modified = true;
+				State.UpdateListBox();
 			}
 
 			JsonTextBox.Modified = false;

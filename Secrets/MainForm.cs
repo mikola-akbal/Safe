@@ -20,7 +20,7 @@ namespace Secrets
 			EntriesListBox.DisplayMember = "Name";
 			EntriesListBox.ValueMember = "Id";
 
-			State.Entries.UpdateListBox();
+			State.UpdateListBox();
 		}
 
 		private void FileJsonToolStripMenuItem_Click(object sender, EventArgs e)
@@ -193,7 +193,7 @@ namespace Secrets
 
 			SelectedEntry = selectedEntry;
 
-			State.Entries.UpdateListBox();
+			State.UpdateListBox();
 		}
 
 		private const char PasswordChar = '●';
@@ -247,7 +247,7 @@ namespace Secrets
 
 		private void AddEntryButton_Click(object sender, EventArgs e)
 		{
-			State.Entries.New();
+			State.NewEntry();
 		}
 
 		private void RemoveEntryButton_Click(object sender, EventArgs e)
@@ -261,7 +261,7 @@ namespace Secrets
 					return;
 				}
 
-				State.Entries.Remove(SelectedEntry);
+				State.RemoveEntry(SelectedEntry);
 			}
 		}
 
@@ -272,7 +272,7 @@ namespace Secrets
 
 		private void FilterTextBox_TextChanged(object sender, EventArgs e)
 		{
-			State.Entries.UpdateListBox();
+			State.UpdateListBox();
 		}
 
 		private void NameTextBox_TextChanged(object sender, EventArgs e)
@@ -283,7 +283,7 @@ namespace Secrets
 				{
 					SelectedEntry.Name = NameTextBox.Text;
 					State.Modified = true;
-					State.Entries.UpdateListBox();
+					State.UpdateListBox();
 				}
 			}
 		}
@@ -296,7 +296,7 @@ namespace Secrets
 				{
 					SelectedEntry.Login = LoginTextBox.Text;
 					State.Modified = true;
-					State.Entries.UpdateListBox();
+					State.UpdateListBox();
 				}
 			}
 		}
@@ -314,7 +314,7 @@ namespace Secrets
 				{
 					SelectedEntry.Password = PasswordTextBox.Text;
 					State.Modified = true;
-					State.Entries.UpdateListBox();
+					State.UpdateListBox();
 				}
 			}
 		}
@@ -327,7 +327,7 @@ namespace Secrets
 				{
 					SelectedEntry.Email = EmailTextBox.Text;
 					State.Modified = true;
-					State.Entries.UpdateListBox();
+					State.UpdateListBox();
 				}
 			}
 		}
@@ -340,7 +340,7 @@ namespace Secrets
 				{
 					SelectedEntry.Serial = SerialTextBox.Text;
 					State.Modified = true;
-					State.Entries.UpdateListBox();
+					State.UpdateListBox();
 				}
 			}
 		}
@@ -353,7 +353,7 @@ namespace Secrets
 				{
 					SelectedEntry.Phone = PhoneTextBox.Text;
 					State.Modified = true;
-					State.Entries.UpdateListBox();
+					State.UpdateListBox();
 				}
 			}
 		}
@@ -366,7 +366,7 @@ namespace Secrets
 				{
 					SelectedEntry.URL = URLTextBox.Text;
 					State.Modified = true;
-					State.Entries.UpdateListBox();
+					State.UpdateListBox();
 				}
 			}
 
@@ -388,7 +388,7 @@ namespace Secrets
 				{
 					SelectedEntry.Info = InfoTextBox.Text;
 					State.Modified = true;
-					State.Entries.UpdateListBox();
+					State.UpdateListBox();
 				}
 			}
 		}
@@ -492,7 +492,7 @@ namespace Secrets
 		private void ReloadToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			EntriesListBox.Items.Clear();
-			State.Entries.UpdateListBox();
+			State.UpdateListBox();
 			EntriesListBox_SelectedIndexChanged(null, null);
 		}
 

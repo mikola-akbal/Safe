@@ -3,6 +3,7 @@ using System.Text;
 using System.IO;
 using System.IO.Compression;
 using EmmiSoft.Cryptography;
+using System;
 
 namespace Secrets
 {
@@ -19,7 +20,9 @@ namespace Secrets
 		/// </summary>
 		public static void Save()
 		{
-			byte[] JsonBytes = Encoding.UTF8.GetBytes(State.Entries.Json);
+			Data.LastSave = DateTime.Now;
+
+			byte[] JsonBytes = Encoding.UTF8.GetBytes(Data.GetJson());
 
 			byte[] Compressed;
 
@@ -52,7 +55,7 @@ namespace Secrets
 
 			State.Modified = false;
 
-			State.Entries.UpdateListBox();
+			State.UpdateListBox();
 
 			// Если MainForm ещё не создана
 			if (MainForm.Instance == null)
@@ -89,7 +92,7 @@ namespace Secrets
 		public static void Create()
 		{
 			Encryption.SetPassword("");
-			State.Entries.List = new List<Entry>();
+			Data.Entries = new List<Entry>();
 			Save();
 		}
 
@@ -114,6 +117,7 @@ namespace Secrets
 				Compressed = singleUniquePacket.Decrypt(FileContent);
 			}
 
+			string Json;
 			using (var CompressedArrayMemoryStream = new MemoryStream(Compressed))
 			{
 				using (var DecompressedMemoryStream = new MemoryStream())
@@ -123,11 +127,12 @@ namespace Secrets
 						GZipStream.CopyTo(DecompressedMemoryStream);
 					}
 
-					State.Entries.Json = Encoding.UTF8.GetString(DecompressedMemoryStream.GetBuffer());
+					Json = Encoding.UTF8.GetString(DecompressedMemoryStream.GetBuffer());
 				}
 			}
 
-			State.Modified = false;
+			Data.SetJson(Json);
+			State.UpdateListBox();
 		}
 	}
 }

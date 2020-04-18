@@ -27,7 +27,7 @@
 		{
 			PasswordField = NewPassword;
 			State.Modified = true;
-			State.Entries.UpdateListBox();
+			State.UpdateListBox();
 		}
 
 		/// <summary>

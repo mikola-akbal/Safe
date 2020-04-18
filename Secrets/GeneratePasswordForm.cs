@@ -253,7 +253,7 @@ namespace Secrets
 
 			// Устанавливаем признак модификации
 			State.Modified = true;
-			State.Entries.UpdateListBox();
+			State.UpdateListBox();
 		}
 	}
 }

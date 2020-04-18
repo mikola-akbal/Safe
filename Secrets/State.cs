@@ -1,7 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
-using Newtonsoft.Json;
 
 namespace Secrets
 {
@@ -17,158 +16,127 @@ namespace Secrets
 		public static bool Modified { get; set; }
 
 		/// <summary>
-		/// Элементы хранилища
+		/// Новая запись
 		/// </summary>
-		public static class Entries
+		public static void NewEntry()
 		{
-			/// <summary>
-			/// Аутентичное хранилище
-			/// </summary>
-			public static List<Entry> List { get; set; }
+			var NewEntry = new Entry();
 
-			/// <summary>
-			/// Все элементы хранилища как строка в формате Json.
-			/// В открытом (дешифрованном) несжатом виде.
-			/// </summary>
-			public static string Json
+			NewEntry.Id = Guid.NewGuid().ToString();
+			NewEntry.Name = "Nova";
+
+			Data.Entries.Add(NewEntry);
+			Modified = true;
+			UpdateListBox();
+			Select(NewEntry);
+		}
+
+		public static void RemoveEntry(Entry Entry)
+		{
+			Data.Entries.Remove(Entry);
+			Modified = true;
+			UpdateListBox();
+		}
+
+		public static void UpdateListBox()
+		{
+			// Если MainForm ещё не создана
+			if (MainForm.Instance == null)
 			{
-				get
-				{
-					return JsonConvert.SerializeObject(List, Formatting.Indented);
-				}
-				set
-				{
-					List = JsonConvert.DeserializeObject<List<Entry>>(value);
-
-					Modified = true;
-
-					UpdateListBox();
-				}
+				return;
 			}
 
-			/// <summary>
-			/// Новая запись
-			/// </summary>
-			public static void New()
+			var EntriesListBox = MainForm.Instance.EntriesListBox;
+			var FilterTextBox = MainForm.Instance.FilterTextBox;
+
+			EntriesListBox.BeginUpdate();
+
+			var SelectedEntry = EntriesListBox.SelectedItem as Entry;
+
+			/* Удалять напрямую из EntriesListBox.Items не могу,
+			 * поскольку нарушаецца итератор
+			 * 
+			 * Формируем список элементов, которые нужно удалить
+			*/
+			var RemoveList = new List<Entry>();
+
+			foreach (Entry Entry in EntriesListBox.Items)
 			{
-				var NewEntry = new Entry();
+				bool Remove = false;
 
-				NewEntry.Id = Guid.NewGuid().ToString();
-				NewEntry.Name = "Nova";
-
-				List.Add(NewEntry);
-				Modified = true;
-				UpdateListBox();
-				Select(NewEntry);
-			}
-
-			public static void Remove(Entry Entry)
-			{
-				List.Remove(Entry);
-				Modified = true;
-				UpdateListBox();
-			}
-
-			public static void UpdateListBox()
-			{
-				// Если MainForm ещё не создана
-				if (MainForm.Instance == null)
-				{
-					return;
-				}
-
-				var EntriesListBox = MainForm.Instance.EntriesListBox;
-				var FilterTextBox = MainForm.Instance.FilterTextBox;
-
-				EntriesListBox.BeginUpdate();
-
-				var SelectedEntry = EntriesListBox.SelectedItem as Entry;
-
-				/* Удалять напрямую из EntriesListBox.Items не могу,
-				 * поскольку нарушаецца итератор
-				 * 
-				 * Формируем список элементов, которые нужно удалить
+				/* Если список не содержит такого элемента - элемент был удалён,
+				 * то удаляем его из ListBox-а
 				*/
-				var RemoveList = new List<Entry>();
-
-				foreach (Entry Entry in EntriesListBox.Items)
+				if (!Data.Entries.Contains(Entry))
 				{
-					bool Remove = false;
-
-					/* Если список не содержит такого элемента - элемент был удалён,
-					 * то удаляем его из ListBox-а
-					*/
-					if (!List.Contains(Entry))
+					Remove = true;
+				}
+				// Если имя элемента отбрасываецца фильтром
+				else if (!Entry.Name.ToLower().Contains(FilterTextBox.Text.ToLower()))
+				{
+					// И этот элемент не являецца выбранным,
+					if (Entry != SelectedEntry)
 					{
+						// Тоже удаляем его из ListBox-а
 						Remove = true;
 					}
-					// Если имя элемента отбрасываецца фильтром
-					else if (!Entry.Name.ToLower().Contains(FilterTextBox.Text.ToLower()))
-					{
-						// И этот элемент не являецца выбранным,
-						if (Entry != SelectedEntry)
-						{
-							// Тоже удаляем его из ListBox-а
-							Remove = true;
-						}
-					}
+				}
 
-					if (Remove)
+				if (Remove)
+				{
+					if (!RemoveList.Contains(Entry))
 					{
-						if (!RemoveList.Contains(Entry))
-						{
-							RemoveList.Add(Entry);
-						}
+						RemoveList.Add(Entry);
 					}
 				}
-
-				// Теперь удаляем эти элементы из списка
-				foreach (var Entry in RemoveList)
-				{
-					EntriesListBox.Items.Remove(Entry);
-				}
-
-				/* Теперь добавляем элементы, которые появились
-				 * 
-				 * Проходим по списку
-				*/
-				foreach (var Entry in List)
-				{
-					// Если имя соотвецтвует фильтру
-					if (Entry.Name.Contains(FilterTextBox.Text))
-					{
-						// Если такого элемента ещё нет в ListBox-е
-						if (!EntriesListBox.Items.Contains(Entry))
-						{
-							EntriesListBox.Items.Add(Entry);
-						}
-					}
-				}
-
-				if (Modified)
-				{
-					EntriesListBox.BackColor = Color.LightPink;
-				}
-				else
-				{
-					EntriesListBox.BackColor = Color.LightGreen;
- 				}
-
-				EntriesListBox.EndUpdate();
 			}
 
-			public static void Select(Entry Entry)
+			// Теперь удаляем эти элементы из списка
+			foreach (var Entry in RemoveList)
 			{
-				// Если MainForm ещё не создана
-				if (MainForm.Instance == null)
-				{
-					return;
-				}
-
-				var EntriesListBox = MainForm.Instance.EntriesListBox;
-
-				EntriesListBox.SelectedItem = Entry;
+				EntriesListBox.Items.Remove(Entry);
 			}
+
+			/* Теперь добавляем элементы, которые появились
+			 * 
+			 * Проходим по списку
+			*/
+			foreach (var Entry in Data.Entries)
+			{
+				// Если имя соотвецтвует фильтру
+				if (Entry.Name.Contains(FilterTextBox.Text))
+				{
+					// Если такого элемента ещё нет в ListBox-е
+					if (!EntriesListBox.Items.Contains(Entry))
+					{
+						EntriesListBox.Items.Add(Entry);
+					}
+				}
+			}
+
+			if (Modified)
+			{
+				EntriesListBox.BackColor = Color.LightPink;
+			}
+			else
+			{
+				EntriesListBox.BackColor = Color.LightGreen;
+			}
+
+			EntriesListBox.EndUpdate();
+		}
+
+		public static void Select(Entry Entry)
+		{
+			// Если MainForm ещё не создана
+			if (MainForm.Instance == null)
+			{
+				return;
+			}
+
+			var EntriesListBox = MainForm.Instance.EntriesListBox;
+
+			EntriesListBox.SelectedItem = Entry;
 		}
 	}
 }
