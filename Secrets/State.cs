@@ -5,7 +5,10 @@ using Newtonsoft.Json;
 
 namespace Secrets
 {
-	public static class Storage
+	/// <summary>
+	/// Состояние
+	/// </summary>
+	public static class State
 	{
 		/// <summary>
 		/// Флаг, показывающий, что в хранилище есть изменения - либо в элементах, либо изменился пароль.

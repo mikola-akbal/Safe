@@ -20,7 +20,7 @@ namespace Secrets
 			EntriesListBox.DisplayMember = "Name";
 			EntriesListBox.ValueMember = "Id";
 
-			Storage.Entries.UpdateListBox();
+			State.Entries.UpdateListBox();
 		}
 
 		private void FileJsonToolStripMenuItem_Click(object sender, EventArgs e)
@@ -31,7 +31,7 @@ namespace Secrets
 
 		private void FileSaveToolStripMenuItem_Click(object sender, EventArgs e)
 		{
-			if (!Storage.Modified)
+			if (!State.Modified)
 			{
 				return;
 			}
@@ -48,7 +48,7 @@ namespace Secrets
 
 		private void FileCloseToolStripMenuItem_Click(object sender, EventArgs e)
 		{
-			if (!Storage.Modified)
+			if (!State.Modified)
 			{
 				Close();
 				return;
@@ -83,7 +83,7 @@ namespace Secrets
 
 		private void MainForm_FormClosing(object sender, FormClosingEventArgs e)
 		{
-			if (!Storage.Modified)
+			if (!State.Modified)
 			{
 				return;
 			}
@@ -193,7 +193,7 @@ namespace Secrets
 
 			SelectedEntry = selectedEntry;
 
-			Storage.Entries.UpdateListBox();
+			State.Entries.UpdateListBox();
 		}
 
 		private const char PasswordChar = '●';
@@ -247,7 +247,7 @@ namespace Secrets
 
 		private void AddEntryButton_Click(object sender, EventArgs e)
 		{
-			Storage.Entries.New();
+			State.Entries.New();
 		}
 
 		private void RemoveEntryButton_Click(object sender, EventArgs e)
@@ -261,7 +261,7 @@ namespace Secrets
 					return;
 				}
 
-				Storage.Entries.Remove(SelectedEntry);
+				State.Entries.Remove(SelectedEntry);
 			}
 		}
 
@@ -272,7 +272,7 @@ namespace Secrets
 
 		private void FilterTextBox_TextChanged(object sender, EventArgs e)
 		{
-			Storage.Entries.UpdateListBox();
+			State.Entries.UpdateListBox();
 		}
 
 		private void NameTextBox_TextChanged(object sender, EventArgs e)
@@ -282,8 +282,8 @@ namespace Secrets
 				if (SelectedEntry.Name != NameTextBox.Text)
 				{
 					SelectedEntry.Name = NameTextBox.Text;
-					Storage.Modified = true;
-					Storage.Entries.UpdateListBox();
+					State.Modified = true;
+					State.Entries.UpdateListBox();
 				}
 			}
 		}
@@ -295,8 +295,8 @@ namespace Secrets
 				if (SelectedEntry.Login != LoginTextBox.Text)
 				{
 					SelectedEntry.Login = LoginTextBox.Text;
-					Storage.Modified = true;
-					Storage.Entries.UpdateListBox();
+					State.Modified = true;
+					State.Entries.UpdateListBox();
 				}
 			}
 		}
@@ -313,8 +313,8 @@ namespace Secrets
 				if (SelectedEntry.Password != PasswordTextBox.Text)
 				{
 					SelectedEntry.Password = PasswordTextBox.Text;
-					Storage.Modified = true;
-					Storage.Entries.UpdateListBox();
+					State.Modified = true;
+					State.Entries.UpdateListBox();
 				}
 			}
 		}
@@ -326,8 +326,8 @@ namespace Secrets
 				if (SelectedEntry.Email != EmailTextBox.Text)
 				{
 					SelectedEntry.Email = EmailTextBox.Text;
-					Storage.Modified = true;
-					Storage.Entries.UpdateListBox();
+					State.Modified = true;
+					State.Entries.UpdateListBox();
 				}
 			}
 		}
@@ -339,8 +339,8 @@ namespace Secrets
 				if (SelectedEntry.Serial != SerialTextBox.Text)
 				{
 					SelectedEntry.Serial = SerialTextBox.Text;
-					Storage.Modified = true;
-					Storage.Entries.UpdateListBox();
+					State.Modified = true;
+					State.Entries.UpdateListBox();
 				}
 			}
 		}
@@ -352,8 +352,8 @@ namespace Secrets
 				if (SelectedEntry.Phone != PhoneTextBox.Text)
 				{
 					SelectedEntry.Phone = PhoneTextBox.Text;
-					Storage.Modified = true;
-					Storage.Entries.UpdateListBox();
+					State.Modified = true;
+					State.Entries.UpdateListBox();
 				}
 			}
 		}
@@ -365,8 +365,8 @@ namespace Secrets
 				if (SelectedEntry.URL != URLTextBox.Text)
 				{
 					SelectedEntry.URL = URLTextBox.Text;
-					Storage.Modified = true;
-					Storage.Entries.UpdateListBox();
+					State.Modified = true;
+					State.Entries.UpdateListBox();
 				}
 			}
 
@@ -387,8 +387,8 @@ namespace Secrets
 				if (SelectedEntry.Info != InfoTextBox.Text)
 				{
 					SelectedEntry.Info = InfoTextBox.Text;
-					Storage.Modified = true;
-					Storage.Entries.UpdateListBox();
+					State.Modified = true;
+					State.Entries.UpdateListBox();
 				}
 			}
 		}
@@ -492,7 +492,7 @@ namespace Secrets
 		private void ReloadToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			EntriesListBox.Items.Clear();
-			Storage.Entries.UpdateListBox();
+			State.Entries.UpdateListBox();
 			EntriesListBox_SelectedIndexChanged(null, null);
 		}
 

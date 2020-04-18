@@ -19,7 +19,7 @@ namespace Secrets
 		/// </summary>
 		public static void Save()
 		{
-			byte[] JsonBytes = Encoding.UTF8.GetBytes(Storage.Entries.Json);
+			byte[] JsonBytes = Encoding.UTF8.GetBytes(State.Entries.Json);
 
 			byte[] Compressed;
 
@@ -50,9 +50,9 @@ namespace Secrets
 				}
 			}
 
-			Storage.Modified = false;
+			State.Modified = false;
 
-			Storage.Entries.UpdateListBox();
+			State.Entries.UpdateListBox();
 
 			// Если MainForm ещё не создана
 			if (MainForm.Instance == null)
@@ -89,7 +89,7 @@ namespace Secrets
 		public static void Create()
 		{
 			Encryption.SetPassword("");
-			Storage.Entries.List = new List<Entry>();
+			State.Entries.List = new List<Entry>();
 			Save();
 		}
 
@@ -123,11 +123,11 @@ namespace Secrets
 						GZipStream.CopyTo(DecompressedMemoryStream);
 					}
 
-					Storage.Entries.Json = Encoding.UTF8.GetString(DecompressedMemoryStream.GetBuffer());
+					State.Entries.Json = Encoding.UTF8.GetString(DecompressedMemoryStream.GetBuffer());
 				}
 			}
 
-			Storage.Modified = false;
+			State.Modified = false;
 		}
 	}
 }

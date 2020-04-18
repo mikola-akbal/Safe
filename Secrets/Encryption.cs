@@ -26,8 +26,8 @@
 		public static void ChangePassword(string NewPassword)
 		{
 			PasswordField = NewPassword;
-			Storage.Modified = true;
-			Storage.Entries.UpdateListBox();
+			State.Modified = true;
+			State.Entries.UpdateListBox();
 		}
 
 		/// <summary>
