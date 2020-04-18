@@ -29,7 +29,7 @@ namespace Secrets
 				return;
 			}
 
-			Encryption.Password = NewTextBox.Text;
+			Encryption.ChangePassword(NewTextBox.Text);
 
 			Close();
 		}

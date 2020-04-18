@@ -88,7 +88,7 @@ namespace Secrets
 		/// </summary>
 		public static void Create()
 		{
-			Encryption.Password = "";
+			Encryption.SetPassword("");
 			Storage.Entries.List = new List<Entry>();
 			Save();
 		}

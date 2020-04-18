@@ -23,7 +23,7 @@ namespace Secrets
 
 		private void EnterButton_Click(object sender, EventArgs e)
 		{
-			Encryption.Password = PasswordTextBox.Text;
+			Encryption.SetPassword(PasswordTextBox.Text);
 
 			try
 			{

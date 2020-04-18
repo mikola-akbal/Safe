@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace Secrets
+﻿namespace Secrets
 {
 	/// <summary>
 	/// Шифрование, используемое при хранении в файле
@@ -14,7 +8,7 @@ namespace Secrets
 		private static string PasswordField;
 
 		/// <summary>
-		/// Пароль - свойство, которое устанавливает пользователь
+		/// Пароль шифрования
 		/// </summary>
 		public static string Password
 		{
@@ -22,14 +16,28 @@ namespace Secrets
 			{
 				return PasswordField;
 			}
-			set
-			{
-				PasswordField = value;
+		}
 
-				Storage.Modified = true;
+		/// <summary>
+		/// Изменить пароль
+		/// </summary>
+		/// 
+		/// <param name="NewPassword">Новый пароль</param>
+		public static void ChangePassword(string NewPassword)
+		{
+			PasswordField = NewPassword;
+			Storage.Modified = true;
+			Storage.Entries.UpdateListBox();
+		}
 
-				Storage.Entries.UpdateListBox();
-			}
+		/// <summary>
+		/// Установить пароль
+		/// </summary>
+		/// 
+		/// <param name="Password">Пароль</param>
+		public static void SetPassword(string Password)
+		{
+			PasswordField = Password;
 		}
 	}
 }
