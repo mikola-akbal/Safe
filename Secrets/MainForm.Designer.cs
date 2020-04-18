@@ -108,38 +108,38 @@
 			// FileJsonToolStripMenuItem
 			// 
 			this.FileJsonToolStripMenuItem.Name = "FileJsonToolStripMenuItem";
-			this.FileJsonToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
+			this.FileJsonToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
 			this.FileJsonToolStripMenuItem.Text = "В виде Json";
 			this.FileJsonToolStripMenuItem.Click += new System.EventHandler(this.FileJsonToolStripMenuItem_Click);
 			// 
 			// Separator1ToolStripMenuItem
 			// 
 			this.Separator1ToolStripMenuItem.Name = "Separator1ToolStripMenuItem";
-			this.Separator1ToolStripMenuItem.Size = new System.Drawing.Size(151, 6);
+			this.Separator1ToolStripMenuItem.Size = new System.Drawing.Size(177, 6);
 			// 
 			// ReloadToolStripMenuItem
 			// 
 			this.ReloadToolStripMenuItem.Name = "ReloadToolStripMenuItem";
-			this.ReloadToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
+			this.ReloadToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
 			this.ReloadToolStripMenuItem.Text = "Перезагрузить";
 			this.ReloadToolStripMenuItem.Click += new System.EventHandler(this.ReloadToolStripMenuItem_Click);
 			// 
 			// toolStripMenuItem1
 			// 
 			this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-			this.toolStripMenuItem1.Size = new System.Drawing.Size(151, 6);
+			this.toolStripMenuItem1.Size = new System.Drawing.Size(177, 6);
 			// 
 			// FileSaveToolStripMenuItem
 			// 
 			this.FileSaveToolStripMenuItem.Name = "FileSaveToolStripMenuItem";
-			this.FileSaveToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
+			this.FileSaveToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
 			this.FileSaveToolStripMenuItem.Text = "Сохранить";
 			this.FileSaveToolStripMenuItem.Click += new System.EventHandler(this.FileSaveToolStripMenuItem_Click);
 			// 
 			// FileCloseToolStripMenuItem
 			// 
 			this.FileCloseToolStripMenuItem.Name = "FileCloseToolStripMenuItem";
-			this.FileCloseToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
+			this.FileCloseToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
 			this.FileCloseToolStripMenuItem.Text = "Закрыть";
 			this.FileCloseToolStripMenuItem.Click += new System.EventHandler(this.FileCloseToolStripMenuItem_Click);
 			// 
@@ -154,7 +154,7 @@
 			// ChangePasswordToolStripMenuItem
 			// 
 			this.ChangePasswordToolStripMenuItem.Name = "ChangePasswordToolStripMenuItem";
-			this.ChangePasswordToolStripMenuItem.Size = new System.Drawing.Size(165, 22);
+			this.ChangePasswordToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
 			this.ChangePasswordToolStripMenuItem.Text = "Сменить пароль";
 			this.ChangePasswordToolStripMenuItem.Click += new System.EventHandler(this.ChangePasswordToolStripMenuItem_Click);
 			// 
@@ -169,7 +169,7 @@
 			// AboutToolStripMenuItem
 			// 
 			this.AboutToolStripMenuItem.Name = "AboutToolStripMenuItem";
-			this.AboutToolStripMenuItem.Size = new System.Drawing.Size(147, 22);
+			this.AboutToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
 			this.AboutToolStripMenuItem.Text = "Про Секреты";
 			this.AboutToolStripMenuItem.Click += new System.EventHandler(this.AboutToolStripMenuItem_Click);
 			// 
@@ -607,7 +607,7 @@
 			this.Name = "MainForm";
 			this.Padding = new System.Windows.Forms.Padding(2);
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Секреты — редактирование";
+			this.Text = "Секреты";
 			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.MainForm_FormClosing);
 			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.MainForm_FormClosed);
 			this.Load += new System.EventHandler(this.MainForm_Load);

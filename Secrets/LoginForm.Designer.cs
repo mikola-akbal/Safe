@@ -92,7 +92,7 @@
 			this.MaximizeBox = false;
 			this.Name = "LoginForm";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Секреты — Вход";
+			this.Text = "Вход";
 			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.LoginForm_FormClosed);
 			this.ResumeLayout(false);
 			this.PerformLayout();
