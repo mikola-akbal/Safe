@@ -118,7 +118,7 @@ namespace Secrets
 			{
 				var RandomByteArray = new byte[ResultListCount - RandomIndexes.Count];
 
-				EmmiSoft.Cryptography.RandomNumberGenerator.GetBytes(RandomByteArray);
+				EmmiSoft.Cryptography.CryptographicallyStrongRandomNumberGenerator.GetBytes(RandomByteArray);
 
 				for (int Index = 0; Index < RandomByteArray.Length; Index++)
 				{
