@@ -35,7 +35,7 @@ namespace Secrets
 		*/
 		private const       char  BackSlash = '\\';
 
-		private List<char> GetSource()
+		private char[] GetAlphabet()
 		{
 			var Source = new List<char>();
 
@@ -79,64 +79,14 @@ namespace Secrets
 				Source.Add(BackSlash);
 			}
 
-			return Source;
-		}
-
-		/* Дать случайные криптографически стойкие индексы
-		 * 
-		 * ResultListCount - количество элементов в результирующем списке
-		 * 
-		 * TargetListCount - количество элементов в целевом списке, на который этот список индексов нацелен,
-		 * т.е. индексы должны иметь значения 0 ... (TargetListCount - 1)
-		*/
-		private List<int> GetRandomIndexes(int ResultListCount, int TargetListCount)
-		{
-			var RandomIndexes = new List<int>(ResultListCount);
-
-			/* Генерируем случайные криптографические стойкие байты
-			 * и превращаем их в индексы
-			 * 
-			 * Значение байта: 0...255 - этого достаточно для адресации всего источника,
-			 * имеющего на данный момент всего 95 символов
-			 * 
-			 * Если взять просто остаток от деления, то получицца неравномерность распределения вероятностей
-			 * Символы из начала списка будут встречацца чаще. Нам нужна равномерность распределения.
-			 * 
-			 * Если отбрасывать всё, что больше или равно TargetListCount, и брать только то, что меньше или равно,
-			 * то может получицца слишком долгая сходимость функции
-			 * Например, TargetListCount = 5 - 0..4 принимаем, 5...255 отбрасываем
-			 * 
-			 * Для равномерности и быстрой сходимости берём максимальный диапазон,
-			 * в который TargetListCount помещаецца целое число раз,
-			 * и от значения из этого диапазона уже берём остаток от деления
-			*/
-
-			int WholeCount = 256 / TargetListCount;
-			int ByteValueBoundary = WholeCount * TargetListCount;
-
-			while (RandomIndexes.Count < ResultListCount)
-			{
-				var RandomByteArray = new byte[ResultListCount - RandomIndexes.Count];
-
-				EmmiSoft.Cryptography.CryptographicallyStrongRandomNumberGenerator.GetBytes(RandomByteArray);
-
-				for (int Index = 0; Index < RandomByteArray.Length; Index++)
-				{
-					if (RandomByteArray[Index] < ByteValueBoundary)
-					{
-						RandomIndexes.Add(RandomByteArray[Index] % TargetListCount);
-					}
-				}
-			}
-
-			return RandomIndexes;
+			return Source.ToArray();
 		}
 
 		private void OKButton_Click(object sender, EventArgs e)
 		{
-			var Source = GetSource();
+			var Alphabet = GetAlphabet();
 
-			if (Source.Count == 0)
+			if (Alphabet.Length <= 0)
 			{
 				MessageBox.Show("Должен быть выбран хотя бы один класс символов", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
 				return;
@@ -150,16 +100,9 @@ namespace Secrets
 
 			int Length = int.Parse(LengthTextBox.Text);
 
-			var RandomIndexes = GetRandomIndexes(Length, Source.Count);
+			string Password = EmmiSoft.Cryptography.CryptographicallyStrongPasswordGenerator.GetPassword(Alphabet, Length);
 
-			var StringBuilder = new StringBuilder(Length);
-
-			foreach (var Index in RandomIndexes)
-			{
-				StringBuilder.Append(Source[Index]);
-			}
-
-			PasswordTextBox.Text = StringBuilder.ToString();
+			PasswordTextBox.Text = Password;
 
 			DialogResult = DialogResult.OK;
 		}
