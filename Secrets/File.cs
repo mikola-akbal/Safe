@@ -1,9 +1,9 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
 using System.Text;
 using System.IO;
 using System.IO.Compression;
-using EmmiSoft.Cryptography;
-using System;
+using Криптография;
 
 namespace Secrets
 {
@@ -39,17 +39,17 @@ namespace Secrets
 				}
 			}
 
-			byte[] singleUniquePacket;
-			using (var singleuniquepacket = new SingleUniquePacket(Encryption.Password))
+			byte[] Пакет;
+			using (var Одиночный_Уникальный_Пакет = new Одиночный_Уникальный_Пакет(Encryption.Password))
 			{
-				singleUniquePacket = singleuniquepacket.Encrypt(Compressed);
+				Пакет = Одиночный_Уникальный_Пакет.Зашифровать(Compressed);
 			}
 
 			using (var FileStream = new FileStream(Name, FileMode.Create, FileAccess.Write, FileShare.None))
 			{
 				using (var BinaryWriter = new BinaryWriter(FileStream))
 				{
-					BinaryWriter.Write(singleUniquePacket);
+					BinaryWriter.Write(Пакет);
 				}
 			}
 
@@ -113,9 +113,9 @@ namespace Secrets
 			}
 
 			byte[] Compressed;
-			using (var singleUniquePacket = new SingleUniquePacket(Encryption.Password))
+			using (var Одиночный_Уникальный_Пакет = new Одиночный_Уникальный_Пакет(Encryption.Password))
 			{
-				Compressed = singleUniquePacket.Decrypt(FileContent);
+				Compressed = Одиночный_Уникальный_Пакет.Дешифровать(FileContent);
 			}
 
 			string Json;

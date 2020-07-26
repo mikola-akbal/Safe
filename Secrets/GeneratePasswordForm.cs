@@ -1,6 +1,5 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Text;
 using System.Windows.Forms;
 
 namespace Secrets
@@ -35,7 +34,7 @@ namespace Secrets
 		*/
 		private const       char  BackSlash = '\\';
 
-		private char[] GetAlphabet()
+		private char[] Получить_Алфавит()
 		{
 			var Source = new List<char>();
 
@@ -84,9 +83,9 @@ namespace Secrets
 
 		private void OKButton_Click(object sender, EventArgs e)
 		{
-			var Alphabet = GetAlphabet();
+			var Алфавит = Получить_Алфавит();
 
-			if (Alphabet.Length <= 0)
+			if (Алфавит.Length <= 0)
 			{
 				MessageBox.Show("Должен быть выбран хотя бы один класс символов", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
 				return;
@@ -98,11 +97,11 @@ namespace Secrets
 				return;
 			}
 
-			int Length = int.Parse(LengthTextBox.Text);
+			int Длина = int.Parse(LengthTextBox.Text);
 
-			string Password = EmmiSoft.Cryptography.CryptographicallyStrongPasswordGenerator.GetPassword(Alphabet, Length);
+			string Пароль = Криптография.Генератор_Криптографически_Сильных_Паролей.Создать_Пароль(Алфавит, Длина);
 
-			PasswordTextBox.Text = Password;
+			PasswordTextBox.Text = Пароль;
 
 			DialogResult = DialogResult.OK;
 		}
