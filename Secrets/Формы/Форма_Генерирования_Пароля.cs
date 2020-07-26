@@ -4,9 +4,9 @@ using System.Windows.Forms;
 
 namespace Secrets
 {
-	public partial class GeneratePasswordForm : Form
+	public partial class Форма_Генерирования_Пароля : Form
 	{
-		public GeneratePasswordForm()
+		public Форма_Генерирования_Пароля()
 		{
 			InitializeComponent();
 		}
@@ -124,9 +124,9 @@ namespace Secrets
 			e.Handled = true;
 		}
 
-		private void GeneratePasswordForm_Load(object sender, EventArgs e)
+		private void Форма_Генерирования_Пароля_Load(object sender, EventArgs e)
 		{
-			var EntriesListBox = MainForm.Instance.EntriesListBox;
+			var EntriesListBox = Главная_Форма.Instance.EntriesListBox;
 			var SelectedEntry = EntriesListBox.SelectedItem as Entry;
 
 			// Если у выбранного элемента параметры присуцтвуют - берём их
@@ -166,14 +166,14 @@ namespace Secrets
 			}
 		}
 
-		private void GeneratePasswordForm_FormClosed(object sender, FormClosedEventArgs e)
+		private void Форма_Генерирования_Пароля_FormClosed(object sender, FormClosedEventArgs e)
 		{
 			if (DialogResult != DialogResult.OK)
 			{
 				return;
 			}
 
-			var EntriesListBox = MainForm.Instance.EntriesListBox;
+			var EntriesListBox = Главная_Форма.Instance.EntriesListBox;
 			var SelectedEntry = EntriesListBox.SelectedItem as Entry;
 
 			// Если объекта параметров ещё нет - создаём его

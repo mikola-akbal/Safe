@@ -1,6 +1,6 @@
 ﻿namespace Secrets
 {
-	partial class ChangePasswordForm
+	partial class Форма_Изменения_Пароля
 	{
 		/// <summary>
 		/// Required designer variable.
@@ -28,7 +28,7 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ChangePasswordForm));
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Форма_Изменения_Пароля));
 			this.PreviousLabel = new System.Windows.Forms.Label();
 			this.PreviousTextBox = new System.Windows.Forms.TextBox();
 			this.NewLabel = new System.Windows.Forms.Label();
@@ -116,7 +116,7 @@
 			this.CloseButton.UseVisualStyleBackColor = true;
 			this.CloseButton.Click += new System.EventHandler(this.CloseButton_Click);
 			// 
-			// ChangePasswordForm
+			// Форма_Изменения_Пароля
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -135,7 +135,7 @@
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.MaximizeBox = false;
 			this.MinimizeBox = false;
-			this.Name = "ChangePasswordForm";
+			this.Name = "Форма_Изменения_Пароля";
 			this.ShowInTaskbar = false;
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.Text = "Сменить пароль";

@@ -4,20 +4,20 @@ using System.Windows.Forms;
 
 namespace Secrets
 {
-	public partial class JsonForm : Form
+	public partial class Форма_Json : Form
 	{
-		public JsonForm()
+		public Форма_Json()
 		{
 			InitializeComponent();
 		}
 
-		private void JsonForm_Load(object sender, EventArgs e)
+		private void Форма_Json_Load(object sender, EventArgs e)
 		{
 			JsonTextBox.Text = Data.GetJson();
 			JsonTextBox.Select(0, 0);
 		}
 
-		private void JsonForm_FormClosing(object sender, FormClosingEventArgs e)
+		private void Форма_Json_FormClosing(object sender, FormClosingEventArgs e)
 		{
 			if (!JsonTextBox.Modified)
 			{

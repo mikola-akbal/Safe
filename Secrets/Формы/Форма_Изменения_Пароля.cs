@@ -3,9 +3,9 @@ using System.Windows.Forms;
 
 namespace Secrets
 {
-	public partial class ChangePasswordForm : Form
+	public partial class Форма_Изменения_Пароля : Form
 	{
-		public ChangePasswordForm()
+		public Форма_Изменения_Пароля()
 		{
 			InitializeComponent();
 		}

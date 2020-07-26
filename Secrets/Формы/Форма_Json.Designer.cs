@@ -1,6 +1,6 @@
 ﻿namespace Secrets
 {
-	partial class JsonForm
+	partial class Форма_Json
 	{
 		/// <summary>
 		/// Required designer variable.
@@ -28,7 +28,7 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(JsonForm));
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Форма_Json));
 			this.JsonTextBox = new System.Windows.Forms.TextBox();
 			this.SuspendLayout();
 			// 
@@ -47,7 +47,7 @@
 			this.JsonTextBox.WordWrap = false;
 			this.JsonTextBox.ModifiedChanged += new System.EventHandler(this.JsonTextBox_ModifiedChanged);
 			// 
-			// JsonForm
+			// Форма_Json
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -56,13 +56,13 @@
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
 			this.Margin = new System.Windows.Forms.Padding(4);
-			this.Name = "JsonForm";
+			this.Name = "Форма_Json";
 			this.Padding = new System.Windows.Forms.Padding(2, 0, 2, 2);
 			this.ShowInTaskbar = false;
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "Json";
-			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.JsonForm_FormClosing);
-			this.Load += new System.EventHandler(this.JsonForm_Load);
+			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Форма_Json_FormClosing);
+			this.Load += new System.EventHandler(this.Форма_Json_Load);
 			this.ResumeLayout(false);
 			this.PerformLayout();
 

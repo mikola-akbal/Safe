@@ -4,7 +4,7 @@ using System.Windows.Forms;
 
 namespace Secrets
 {
-	static class Program
+	static class Программа
 	{
 		/// <summary>
 		/// Главная точка входа для приложения
@@ -17,8 +17,8 @@ namespace Secrets
 
 			if (File.Exists())
 			{
-				var LoginForm = new LoginForm();
-				LoginForm.Show();
+				var Форма_Входа = new Форма_Входа();
+				Форма_Входа.Show();
 			}
 			else
 			{
@@ -31,8 +31,8 @@ namespace Secrets
 
 				File.Create();
 
-				var MainForm = new MainForm();
-				MainForm.Show();
+				var Главная_Форма = new Главная_Форма();
+				Главная_Форма.Show();
 			}
 
 			Application.Run();

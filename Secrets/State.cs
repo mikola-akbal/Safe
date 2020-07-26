@@ -40,14 +40,14 @@ namespace Secrets
 
 		public static void UpdateListBox()
 		{
-			// Если MainForm ещё не создана
-			if (MainForm.Instance == null)
+			// Если Главная_Форма ещё не создана
+			if (Главная_Форма.Instance == null)
 			{
 				return;
 			}
 
-			var EntriesListBox = MainForm.Instance.EntriesListBox;
-			var FilterTextBox = MainForm.Instance.FilterTextBox;
+			var EntriesListBox = Главная_Форма.Instance.EntriesListBox;
+			var FilterTextBox = Главная_Форма.Instance.FilterTextBox;
 
 			EntriesListBox.BeginUpdate();
 
@@ -128,13 +128,13 @@ namespace Secrets
 
 		public static void Select(Entry Entry)
 		{
-			// Если MainForm ещё не создана
-			if (MainForm.Instance == null)
+			// Если Главная_Форма ещё не создана
+			if (Главная_Форма.Instance == null)
 			{
 				return;
 			}
 
-			var EntriesListBox = MainForm.Instance.EntriesListBox;
+			var EntriesListBox = Главная_Форма.Instance.EntriesListBox;
 
 			EntriesListBox.SelectedItem = Entry;
 		}
@@ -144,13 +144,13 @@ namespace Secrets
 		/// </summary>
 		public static void UpdateLastSave()
 		{
-			// Если MainForm ещё не создана
-			if (MainForm.Instance == null)
+			// Если Главная_Форма ещё не создана
+			if (Главная_Форма.Instance == null)
 			{
 				return;
 			}
 
-			var LastSaveLabel = MainForm.Instance.LastSaveLabel;
+			var LastSaveLabel = Главная_Форма.Instance.LastSaveLabel;
 
 			if (Data.LastSave != null)
 			{

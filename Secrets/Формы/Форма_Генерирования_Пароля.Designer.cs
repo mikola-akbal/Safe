@@ -1,6 +1,6 @@
 ﻿namespace Secrets
 {
-	partial class GeneratePasswordForm
+	partial class Форма_Генерирования_Пароля
 	{
 		/// <summary>
 		/// Required designer variable.
@@ -28,7 +28,7 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(GeneratePasswordForm));
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Форма_Генерирования_Пароля));
 			this.OKButton = new System.Windows.Forms.Button();
 			this.CloseButton = new System.Windows.Forms.Button();
 			this.LengthTextBox = new System.Windows.Forms.TextBox();
@@ -204,7 +204,7 @@
 			this.BackSlashCheckBox.Text = "\\";
 			this.BackSlashCheckBox.UseVisualStyleBackColor = true;
 			// 
-			// GeneratePasswordForm
+			// Форма_Генерирования_Пароля
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -221,11 +221,11 @@
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.MaximizeBox = false;
 			this.MinimizeBox = false;
-			this.Name = "GeneratePasswordForm";
+			this.Name = "Форма_Генерирования_Пароля";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.Text = "Генерирование пароля";
-			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.GeneratePasswordForm_FormClosed);
-			this.Load += new System.EventHandler(this.GeneratePasswordForm_Load);
+			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Форма_Генерирования_Пароля_FormClosed);
+			this.Load += new System.EventHandler(this.Форма_Генерирования_Пароля_Load);
 			this.SymbolsGroupBox.ResumeLayout(false);
 			this.SymbolsGroupBox.PerformLayout();
 			this.ResumeLayout(false);

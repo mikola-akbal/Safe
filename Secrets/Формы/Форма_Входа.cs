@@ -4,9 +4,9 @@ using System.Windows.Forms;
 
 namespace Secrets
 {
-	public partial class LoginForm : Form
+	public partial class Форма_Входа : Form
 	{
-		public LoginForm()
+		public Форма_Входа()
 		{
 			InitializeComponent();
 		}
@@ -16,7 +16,7 @@ namespace Secrets
 			Application.Exit();
 		}
 
-		private void LoginForm_FormClosed(object sender, FormClosedEventArgs e)
+		private void Форма_Входа_FormClosed(object sender, FormClosedEventArgs e)
 		{
 			Application.Exit();
 		}
@@ -37,8 +37,8 @@ namespace Secrets
 
 			Hide();
 
-			var MainForm = new MainForm();
-			MainForm.Show();
+			var Главная_Форма = new Главная_Форма();
+			Главная_Форма.Show();
 		}
 	}
 }

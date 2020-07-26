@@ -1,6 +1,6 @@
 ﻿namespace Secrets
 {
-	partial class AboutForm
+	partial class Форма_О_Программе
 	{
 		/// <summary>
 		/// Required designer variable.
@@ -28,7 +28,7 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AboutForm));
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Форма_О_Программе));
 			this.LockerPictureBox = new System.Windows.Forms.PictureBox();
 			this.OKButton = new System.Windows.Forms.Button();
 			this.AboutTextBox = new System.Windows.Forms.TextBox();
@@ -65,7 +65,7 @@
 			this.AboutTextBox.TabIndex = 4;
 			this.AboutTextBox.Text = resources.GetString("AboutTextBox.Text");
 			// 
-			// AboutForm
+			// Форма_О_Программе
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -79,7 +79,7 @@
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.MaximizeBox = false;
 			this.MinimizeBox = false;
-			this.Name = "AboutForm";
+			this.Name = "Форма_О_Программе";
 			this.ShowInTaskbar = false;
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.Text = "Про Секреты";

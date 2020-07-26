@@ -1,6 +1,6 @@
 ﻿namespace Secrets
 {
-	partial class MainForm
+	partial class Главная_Форма
 	{
 		/// <summary>
 		/// Обязательная переменная конструктора.
@@ -28,8 +28,8 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
-			this.MainFormMenuStrip = new System.Windows.Forms.MenuStrip();
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Главная_Форма));
+			this.Главная_ФормаMenuStrip = new System.Windows.Forms.MenuStrip();
 			this.FileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
 			this.FileJsonToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
 			this.Separator1ToolStripMenuItem = new System.Windows.Forms.ToolStripSeparator();
@@ -76,21 +76,21 @@
 			this.ShowPasswordLengthButton = new System.Windows.Forms.Button();
 			this.URLLinkLabel = new System.Windows.Forms.LinkLabel();
 			this.LastSaveLabel = new System.Windows.Forms.Label();
-			this.MainFormMenuStrip.SuspendLayout();
+			this.Главная_ФормаMenuStrip.SuspendLayout();
 			this.SuspendLayout();
 			// 
-			// MainFormMenuStrip
+			// Главная_ФормаMenuStrip
 			// 
-			this.MainFormMenuStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+			this.Главная_ФормаMenuStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.FileToolStripMenuItem,
             this.PasswordToolStripMenuItem,
             this.HelpToolStripMenuItem});
-			this.MainFormMenuStrip.Location = new System.Drawing.Point(2, 2);
-			this.MainFormMenuStrip.Name = "MainFormMenuStrip";
-			this.MainFormMenuStrip.Padding = new System.Windows.Forms.Padding(9, 3, 0, 3);
-			this.MainFormMenuStrip.Size = new System.Drawing.Size(992, 25);
-			this.MainFormMenuStrip.TabIndex = 0;
-			this.MainFormMenuStrip.Text = "MainFormMenuStrip";
+			this.Главная_ФормаMenuStrip.Location = new System.Drawing.Point(2, 2);
+			this.Главная_ФормаMenuStrip.Name = "Главная_ФормаMenuStrip";
+			this.Главная_ФормаMenuStrip.Padding = new System.Windows.Forms.Padding(9, 3, 0, 3);
+			this.Главная_ФормаMenuStrip.Size = new System.Drawing.Size(992, 25);
+			this.Главная_ФормаMenuStrip.TabIndex = 0;
+			this.Главная_ФормаMenuStrip.Text = "Главная_ФормаMenuStrip";
 			// 
 			// FileToolStripMenuItem
 			// 
@@ -558,7 +558,7 @@
 			this.LastSaveLabel.TabIndex = 126;
 			this.LastSaveLabel.Text = "LastSave";
 			// 
-			// MainForm
+			// Главная_Форма
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -598,21 +598,21 @@
 			this.Controls.Add(this.ClearFilterButton);
 			this.Controls.Add(this.FilterTextBox);
 			this.Controls.Add(this.EntriesListBox);
-			this.Controls.Add(this.MainFormMenuStrip);
+			this.Controls.Add(this.Главная_ФормаMenuStrip);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
 			this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
-			this.MainMenuStrip = this.MainFormMenuStrip;
+			this.MainMenuStrip = this.Главная_ФормаMenuStrip;
 			this.Margin = new System.Windows.Forms.Padding(4);
-			this.Name = "MainForm";
+			this.Name = "Главная_Форма";
 			this.Padding = new System.Windows.Forms.Padding(2);
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "Секреты";
-			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.MainForm_FormClosing);
-			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.MainForm_FormClosed);
-			this.Load += new System.EventHandler(this.MainForm_Load);
-			this.MainFormMenuStrip.ResumeLayout(false);
-			this.MainFormMenuStrip.PerformLayout();
+			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Главная_Форма_FormClosing);
+			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Главная_Форма_FormClosed);
+			this.Load += new System.EventHandler(this.Главная_Форма_Load);
+			this.Главная_ФормаMenuStrip.ResumeLayout(false);
+			this.Главная_ФормаMenuStrip.PerformLayout();
 			this.ResumeLayout(false);
 			this.PerformLayout();
 
@@ -623,7 +623,7 @@
 		/* Некоторые члены public - чтобы обращацца извне
 		*/
 
-		private System.Windows.Forms.MenuStrip MainFormMenuStrip;
+		private System.Windows.Forms.MenuStrip Главная_ФормаMenuStrip;
 		private System.Windows.Forms.ToolStripMenuItem PasswordToolStripMenuItem;
 		private System.Windows.Forms.ToolStripMenuItem ChangePasswordToolStripMenuItem;
 		private System.Windows.Forms.ToolStripMenuItem FileToolStripMenuItem;

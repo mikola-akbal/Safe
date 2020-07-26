@@ -1,6 +1,6 @@
 ﻿namespace Secrets
 {
-	partial class LoginForm
+	partial class Форма_Входа
 	{
 		/// <summary>
 		/// Required designer variable.
@@ -28,7 +28,7 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(LoginForm));
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Форма_Входа));
 			this.EnterPasswordLabel = new System.Windows.Forms.Label();
 			this.PasswordTextBox = new System.Windows.Forms.TextBox();
 			this.EnterButton = new System.Windows.Forms.Button();
@@ -75,7 +75,7 @@
 			this.CloseButton.UseVisualStyleBackColor = true;
 			this.CloseButton.Click += new System.EventHandler(this.CloseButton_Click);
 			// 
-			// LoginForm
+			// Форма_Входа
 			// 
 			this.AcceptButton = this.EnterButton;
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
@@ -90,10 +90,10 @@
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
 			this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
 			this.MaximizeBox = false;
-			this.Name = "LoginForm";
+			this.Name = "Форма_Входа";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "Вход";
-			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.LoginForm_FormClosed);
+			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Форма_Входа_FormClosed);
 			this.ResumeLayout(false);
 			this.PerformLayout();
 

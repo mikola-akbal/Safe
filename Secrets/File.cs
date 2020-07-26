@@ -13,7 +13,7 @@ namespace Secrets
 	public static class File
 	{
 		// Имя файла-хранилища
-		private static readonly string Name = Program.ExecutableDirectory + "\\Secrets.encrypted";
+		private static readonly string Name = Программа.ExecutableDirectory + "\\Secrets.encrypted";
 
 		/// <summary>
 		/// Сохранить элементы хранилища на диск с использованием текущих ключей шифрования
@@ -58,20 +58,20 @@ namespace Secrets
 			State.UpdateListBox();
 			State.UpdateLastSave();
 
-			// Если MainForm ещё не создана
-			if (MainForm.Instance == null)
+			// Если Главная_Форма ещё не создана
+			if (Главная_Форма.Instance == null)
 			{
 				return;
 			}
 
-			MainForm.Instance.NameTextBox.Modified = false;
-			MainForm.Instance.LoginTextBox.Modified = false;
-			MainForm.Instance.PasswordTextBox.Modified = false;
-			MainForm.Instance.EmailTextBox.Modified = false;
-			MainForm.Instance.SerialTextBox.Modified = false;
-			MainForm.Instance.PhoneTextBox.Modified = false;
-			MainForm.Instance.URLTextBox.Modified = false;
-			MainForm.Instance.InfoTextBox.Modified = false;
+			Главная_Форма.Instance.NameTextBox.Modified = false;
+			Главная_Форма.Instance.LoginTextBox.Modified = false;
+			Главная_Форма.Instance.PasswordTextBox.Modified = false;
+			Главная_Форма.Instance.EmailTextBox.Modified = false;
+			Главная_Форма.Instance.SerialTextBox.Modified = false;
+			Главная_Форма.Instance.PhoneTextBox.Modified = false;
+			Главная_Форма.Instance.URLTextBox.Modified = false;
+			Главная_Форма.Instance.InfoTextBox.Modified = false;
 		}
 
 		/// <summary>

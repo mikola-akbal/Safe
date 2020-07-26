@@ -4,16 +4,16 @@ using System.Windows.Forms;
 
 namespace Secrets
 {
-	public partial class MainForm : Form
+	public partial class Главная_Форма : Form
 	{
-		public static MainForm Instance { get; set; }
+		public static Главная_Форма Instance { get; set; }
 
-		public MainForm()
+		public Главная_Форма()
 		{
 			InitializeComponent();
 		}
 
-		private void MainForm_Load(object sender, EventArgs e)
+		private void Главная_Форма_Load(object sender, EventArgs e)
 		{
 			Instance = this;
 
@@ -26,8 +26,8 @@ namespace Secrets
 
 		private void FileJsonToolStripMenuItem_Click(object sender, EventArgs e)
 		{
-			var JsonForm = new JsonForm();
-			JsonForm.ShowDialog();
+			var Форма_Json = new Форма_Json();
+			Форма_Json.ShowDialog();
 		}
 
 		private void FileSaveToolStripMenuItem_Click(object sender, EventArgs e)
@@ -72,17 +72,17 @@ namespace Secrets
 
 		private void ChangePasswordToolStripMenuItem_Click(object sender, EventArgs e)
 		{
-			var ChangePasswordForm = new ChangePasswordForm();
-			ChangePasswordForm.ShowDialog();
+			var Форма_Изменения_Пароля = new Форма_Изменения_Пароля();
+			Форма_Изменения_Пароля.ShowDialog();
 		}
 
 		private void AboutToolStripMenuItem_Click(object sender, EventArgs e)
 		{
-			var AboutForm = new AboutForm();
-			AboutForm.ShowDialog();
+			var Форма_О_Программе = new Форма_О_Программе();
+			Форма_О_Программе.ShowDialog();
 		}
 
-		private void MainForm_FormClosing(object sender, FormClosingEventArgs e)
+		private void Главная_Форма_FormClosing(object sender, FormClosingEventArgs e)
 		{
 			if (!State.Modified)
 			{
@@ -103,7 +103,7 @@ namespace Secrets
 			}
 		}
 
-		private void MainForm_FormClosed(object sender, FormClosedEventArgs e)
+		private void Главная_Форма_FormClosed(object sender, FormClosedEventArgs e)
 		{
 			Application.Exit();
 		}
@@ -489,12 +489,12 @@ namespace Secrets
 
 		private void GeneratePasswordButton_Click(object sender, EventArgs e)
 		{
-			var GeneratePasswordForm = new GeneratePasswordForm();
-			var DialogResult = GeneratePasswordForm.ShowDialog();
+			var Форма_Генерирования_Пароля = new Форма_Генерирования_Пароля();
+			var DialogResult = Форма_Генерирования_Пароля.ShowDialog();
 
 			if (DialogResult == DialogResult.OK)
 			{
-				PasswordTextBox.Text = GeneratePasswordForm.PasswordTextBox.Text;
+				PasswordTextBox.Text = Форма_Генерирования_Пароля.PasswordTextBox.Text;
 				PasswordTextBox.Modified = true;
 			}
 		}
