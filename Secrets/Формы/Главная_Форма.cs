@@ -20,8 +20,8 @@ namespace Secrets
 			EntriesListBox.DisplayMember = "Name";
 			EntriesListBox.ValueMember = "Id";
 
-			State.UpdateListBox();
-			State.UpdateLastSave();
+			Состояние.UpdateListBox();
+			Состояние.UpdateLastSave();
 		}
 
 		private void FileJsonToolStripMenuItem_Click(object sender, EventArgs e)
@@ -32,7 +32,7 @@ namespace Secrets
 
 		private void FileSaveToolStripMenuItem_Click(object sender, EventArgs e)
 		{
-			if (!State.Modified)
+			if (!Состояние.Modified)
 			{
 				return;
 			}
@@ -44,12 +44,12 @@ namespace Secrets
 				return;
 			}
 
-			File.Save();
+			Файл.Сохранить();
 		}
 
 		private void FileCloseToolStripMenuItem_Click(object sender, EventArgs e)
 		{
-			if (!State.Modified)
+			if (!Состояние.Modified)
 			{
 				Close();
 				return;
@@ -64,7 +64,7 @@ namespace Secrets
 
 			if (Answer == DialogResult.Yes)
 			{
-				File.Save();
+				Файл.Сохранить();
 			}
 
 			Close();
@@ -84,7 +84,7 @@ namespace Secrets
 
 		private void Главная_Форма_FormClosing(object sender, FormClosingEventArgs e)
 		{
-			if (!State.Modified)
+			if (!Состояние.Modified)
 			{
 				return;
 			}
@@ -99,7 +99,7 @@ namespace Secrets
 
 			if (Answer == DialogResult.Yes)
 			{
-				File.Save();
+				Файл.Сохранить();
 			}
 		}
 
@@ -184,7 +184,7 @@ namespace Secrets
 
 			SelectedEntry = selectedEntry;
 
-			State.UpdateListBox();
+			Состояние.UpdateListBox();
 		}
 
 		private const char PasswordChar = '●';
@@ -238,7 +238,7 @@ namespace Secrets
 
 		private void AddEntryButton_Click(object sender, EventArgs e)
 		{
-			State.NewEntry();
+			Состояние.Новая_Запись();
 		}
 
 		private void RemoveEntryButton_Click(object sender, EventArgs e)
@@ -252,7 +252,7 @@ namespace Secrets
 					return;
 				}
 
-				State.RemoveEntry(SelectedEntry);
+				Состояние.Удалить_Запись(SelectedEntry);
 			}
 		}
 
@@ -263,7 +263,7 @@ namespace Secrets
 
 		private void FilterTextBox_TextChanged(object sender, EventArgs e)
 		{
-			State.UpdateListBox();
+			Состояние.UpdateListBox();
 		}
 
 		private void NameTextBox_TextChanged(object sender, EventArgs e)
@@ -273,8 +273,8 @@ namespace Secrets
 				if (SelectedEntry.Name != NameTextBox.Text)
 				{
 					SelectedEntry.Name = NameTextBox.Text;
-					State.Modified = true;
-					State.UpdateListBox();
+					Состояние.Modified = true;
+					Состояние.UpdateListBox();
 				}
 			}
 		}
@@ -286,8 +286,8 @@ namespace Secrets
 				if (SelectedEntry.Login != LoginTextBox.Text)
 				{
 					SelectedEntry.Login = LoginTextBox.Text;
-					State.Modified = true;
-					State.UpdateListBox();
+					Состояние.Modified = true;
+					Состояние.UpdateListBox();
 				}
 			}
 		}
@@ -304,8 +304,8 @@ namespace Secrets
 				if (SelectedEntry.Password != PasswordTextBox.Text)
 				{
 					SelectedEntry.Password = PasswordTextBox.Text;
-					State.Modified = true;
-					State.UpdateListBox();
+					Состояние.Modified = true;
+					Состояние.UpdateListBox();
 				}
 			}
 		}
@@ -317,8 +317,8 @@ namespace Secrets
 				if (SelectedEntry.Email != EmailTextBox.Text)
 				{
 					SelectedEntry.Email = EmailTextBox.Text;
-					State.Modified = true;
-					State.UpdateListBox();
+					Состояние.Modified = true;
+					Состояние.UpdateListBox();
 				}
 			}
 		}
@@ -330,8 +330,8 @@ namespace Secrets
 				if (SelectedEntry.Serial != SerialTextBox.Text)
 				{
 					SelectedEntry.Serial = SerialTextBox.Text;
-					State.Modified = true;
-					State.UpdateListBox();
+					Состояние.Modified = true;
+					Состояние.UpdateListBox();
 				}
 			}
 		}
@@ -343,8 +343,8 @@ namespace Secrets
 				if (SelectedEntry.Phone != PhoneTextBox.Text)
 				{
 					SelectedEntry.Phone = PhoneTextBox.Text;
-					State.Modified = true;
-					State.UpdateListBox();
+					Состояние.Modified = true;
+					Состояние.UpdateListBox();
 				}
 			}
 		}
@@ -356,8 +356,8 @@ namespace Secrets
 				if (SelectedEntry.URL != URLTextBox.Text)
 				{
 					SelectedEntry.URL = URLTextBox.Text;
-					State.Modified = true;
-					State.UpdateListBox();
+					Состояние.Modified = true;
+					Состояние.UpdateListBox();
 				}
 			}
 
@@ -378,8 +378,8 @@ namespace Secrets
 				if (SelectedEntry.Info != InfoTextBox.Text)
 				{
 					SelectedEntry.Info = InfoTextBox.Text;
-					State.Modified = true;
-					State.UpdateListBox();
+					Состояние.Modified = true;
+					Состояние.UpdateListBox();
 				}
 			}
 		}
@@ -483,7 +483,7 @@ namespace Secrets
 		private void ReloadToolStripMenuItem_Click(object sender, EventArgs e)
 		{
 			EntriesListBox.Items.Clear();
-			State.UpdateListBox();
+			Состояние.UpdateListBox();
 			EntriesListBox_SelectedIndexChanged(null, null);
 		}
 

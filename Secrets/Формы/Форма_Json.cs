@@ -35,8 +35,8 @@ namespace Secrets
 			if (Answer == DialogResult.Yes)
 			{
 				Data.SetJson(JsonTextBox.Text);
-				State.Modified = true;
-				State.UpdateListBox();
+				Состояние.Modified = true;
+				Состояние.UpdateListBox();
 			}
 
 			JsonTextBox.Modified = false;

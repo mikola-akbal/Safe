@@ -7,7 +7,7 @@ namespace Secrets
 	/// <summary>
 	/// Состояние
 	/// </summary>
-	public static class State
+	public static class Состояние
 	{
 		/// <summary>
 		/// Флаг, показывающий, что в хранилище есть изменения - либо в элементах, либо изменился пароль.
@@ -18,20 +18,20 @@ namespace Secrets
 		/// <summary>
 		/// Новая запись
 		/// </summary>
-		public static void NewEntry()
+		public static void Новая_Запись()
 		{
-			var NewEntry = new Entry();
+			var Новая_Запись = new Entry();
 
-			NewEntry.Id = Guid.NewGuid().ToString();
-			NewEntry.Name = "Nova";
+			Новая_Запись.Id = Guid.NewGuid().ToString();
+			Новая_Запись.Name = "Nova";
 
-			Data.Entries.Add(NewEntry);
+			Data.Entries.Add(Новая_Запись);
 			Modified = true;
 			UpdateListBox();
-			Select(NewEntry);
+			Select(Новая_Запись);
 		}
 
-		public static void RemoveEntry(Entry Entry)
+		public static void Удалить_Запись(Entry Entry)
 		{
 			Data.Entries.Remove(Entry);
 			Modified = true;

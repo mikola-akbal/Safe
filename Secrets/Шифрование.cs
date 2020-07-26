@@ -3,18 +3,18 @@
 	/// <summary>
 	/// Шифрование, используемое при хранении в файле
 	/// </summary>
-	public static class Encryption
+	public static class Шифрование
 	{
-		private static string PasswordField;
+		private static string Поле_Пароля;
 
 		/// <summary>
 		/// Пароль шифрования
 		/// </summary>
-		public static string Password
+		public static string Пароль
 		{
 			get
 			{
-				return PasswordField;
+				return Поле_Пароля;
 			}
 		}
 
@@ -22,22 +22,22 @@
 		/// Изменить пароль
 		/// </summary>
 		/// 
-		/// <param name="NewPassword">Новый пароль</param>
-		public static void ChangePassword(string NewPassword)
+		/// <param name="Новый_Пароль">Новый пароль</param>
+		public static void Изменить_Пароль(string Новый_Пароль)
 		{
-			PasswordField = NewPassword;
-			State.Modified = true;
-			State.UpdateListBox();
+			Поле_Пароля = Новый_Пароль;
+			Состояние.Modified = true;
+			Состояние.UpdateListBox();
 		}
 
 		/// <summary>
 		/// Установить пароль
 		/// </summary>
 		/// 
-		/// <param name="Password">Пароль</param>
-		public static void SetPassword(string Password)
+		/// <param name="Пароль">Пароль</param>
+		public static void Установить_Пароль(string Пароль)
 		{
-			PasswordField = Password;
+			Поле_Пароля = Пароль;
 		}
 	}
 }

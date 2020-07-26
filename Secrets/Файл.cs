@@ -10,7 +10,7 @@ namespace Secrets
 	/// <summary>
 	/// Файл-хранилище
 	/// </summary>
-	public static class File
+	public static class Файл
 	{
 		// Имя файла-хранилища
 		private static readonly string Name = Программа.ExecutableDirectory + "\\Secrets.encrypted";
@@ -18,7 +18,7 @@ namespace Secrets
 		/// <summary>
 		/// Сохранить элементы хранилища на диск с использованием текущих ключей шифрования
 		/// </summary>
-		public static void Save()
+		public static void Сохранить()
 		{
 			Data.LastSave = DateTime.Now;
 
@@ -40,7 +40,7 @@ namespace Secrets
 			}
 
 			byte[] Пакет;
-			using (var Одиночный_Уникальный_Пакет = new Одиночный_Уникальный_Пакет(Encryption.Password))
+			using (var Одиночный_Уникальный_Пакет = new Одиночный_Уникальный_Пакет(Шифрование.Пароль))
 			{
 				Пакет = Одиночный_Уникальный_Пакет.Зашифровать(Compressed);
 			}
@@ -53,10 +53,10 @@ namespace Secrets
 				}
 			}
 
-			State.Modified = false;
+			Состояние.Modified = false;
 
-			State.UpdateListBox();
-			State.UpdateLastSave();
+			Состояние.UpdateListBox();
+			Состояние.UpdateLastSave();
 
 			// Если Главная_Форма ещё не создана
 			if (Главная_Форма.Instance == null)
@@ -77,9 +77,9 @@ namespace Secrets
 		/// <summary>
 		/// Существует ли файл хранилища?
 		/// </summary>
-		public static bool Exists()
+		public static bool Существует()
 		{
-			if (System.IO.File.Exists(Name))
+			if (File.Exists(Name))
 			{
 				return true;
 			}
@@ -90,17 +90,17 @@ namespace Secrets
 		/// <summary>
 		/// Создать пустое хранилище с пустым паролем
 		/// </summary>
-		public static void Create()
+		public static void Создать()
 		{
-			Encryption.SetPassword("");
+			Шифрование.Установить_Пароль("");
 			Data.Entries = new List<Entry>();
-			Save();
+			Сохранить();
 		}
 
 		/// <summary>
 		/// Открыть хранилище из файла с использованием текущих ключей шифрования
 		/// </summary>
-		public static void Open()
+		public static void Открыть()
 		{
 			byte[] FileContent;
 
@@ -113,7 +113,7 @@ namespace Secrets
 			}
 
 			byte[] Compressed;
-			using (var Одиночный_Уникальный_Пакет = new Одиночный_Уникальный_Пакет(Encryption.Password))
+			using (var Одиночный_Уникальный_Пакет = new Одиночный_Уникальный_Пакет(Шифрование.Пароль))
 			{
 				Compressed = Одиночный_Уникальный_Пакет.Дешифровать(FileContent);
 			}

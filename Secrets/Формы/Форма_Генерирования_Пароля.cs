@@ -194,8 +194,8 @@ namespace Secrets
 			SelectedEntry.GeneratePasswordParameters.BackSlash = BackSlashCheckBox.Checked;
 
 			// Устанавливаем признак модификации
-			State.Modified = true;
-			State.UpdateListBox();
+			Состояние.Modified = true;
+			Состояние.UpdateListBox();
 		}
 	}
 }

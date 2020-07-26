@@ -23,11 +23,11 @@ namespace Secrets
 
 		private void EnterButton_Click(object sender, EventArgs e)
 		{
-			Encryption.SetPassword(PasswordTextBox.Text);
+			Шифрование.Установить_Пароль(PasswordTextBox.Text);
 
 			try
 			{
-				File.Open();
+				Файл.Открыть();
 			}
 			catch (CryptographicException CryptographicException)
 			{

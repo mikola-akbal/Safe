@@ -15,7 +15,7 @@ namespace Secrets
 			Application.EnableVisualStyles();
 			Application.SetCompatibleTextRenderingDefault(false);
 
-			if (File.Exists())
+			if (Файл.Существует())
 			{
 				var Форма_Входа = new Форма_Входа();
 				Форма_Входа.Show();
@@ -29,7 +29,7 @@ namespace Secrets
 					return;
 				}
 
-				File.Create();
+				Файл.Создать();
 
 				var Главная_Форма = new Главная_Форма();
 				Главная_Форма.Show();
