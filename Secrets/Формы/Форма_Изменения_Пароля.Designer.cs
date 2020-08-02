@@ -1,4 +1,4 @@
-﻿namespace Secrets
+﻿namespace Секреты
 {
 	partial class Форма_Изменения_Пароля
 	{
@@ -36,7 +36,7 @@
 			this.ConfirmLabel = new System.Windows.Forms.Label();
 			this.ConfirmTextBox = new System.Windows.Forms.TextBox();
 			this.ChangeButton = new System.Windows.Forms.Button();
-			this.CloseButton = new System.Windows.Forms.Button();
+			this.Кнопка_Закрыть = new System.Windows.Forms.Button();
 			this.SuspendLayout();
 			// 
 			// PreviousLabel
@@ -106,22 +106,22 @@
 			this.ChangeButton.UseVisualStyleBackColor = true;
 			this.ChangeButton.Click += new System.EventHandler(this.ChangeButton_Click);
 			// 
-			// CloseButton
+			// Кнопка_Закрыть
 			// 
-			this.CloseButton.Location = new System.Drawing.Point(143, 182);
-			this.CloseButton.Name = "CloseButton";
-			this.CloseButton.Size = new System.Drawing.Size(115, 32);
-			this.CloseButton.TabIndex = 7;
-			this.CloseButton.Text = "Отмена";
-			this.CloseButton.UseVisualStyleBackColor = true;
-			this.CloseButton.Click += new System.EventHandler(this.CloseButton_Click);
+			this.Кнопка_Закрыть.Location = new System.Drawing.Point(143, 182);
+			this.Кнопка_Закрыть.Name = "Кнопка_Закрыть";
+			this.Кнопка_Закрыть.Size = new System.Drawing.Size(115, 32);
+			this.Кнопка_Закрыть.TabIndex = 7;
+			this.Кнопка_Закрыть.Text = "Отмена";
+			this.Кнопка_Закрыть.UseVisualStyleBackColor = true;
+			this.Кнопка_Закрыть.Click += new System.EventHandler(this.Кнопка_Закрыть_Click);
 			// 
 			// Форма_Изменения_Пароля
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(273, 228);
-			this.Controls.Add(this.CloseButton);
+			this.Controls.Add(this.Кнопка_Закрыть);
 			this.Controls.Add(this.ChangeButton);
 			this.Controls.Add(this.ConfirmTextBox);
 			this.Controls.Add(this.ConfirmLabel);
@@ -153,6 +153,6 @@
 		private System.Windows.Forms.Label ConfirmLabel;
 		private System.Windows.Forms.TextBox ConfirmTextBox;
 		private System.Windows.Forms.Button ChangeButton;
-		private System.Windows.Forms.Button CloseButton;
+		private System.Windows.Forms.Button Кнопка_Закрыть;
 	}
 }

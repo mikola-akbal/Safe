@@ -1,4 +1,4 @@
-﻿namespace Secrets
+﻿namespace Секреты
 {
 	partial class Форма_Генерирования_Пароля
 	{
@@ -30,13 +30,13 @@
 		{
 			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Форма_Генерирования_Пароля));
 			this.OKButton = new System.Windows.Forms.Button();
-			this.CloseButton = new System.Windows.Forms.Button();
+			this.Кнопка_Закрыть = new System.Windows.Forms.Button();
 			this.LengthTextBox = new System.Windows.Forms.TextBox();
 			this.LengthLabel = new System.Windows.Forms.Label();
 			this.SymbolsLabel = new System.Windows.Forms.Label();
 			this.LatinUpperCheckBox = new System.Windows.Forms.CheckBox();
 			this.SymbolsGroupBox = new System.Windows.Forms.GroupBox();
-			this.PasswordTextBox = new System.Windows.Forms.TextBox();
+			this.Поле_Пароля = new System.Windows.Forms.TextBox();
 			this.NumbersCheckBox = new System.Windows.Forms.CheckBox();
 			this.SpecialCheckBox = new System.Windows.Forms.CheckBox();
 			this.LatinLowerCheckBox = new System.Windows.Forms.CheckBox();
@@ -57,15 +57,15 @@
 			this.OKButton.UseVisualStyleBackColor = true;
 			this.OKButton.Click += new System.EventHandler(this.OKButton_Click);
 			// 
-			// CloseButton
+			// Кнопка_Закрыть
 			// 
-			this.CloseButton.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-			this.CloseButton.Location = new System.Drawing.Point(144, 191);
-			this.CloseButton.Name = "CloseButton";
-			this.CloseButton.Size = new System.Drawing.Size(117, 30);
-			this.CloseButton.TabIndex = 1;
-			this.CloseButton.Text = "Отмена";
-			this.CloseButton.UseVisualStyleBackColor = true;
+			this.Кнопка_Закрыть.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+			this.Кнопка_Закрыть.Location = new System.Drawing.Point(144, 191);
+			this.Кнопка_Закрыть.Name = "Кнопка_Закрыть";
+			this.Кнопка_Закрыть.Size = new System.Drawing.Size(117, 30);
+			this.Кнопка_Закрыть.TabIndex = 1;
+			this.Кнопка_Закрыть.Text = "Отмена";
+			this.Кнопка_Закрыть.UseVisualStyleBackColor = true;
 			// 
 			// LengthTextBox
 			// 
@@ -110,7 +110,7 @@
 			this.SymbolsGroupBox.Controls.Add(this.BackSlashCheckBox);
 			this.SymbolsGroupBox.Controls.Add(this.SingleQuoteCheckBox);
 			this.SymbolsGroupBox.Controls.Add(this.DoubleQuoteCheckBox);
-			this.SymbolsGroupBox.Controls.Add(this.PasswordTextBox);
+			this.SymbolsGroupBox.Controls.Add(this.Поле_Пароля);
 			this.SymbolsGroupBox.Controls.Add(this.NumbersCheckBox);
 			this.SymbolsGroupBox.Controls.Add(this.SpecialCheckBox);
 			this.SymbolsGroupBox.Controls.Add(this.LatinLowerCheckBox);
@@ -123,16 +123,16 @@
 			this.SymbolsGroupBox.TabStop = false;
 			this.SymbolsGroupBox.Text = "Символы";
 			// 
-			// PasswordTextBox
+			// Поле_Пароля
 			// 
-			this.PasswordTextBox.Location = new System.Drawing.Point(168, 61);
-			this.PasswordTextBox.Name = "PasswordTextBox";
-			this.PasswordTextBox.ReadOnly = true;
-			this.PasswordTextBox.Size = new System.Drawing.Size(140, 24);
-			this.PasswordTextBox.TabIndex = 10;
-			this.PasswordTextBox.Text = "Скрытый пароль";
-			this.PasswordTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-			this.PasswordTextBox.Visible = false;
+			this.Поле_Пароля.Location = new System.Drawing.Point(168, 61);
+			this.Поле_Пароля.Name = "Поле_Пароля";
+			this.Поле_Пароля.ReadOnly = true;
+			this.Поле_Пароля.Size = new System.Drawing.Size(140, 24);
+			this.Поле_Пароля.TabIndex = 10;
+			this.Поле_Пароля.Text = "Скрытый пароль";
+			this.Поле_Пароля.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			this.Поле_Пароля.Visible = false;
 			// 
 			// NumbersCheckBox
 			// 
@@ -213,7 +213,7 @@
 			this.Controls.Add(this.SymbolsLabel);
 			this.Controls.Add(this.LengthLabel);
 			this.Controls.Add(this.LengthTextBox);
-			this.Controls.Add(this.CloseButton);
+			this.Controls.Add(this.Кнопка_Закрыть);
 			this.Controls.Add(this.OKButton);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
@@ -236,7 +236,7 @@
 		#endregion
 
 		private System.Windows.Forms.Button OKButton;
-		private System.Windows.Forms.Button CloseButton;
+		private System.Windows.Forms.Button Кнопка_Закрыть;
 		private System.Windows.Forms.TextBox LengthTextBox;
 		private System.Windows.Forms.Label LengthLabel;
 		private System.Windows.Forms.Label SymbolsLabel;
@@ -246,7 +246,7 @@
 		private System.Windows.Forms.CheckBox SpecialCheckBox;
 		private System.Windows.Forms.CheckBox LatinLowerCheckBox;
 		private System.Windows.Forms.CheckBox UnderlineCheckBox;
-		public System.Windows.Forms.TextBox PasswordTextBox;
+		public System.Windows.Forms.TextBox Поле_Пароля;
 		private System.Windows.Forms.CheckBox BackSlashCheckBox;
 		private System.Windows.Forms.CheckBox SingleQuoteCheckBox;
 		private System.Windows.Forms.CheckBox DoubleQuoteCheckBox;

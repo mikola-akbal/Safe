@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Windows.Forms;
 
-namespace Secrets
+namespace Секреты
 {
 	public partial class Форма_Изменения_Пароля : Form
 	{
@@ -10,7 +10,7 @@ namespace Secrets
 			InitializeComponent();
 		}
 
-		private void CloseButton_Click(object sender, EventArgs e)
+		private void Кнопка_Закрыть_Click(object sender, EventArgs e)
 		{
 			Close();
 		}

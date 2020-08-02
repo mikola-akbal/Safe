@@ -1,4 +1,4 @@
-﻿namespace Secrets
+﻿namespace Секреты
 {
 	partial class Форма_Json
 	{

@@ -2,7 +2,7 @@
 using System.Drawing;
 using System.Windows.Forms;
 
-namespace Secrets
+namespace Секреты
 {
 	public partial class Форма_Json : Form
 	{
@@ -13,7 +13,7 @@ namespace Secrets
 
 		private void Форма_Json_Load(object sender, EventArgs e)
 		{
-			JsonTextBox.Text = Data.GetJson();
+			JsonTextBox.Text = Data.Получить_Json();
 			JsonTextBox.Select(0, 0);
 		}
 
@@ -24,17 +24,17 @@ namespace Secrets
 				return;
 			}
 
-			var Answer = MessageBox.Show("Внести изменения?", "Вопрос", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
+			var Ответ = MessageBox.Show("Внести изменения?", "Вопрос", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
 
-			if (Answer == DialogResult.Cancel)
+			if (Ответ == DialogResult.Cancel)
 			{
 				e.Cancel = true;
 				return;
 			}
 
-			if (Answer == DialogResult.Yes)
+			if (Ответ == DialogResult.Yes)
 			{
-				Data.SetJson(JsonTextBox.Text);
+				Data.Установить_Json(JsonTextBox.Text);
 				Состояние.Modified = true;
 				Состояние.UpdateListBox();
 			}

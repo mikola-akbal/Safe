@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Windows.Forms;
 
-namespace Secrets
+namespace Секреты
 {
 	public partial class Форма_Генерирования_Пароля : Form
 	{
@@ -101,7 +101,7 @@ namespace Secrets
 
 			string Пароль = Криптография.Генератор_Криптографически_Сильных_Паролей.Создать_Пароль(Алфавит, Длина);
 
-			PasswordTextBox.Text = Пароль;
+			Поле_Пароля.Text = Пароль;
 
 			DialogResult = DialogResult.OK;
 		}
@@ -126,21 +126,21 @@ namespace Secrets
 
 		private void Форма_Генерирования_Пароля_Load(object sender, EventArgs e)
 		{
-			var EntriesListBox = Главная_Форма.Instance.EntriesListBox;
-			var SelectedEntry = EntriesListBox.SelectedItem as Entry;
+			var ЗаписиListBox = Главная_Форма.Instance.ЗаписиListBox;
+			var SelectedЗапись = ЗаписиListBox.SelectedItem as Запись;
 
 			// Если у выбранного элемента параметры присуцтвуют - берём их
-			if (SelectedEntry.GeneratePasswordParameters != null)
+			if (SelectedЗапись.Параметры_Генерирования_Пароля != null)
 			{
-				LengthTextBox.Text = SelectedEntry.GeneratePasswordParameters.Length.ToString();
-				LatinUpperCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.LatinUpper;
-				LatinLowerCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.LatinLower;
-				NumbersCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.Numbers;
-				UnderlineCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.Underline;
-				SpecialCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.Special;
-				DoubleQuoteCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.DoubleQuote;
-				SingleQuoteCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.SingleQuote;
-				BackSlashCheckBox.Checked = SelectedEntry.GeneratePasswordParameters.BackSlash;
+				LengthTextBox.Text = SelectedЗапись.Параметры_Генерирования_Пароля.Длина.ToString();
+				LatinUpperCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Большие_Латинские;
+				LatinLowerCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Маленькие_Латинские;
+				NumbersCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Числа;
+				UnderlineCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Подчёркивание;
+				SpecialCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Специальные;
+				DoubleQuoteCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Двойная_Кавычка;
+				SingleQuoteCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Одинарная_Кавычка;
+				BackSlashCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Обратный_Слэш;
 			}
 			// Если параметры отсуцтвуют - ставим по умолчанию
 			else
@@ -173,25 +173,25 @@ namespace Secrets
 				return;
 			}
 
-			var EntriesListBox = Главная_Форма.Instance.EntriesListBox;
-			var SelectedEntry = EntriesListBox.SelectedItem as Entry;
+			var ЗаписиListBox = Главная_Форма.Instance.ЗаписиListBox;
+			var SelectedЗапись = ЗаписиListBox.SelectedItem as Запись;
 
 			// Если объекта параметров ещё нет - создаём его
-			if (SelectedEntry.GeneratePasswordParameters == null)
+			if (SelectedЗапись.Параметры_Генерирования_Пароля == null)
 			{
-				SelectedEntry.GeneratePasswordParameters = new GeneratePasswordParameters();
+				SelectedЗапись.Параметры_Генерирования_Пароля = new Параметры_Генерирования_Пароля();
 			}
 
 			// Устанавливаем параметры
-			SelectedEntry.GeneratePasswordParameters.Length     = int.Parse(LengthTextBox.Text);
-			SelectedEntry.GeneratePasswordParameters.LatinUpper = LatinUpperCheckBox.Checked;
-			SelectedEntry.GeneratePasswordParameters.LatinLower = LatinLowerCheckBox.Checked;
-			SelectedEntry.GeneratePasswordParameters.Numbers    = NumbersCheckBox.Checked;
-			SelectedEntry.GeneratePasswordParameters.Underline  = UnderlineCheckBox.Checked;
-			SelectedEntry.GeneratePasswordParameters.Special = SpecialCheckBox.Checked;
-			SelectedEntry.GeneratePasswordParameters.DoubleQuote = DoubleQuoteCheckBox.Checked;
-			SelectedEntry.GeneratePasswordParameters.SingleQuote = SingleQuoteCheckBox.Checked;
-			SelectedEntry.GeneratePasswordParameters.BackSlash = BackSlashCheckBox.Checked;
+			SelectedЗапись.Параметры_Генерирования_Пароля.Длина = int.Parse(LengthTextBox.Text);
+			SelectedЗапись.Параметры_Генерирования_Пароля.Большие_Латинские = LatinUpperCheckBox.Checked;
+			SelectedЗапись.Параметры_Генерирования_Пароля.Маленькие_Латинские = LatinLowerCheckBox.Checked;
+			SelectedЗапись.Параметры_Генерирования_Пароля.Числа = NumbersCheckBox.Checked;
+			SelectedЗапись.Параметры_Генерирования_Пароля.Подчёркивание = UnderlineCheckBox.Checked;
+			SelectedЗапись.Параметры_Генерирования_Пароля.Специальные = SpecialCheckBox.Checked;
+			SelectedЗапись.Параметры_Генерирования_Пароля.Двойная_Кавычка = DoubleQuoteCheckBox.Checked;
+			SelectedЗапись.Параметры_Генерирования_Пароля.Одинарная_Кавычка = SingleQuoteCheckBox.Checked;
+			SelectedЗапись.Параметры_Генерирования_Пароля.Обратный_Слэш = BackSlashCheckBox.Checked;
 
 			// Устанавливаем признак модификации
 			Состояние.Modified = true;
