@@ -16,6 +16,11 @@ namespace Секреты
 
 
 
+			if (string.IsNullOrWhiteSpace(Имя))
+			{
+				Имя = "Новая группа";
+			}
+
 			var Группа = new Группа();
 
 			Группа.Id = Guid.NewGuid();
