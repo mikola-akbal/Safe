@@ -88,7 +88,6 @@
 			this.Controls.Add(this.Кнопка_Закрыть);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-			this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
 			this.MaximizeBox = false;
 			this.Name = "Форма_Входа";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;

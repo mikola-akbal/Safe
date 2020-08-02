@@ -11,6 +11,8 @@ namespace Секреты
 		public Форма_Входа()
 		{
 			InitializeComponent();
+
+			Icon = Properties.Resources.Иконка_Приложения;
 		}
 
 		private void Кнопка_Закрыть_Click(object sender, EventArgs e)

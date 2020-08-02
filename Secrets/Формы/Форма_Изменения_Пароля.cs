@@ -8,6 +8,8 @@ namespace Секреты
 		public Форма_Изменения_Пароля()
 		{
 			InitializeComponent();
+
+			Icon = Properties.Resources.Иконка_Приложения;
 		}
 
 		private void Кнопка_Закрыть_Click(object sender, EventArgs e)

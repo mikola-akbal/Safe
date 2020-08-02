@@ -9,6 +9,8 @@ namespace Секреты
 		public Форма_Генерирования_Пароля()
 		{
 			InitializeComponent();
+
+			Icon = Properties.Resources.Иконка_Приложения;
 		}
 
 		// 95 символов - для обращения к элементу достаточно одного байта

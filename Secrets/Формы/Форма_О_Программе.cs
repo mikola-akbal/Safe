@@ -7,6 +7,8 @@ namespace Секреты
 		public Форма_О_Программе()
 		{
 			InitializeComponent();
+
+			Icon = Properties.Resources.Иконка_Приложения;
 		}
 	}
 }

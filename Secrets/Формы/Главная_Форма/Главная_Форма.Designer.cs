@@ -610,7 +610,6 @@
 			this.Controls.Add(this.Главное_Меню);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-			this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
 			this.MainMenuStrip = this.Главное_Меню;
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "Главная_Форма";

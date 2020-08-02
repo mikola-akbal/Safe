@@ -9,6 +9,8 @@ namespace Секреты
 		public Форма_Json()
 		{
 			InitializeComponent();
+
+			Icon = Properties.Resources.Иконка_Приложения;
 		}
 
 		private void Форма_Json_Load(object sender, EventArgs e)

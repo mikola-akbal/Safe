@@ -54,7 +54,6 @@
 			this.ClientSize = new System.Drawing.Size(616, 440);
 			this.Controls.Add(this.JsonTextBox);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-			this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "Форма_Json";
 			this.Padding = new System.Windows.Forms.Padding(2, 0, 2, 2);
