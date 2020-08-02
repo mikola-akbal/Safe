@@ -1,4 +1,4 @@
-﻿namespace Secrets
+﻿namespace Секреты
 {
 	partial class Форма_О_Программе
 	{
@@ -37,7 +37,7 @@
 			// 
 			// LockerPictureBox
 			// 
-			this.LockerPictureBox.Image = global::Secrets.Properties.Resources.ApplicationImage;
+			this.LockerPictureBox.Image = global::Секреты.Properties.Resources.ApplicationImage;
 			this.LockerPictureBox.Location = new System.Drawing.Point(12, 12);
 			this.LockerPictureBox.Name = "LockerPictureBox";
 			this.LockerPictureBox.Size = new System.Drawing.Size(64, 64);

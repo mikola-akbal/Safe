@@ -2,7 +2,7 @@
 using System.Drawing;
 using System.Windows.Forms;
 
-namespace Secrets
+namespace Секреты
 {
 	public partial class Главная_Форма : Form
 	{
@@ -17,29 +17,29 @@ namespace Secrets
 		{
 			Instance = this;
 
-			EntriesListBox.DisplayMember = "Name";
-			EntriesListBox.ValueMember = "Id";
+			ЗаписиListBox.DisplayMember = "Name";
+			ЗаписиListBox.ValueMember = "Id";
 
 			Состояние.UpdateListBox();
-			Состояние.UpdateLastSave();
+			Состояние.UpdateПоследнее_Сохранение();
 		}
 
-		private void FileJsonToolStripMenuItem_Click(object sender, EventArgs e)
+		private void Пункт_Меню_Json_Click(object sender, EventArgs e)
 		{
 			var Форма_Json = new Форма_Json();
 			Форма_Json.ShowDialog();
 		}
 
-		private void FileSaveToolStripMenuItem_Click(object sender, EventArgs e)
+		private void Пункт_Меню_Сохранить_Click(object sender, EventArgs e)
 		{
 			if (!Состояние.Modified)
 			{
 				return;
 			}
 
-			var Answer = MessageBox.Show("Сохранить?", "Вопрос", MessageBoxButtons.OKCancel, MessageBoxIcon.Question);
+			var Ответ = MessageBox.Show("Сохранить?", "Вопрос", MessageBoxButtons.OKCancel, MessageBoxIcon.Question);
 
-			if (Answer != DialogResult.OK)
+			if (Ответ != DialogResult.OK)
 			{
 				return;
 			}
@@ -47,7 +47,7 @@ namespace Secrets
 			Файл.Сохранить();
 		}
 
-		private void FileCloseToolStripMenuItem_Click(object sender, EventArgs e)
+		private void Пункт_Меню_Выход_Click(object sender, EventArgs e)
 		{
 			if (!Состояние.Modified)
 			{
@@ -55,14 +55,14 @@ namespace Secrets
 				return;
 			}
 
-			var Answer = MessageBox.Show("Сохранить перед закрытием?", "Вопрос", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
+			var Ответ = MessageBox.Show("Сохранить перед закрытием?", "Вопрос", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
 
-			if (Answer == DialogResult.Cancel)
+			if (Ответ == DialogResult.Cancel)
 			{
 				return;
 			}
 
-			if (Answer == DialogResult.Yes)
+			if (Ответ == DialogResult.Yes)
 			{
 				Файл.Сохранить();
 			}
@@ -70,13 +70,13 @@ namespace Secrets
 			Close();
 		}
 
-		private void ChangePasswordToolStripMenuItem_Click(object sender, EventArgs e)
+		private void Пункт_Меню_Изменить_Пароль_Click(object sender, EventArgs e)
 		{
 			var Форма_Изменения_Пароля = new Форма_Изменения_Пароля();
 			Форма_Изменения_Пароля.ShowDialog();
 		}
 
-		private void AboutToolStripMenuItem_Click(object sender, EventArgs e)
+		private void Пункт_Меню_О_Программе_Click(object sender, EventArgs e)
 		{
 			var Форма_О_Программе = new Форма_О_Программе();
 			Форма_О_Программе.ShowDialog();
@@ -89,15 +89,15 @@ namespace Secrets
 				return;
 			}
 
-			var Answer = MessageBox.Show("Сохранить перед закрытием?", "Вопрос", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
+			var Ответ = MessageBox.Show("Сохранить перед закрытием?", "Вопрос", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
 
-			if (Answer == DialogResult.Cancel)
+			if (Ответ == DialogResult.Cancel)
 			{
 				e.Cancel = true;
 				return;
 			}
 
-			if (Answer == DialogResult.Yes)
+			if (Ответ == DialogResult.Yes)
 			{
 				Файл.Сохранить();
 			}
@@ -110,415 +110,415 @@ namespace Secrets
 
 		private void EnableEditControls(bool Enable)
 		{
-			NameTextBox.Enabled = Enable;
-			LoginTextBox.Enabled = Enable;
-			PasswordTextBox.Enabled = Enable;
-			EmailTextBox.Enabled = Enable;
-			SerialTextBox.Enabled = Enable;
-			PhoneTextBox.Enabled = Enable;
-			URLTextBox.Enabled = Enable;
-			InfoTextBox.Enabled = Enable;
+			Поле_Имени.Enabled = Enable;
+			Поле_Логина.Enabled = Enable;
+			Поле_Пароля.Enabled = Enable;
+			Поле_Email.Enabled = Enable;
+			Поле_Серийного_Номера.Enabled = Enable;
+			Поле_Телефона.Enabled = Enable;
+			Поле_URL.Enabled = Enable;
+			Поле_Информации.Enabled = Enable;
 
-			CopyLoginButton.Enabled = Enable;
-			CopyPasswordButton.Enabled = Enable;
-			CopyEmailButton.Enabled = Enable;
-			CopySerialButton.Enabled = Enable;
-			CopyPhoneButton.Enabled = Enable;
-			CopyURLButton.Enabled = Enable;
-			CopyInfoButton.Enabled = Enable;
+			Кнопка_Скопировать_Логин.Enabled = Enable;
+			Кнопка_Скопировать_Пароль.Enabled = Enable;
+			Кнопка_Скопировать_Email.Enabled = Enable;
+			Кнопка_Скопировать_Серийный_Номер.Enabled = Enable;
+			Кнопка_Скопировать_Телефон.Enabled = Enable;
+			Кнопка_Скопировать_URL.Enabled = Enable;
+			Кнопка_Скопировать_Информацию.Enabled = Enable;
 
-			ShowPasswordButton.Enabled = Enable;
-			GeneratePasswordButton.Enabled = Enable;
-			ShowPasswordLengthButton.Enabled = Enable;
+			Кнопка_Показать_Пароль.Enabled = Enable;
+			Кнопка_Генерировать_Пароль.Enabled = Enable;
+			Кнопка_Показать_Длину_Пароля.Enabled = Enable;
 		}
 
 		// Выбранный элемент, отображаемый в поля редактирования
-		private Entry SelectedEntry { get; set; }
+		private Запись SelectedЗапись { get; set; }
 
-		private void EntriesListBox_SelectedIndexChanged(object sender, EventArgs e)
+		private void ЗаписиListBox_SelectedIndexChanged(object sender, EventArgs e)
 		{
-			SelectedEntry = null;
+			SelectedЗапись = null;
 
-			var selectedEntry = EntriesListBox.SelectedItem as Entry;
+			var selectedЗапись = ЗаписиListBox.SelectedItem as Запись;
 
-			if (selectedEntry != null)
+			if (selectedЗапись != null)
 			{
-				NameTextBox.Text = selectedEntry.Name;
-				LoginTextBox.Text = selectedEntry.Login;
-				PasswordTextBox.Text = selectedEntry.Password;
-				EmailTextBox.Text = selectedEntry.Email;
-				SerialTextBox.Text = selectedEntry.Serial;
-				PhoneTextBox.Text = selectedEntry.Phone;
-				URLTextBox.Text = selectedEntry.URL;
-				InfoTextBox.Text = selectedEntry.Info;
+				Поле_Имени.Text = selectedЗапись.Имя;
+				Поле_Логина.Text = selectedЗапись.Логин;
+				Поле_Пароля.Text = selectedЗапись.Пароль;
+				Поле_Email.Text = selectedЗапись.Email;
+				Поле_Серийного_Номера.Text = selectedЗапись.Серийный_Номер;
+				Поле_Телефона.Text = selectedЗапись.Телефон;
+				Поле_URL.Text = selectedЗапись.URL;
+				Поле_Информации.Text = selectedЗапись.Информация;
 
 				EnableEditControls(true);
 			}
 			else
 			{
-				NameTextBox.Text = "";
-				LoginTextBox.Text = "";
-				PasswordTextBox.Text = "";
-				EmailTextBox.Text = "";
-				SerialTextBox.Text = "";
-				PhoneTextBox.Text = "";
-				URLTextBox.Text = "";
-				InfoTextBox.Text = "";
+				Поле_Имени.Text = "";
+				Поле_Логина.Text = "";
+				Поле_Пароля.Text = "";
+				Поле_Email.Text = "";
+				Поле_Серийного_Номера.Text = "";
+				Поле_Телефона.Text = "";
+				Поле_URL.Text = "";
+				Поле_Информации.Text = "";
 
 				EnableEditControls(false);
 			}
 
-			NameTextBox.Modified = false;
-			LoginTextBox.Modified = false;
-			PasswordTextBox.Modified = false;
-			EmailTextBox.Modified = false;
-			SerialTextBox.Modified = false;
-			PhoneTextBox.Modified = false;
-			URLTextBox.Modified = false;
-			InfoTextBox.Modified = false;
+			Поле_Имени.Modified = false;
+			Поле_Логина.Modified = false;
+			Поле_Пароля.Modified = false;
+			Поле_Email.Modified = false;
+			Поле_Серийного_Номера.Modified = false;
+			Поле_Телефона.Modified = false;
+			Поле_URL.Modified = false;
+			Поле_Информации.Modified = false;
 
-			PasswordTextBox.PasswordChar = PasswordChar;
+			Поле_Пароля.PasswordChar = PasswordChar;
 
-			PasswordLengthTextBox.Enabled = false;
-			PasswordLengthTextBox.Text = null;
+			Поле_Длины_Пароля.Enabled = false;
+			Поле_Длины_Пароля.Text = null;
 
-			SelectedEntry = selectedEntry;
+			SelectedЗапись = selectedЗапись;
 
 			Состояние.UpdateListBox();
 		}
 
 		private const char PasswordChar = '●';
 
-		private void ShowPasswordButton_Click(object sender, EventArgs e)
+		private void Кнопка_Показать_Пароль_Click(object sender, EventArgs e)
 		{
-			if (PasswordTextBox.PasswordChar == 0)
+			if (Поле_Пароля.PasswordChar == 0)
 			{
-				PasswordTextBox.PasswordChar = PasswordChar;
+				Поле_Пароля.PasswordChar = PasswordChar;
 			}
 			else
 			{
-				PasswordTextBox.PasswordChar = (char)0;
+				Поле_Пароля.PasswordChar = (char)0;
 			}
 		}
 
-		private void CopyLoginButton_Click(object sender, EventArgs e)
+		private void Кнопка_Скопировать_Логин_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetData(DataFormats.Text, (Object)LoginTextBox.Text);
+			Clipboard.SetData(DataFormats.Text, (Object)Поле_Логина.Text);
 		}
 
-		private void CopyPasswordButton_Click(object sender, EventArgs e)
+		private void Кнопка_Скопировать_Пароль_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetData(DataFormats.Text, (Object)PasswordTextBox.Text);
+			Clipboard.SetData(DataFormats.Text, (Object)Поле_Пароля.Text);
 		}
 
-		private void CopyEmailButton_Click(object sender, EventArgs e)
+		private void Кнопка_Скопировать_Email_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetData(DataFormats.Text, (Object)EmailTextBox.Text);
+			Clipboard.SetData(DataFormats.Text, (Object)Поле_Email.Text);
 		}
 
-		private void CopySerialButton_Click(object sender, EventArgs e)
+		private void Кнопка_Скопировать_Серийный_Номер_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetData(DataFormats.Text, (Object)SerialTextBox.Text);
+			Clipboard.SetData(DataFormats.Text, (Object)Поле_Серийного_Номера.Text);
 		}
 
-		private void CopyPhoneButton_Click(object sender, EventArgs e)
+		private void Кнопка_Скопировать_Телефон_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetData(DataFormats.Text, (Object)PhoneTextBox.Text);
+			Clipboard.SetData(DataFormats.Text, (Object)Поле_Телефона.Text);
 		}
 
-		private void CopyURLButton_Click(object sender, EventArgs e)
+		private void Кнопка_Скопировать_URL_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetData(DataFormats.Text, (Object)URLTextBox.Text);
+			Clipboard.SetData(DataFormats.Text, (Object)Поле_URL.Text);
 		}
 
-		private void CopyInfoButton_Click(object sender, EventArgs e)
+		private void Кнопка_Скопировать_Информацию_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetData(DataFormats.Text, (Object)InfoTextBox.Text);
+			Clipboard.SetData(DataFormats.Text, (Object)Поле_Информации.Text);
 		}
 
-		private void AddEntryButton_Click(object sender, EventArgs e)
+		private void AddЗаписьButton_Click(object sender, EventArgs e)
 		{
 			Состояние.Новая_Запись();
 		}
 
-		private void RemoveEntryButton_Click(object sender, EventArgs e)
+		private void Кнопка_Удалить_Запись_Click(object sender, EventArgs e)
 		{
-			if (SelectedEntry != null)
+			if (SelectedЗапись != null)
 			{
-				var Answer = MessageBox.Show($"Удалить запись \"{SelectedEntry.Name}\"?", "Вопрос", MessageBoxButtons.OKCancel, MessageBoxIcon.Question);
+				var Ответ = MessageBox.Show($"Удалить запись \"{SelectedЗапись.Имя}\"?", "Вопрос", MessageBoxButtons.OKCancel, MessageBoxIcon.Question);
 
-				if (Answer != DialogResult.OK)
+				if (Ответ != DialogResult.OK)
 				{
 					return;
 				}
 
-				Состояние.Удалить_Запись(SelectedEntry);
+				Состояние.Удалить_Запись(SelectedЗапись);
 			}
 		}
 
-		private void ClearFilterButton_Click(object sender, EventArgs e)
+		private void Кнопка_Очистить_Фильтр_Click(object sender, EventArgs e)
 		{
-			FilterTextBox.Text = "";
+			Поле_Фильтра.Text = "";
 		}
 
-		private void FilterTextBox_TextChanged(object sender, EventArgs e)
+		private void Поле_Фильтра_TextChanged(object sender, EventArgs e)
 		{
 			Состояние.UpdateListBox();
 		}
 
-		private void NameTextBox_TextChanged(object sender, EventArgs e)
+		private void Поле_Имени_TextChanged(object sender, EventArgs e)
 		{
-			if (SelectedEntry != null)
+			if (SelectedЗапись != null)
 			{
-				if (SelectedEntry.Name != NameTextBox.Text)
+				if (SelectedЗапись.Имя != Поле_Имени.Text)
 				{
-					SelectedEntry.Name = NameTextBox.Text;
+					SelectedЗапись.Имя = Поле_Имени.Text;
 					Состояние.Modified = true;
 					Состояние.UpdateListBox();
 				}
 			}
 		}
 
-		private void LoginTextBox_TextChanged(object sender, EventArgs e)
+		private void Поле_Логина_TextChanged(object sender, EventArgs e)
 		{
-			if (SelectedEntry != null)
+			if (SelectedЗапись != null)
 			{
-				if (SelectedEntry.Login != LoginTextBox.Text)
+				if (SelectedЗапись.Логин != Поле_Логина.Text)
 				{
-					SelectedEntry.Login = LoginTextBox.Text;
+					SelectedЗапись.Логин = Поле_Логина.Text;
 					Состояние.Modified = true;
 					Состояние.UpdateListBox();
 				}
 			}
 		}
 
-		private void PasswordTextBox_TextChanged(object sender, EventArgs e)
+		private void Поле_Пароля_TextChanged(object sender, EventArgs e)
 		{
-			if (PasswordLengthTextBox.Enabled)
+			if (Поле_Длины_Пароля.Enabled)
 			{
-				PasswordLengthTextBox.Text = PasswordTextBox.Text.Length.ToString();
+				Поле_Длины_Пароля.Text = Поле_Пароля.Text.Length.ToString();
 			}
 
-			if (SelectedEntry != null)
+			if (SelectedЗапись != null)
 			{
-				if (SelectedEntry.Password != PasswordTextBox.Text)
+				if (SelectedЗапись.Пароль != Поле_Пароля.Text)
 				{
-					SelectedEntry.Password = PasswordTextBox.Text;
+					SelectedЗапись.Пароль = Поле_Пароля.Text;
 					Состояние.Modified = true;
 					Состояние.UpdateListBox();
 				}
 			}
 		}
 
-		private void EmailTextBox_TextChanged(object sender, EventArgs e)
+		private void Поле_Email_TextChanged(object sender, EventArgs e)
 		{
-			if (SelectedEntry != null)
+			if (SelectedЗапись != null)
 			{
-				if (SelectedEntry.Email != EmailTextBox.Text)
+				if (SelectedЗапись.Email != Поле_Email.Text)
 				{
-					SelectedEntry.Email = EmailTextBox.Text;
+					SelectedЗапись.Email = Поле_Email.Text;
 					Состояние.Modified = true;
 					Состояние.UpdateListBox();
 				}
 			}
 		}
 
-		private void SerialTextBox_TextChanged(object sender, EventArgs e)
+		private void Поле_Серийного_Номера_TextChanged(object sender, EventArgs e)
 		{
-			if (SelectedEntry != null)
+			if (SelectedЗапись != null)
 			{
-				if (SelectedEntry.Serial != SerialTextBox.Text)
+				if (SelectedЗапись.Серийный_Номер != Поле_Серийного_Номера.Text)
 				{
-					SelectedEntry.Serial = SerialTextBox.Text;
+					SelectedЗапись.Серийный_Номер = Поле_Серийного_Номера.Text;
 					Состояние.Modified = true;
 					Состояние.UpdateListBox();
 				}
 			}
 		}
 
-		private void PhoneTextBox_TextChanged(object sender, EventArgs e)
+		private void Поле_Телефона_TextChanged(object sender, EventArgs e)
 		{
-			if (SelectedEntry != null)
+			if (SelectedЗапись != null)
 			{
-				if (SelectedEntry.Phone != PhoneTextBox.Text)
+				if (SelectedЗапись.Телефон != Поле_Телефона.Text)
 				{
-					SelectedEntry.Phone = PhoneTextBox.Text;
+					SelectedЗапись.Телефон = Поле_Телефона.Text;
 					Состояние.Modified = true;
 					Состояние.UpdateListBox();
 				}
 			}
 		}
 
-		private void URLTextBox_TextChanged(object sender, EventArgs e)
+		private void Поле_URL_TextChanged(object sender, EventArgs e)
 		{
-			if (SelectedEntry != null)
+			if (SelectedЗапись != null)
 			{
-				if (SelectedEntry.URL != URLTextBox.Text)
+				if (SelectedЗапись.URL != Поле_URL.Text)
 				{
-					SelectedEntry.URL = URLTextBox.Text;
+					SelectedЗапись.URL = Поле_URL.Text;
 					Состояние.Modified = true;
 					Состояние.UpdateListBox();
 				}
 			}
 
-			if (URLTextBox.Text.Length > 0)
+			if (Поле_URL.Text.Length > 0)
 			{
-				URLLinkLabel.Enabled = true;
+				Ссылка_URL.Enabled = true;
 			}
 			else
 			{
-				URLLinkLabel.Enabled = false;
+				Ссылка_URL.Enabled = false;
 			}
 		}
 
-		private void InfoTextBox_TextChanged(object sender, EventArgs e)
+		private void Поле_Информации_TextChanged(object sender, EventArgs e)
 		{
-			if (SelectedEntry != null)
+			if (SelectedЗапись != null)
 			{
-				if (SelectedEntry.Info != InfoTextBox.Text)
+				if (SelectedЗапись.Информация != Поле_Информации.Text)
 				{
-					SelectedEntry.Info = InfoTextBox.Text;
+					SelectedЗапись.Информация = Поле_Информации.Text;
 					Состояние.Modified = true;
 					Состояние.UpdateListBox();
 				}
 			}
 		}
 
-		private void NameTextBox_ModifiedChanged(object sender, EventArgs e)
+		private void Поле_Имени_ModifiedChanged(object sender, EventArgs e)
 		{
-			if (NameTextBox.Modified)
+			if (Поле_Имени.Modified)
 			{
-				NameTextBox.BackColor = Color.LightPink;
+				Поле_Имени.BackColor = Color.LightPink;
 			}
 			else
 			{
-				NameTextBox.BackColor = Color.LightGreen;
+				Поле_Имени.BackColor = Color.LightGreen;
 			}
 		}
 
-		private void LoginTextBox_ModifiedChanged(object sender, EventArgs e)
+		private void Поле_Логина_ModifiedChanged(object sender, EventArgs e)
 		{
-			if (LoginTextBox.Modified)
+			if (Поле_Логина.Modified)
 			{
-				LoginTextBox.BackColor = Color.LightPink;
+				Поле_Логина.BackColor = Color.LightPink;
 			}
 			else
 			{
-				LoginTextBox.BackColor = Color.LightGreen;
+				Поле_Логина.BackColor = Color.LightGreen;
 			}
 		}
 
-		private void PasswordTextBox_ModifiedChanged(object sender, EventArgs e)
+		private void Поле_Пароля_ModifiedChanged(object sender, EventArgs e)
 		{
-			if (PasswordTextBox.Modified)
+			if (Поле_Пароля.Modified)
 			{
-				PasswordTextBox.BackColor = Color.LightPink;
+				Поле_Пароля.BackColor = Color.LightPink;
 			}
 			else
 			{
-				PasswordTextBox.BackColor = Color.LightGreen;
+				Поле_Пароля.BackColor = Color.LightGreen;
 			}
 		}
 
-		private void EmailTextBox_ModifiedChanged(object sender, EventArgs e)
+		private void Поле_Email_ModifiedChanged(object sender, EventArgs e)
 		{
-			if (EmailTextBox.Modified)
+			if (Поле_Email.Modified)
 			{
-				EmailTextBox.BackColor = Color.LightPink;
+				Поле_Email.BackColor = Color.LightPink;
 			}
 			else
 			{
-				EmailTextBox.BackColor = Color.LightGreen;
+				Поле_Email.BackColor = Color.LightGreen;
 			}
 		}
 
-		private void SerialTextBox_ModifiedChanged(object sender, EventArgs e)
+		private void Поле_Серийного_Номера_ModifiedChanged(object sender, EventArgs e)
 		{
-			if (SerialTextBox.Modified)
+			if (Поле_Серийного_Номера.Modified)
 			{
-				SerialTextBox.BackColor = Color.LightPink;
+				Поле_Серийного_Номера.BackColor = Color.LightPink;
 			}
 			else
 			{
-				SerialTextBox.BackColor = Color.LightGreen;
+				Поле_Серийного_Номера.BackColor = Color.LightGreen;
 			}
 		}
 
-		private void PhoneTextBox_ModifiedChanged(object sender, EventArgs e)
+		private void Поле_Телефона_ModifiedChanged(object sender, EventArgs e)
 		{
-			if (PhoneTextBox.Modified)
+			if (Поле_Телефона.Modified)
 			{
-				PhoneTextBox.BackColor = Color.LightPink;
+				Поле_Телефона.BackColor = Color.LightPink;
 			}
 			else
 			{
-				PhoneTextBox.BackColor = Color.LightGreen;
+				Поле_Телефона.BackColor = Color.LightGreen;
 			}
 		}
 
-		private void URLTextBox_ModifiedChanged(object sender, EventArgs e)
+		private void Поле_URL_ModifiedChanged(object sender, EventArgs e)
 		{
-			if (URLTextBox.Modified)
+			if (Поле_URL.Modified)
 			{
-				URLTextBox.BackColor = Color.LightPink;
+				Поле_URL.BackColor = Color.LightPink;
 			}
 			else
 			{
-				URLTextBox.BackColor = Color.LightGreen;
+				Поле_URL.BackColor = Color.LightGreen;
 			}
 		}
 
-		private void InfoTextBox_ModifiedChanged(object sender, EventArgs e)
+		private void Поле_Информации_ModifiedChanged(object sender, EventArgs e)
 		{
-			if (InfoTextBox.Modified)
+			if (Поле_Информации.Modified)
 			{
-				InfoTextBox.BackColor = Color.LightPink;
+				Поле_Информации.BackColor = Color.LightPink;
 			}
 			else
 			{
-				InfoTextBox.BackColor = Color.LightGreen;
+				Поле_Информации.BackColor = Color.LightGreen;
 			}
 		}
 
-		private void ReloadToolStripMenuItem_Click(object sender, EventArgs e)
+		private void Пункт_Меню_Перезагрузить_Click(object sender, EventArgs e)
 		{
-			EntriesListBox.Items.Clear();
+			ЗаписиListBox.Items.Clear();
 			Состояние.UpdateListBox();
-			EntriesListBox_SelectedIndexChanged(null, null);
+			ЗаписиListBox_SelectedIndexChanged(null, null);
 		}
 
-		private void GeneratePasswordButton_Click(object sender, EventArgs e)
+		private void Кнопка_Генерировать_Пароль_Click(object sender, EventArgs e)
 		{
 			var Форма_Генерирования_Пароля = new Форма_Генерирования_Пароля();
 			var DialogResult = Форма_Генерирования_Пароля.ShowDialog();
 
 			if (DialogResult == DialogResult.OK)
 			{
-				PasswordTextBox.Text = Форма_Генерирования_Пароля.PasswordTextBox.Text;
-				PasswordTextBox.Modified = true;
+				Поле_Пароля.Text = Форма_Генерирования_Пароля.Поле_Пароля.Text;
+				Поле_Пароля.Modified = true;
 			}
 		}
 
-		private void ShowPasswordLengthButton_Click(object sender, EventArgs e)
+		private void Кнопка_Показать_Длину_Пароля_Click(object sender, EventArgs e)
 		{
-			if (PasswordLengthTextBox.Enabled)
+			if (Поле_Длины_Пароля.Enabled)
 			{
-				PasswordLengthTextBox.Enabled = false;
-				PasswordLengthTextBox.Text = null;
+				Поле_Длины_Пароля.Enabled = false;
+				Поле_Длины_Пароля.Text = null;
 			}
 			else
 			{
-				PasswordLengthTextBox.Enabled = true;
-				PasswordLengthTextBox.Text = PasswordTextBox.Text.Length.ToString();
+				Поле_Длины_Пароля.Enabled = true;
+				Поле_Длины_Пароля.Text = Поле_Пароля.Text.Length.ToString();
 			}
 		}
 
-		private void URLLinkLabel_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+		private void Ссылка_URL_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
 		{
 			// Если в поле URL что-то присуцтвует
-			if (URLTextBox.Text.Length > 0)
+			if (Поле_URL.Text.Length > 0)
 			{
-				string URL = URLTextBox.Text;
+				string URL = Поле_URL.Text;
 
 				bool URLCorrect = false;
 

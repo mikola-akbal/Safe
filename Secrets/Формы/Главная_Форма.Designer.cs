@@ -1,4 +1,4 @@
-﻿namespace Secrets
+﻿namespace Секреты
 {
 	partial class Главная_Форма
 	{
@@ -30,61 +30,62 @@
 		{
 			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Главная_Форма));
 			this.Главное_Меню = new System.Windows.Forms.MenuStrip();
-			this.FileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.FileJsonToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.Separator1ToolStripMenuItem = new System.Windows.Forms.ToolStripSeparator();
-			this.ReloadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.Пункт_Меню_Файл = new System.Windows.Forms.ToolStripMenuItem();
+			this.Пункт_Меню_Json = new System.Windows.Forms.ToolStripMenuItem();
+			this.Пункт_Меню_Разделитель_1 = new System.Windows.Forms.ToolStripSeparator();
+			this.Пункт_Меню_Перезагрузить = new System.Windows.Forms.ToolStripMenuItem();
 			this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
-			this.FileSaveToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.FileCloseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.PasswordToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.ChangePasswordToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.HelpToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.AboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.EntriesListBox = new System.Windows.Forms.ListBox();
-			this.FilterTextBox = new System.Windows.Forms.TextBox();
-			this.ClearFilterButton = new System.Windows.Forms.Button();
-			this.NameTextBox = new System.Windows.Forms.TextBox();
-			this.NameLabel = new System.Windows.Forms.Label();
-			this.LoginTextBox = new System.Windows.Forms.TextBox();
-			this.LoginLabel = new System.Windows.Forms.Label();
-			this.PasswordTextBox = new System.Windows.Forms.TextBox();
-			this.PasswordLabel = new System.Windows.Forms.Label();
-			this.ShowPasswordButton = new System.Windows.Forms.Button();
-			this.EmailLabel = new System.Windows.Forms.Label();
-			this.EmailTextBox = new System.Windows.Forms.TextBox();
-			this.SerialLabel = new System.Windows.Forms.Label();
-			this.SerialTextBox = new System.Windows.Forms.TextBox();
-			this.PhoneTextBox = new System.Windows.Forms.TextBox();
-			this.PhoneLabel = new System.Windows.Forms.Label();
-			this.URLTextBox = new System.Windows.Forms.TextBox();
-			this.URLLabel = new System.Windows.Forms.Label();
-			this.InfoTextBox = new System.Windows.Forms.TextBox();
-			this.InfoLabel = new System.Windows.Forms.Label();
-			this.CopyInfoButton = new System.Windows.Forms.Button();
-			this.CopyPhoneButton = new System.Windows.Forms.Button();
-			this.CopyURLButton = new System.Windows.Forms.Button();
-			this.CopySerialButton = new System.Windows.Forms.Button();
-			this.CopyEmailButton = new System.Windows.Forms.Button();
-			this.CopyPasswordButton = new System.Windows.Forms.Button();
-			this.CopyLoginButton = new System.Windows.Forms.Button();
-			this.RemoveEntryButton = new System.Windows.Forms.Button();
-			this.AddEntryButton = new System.Windows.Forms.Button();
-			this.GeneratePasswordButton = new System.Windows.Forms.Button();
-			this.PasswordLengthLabel = new System.Windows.Forms.Label();
-			this.PasswordLengthTextBox = new System.Windows.Forms.TextBox();
-			this.ShowPasswordLengthButton = new System.Windows.Forms.Button();
-			this.URLLinkLabel = new System.Windows.Forms.LinkLabel();
-			this.LastSaveLabel = new System.Windows.Forms.Label();
+			this.Пункт_Меню_Сохранить = new System.Windows.Forms.ToolStripMenuItem();
+			this.Пункт_Меню_Выход = new System.Windows.Forms.ToolStripMenuItem();
+			this.Пункт_Меню_Пароль = new System.Windows.Forms.ToolStripMenuItem();
+			this.Пункт_Меню_Изменить_Пароль = new System.Windows.Forms.ToolStripMenuItem();
+			this.Пункт_Меню_Справка = new System.Windows.Forms.ToolStripMenuItem();
+			this.Пункт_Меню_О_Программе = new System.Windows.Forms.ToolStripMenuItem();
+			this.ЗаписиListBox = new System.Windows.Forms.ListBox();
+			this.Поле_Фильтра = new System.Windows.Forms.TextBox();
+			this.Кнопка_Очистить_Фильтр = new System.Windows.Forms.Button();
+			this.Поле_Имени = new System.Windows.Forms.TextBox();
+			this.Метка_Имени = new System.Windows.Forms.Label();
+			this.Поле_Логина = new System.Windows.Forms.TextBox();
+			this.Метка_Логина = new System.Windows.Forms.Label();
+			this.Поле_Пароля = new System.Windows.Forms.TextBox();
+			this.Метка_Пароля = new System.Windows.Forms.Label();
+			this.Кнопка_Показать_Пароль = new System.Windows.Forms.Button();
+			this.Метка_Email = new System.Windows.Forms.Label();
+			this.Поле_Email = new System.Windows.Forms.TextBox();
+			this.Метка_Серийного_Номера = new System.Windows.Forms.Label();
+			this.Поле_Серийного_Номера = new System.Windows.Forms.TextBox();
+			this.Поле_Телефона = new System.Windows.Forms.TextBox();
+			this.Метка_Телефона = new System.Windows.Forms.Label();
+			this.Поле_URL = new System.Windows.Forms.TextBox();
+			this.Метка_URL = new System.Windows.Forms.Label();
+			this.Поле_Информации = new System.Windows.Forms.TextBox();
+			this.Метка_Информации = new System.Windows.Forms.Label();
+			this.Кнопка_Скопировать_Информацию = new System.Windows.Forms.Button();
+			this.Кнопка_Скопировать_Телефон = new System.Windows.Forms.Button();
+			this.Кнопка_Скопировать_URL = new System.Windows.Forms.Button();
+			this.Кнопка_Скопировать_Серийный_Номер = new System.Windows.Forms.Button();
+			this.Кнопка_Скопировать_Email = new System.Windows.Forms.Button();
+			this.Кнопка_Скопировать_Пароль = new System.Windows.Forms.Button();
+			this.Кнопка_Скопировать_Логин = new System.Windows.Forms.Button();
+			this.Кнопка_Удалить_Запись = new System.Windows.Forms.Button();
+			this.AddЗаписьButton = new System.Windows.Forms.Button();
+			this.Кнопка_Генерировать_Пароль = new System.Windows.Forms.Button();
+			this.Метка_Длины_Пароля = new System.Windows.Forms.Label();
+			this.Поле_Длины_Пароля = new System.Windows.Forms.TextBox();
+			this.Кнопка_Показать_Длину_Пароля = new System.Windows.Forms.Button();
+			this.Ссылка_URL = new System.Windows.Forms.LinkLabel();
+			this.Метка_Последнего_Сохранения = new System.Windows.Forms.Label();
+			this.Список_Элементов = new System.Windows.Forms.TreeView();
 			this.Главное_Меню.SuspendLayout();
 			this.SuspendLayout();
 			// 
 			// Главное_Меню
 			// 
 			this.Главное_Меню.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.FileToolStripMenuItem,
-            this.PasswordToolStripMenuItem,
-            this.HelpToolStripMenuItem});
+            this.Пункт_Меню_Файл,
+            this.Пункт_Меню_Пароль,
+            this.Пункт_Меню_Справка});
 			this.Главное_Меню.Location = new System.Drawing.Point(2, 2);
 			this.Главное_Меню.Name = "Главное_Меню";
 			this.Главное_Меню.Padding = new System.Windows.Forms.Padding(9, 3, 0, 3);
@@ -92,512 +93,520 @@
 			this.Главное_Меню.TabIndex = 0;
 			this.Главное_Меню.Text = "Главная_ФормаMenuStrip";
 			// 
-			// FileToolStripMenuItem
+			// Пункт_Меню_Файл
 			// 
-			this.FileToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.FileJsonToolStripMenuItem,
-            this.Separator1ToolStripMenuItem,
-            this.ReloadToolStripMenuItem,
+			this.Пункт_Меню_Файл.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.Пункт_Меню_Json,
+            this.Пункт_Меню_Разделитель_1,
+            this.Пункт_Меню_Перезагрузить,
             this.toolStripMenuItem1,
-            this.FileSaveToolStripMenuItem,
-            this.FileCloseToolStripMenuItem});
-			this.FileToolStripMenuItem.Name = "FileToolStripMenuItem";
-			this.FileToolStripMenuItem.Size = new System.Drawing.Size(48, 19);
-			this.FileToolStripMenuItem.Text = "Файл";
+            this.Пункт_Меню_Сохранить,
+            this.Пункт_Меню_Выход});
+			this.Пункт_Меню_Файл.Name = "Пункт_Меню_Файл";
+			this.Пункт_Меню_Файл.Size = new System.Drawing.Size(48, 19);
+			this.Пункт_Меню_Файл.Text = "Файл";
 			// 
-			// FileJsonToolStripMenuItem
+			// Пункт_Меню_Json
 			// 
-			this.FileJsonToolStripMenuItem.Name = "FileJsonToolStripMenuItem";
-			this.FileJsonToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
-			this.FileJsonToolStripMenuItem.Text = "В виде Json";
-			this.FileJsonToolStripMenuItem.Click += new System.EventHandler(this.FileJsonToolStripMenuItem_Click);
+			this.Пункт_Меню_Json.Name = "Пункт_Меню_Json";
+			this.Пункт_Меню_Json.Size = new System.Drawing.Size(154, 22);
+			this.Пункт_Меню_Json.Text = "В виде Json";
+			this.Пункт_Меню_Json.Click += new System.EventHandler(this.Пункт_Меню_Json_Click);
 			// 
-			// Separator1ToolStripMenuItem
+			// Пункт_Меню_Разделитель_1
 			// 
-			this.Separator1ToolStripMenuItem.Name = "Separator1ToolStripMenuItem";
-			this.Separator1ToolStripMenuItem.Size = new System.Drawing.Size(151, 6);
+			this.Пункт_Меню_Разделитель_1.Name = "Пункт_Меню_Разделитель_1";
+			this.Пункт_Меню_Разделитель_1.Size = new System.Drawing.Size(151, 6);
 			// 
-			// ReloadToolStripMenuItem
+			// Пункт_Меню_Перезагрузить
 			// 
-			this.ReloadToolStripMenuItem.Name = "ReloadToolStripMenuItem";
-			this.ReloadToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
-			this.ReloadToolStripMenuItem.Text = "Перезагрузить";
-			this.ReloadToolStripMenuItem.Click += new System.EventHandler(this.ReloadToolStripMenuItem_Click);
+			this.Пункт_Меню_Перезагрузить.Name = "Пункт_Меню_Перезагрузить";
+			this.Пункт_Меню_Перезагрузить.Size = new System.Drawing.Size(154, 22);
+			this.Пункт_Меню_Перезагрузить.Text = "Перезагрузить";
+			this.Пункт_Меню_Перезагрузить.Click += new System.EventHandler(this.Пункт_Меню_Перезагрузить_Click);
 			// 
 			// toolStripMenuItem1
 			// 
 			this.toolStripMenuItem1.Name = "toolStripMenuItem1";
 			this.toolStripMenuItem1.Size = new System.Drawing.Size(151, 6);
 			// 
-			// FileSaveToolStripMenuItem
-			// 
-			this.FileSaveToolStripMenuItem.Name = "FileSaveToolStripMenuItem";
-			this.FileSaveToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
-			this.FileSaveToolStripMenuItem.Text = "Сохранить";
-			this.FileSaveToolStripMenuItem.Click += new System.EventHandler(this.FileSaveToolStripMenuItem_Click);
-			// 
-			// FileCloseToolStripMenuItem
-			// 
-			this.FileCloseToolStripMenuItem.Name = "FileCloseToolStripMenuItem";
-			this.FileCloseToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
-			this.FileCloseToolStripMenuItem.Text = "Закрыть";
-			this.FileCloseToolStripMenuItem.Click += new System.EventHandler(this.FileCloseToolStripMenuItem_Click);
-			// 
-			// PasswordToolStripMenuItem
-			// 
-			this.PasswordToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.ChangePasswordToolStripMenuItem});
-			this.PasswordToolStripMenuItem.Name = "PasswordToolStripMenuItem";
-			this.PasswordToolStripMenuItem.Size = new System.Drawing.Size(61, 19);
-			this.PasswordToolStripMenuItem.Text = "Пароль";
-			// 
-			// ChangePasswordToolStripMenuItem
-			// 
-			this.ChangePasswordToolStripMenuItem.Name = "ChangePasswordToolStripMenuItem";
-			this.ChangePasswordToolStripMenuItem.Size = new System.Drawing.Size(165, 22);
-			this.ChangePasswordToolStripMenuItem.Text = "Сменить пароль";
-			this.ChangePasswordToolStripMenuItem.Click += new System.EventHandler(this.ChangePasswordToolStripMenuItem_Click);
-			// 
-			// HelpToolStripMenuItem
-			// 
-			this.HelpToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.AboutToolStripMenuItem});
-			this.HelpToolStripMenuItem.Name = "HelpToolStripMenuItem";
-			this.HelpToolStripMenuItem.Size = new System.Drawing.Size(68, 19);
-			this.HelpToolStripMenuItem.Text = "Помощь";
-			// 
-			// AboutToolStripMenuItem
-			// 
-			this.AboutToolStripMenuItem.Name = "AboutToolStripMenuItem";
-			this.AboutToolStripMenuItem.Size = new System.Drawing.Size(147, 22);
-			this.AboutToolStripMenuItem.Text = "Про Секреты";
-			this.AboutToolStripMenuItem.Click += new System.EventHandler(this.AboutToolStripMenuItem_Click);
-			// 
-			// EntriesListBox
-			// 
-			this.EntriesListBox.BackColor = System.Drawing.Color.LightGreen;
-			this.EntriesListBox.FormattingEnabled = true;
-			this.EntriesListBox.ItemHeight = 17;
-			this.EntriesListBox.Location = new System.Drawing.Point(5, 58);
-			this.EntriesListBox.Name = "EntriesListBox";
-			this.EntriesListBox.ScrollAlwaysVisible = true;
-			this.EntriesListBox.Size = new System.Drawing.Size(388, 412);
-			this.EntriesListBox.Sorted = true;
-			this.EntriesListBox.TabIndex = 1;
-			this.EntriesListBox.SelectedIndexChanged += new System.EventHandler(this.EntriesListBox_SelectedIndexChanged);
-			// 
-			// FilterTextBox
-			// 
-			this.FilterTextBox.Location = new System.Drawing.Point(5, 28);
-			this.FilterTextBox.Name = "FilterTextBox";
-			this.FilterTextBox.Size = new System.Drawing.Size(358, 24);
-			this.FilterTextBox.TabIndex = 2;
-			this.FilterTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-			this.FilterTextBox.TextChanged += new System.EventHandler(this.FilterTextBox_TextChanged);
-			// 
-			// ClearFilterButton
-			// 
-			this.ClearFilterButton.Image = global::Secrets.Properties.Resources.Clear;
-			this.ClearFilterButton.Location = new System.Drawing.Point(369, 28);
-			this.ClearFilterButton.Name = "ClearFilterButton";
-			this.ClearFilterButton.Size = new System.Drawing.Size(24, 24);
-			this.ClearFilterButton.TabIndex = 3;
-			this.ClearFilterButton.UseVisualStyleBackColor = true;
-			this.ClearFilterButton.Click += new System.EventHandler(this.ClearFilterButton_Click);
-			// 
-			// NameTextBox
-			// 
-			this.NameTextBox.BackColor = System.Drawing.Color.LightGreen;
-			this.NameTextBox.Enabled = false;
-			this.NameTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.NameTextBox.Location = new System.Drawing.Point(408, 58);
-			this.NameTextBox.Name = "NameTextBox";
-			this.NameTextBox.Size = new System.Drawing.Size(582, 24);
-			this.NameTextBox.TabIndex = 6;
-			this.NameTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-			this.NameTextBox.ModifiedChanged += new System.EventHandler(this.NameTextBox_ModifiedChanged);
-			this.NameTextBox.TextChanged += new System.EventHandler(this.NameTextBox_TextChanged);
-			// 
-			// NameLabel
-			// 
-			this.NameLabel.AutoSize = true;
-			this.NameLabel.Location = new System.Drawing.Point(405, 38);
-			this.NameLabel.Name = "NameLabel";
-			this.NameLabel.Size = new System.Drawing.Size(44, 17);
-			this.NameLabel.TabIndex = 7;
-			this.NameLabel.Text = "Имя:";
-			// 
-			// LoginTextBox
-			// 
-			this.LoginTextBox.BackColor = System.Drawing.Color.LightGreen;
-			this.LoginTextBox.Enabled = false;
-			this.LoginTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.LoginTextBox.Location = new System.Drawing.Point(440, 112);
-			this.LoginTextBox.Name = "LoginTextBox";
-			this.LoginTextBox.Size = new System.Drawing.Size(238, 24);
-			this.LoginTextBox.TabIndex = 8;
-			this.LoginTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-			this.LoginTextBox.ModifiedChanged += new System.EventHandler(this.LoginTextBox_ModifiedChanged);
-			this.LoginTextBox.TextChanged += new System.EventHandler(this.LoginTextBox_TextChanged);
-			// 
-			// LoginLabel
-			// 
-			this.LoginLabel.AutoSize = true;
-			this.LoginLabel.Location = new System.Drawing.Point(407, 92);
-			this.LoginLabel.Name = "LoginLabel";
-			this.LoginLabel.Size = new System.Drawing.Size(62, 17);
-			this.LoginLabel.TabIndex = 9;
-			this.LoginLabel.Text = "Логин:";
-			// 
-			// PasswordTextBox
-			// 
-			this.PasswordTextBox.BackColor = System.Drawing.Color.LightGreen;
-			this.PasswordTextBox.Enabled = false;
-			this.PasswordTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.PasswordTextBox.Location = new System.Drawing.Point(440, 169);
-			this.PasswordTextBox.Name = "PasswordTextBox";
-			this.PasswordTextBox.PasswordChar = '●';
-			this.PasswordTextBox.Size = new System.Drawing.Size(490, 24);
-			this.PasswordTextBox.TabIndex = 10;
-			this.PasswordTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-			this.PasswordTextBox.ModifiedChanged += new System.EventHandler(this.PasswordTextBox_ModifiedChanged);
-			this.PasswordTextBox.TextChanged += new System.EventHandler(this.PasswordTextBox_TextChanged);
-			// 
-			// PasswordLabel
-			// 
-			this.PasswordLabel.AutoSize = true;
-			this.PasswordLabel.Location = new System.Drawing.Point(407, 149);
-			this.PasswordLabel.Name = "PasswordLabel";
-			this.PasswordLabel.Size = new System.Drawing.Size(71, 17);
-			this.PasswordLabel.TabIndex = 11;
-			this.PasswordLabel.Text = "Пароль:";
-			// 
-			// ShowPasswordButton
-			// 
-			this.ShowPasswordButton.Enabled = false;
-			this.ShowPasswordButton.Image = global::Secrets.Properties.Resources.Eye;
-			this.ShowPasswordButton.Location = new System.Drawing.Point(936, 169);
-			this.ShowPasswordButton.Name = "ShowPasswordButton";
-			this.ShowPasswordButton.Size = new System.Drawing.Size(24, 24);
-			this.ShowPasswordButton.TabIndex = 15;
-			this.ShowPasswordButton.UseVisualStyleBackColor = true;
-			this.ShowPasswordButton.Click += new System.EventHandler(this.ShowPasswordButton_Click);
-			// 
-			// EmailLabel
-			// 
-			this.EmailLabel.AutoSize = true;
-			this.EmailLabel.Location = new System.Drawing.Point(719, 93);
-			this.EmailLabel.Name = "EmailLabel";
-			this.EmailLabel.Size = new System.Drawing.Size(62, 17);
-			this.EmailLabel.TabIndex = 16;
-			this.EmailLabel.Text = "Email:";
-			// 
-			// EmailTextBox
-			// 
-			this.EmailTextBox.BackColor = System.Drawing.Color.LightGreen;
-			this.EmailTextBox.Enabled = false;
-			this.EmailTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.EmailTextBox.Location = new System.Drawing.Point(752, 113);
-			this.EmailTextBox.Name = "EmailTextBox";
-			this.EmailTextBox.Size = new System.Drawing.Size(238, 24);
-			this.EmailTextBox.TabIndex = 17;
-			this.EmailTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-			this.EmailTextBox.ModifiedChanged += new System.EventHandler(this.EmailTextBox_ModifiedChanged);
-			this.EmailTextBox.TextChanged += new System.EventHandler(this.EmailTextBox_TextChanged);
-			// 
-			// SerialLabel
-			// 
-			this.SerialLabel.AutoSize = true;
-			this.SerialLabel.Location = new System.Drawing.Point(407, 266);
-			this.SerialLabel.Name = "SerialLabel";
-			this.SerialLabel.Size = new System.Drawing.Size(71, 17);
-			this.SerialLabel.TabIndex = 21;
-			this.SerialLabel.Text = "Serial:";
-			// 
-			// SerialTextBox
-			// 
-			this.SerialTextBox.BackColor = System.Drawing.Color.LightGreen;
-			this.SerialTextBox.Enabled = false;
-			this.SerialTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.SerialTextBox.Location = new System.Drawing.Point(440, 285);
-			this.SerialTextBox.Name = "SerialTextBox";
-			this.SerialTextBox.Size = new System.Drawing.Size(238, 24);
-			this.SerialTextBox.TabIndex = 20;
-			this.SerialTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-			this.SerialTextBox.ModifiedChanged += new System.EventHandler(this.SerialTextBox_ModifiedChanged);
-			this.SerialTextBox.TextChanged += new System.EventHandler(this.SerialTextBox_TextChanged);
-			// 
-			// PhoneTextBox
-			// 
-			this.PhoneTextBox.BackColor = System.Drawing.Color.LightGreen;
-			this.PhoneTextBox.Enabled = false;
-			this.PhoneTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.PhoneTextBox.Location = new System.Drawing.Point(752, 226);
-			this.PhoneTextBox.Name = "PhoneTextBox";
-			this.PhoneTextBox.Size = new System.Drawing.Size(238, 24);
-			this.PhoneTextBox.TabIndex = 25;
-			this.PhoneTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-			this.PhoneTextBox.ModifiedChanged += new System.EventHandler(this.PhoneTextBox_ModifiedChanged);
-			this.PhoneTextBox.TextChanged += new System.EventHandler(this.PhoneTextBox_TextChanged);
-			// 
-			// PhoneLabel
-			// 
-			this.PhoneLabel.AutoSize = true;
-			this.PhoneLabel.Location = new System.Drawing.Point(719, 206);
-			this.PhoneLabel.Name = "PhoneLabel";
-			this.PhoneLabel.Size = new System.Drawing.Size(80, 17);
-			this.PhoneLabel.TabIndex = 24;
-			this.PhoneLabel.Text = "Телефон:";
-			// 
-			// URLTextBox
-			// 
-			this.URLTextBox.BackColor = System.Drawing.Color.LightGreen;
-			this.URLTextBox.Enabled = false;
-			this.URLTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.URLTextBox.Location = new System.Drawing.Point(752, 284);
-			this.URLTextBox.Name = "URLTextBox";
-			this.URLTextBox.Size = new System.Drawing.Size(238, 24);
-			this.URLTextBox.TabIndex = 25;
-			this.URLTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-			this.URLTextBox.ModifiedChanged += new System.EventHandler(this.URLTextBox_ModifiedChanged);
-			this.URLTextBox.TextChanged += new System.EventHandler(this.URLTextBox_TextChanged);
-			// 
-			// URLLabel
-			// 
-			this.URLLabel.AutoSize = true;
-			this.URLLabel.Location = new System.Drawing.Point(719, 264);
-			this.URLLabel.Name = "URLLabel";
-			this.URLLabel.Size = new System.Drawing.Size(44, 17);
-			this.URLLabel.TabIndex = 24;
-			this.URLLabel.Text = "URL:";
-			// 
-			// InfoTextBox
-			// 
-			this.InfoTextBox.BackColor = System.Drawing.Color.LightGreen;
-			this.InfoTextBox.Enabled = false;
-			this.InfoTextBox.ForeColor = System.Drawing.Color.Navy;
-			this.InfoTextBox.Location = new System.Drawing.Point(440, 344);
-			this.InfoTextBox.Multiline = true;
-			this.InfoTextBox.Name = "InfoTextBox";
-			this.InfoTextBox.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-			this.InfoTextBox.Size = new System.Drawing.Size(550, 164);
-			this.InfoTextBox.TabIndex = 29;
-			this.InfoTextBox.WordWrap = false;
-			this.InfoTextBox.ModifiedChanged += new System.EventHandler(this.InfoTextBox_ModifiedChanged);
-			this.InfoTextBox.TextChanged += new System.EventHandler(this.InfoTextBox_TextChanged);
-			// 
-			// InfoLabel
-			// 
-			this.InfoLabel.AutoSize = true;
-			this.InfoLabel.Location = new System.Drawing.Point(407, 323);
-			this.InfoLabel.Name = "InfoLabel";
-			this.InfoLabel.Size = new System.Drawing.Size(107, 17);
-			this.InfoLabel.TabIndex = 28;
-			this.InfoLabel.Text = "Информация:";
-			// 
-			// CopyInfoButton
-			// 
-			this.CopyInfoButton.Enabled = false;
-			this.CopyInfoButton.Image = global::Secrets.Properties.Resources.Copy;
-			this.CopyInfoButton.Location = new System.Drawing.Point(410, 343);
-			this.CopyInfoButton.Name = "CopyInfoButton";
-			this.CopyInfoButton.Size = new System.Drawing.Size(24, 24);
-			this.CopyInfoButton.TabIndex = 30;
-			this.CopyInfoButton.UseVisualStyleBackColor = true;
-			this.CopyInfoButton.Click += new System.EventHandler(this.CopyInfoButton_Click);
-			// 
-			// CopyPhoneButton
-			// 
-			this.CopyPhoneButton.Enabled = false;
-			this.CopyPhoneButton.Image = global::Secrets.Properties.Resources.Copy;
-			this.CopyPhoneButton.Location = new System.Drawing.Point(722, 226);
-			this.CopyPhoneButton.Name = "CopyPhoneButton";
-			this.CopyPhoneButton.Size = new System.Drawing.Size(24, 24);
-			this.CopyPhoneButton.TabIndex = 26;
-			this.CopyPhoneButton.UseVisualStyleBackColor = true;
-			this.CopyPhoneButton.Click += new System.EventHandler(this.CopyPhoneButton_Click);
-			// 
-			// CopyURLButton
-			// 
-			this.CopyURLButton.Enabled = false;
-			this.CopyURLButton.Image = global::Secrets.Properties.Resources.Copy;
-			this.CopyURLButton.Location = new System.Drawing.Point(722, 284);
-			this.CopyURLButton.Name = "CopyURLButton";
-			this.CopyURLButton.Size = new System.Drawing.Size(24, 24);
-			this.CopyURLButton.TabIndex = 120;
-			this.CopyURLButton.UseVisualStyleBackColor = true;
-			this.CopyURLButton.Click += new System.EventHandler(this.CopyURLButton_Click);
-			// 
-			// CopySerialButton
-			// 
-			this.CopySerialButton.Enabled = false;
-			this.CopySerialButton.Image = global::Secrets.Properties.Resources.Copy;
-			this.CopySerialButton.Location = new System.Drawing.Point(410, 284);
-			this.CopySerialButton.Name = "CopySerialButton";
-			this.CopySerialButton.Size = new System.Drawing.Size(24, 24);
-			this.CopySerialButton.TabIndex = 22;
-			this.CopySerialButton.UseVisualStyleBackColor = true;
-			this.CopySerialButton.Click += new System.EventHandler(this.CopySerialButton_Click);
-			// 
-			// CopyEmailButton
-			// 
-			this.CopyEmailButton.Enabled = false;
-			this.CopyEmailButton.Image = global::Secrets.Properties.Resources.Copy;
-			this.CopyEmailButton.Location = new System.Drawing.Point(722, 113);
-			this.CopyEmailButton.Name = "CopyEmailButton";
-			this.CopyEmailButton.Size = new System.Drawing.Size(24, 24);
-			this.CopyEmailButton.TabIndex = 18;
-			this.CopyEmailButton.UseVisualStyleBackColor = true;
-			this.CopyEmailButton.Click += new System.EventHandler(this.CopyEmailButton_Click);
-			// 
-			// CopyPasswordButton
-			// 
-			this.CopyPasswordButton.Enabled = false;
-			this.CopyPasswordButton.Image = global::Secrets.Properties.Resources.Copy;
-			this.CopyPasswordButton.Location = new System.Drawing.Point(410, 168);
-			this.CopyPasswordButton.Name = "CopyPasswordButton";
-			this.CopyPasswordButton.Size = new System.Drawing.Size(24, 24);
-			this.CopyPasswordButton.TabIndex = 14;
-			this.CopyPasswordButton.UseVisualStyleBackColor = true;
-			this.CopyPasswordButton.Click += new System.EventHandler(this.CopyPasswordButton_Click);
-			// 
-			// CopyLoginButton
-			// 
-			this.CopyLoginButton.Enabled = false;
-			this.CopyLoginButton.Image = global::Secrets.Properties.Resources.Copy;
-			this.CopyLoginButton.Location = new System.Drawing.Point(410, 112);
-			this.CopyLoginButton.Name = "CopyLoginButton";
-			this.CopyLoginButton.Size = new System.Drawing.Size(24, 24);
-			this.CopyLoginButton.TabIndex = 12;
-			this.CopyLoginButton.UseVisualStyleBackColor = true;
-			this.CopyLoginButton.Click += new System.EventHandler(this.CopyLoginButton_Click);
-			// 
-			// RemoveEntryButton
-			// 
-			this.RemoveEntryButton.Image = global::Secrets.Properties.Resources.Minus;
-			this.RemoveEntryButton.Location = new System.Drawing.Point(43, 476);
-			this.RemoveEntryButton.Name = "RemoveEntryButton";
-			this.RemoveEntryButton.Size = new System.Drawing.Size(32, 32);
-			this.RemoveEntryButton.TabIndex = 5;
-			this.RemoveEntryButton.UseVisualStyleBackColor = true;
-			this.RemoveEntryButton.Click += new System.EventHandler(this.RemoveEntryButton_Click);
-			// 
-			// AddEntryButton
-			// 
-			this.AddEntryButton.Image = global::Secrets.Properties.Resources.Plus;
-			this.AddEntryButton.Location = new System.Drawing.Point(5, 476);
-			this.AddEntryButton.Name = "AddEntryButton";
-			this.AddEntryButton.Size = new System.Drawing.Size(32, 32);
-			this.AddEntryButton.TabIndex = 4;
-			this.AddEntryButton.UseVisualStyleBackColor = true;
-			this.AddEntryButton.Click += new System.EventHandler(this.AddEntryButton_Click);
-			// 
-			// GeneratePasswordButton
-			// 
-			this.GeneratePasswordButton.Enabled = false;
-			this.GeneratePasswordButton.Image = global::Secrets.Properties.Resources.Binary;
-			this.GeneratePasswordButton.Location = new System.Drawing.Point(966, 169);
-			this.GeneratePasswordButton.Name = "GeneratePasswordButton";
-			this.GeneratePasswordButton.Size = new System.Drawing.Size(24, 24);
-			this.GeneratePasswordButton.TabIndex = 121;
-			this.GeneratePasswordButton.UseVisualStyleBackColor = true;
-			this.GeneratePasswordButton.Click += new System.EventHandler(this.GeneratePasswordButton_Click);
-			// 
-			// PasswordLengthLabel
-			// 
-			this.PasswordLengthLabel.AutoSize = true;
-			this.PasswordLengthLabel.Location = new System.Drawing.Point(492, 206);
-			this.PasswordLengthLabel.Name = "PasswordLengthLabel";
-			this.PasswordLengthLabel.Size = new System.Drawing.Size(125, 17);
-			this.PasswordLengthLabel.TabIndex = 122;
-			this.PasswordLengthLabel.Text = "Длина пароля:";
-			// 
-			// PasswordLengthTextBox
-			// 
-			this.PasswordLengthTextBox.Enabled = false;
-			this.PasswordLengthTextBox.Location = new System.Drawing.Point(495, 226);
-			this.PasswordLengthTextBox.Name = "PasswordLengthTextBox";
-			this.PasswordLengthTextBox.ReadOnly = true;
-			this.PasswordLengthTextBox.Size = new System.Drawing.Size(86, 24);
-			this.PasswordLengthTextBox.TabIndex = 123;
-			this.PasswordLengthTextBox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-			// 
-			// ShowPasswordLengthButton
-			// 
-			this.ShowPasswordLengthButton.Enabled = false;
-			this.ShowPasswordLengthButton.Image = global::Secrets.Properties.Resources.Eye;
-			this.ShowPasswordLengthButton.Location = new System.Drawing.Point(587, 226);
-			this.ShowPasswordLengthButton.Name = "ShowPasswordLengthButton";
-			this.ShowPasswordLengthButton.Size = new System.Drawing.Size(24, 24);
-			this.ShowPasswordLengthButton.TabIndex = 124;
-			this.ShowPasswordLengthButton.UseVisualStyleBackColor = true;
-			this.ShowPasswordLengthButton.Click += new System.EventHandler(this.ShowPasswordLengthButton_Click);
-			// 
-			// URLLinkLabel
-			// 
-			this.URLLinkLabel.ActiveLinkColor = System.Drawing.Color.Blue;
-			this.URLLinkLabel.AutoSize = true;
-			this.URLLinkLabel.Enabled = false;
-			this.URLLinkLabel.LinkBehavior = System.Windows.Forms.LinkBehavior.NeverUnderline;
-			this.URLLinkLabel.LinkColor = System.Drawing.Color.Blue;
-			this.URLLinkLabel.Location = new System.Drawing.Point(790, 311);
-			this.URLLinkLabel.Name = "URLLinkLabel";
-			this.URLLinkLabel.Size = new System.Drawing.Size(170, 17);
-			this.URLLinkLabel.TabIndex = 125;
-			this.URLLinkLabel.TabStop = true;
-			this.URLLinkLabel.Text = "Открыть в браузере";
-			this.URLLinkLabel.VisitedLinkColor = System.Drawing.Color.Blue;
-			this.URLLinkLabel.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.URLLinkLabel_LinkClicked);
-			// 
-			// LastSaveLabel
-			// 
-			this.LastSaveLabel.AutoSize = true;
-			this.LastSaveLabel.Location = new System.Drawing.Point(81, 484);
-			this.LastSaveLabel.Name = "LastSaveLabel";
-			this.LastSaveLabel.Size = new System.Drawing.Size(80, 17);
-			this.LastSaveLabel.TabIndex = 126;
-			this.LastSaveLabel.Text = "LastSave";
+			// Пункт_Меню_Сохранить
+			// 
+			this.Пункт_Меню_Сохранить.Name = "Пункт_Меню_Сохранить";
+			this.Пункт_Меню_Сохранить.Size = new System.Drawing.Size(154, 22);
+			this.Пункт_Меню_Сохранить.Text = "Сохранить";
+			this.Пункт_Меню_Сохранить.Click += new System.EventHandler(this.Пункт_Меню_Сохранить_Click);
+			// 
+			// Пункт_Меню_Выход
+			// 
+			this.Пункт_Меню_Выход.Name = "Пункт_Меню_Выход";
+			this.Пункт_Меню_Выход.Size = new System.Drawing.Size(154, 22);
+			this.Пункт_Меню_Выход.Text = "Закрыть";
+			this.Пункт_Меню_Выход.Click += new System.EventHandler(this.Пункт_Меню_Выход_Click);
+			// 
+			// Пункт_Меню_Пароль
+			// 
+			this.Пункт_Меню_Пароль.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.Пункт_Меню_Изменить_Пароль});
+			this.Пункт_Меню_Пароль.Name = "Пункт_Меню_Пароль";
+			this.Пункт_Меню_Пароль.Size = new System.Drawing.Size(61, 19);
+			this.Пункт_Меню_Пароль.Text = "Пароль";
+			// 
+			// Пункт_Меню_Изменить_Пароль
+			// 
+			this.Пункт_Меню_Изменить_Пароль.Name = "Пункт_Меню_Изменить_Пароль";
+			this.Пункт_Меню_Изменить_Пароль.Size = new System.Drawing.Size(165, 22);
+			this.Пункт_Меню_Изменить_Пароль.Text = "Сменить пароль";
+			this.Пункт_Меню_Изменить_Пароль.Click += new System.EventHandler(this.Пункт_Меню_Изменить_Пароль_Click);
+			// 
+			// Пункт_Меню_Справка
+			// 
+			this.Пункт_Меню_Справка.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.Пункт_Меню_О_Программе});
+			this.Пункт_Меню_Справка.Name = "Пункт_Меню_Справка";
+			this.Пункт_Меню_Справка.Size = new System.Drawing.Size(68, 19);
+			this.Пункт_Меню_Справка.Text = "Помощь";
+			// 
+			// Пункт_Меню_О_Программе
+			// 
+			this.Пункт_Меню_О_Программе.Name = "Пункт_Меню_О_Программе";
+			this.Пункт_Меню_О_Программе.Size = new System.Drawing.Size(147, 22);
+			this.Пункт_Меню_О_Программе.Text = "Про Секреты";
+			this.Пункт_Меню_О_Программе.Click += new System.EventHandler(this.Пункт_Меню_О_Программе_Click);
+			// 
+			// ЗаписиListBox
+			// 
+			this.ЗаписиListBox.BackColor = System.Drawing.Color.LightGreen;
+			this.ЗаписиListBox.FormattingEnabled = true;
+			this.ЗаписиListBox.ItemHeight = 17;
+			this.ЗаписиListBox.Location = new System.Drawing.Point(135, 266);
+			this.ЗаписиListBox.Name = "ЗаписиListBox";
+			this.ЗаписиListBox.ScrollAlwaysVisible = true;
+			this.ЗаписиListBox.Size = new System.Drawing.Size(147, 123);
+			this.ЗаписиListBox.Sorted = true;
+			this.ЗаписиListBox.TabIndex = 1;
+			this.ЗаписиListBox.SelectedIndexChanged += new System.EventHandler(this.ЗаписиListBox_SelectedIndexChanged);
+			// 
+			// Поле_Фильтра
+			// 
+			this.Поле_Фильтра.Location = new System.Drawing.Point(5, 28);
+			this.Поле_Фильтра.Name = "Поле_Фильтра";
+			this.Поле_Фильтра.Size = new System.Drawing.Size(358, 24);
+			this.Поле_Фильтра.TabIndex = 2;
+			this.Поле_Фильтра.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			this.Поле_Фильтра.TextChanged += new System.EventHandler(this.Поле_Фильтра_TextChanged);
+			// 
+			// Кнопка_Очистить_Фильтр
+			// 
+			this.Кнопка_Очистить_Фильтр.Image = global::Секреты.Properties.Resources.Clear;
+			this.Кнопка_Очистить_Фильтр.Location = new System.Drawing.Point(369, 28);
+			this.Кнопка_Очистить_Фильтр.Name = "Кнопка_Очистить_Фильтр";
+			this.Кнопка_Очистить_Фильтр.Size = new System.Drawing.Size(24, 24);
+			this.Кнопка_Очистить_Фильтр.TabIndex = 3;
+			this.Кнопка_Очистить_Фильтр.UseVisualStyleBackColor = true;
+			this.Кнопка_Очистить_Фильтр.Click += new System.EventHandler(this.Кнопка_Очистить_Фильтр_Click);
+			// 
+			// Поле_Имени
+			// 
+			this.Поле_Имени.BackColor = System.Drawing.Color.LightGreen;
+			this.Поле_Имени.Enabled = false;
+			this.Поле_Имени.ForeColor = System.Drawing.Color.Navy;
+			this.Поле_Имени.Location = new System.Drawing.Point(408, 58);
+			this.Поле_Имени.Name = "Поле_Имени";
+			this.Поле_Имени.Size = new System.Drawing.Size(582, 24);
+			this.Поле_Имени.TabIndex = 6;
+			this.Поле_Имени.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			this.Поле_Имени.ModifiedChanged += new System.EventHandler(this.Поле_Имени_ModifiedChanged);
+			this.Поле_Имени.TextChanged += new System.EventHandler(this.Поле_Имени_TextChanged);
+			// 
+			// Метка_Имени
+			// 
+			this.Метка_Имени.AutoSize = true;
+			this.Метка_Имени.Location = new System.Drawing.Point(405, 38);
+			this.Метка_Имени.Name = "Метка_Имени";
+			this.Метка_Имени.Size = new System.Drawing.Size(44, 17);
+			this.Метка_Имени.TabIndex = 7;
+			this.Метка_Имени.Text = "Имя:";
+			// 
+			// Поле_Логина
+			// 
+			this.Поле_Логина.BackColor = System.Drawing.Color.LightGreen;
+			this.Поле_Логина.Enabled = false;
+			this.Поле_Логина.ForeColor = System.Drawing.Color.Navy;
+			this.Поле_Логина.Location = new System.Drawing.Point(440, 112);
+			this.Поле_Логина.Name = "Поле_Логина";
+			this.Поле_Логина.Size = new System.Drawing.Size(238, 24);
+			this.Поле_Логина.TabIndex = 8;
+			this.Поле_Логина.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			this.Поле_Логина.ModifiedChanged += new System.EventHandler(this.Поле_Логина_ModifiedChanged);
+			this.Поле_Логина.TextChanged += new System.EventHandler(this.Поле_Логина_TextChanged);
+			// 
+			// Метка_Логина
+			// 
+			this.Метка_Логина.AutoSize = true;
+			this.Метка_Логина.Location = new System.Drawing.Point(407, 92);
+			this.Метка_Логина.Name = "Метка_Логина";
+			this.Метка_Логина.Size = new System.Drawing.Size(62, 17);
+			this.Метка_Логина.TabIndex = 9;
+			this.Метка_Логина.Text = "Логин:";
+			// 
+			// Поле_Пароля
+			// 
+			this.Поле_Пароля.BackColor = System.Drawing.Color.LightGreen;
+			this.Поле_Пароля.Enabled = false;
+			this.Поле_Пароля.ForeColor = System.Drawing.Color.Navy;
+			this.Поле_Пароля.Location = new System.Drawing.Point(440, 169);
+			this.Поле_Пароля.Name = "Поле_Пароля";
+			this.Поле_Пароля.PasswordChar = '●';
+			this.Поле_Пароля.Size = new System.Drawing.Size(490, 24);
+			this.Поле_Пароля.TabIndex = 10;
+			this.Поле_Пароля.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			this.Поле_Пароля.ModifiedChanged += new System.EventHandler(this.Поле_Пароля_ModifiedChanged);
+			this.Поле_Пароля.TextChanged += new System.EventHandler(this.Поле_Пароля_TextChanged);
+			// 
+			// Метка_Пароля
+			// 
+			this.Метка_Пароля.AutoSize = true;
+			this.Метка_Пароля.Location = new System.Drawing.Point(407, 149);
+			this.Метка_Пароля.Name = "Метка_Пароля";
+			this.Метка_Пароля.Size = new System.Drawing.Size(71, 17);
+			this.Метка_Пароля.TabIndex = 11;
+			this.Метка_Пароля.Text = "Пароль:";
+			// 
+			// Кнопка_Показать_Пароль
+			// 
+			this.Кнопка_Показать_Пароль.Enabled = false;
+			this.Кнопка_Показать_Пароль.Image = global::Секреты.Properties.Resources.Eye;
+			this.Кнопка_Показать_Пароль.Location = new System.Drawing.Point(936, 169);
+			this.Кнопка_Показать_Пароль.Name = "Кнопка_Показать_Пароль";
+			this.Кнопка_Показать_Пароль.Size = new System.Drawing.Size(24, 24);
+			this.Кнопка_Показать_Пароль.TabIndex = 15;
+			this.Кнопка_Показать_Пароль.UseVisualStyleBackColor = true;
+			this.Кнопка_Показать_Пароль.Click += new System.EventHandler(this.Кнопка_Показать_Пароль_Click);
+			// 
+			// Метка_Email
+			// 
+			this.Метка_Email.AutoSize = true;
+			this.Метка_Email.Location = new System.Drawing.Point(719, 93);
+			this.Метка_Email.Name = "Метка_Email";
+			this.Метка_Email.Size = new System.Drawing.Size(62, 17);
+			this.Метка_Email.TabIndex = 16;
+			this.Метка_Email.Text = "Email:";
+			// 
+			// Поле_Email
+			// 
+			this.Поле_Email.BackColor = System.Drawing.Color.LightGreen;
+			this.Поле_Email.Enabled = false;
+			this.Поле_Email.ForeColor = System.Drawing.Color.Navy;
+			this.Поле_Email.Location = new System.Drawing.Point(752, 113);
+			this.Поле_Email.Name = "Поле_Email";
+			this.Поле_Email.Size = new System.Drawing.Size(238, 24);
+			this.Поле_Email.TabIndex = 17;
+			this.Поле_Email.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			this.Поле_Email.ModifiedChanged += new System.EventHandler(this.Поле_Email_ModifiedChanged);
+			this.Поле_Email.TextChanged += new System.EventHandler(this.Поле_Email_TextChanged);
+			// 
+			// Метка_Серийного_Номера
+			// 
+			this.Метка_Серийного_Номера.AutoSize = true;
+			this.Метка_Серийного_Номера.Location = new System.Drawing.Point(407, 266);
+			this.Метка_Серийного_Номера.Name = "Метка_Серийного_Номера";
+			this.Метка_Серийного_Номера.Size = new System.Drawing.Size(71, 17);
+			this.Метка_Серийного_Номера.TabIndex = 21;
+			this.Метка_Серийного_Номера.Text = "Serial:";
+			// 
+			// Поле_Серийного_Номера
+			// 
+			this.Поле_Серийного_Номера.BackColor = System.Drawing.Color.LightGreen;
+			this.Поле_Серийного_Номера.Enabled = false;
+			this.Поле_Серийного_Номера.ForeColor = System.Drawing.Color.Navy;
+			this.Поле_Серийного_Номера.Location = new System.Drawing.Point(440, 285);
+			this.Поле_Серийного_Номера.Name = "Поле_Серийного_Номера";
+			this.Поле_Серийного_Номера.Size = new System.Drawing.Size(238, 24);
+			this.Поле_Серийного_Номера.TabIndex = 20;
+			this.Поле_Серийного_Номера.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			this.Поле_Серийного_Номера.ModifiedChanged += new System.EventHandler(this.Поле_Серийного_Номера_ModifiedChanged);
+			this.Поле_Серийного_Номера.TextChanged += new System.EventHandler(this.Поле_Серийного_Номера_TextChanged);
+			// 
+			// Поле_Телефона
+			// 
+			this.Поле_Телефона.BackColor = System.Drawing.Color.LightGreen;
+			this.Поле_Телефона.Enabled = false;
+			this.Поле_Телефона.ForeColor = System.Drawing.Color.Navy;
+			this.Поле_Телефона.Location = new System.Drawing.Point(752, 226);
+			this.Поле_Телефона.Name = "Поле_Телефона";
+			this.Поле_Телефона.Size = new System.Drawing.Size(238, 24);
+			this.Поле_Телефона.TabIndex = 25;
+			this.Поле_Телефона.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			this.Поле_Телефона.ModifiedChanged += new System.EventHandler(this.Поле_Телефона_ModifiedChanged);
+			this.Поле_Телефона.TextChanged += new System.EventHandler(this.Поле_Телефона_TextChanged);
+			// 
+			// Метка_Телефона
+			// 
+			this.Метка_Телефона.AutoSize = true;
+			this.Метка_Телефона.Location = new System.Drawing.Point(719, 206);
+			this.Метка_Телефона.Name = "Метка_Телефона";
+			this.Метка_Телефона.Size = new System.Drawing.Size(80, 17);
+			this.Метка_Телефона.TabIndex = 24;
+			this.Метка_Телефона.Text = "Телефон:";
+			// 
+			// Поле_URL
+			// 
+			this.Поле_URL.BackColor = System.Drawing.Color.LightGreen;
+			this.Поле_URL.Enabled = false;
+			this.Поле_URL.ForeColor = System.Drawing.Color.Navy;
+			this.Поле_URL.Location = new System.Drawing.Point(752, 284);
+			this.Поле_URL.Name = "Поле_URL";
+			this.Поле_URL.Size = new System.Drawing.Size(238, 24);
+			this.Поле_URL.TabIndex = 25;
+			this.Поле_URL.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			this.Поле_URL.ModifiedChanged += new System.EventHandler(this.Поле_URL_ModifiedChanged);
+			this.Поле_URL.TextChanged += new System.EventHandler(this.Поле_URL_TextChanged);
+			// 
+			// Метка_URL
+			// 
+			this.Метка_URL.AutoSize = true;
+			this.Метка_URL.Location = new System.Drawing.Point(719, 264);
+			this.Метка_URL.Name = "Метка_URL";
+			this.Метка_URL.Size = new System.Drawing.Size(44, 17);
+			this.Метка_URL.TabIndex = 24;
+			this.Метка_URL.Text = "URL:";
+			// 
+			// Поле_Информации
+			// 
+			this.Поле_Информации.BackColor = System.Drawing.Color.LightGreen;
+			this.Поле_Информации.Enabled = false;
+			this.Поле_Информации.ForeColor = System.Drawing.Color.Navy;
+			this.Поле_Информации.Location = new System.Drawing.Point(440, 344);
+			this.Поле_Информации.Multiline = true;
+			this.Поле_Информации.Name = "Поле_Информации";
+			this.Поле_Информации.ScrollBars = System.Windows.Forms.ScrollBars.Both;
+			this.Поле_Информации.Size = new System.Drawing.Size(550, 164);
+			this.Поле_Информации.TabIndex = 29;
+			this.Поле_Информации.WordWrap = false;
+			this.Поле_Информации.ModifiedChanged += new System.EventHandler(this.Поле_Информации_ModifiedChanged);
+			this.Поле_Информации.TextChanged += new System.EventHandler(this.Поле_Информации_TextChanged);
+			// 
+			// Метка_Информации
+			// 
+			this.Метка_Информации.AutoSize = true;
+			this.Метка_Информации.Location = new System.Drawing.Point(407, 323);
+			this.Метка_Информации.Name = "Метка_Информации";
+			this.Метка_Информации.Size = new System.Drawing.Size(107, 17);
+			this.Метка_Информации.TabIndex = 28;
+			this.Метка_Информации.Text = "Информация:";
+			// 
+			// Кнопка_Скопировать_Информацию
+			// 
+			this.Кнопка_Скопировать_Информацию.Enabled = false;
+			this.Кнопка_Скопировать_Информацию.Image = global::Секреты.Properties.Resources.Copy;
+			this.Кнопка_Скопировать_Информацию.Location = new System.Drawing.Point(410, 343);
+			this.Кнопка_Скопировать_Информацию.Name = "Кнопка_Скопировать_Информацию";
+			this.Кнопка_Скопировать_Информацию.Size = new System.Drawing.Size(24, 24);
+			this.Кнопка_Скопировать_Информацию.TabIndex = 30;
+			this.Кнопка_Скопировать_Информацию.UseVisualStyleBackColor = true;
+			this.Кнопка_Скопировать_Информацию.Click += new System.EventHandler(this.Кнопка_Скопировать_Информацию_Click);
+			// 
+			// Кнопка_Скопировать_Телефон
+			// 
+			this.Кнопка_Скопировать_Телефон.Enabled = false;
+			this.Кнопка_Скопировать_Телефон.Image = global::Секреты.Properties.Resources.Copy;
+			this.Кнопка_Скопировать_Телефон.Location = new System.Drawing.Point(722, 226);
+			this.Кнопка_Скопировать_Телефон.Name = "Кнопка_Скопировать_Телефон";
+			this.Кнопка_Скопировать_Телефон.Size = new System.Drawing.Size(24, 24);
+			this.Кнопка_Скопировать_Телефон.TabIndex = 26;
+			this.Кнопка_Скопировать_Телефон.UseVisualStyleBackColor = true;
+			this.Кнопка_Скопировать_Телефон.Click += new System.EventHandler(this.Кнопка_Скопировать_Телефон_Click);
+			// 
+			// Кнопка_Скопировать_URL
+			// 
+			this.Кнопка_Скопировать_URL.Enabled = false;
+			this.Кнопка_Скопировать_URL.Image = global::Секреты.Properties.Resources.Copy;
+			this.Кнопка_Скопировать_URL.Location = new System.Drawing.Point(722, 284);
+			this.Кнопка_Скопировать_URL.Name = "Кнопка_Скопировать_URL";
+			this.Кнопка_Скопировать_URL.Size = new System.Drawing.Size(24, 24);
+			this.Кнопка_Скопировать_URL.TabIndex = 120;
+			this.Кнопка_Скопировать_URL.UseVisualStyleBackColor = true;
+			this.Кнопка_Скопировать_URL.Click += new System.EventHandler(this.Кнопка_Скопировать_URL_Click);
+			// 
+			// Кнопка_Скопировать_Серийный_Номер
+			// 
+			this.Кнопка_Скопировать_Серийный_Номер.Enabled = false;
+			this.Кнопка_Скопировать_Серийный_Номер.Image = global::Секреты.Properties.Resources.Copy;
+			this.Кнопка_Скопировать_Серийный_Номер.Location = new System.Drawing.Point(410, 284);
+			this.Кнопка_Скопировать_Серийный_Номер.Name = "Кнопка_Скопировать_Серийный_Номер";
+			this.Кнопка_Скопировать_Серийный_Номер.Size = new System.Drawing.Size(24, 24);
+			this.Кнопка_Скопировать_Серийный_Номер.TabIndex = 22;
+			this.Кнопка_Скопировать_Серийный_Номер.UseVisualStyleBackColor = true;
+			this.Кнопка_Скопировать_Серийный_Номер.Click += new System.EventHandler(this.Кнопка_Скопировать_Серийный_Номер_Click);
+			// 
+			// Кнопка_Скопировать_Email
+			// 
+			this.Кнопка_Скопировать_Email.Enabled = false;
+			this.Кнопка_Скопировать_Email.Image = global::Секреты.Properties.Resources.Copy;
+			this.Кнопка_Скопировать_Email.Location = new System.Drawing.Point(722, 113);
+			this.Кнопка_Скопировать_Email.Name = "Кнопка_Скопировать_Email";
+			this.Кнопка_Скопировать_Email.Size = new System.Drawing.Size(24, 24);
+			this.Кнопка_Скопировать_Email.TabIndex = 18;
+			this.Кнопка_Скопировать_Email.UseVisualStyleBackColor = true;
+			this.Кнопка_Скопировать_Email.Click += new System.EventHandler(this.Кнопка_Скопировать_Email_Click);
+			// 
+			// Кнопка_Скопировать_Пароль
+			// 
+			this.Кнопка_Скопировать_Пароль.Enabled = false;
+			this.Кнопка_Скопировать_Пароль.Image = global::Секреты.Properties.Resources.Copy;
+			this.Кнопка_Скопировать_Пароль.Location = new System.Drawing.Point(410, 168);
+			this.Кнопка_Скопировать_Пароль.Name = "Кнопка_Скопировать_Пароль";
+			this.Кнопка_Скопировать_Пароль.Size = new System.Drawing.Size(24, 24);
+			this.Кнопка_Скопировать_Пароль.TabIndex = 14;
+			this.Кнопка_Скопировать_Пароль.UseVisualStyleBackColor = true;
+			this.Кнопка_Скопировать_Пароль.Click += new System.EventHandler(this.Кнопка_Скопировать_Пароль_Click);
+			// 
+			// Кнопка_Скопировать_Логин
+			// 
+			this.Кнопка_Скопировать_Логин.Enabled = false;
+			this.Кнопка_Скопировать_Логин.Image = global::Секреты.Properties.Resources.Copy;
+			this.Кнопка_Скопировать_Логин.Location = new System.Drawing.Point(410, 112);
+			this.Кнопка_Скопировать_Логин.Name = "Кнопка_Скопировать_Логин";
+			this.Кнопка_Скопировать_Логин.Size = new System.Drawing.Size(24, 24);
+			this.Кнопка_Скопировать_Логин.TabIndex = 12;
+			this.Кнопка_Скопировать_Логин.UseVisualStyleBackColor = true;
+			this.Кнопка_Скопировать_Логин.Click += new System.EventHandler(this.Кнопка_Скопировать_Логин_Click);
+			// 
+			// Кнопка_Удалить_Запись
+			// 
+			this.Кнопка_Удалить_Запись.Image = global::Секреты.Properties.Resources.Minus;
+			this.Кнопка_Удалить_Запись.Location = new System.Drawing.Point(43, 476);
+			this.Кнопка_Удалить_Запись.Name = "Кнопка_Удалить_Запись";
+			this.Кнопка_Удалить_Запись.Size = new System.Drawing.Size(32, 32);
+			this.Кнопка_Удалить_Запись.TabIndex = 5;
+			this.Кнопка_Удалить_Запись.UseVisualStyleBackColor = true;
+			this.Кнопка_Удалить_Запись.Click += new System.EventHandler(this.Кнопка_Удалить_Запись_Click);
+			// 
+			// AddЗаписьButton
+			// 
+			this.AddЗаписьButton.Image = global::Секреты.Properties.Resources.Plus;
+			this.AddЗаписьButton.Location = new System.Drawing.Point(5, 476);
+			this.AddЗаписьButton.Name = "AddЗаписьButton";
+			this.AddЗаписьButton.Size = new System.Drawing.Size(32, 32);
+			this.AddЗаписьButton.TabIndex = 4;
+			this.AddЗаписьButton.UseVisualStyleBackColor = true;
+			this.AddЗаписьButton.Click += new System.EventHandler(this.AddЗаписьButton_Click);
+			// 
+			// Кнопка_Генерировать_Пароль
+			// 
+			this.Кнопка_Генерировать_Пароль.Enabled = false;
+			this.Кнопка_Генерировать_Пароль.Image = global::Секреты.Properties.Resources.Binary;
+			this.Кнопка_Генерировать_Пароль.Location = new System.Drawing.Point(966, 169);
+			this.Кнопка_Генерировать_Пароль.Name = "Кнопка_Генерировать_Пароль";
+			this.Кнопка_Генерировать_Пароль.Size = new System.Drawing.Size(24, 24);
+			this.Кнопка_Генерировать_Пароль.TabIndex = 121;
+			this.Кнопка_Генерировать_Пароль.UseVisualStyleBackColor = true;
+			this.Кнопка_Генерировать_Пароль.Click += new System.EventHandler(this.Кнопка_Генерировать_Пароль_Click);
+			// 
+			// Метка_Длины_Пароля
+			// 
+			this.Метка_Длины_Пароля.AutoSize = true;
+			this.Метка_Длины_Пароля.Location = new System.Drawing.Point(492, 206);
+			this.Метка_Длины_Пароля.Name = "Метка_Длины_Пароля";
+			this.Метка_Длины_Пароля.Size = new System.Drawing.Size(125, 17);
+			this.Метка_Длины_Пароля.TabIndex = 122;
+			this.Метка_Длины_Пароля.Text = "Длина пароля:";
+			// 
+			// Поле_Длины_Пароля
+			// 
+			this.Поле_Длины_Пароля.Enabled = false;
+			this.Поле_Длины_Пароля.Location = new System.Drawing.Point(495, 226);
+			this.Поле_Длины_Пароля.Name = "Поле_Длины_Пароля";
+			this.Поле_Длины_Пароля.ReadOnly = true;
+			this.Поле_Длины_Пароля.Size = new System.Drawing.Size(86, 24);
+			this.Поле_Длины_Пароля.TabIndex = 123;
+			this.Поле_Длины_Пароля.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			// 
+			// Кнопка_Показать_Длину_Пароля
+			// 
+			this.Кнопка_Показать_Длину_Пароля.Enabled = false;
+			this.Кнопка_Показать_Длину_Пароля.Image = global::Секреты.Properties.Resources.Eye;
+			this.Кнопка_Показать_Длину_Пароля.Location = new System.Drawing.Point(587, 226);
+			this.Кнопка_Показать_Длину_Пароля.Name = "Кнопка_Показать_Длину_Пароля";
+			this.Кнопка_Показать_Длину_Пароля.Size = new System.Drawing.Size(24, 24);
+			this.Кнопка_Показать_Длину_Пароля.TabIndex = 124;
+			this.Кнопка_Показать_Длину_Пароля.UseVisualStyleBackColor = true;
+			this.Кнопка_Показать_Длину_Пароля.Click += new System.EventHandler(this.Кнопка_Показать_Длину_Пароля_Click);
+			// 
+			// Ссылка_URL
+			// 
+			this.Ссылка_URL.ActiveLinkColor = System.Drawing.Color.Blue;
+			this.Ссылка_URL.AutoSize = true;
+			this.Ссылка_URL.Enabled = false;
+			this.Ссылка_URL.LinkBehavior = System.Windows.Forms.LinkBehavior.NeverUnderline;
+			this.Ссылка_URL.LinkColor = System.Drawing.Color.Blue;
+			this.Ссылка_URL.Location = new System.Drawing.Point(790, 311);
+			this.Ссылка_URL.Name = "Ссылка_URL";
+			this.Ссылка_URL.Size = new System.Drawing.Size(170, 17);
+			this.Ссылка_URL.TabIndex = 125;
+			this.Ссылка_URL.TabStop = true;
+			this.Ссылка_URL.Text = "Открыть в браузере";
+			this.Ссылка_URL.VisitedLinkColor = System.Drawing.Color.Blue;
+			this.Ссылка_URL.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.Ссылка_URL_LinkClicked);
+			// 
+			// Метка_Последнего_Сохранения
+			// 
+			this.Метка_Последнего_Сохранения.AutoSize = true;
+			this.Метка_Последнего_Сохранения.Location = new System.Drawing.Point(81, 484);
+			this.Метка_Последнего_Сохранения.Name = "Метка_Последнего_Сохранения";
+			this.Метка_Последнего_Сохранения.Size = new System.Drawing.Size(80, 17);
+			this.Метка_Последнего_Сохранения.TabIndex = 126;
+			this.Метка_Последнего_Сохранения.Text = "Последнее_Сохранение";
+			// 
+			// Список_Элементов
+			// 
+			this.Список_Элементов.Location = new System.Drawing.Point(5, 58);
+			this.Список_Элементов.Name = "Список_Элементов";
+			this.Список_Элементов.Size = new System.Drawing.Size(388, 179);
+			this.Список_Элементов.TabIndex = 127;
 			// 
 			// Главная_Форма
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(996, 513);
-			this.Controls.Add(this.LastSaveLabel);
-			this.Controls.Add(this.URLLinkLabel);
-			this.Controls.Add(this.ShowPasswordLengthButton);
-			this.Controls.Add(this.PasswordLengthTextBox);
-			this.Controls.Add(this.PasswordLengthLabel);
-			this.Controls.Add(this.GeneratePasswordButton);
-			this.Controls.Add(this.CopyInfoButton);
-			this.Controls.Add(this.InfoTextBox);
-			this.Controls.Add(this.InfoLabel);
-			this.Controls.Add(this.CopyURLButton);
-			this.Controls.Add(this.URLTextBox);
-			this.Controls.Add(this.URLLabel);
-			this.Controls.Add(this.CopyPhoneButton);
-			this.Controls.Add(this.PhoneTextBox);
-			this.Controls.Add(this.PhoneLabel);
-			this.Controls.Add(this.CopySerialButton);
-			this.Controls.Add(this.SerialLabel);
-			this.Controls.Add(this.SerialTextBox);
-			this.Controls.Add(this.CopyEmailButton);
-			this.Controls.Add(this.EmailTextBox);
-			this.Controls.Add(this.EmailLabel);
-			this.Controls.Add(this.ShowPasswordButton);
-			this.Controls.Add(this.CopyPasswordButton);
-			this.Controls.Add(this.CopyLoginButton);
-			this.Controls.Add(this.PasswordLabel);
-			this.Controls.Add(this.PasswordTextBox);
-			this.Controls.Add(this.LoginLabel);
-			this.Controls.Add(this.LoginTextBox);
-			this.Controls.Add(this.NameLabel);
-			this.Controls.Add(this.NameTextBox);
-			this.Controls.Add(this.RemoveEntryButton);
-			this.Controls.Add(this.AddEntryButton);
-			this.Controls.Add(this.ClearFilterButton);
-			this.Controls.Add(this.FilterTextBox);
-			this.Controls.Add(this.EntriesListBox);
+			this.Controls.Add(this.Список_Элементов);
+			this.Controls.Add(this.Метка_Последнего_Сохранения);
+			this.Controls.Add(this.Ссылка_URL);
+			this.Controls.Add(this.Кнопка_Показать_Длину_Пароля);
+			this.Controls.Add(this.Поле_Длины_Пароля);
+			this.Controls.Add(this.Метка_Длины_Пароля);
+			this.Controls.Add(this.Кнопка_Генерировать_Пароль);
+			this.Controls.Add(this.Кнопка_Скопировать_Информацию);
+			this.Controls.Add(this.Поле_Информации);
+			this.Controls.Add(this.Метка_Информации);
+			this.Controls.Add(this.Кнопка_Скопировать_URL);
+			this.Controls.Add(this.Поле_URL);
+			this.Controls.Add(this.Метка_URL);
+			this.Controls.Add(this.Кнопка_Скопировать_Телефон);
+			this.Controls.Add(this.Поле_Телефона);
+			this.Controls.Add(this.Метка_Телефона);
+			this.Controls.Add(this.Кнопка_Скопировать_Серийный_Номер);
+			this.Controls.Add(this.Метка_Серийного_Номера);
+			this.Controls.Add(this.Поле_Серийного_Номера);
+			this.Controls.Add(this.Кнопка_Скопировать_Email);
+			this.Controls.Add(this.Поле_Email);
+			this.Controls.Add(this.Метка_Email);
+			this.Controls.Add(this.Кнопка_Показать_Пароль);
+			this.Controls.Add(this.Кнопка_Скопировать_Пароль);
+			this.Controls.Add(this.Кнопка_Скопировать_Логин);
+			this.Controls.Add(this.Метка_Пароля);
+			this.Controls.Add(this.Поле_Пароля);
+			this.Controls.Add(this.Метка_Логина);
+			this.Controls.Add(this.Поле_Логина);
+			this.Controls.Add(this.Метка_Имени);
+			this.Controls.Add(this.Поле_Имени);
+			this.Controls.Add(this.Кнопка_Удалить_Запись);
+			this.Controls.Add(this.AddЗаписьButton);
+			this.Controls.Add(this.Кнопка_Очистить_Фильтр);
+			this.Controls.Add(this.Поле_Фильтра);
+			this.Controls.Add(this.ЗаписиListBox);
 			this.Controls.Add(this.Главное_Меню);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
@@ -624,52 +633,53 @@
 		*/
 
 		private System.Windows.Forms.MenuStrip Главное_Меню;
-		private System.Windows.Forms.ToolStripMenuItem PasswordToolStripMenuItem;
-		private System.Windows.Forms.ToolStripMenuItem ChangePasswordToolStripMenuItem;
-		private System.Windows.Forms.ToolStripMenuItem FileToolStripMenuItem;
-		private System.Windows.Forms.ToolStripMenuItem FileSaveToolStripMenuItem;
-		private System.Windows.Forms.ToolStripMenuItem FileCloseToolStripMenuItem;
-		private System.Windows.Forms.ToolStripMenuItem FileJsonToolStripMenuItem;
-		private System.Windows.Forms.ToolStripSeparator Separator1ToolStripMenuItem;
-		private System.Windows.Forms.ToolStripMenuItem HelpToolStripMenuItem;
-		private System.Windows.Forms.ToolStripMenuItem AboutToolStripMenuItem;
-		public System.Windows.Forms.ListBox EntriesListBox;
-		public System.Windows.Forms.TextBox FilterTextBox;
-		private System.Windows.Forms.Button ClearFilterButton;
-		private System.Windows.Forms.Button AddEntryButton;
-		private System.Windows.Forms.Button RemoveEntryButton;
-		public System.Windows.Forms.TextBox NameTextBox;
-		private System.Windows.Forms.Label NameLabel;
-		public System.Windows.Forms.TextBox LoginTextBox;
-		private System.Windows.Forms.Label LoginLabel;
-		public System.Windows.Forms.TextBox PasswordTextBox;
-		private System.Windows.Forms.Label PasswordLabel;
-		private System.Windows.Forms.Button CopyLoginButton;
-		private System.Windows.Forms.Button ShowPasswordButton;
-		private System.Windows.Forms.Button CopyPasswordButton;
-		private System.Windows.Forms.Label EmailLabel;
-		public System.Windows.Forms.TextBox EmailTextBox;
-		private System.Windows.Forms.Button CopyEmailButton;
-		private System.Windows.Forms.Button CopySerialButton;
-		private System.Windows.Forms.Label SerialLabel;
-		public System.Windows.Forms.TextBox SerialTextBox;
-		private System.Windows.Forms.Button CopyPhoneButton;
-		public System.Windows.Forms.TextBox PhoneTextBox;
-		private System.Windows.Forms.Label PhoneLabel;
-		private System.Windows.Forms.Button CopyURLButton;
-		public System.Windows.Forms.TextBox URLTextBox;
-		private System.Windows.Forms.Label URLLabel;
-		private System.Windows.Forms.Button CopyInfoButton;
-		public System.Windows.Forms.TextBox InfoTextBox;
-		private System.Windows.Forms.Label InfoLabel;
-		private System.Windows.Forms.ToolStripMenuItem ReloadToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Пароль;
+		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Изменить_Пароль;
+		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Файл;
+		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Сохранить;
+		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Выход;
+		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Json;
+		private System.Windows.Forms.ToolStripSeparator Пункт_Меню_Разделитель_1;
+		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Справка;
+		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_О_Программе;
+		public System.Windows.Forms.ListBox ЗаписиListBox;
+		public System.Windows.Forms.TextBox Поле_Фильтра;
+		private System.Windows.Forms.Button Кнопка_Очистить_Фильтр;
+		private System.Windows.Forms.Button AddЗаписьButton;
+		private System.Windows.Forms.Button Кнопка_Удалить_Запись;
+		public System.Windows.Forms.TextBox Поле_Имени;
+		private System.Windows.Forms.Label Метка_Имени;
+		public System.Windows.Forms.TextBox Поле_Логина;
+		private System.Windows.Forms.Label Метка_Логина;
+		public System.Windows.Forms.TextBox Поле_Пароля;
+		private System.Windows.Forms.Label Метка_Пароля;
+		private System.Windows.Forms.Button Кнопка_Скопировать_Логин;
+		private System.Windows.Forms.Button Кнопка_Показать_Пароль;
+		private System.Windows.Forms.Button Кнопка_Скопировать_Пароль;
+		private System.Windows.Forms.Label Метка_Email;
+		public System.Windows.Forms.TextBox Поле_Email;
+		private System.Windows.Forms.Button Кнопка_Скопировать_Email;
+		private System.Windows.Forms.Button Кнопка_Скопировать_Серийный_Номер;
+		private System.Windows.Forms.Label Метка_Серийного_Номера;
+		public System.Windows.Forms.TextBox Поле_Серийного_Номера;
+		private System.Windows.Forms.Button Кнопка_Скопировать_Телефон;
+		public System.Windows.Forms.TextBox Поле_Телефона;
+		private System.Windows.Forms.Label Метка_Телефона;
+		private System.Windows.Forms.Button Кнопка_Скопировать_URL;
+		public System.Windows.Forms.TextBox Поле_URL;
+		private System.Windows.Forms.Label Метка_URL;
+		private System.Windows.Forms.Button Кнопка_Скопировать_Информацию;
+		public System.Windows.Forms.TextBox Поле_Информации;
+		private System.Windows.Forms.Label Метка_Информации;
+		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Перезагрузить;
 		private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
-		private System.Windows.Forms.Button GeneratePasswordButton;
-		private System.Windows.Forms.Label PasswordLengthLabel;
-		private System.Windows.Forms.TextBox PasswordLengthTextBox;
-		private System.Windows.Forms.Button ShowPasswordLengthButton;
-		private System.Windows.Forms.LinkLabel URLLinkLabel;
-		public System.Windows.Forms.Label LastSaveLabel;
+		private System.Windows.Forms.Button Кнопка_Генерировать_Пароль;
+		private System.Windows.Forms.Label Метка_Длины_Пароля;
+		private System.Windows.Forms.TextBox Поле_Длины_Пароля;
+		private System.Windows.Forms.Button Кнопка_Показать_Длину_Пароля;
+		private System.Windows.Forms.LinkLabel Ссылка_URL;
+		public System.Windows.Forms.Label Метка_Последнего_Сохранения;
+		private System.Windows.Forms.TreeView Список_Элементов;
 	}
 }
 

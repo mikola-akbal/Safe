@@ -1,6 +1,6 @@
 ﻿using System.Windows.Forms;
 
-namespace Secrets
+namespace Секреты
 {
 	public partial class Форма_О_Программе : Form
 	{
