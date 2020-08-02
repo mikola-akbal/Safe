@@ -6,22 +6,82 @@ namespace Секреты
 {
 	public partial class Главная_Форма : Form
 	{
-		public static Главная_Форма Instance { get; set; }
-
 		public Главная_Форма()
 		{
 			InitializeComponent();
 		}
 
+
+
+
+		/// <summary>
+		/// Находит Главную Форму, если она есть - вызов главным потоком.
+		/// Возвращает null, если Главная Форма не найдена.
+		/// </summary>
+		public static Главная_Форма Найти_Главную_Форму()
+		{
+			foreach (var Объект in Application.OpenForms)
+			{
+				if (Объект is Главная_Форма)
+				{
+					var Форма = Объект as Главная_Форма;
+
+					return Форма;
+				}
+			}
+
+			// Главной Формы нет
+			return null;
+		}
+
+
+
+
 		private void Главная_Форма_Load(object sender, EventArgs e)
 		{
-			Instance = this;
+			Метка_Последнего_Сохранения.Text = Состояние.Изменяемые_Данные.Последнее_Сохранение.ToString("yyyy.MM.dd HH:mm:ss");
 
-			ЗаписиListBox.DisplayMember = "Name";
-			ЗаписиListBox.ValueMember = "Id";
+			foreach (var Группа in Состояние.Изменяемые_Данные.Группы)
+			{
+				var Узел_Группы = Поле_Данных.Nodes.Add(Группа.Имя);
 
-			Состояние.UpdateListBox();
-			Состояние.UpdateПоследнее_Сохранение();
+				Узел_Группы.Tag = Группа;
+
+				Узел_Группы.ForeColor = Color.Navy;
+
+
+
+
+				var Контекстное_Меню = new ContextMenuStrip();
+
+				var Пункт_Меню = Контекстное_Меню.Items.Add("Добавить контакт в группу");
+
+				Пункт_Меню.Click += delegate (object sender, EventArgs e) { Добавить_Контакт_В_Группу_Контактов(Группа_Контактов); };
+
+				Пункт_Меню = Контекстное_Меню.Items.Add("Изменить имя группы");
+
+				Пункт_Меню.Click += delegate (object sender, EventArgs e) { Изменить_Имя_Группы_Контактов(Группа_Контактов); };
+
+				Контекстное_Меню.Items.Add("-");
+
+				Пункт_Меню = Контекстное_Меню.Items.Add("Удалить группу");
+
+				Пункт_Меню.Click += delegate (object sender, EventArgs e) { Удалить_Группу_Контактов(Группа_Контактов); };
+
+				Узел_Группы.ContextMenuStrip = Контекстное_Меню;
+
+
+
+
+				foreach (var Запись in Группа.Записи)
+				{
+					var Узел_Записи = Поле_Данных.Nodes.Add(Запись.Имя);
+
+					Узел_Записи.Tag = Запись;
+
+					Узел_Записи.ForeColor = Color.Green;
+				}
+			}
 		}
 
 		private void Пункт_Меню_Json_Click(object sender, EventArgs e)

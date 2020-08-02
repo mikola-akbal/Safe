@@ -76,7 +76,7 @@
 			this.Кнопка_Показать_Длину_Пароля = new System.Windows.Forms.Button();
 			this.Ссылка_URL = new System.Windows.Forms.LinkLabel();
 			this.Метка_Последнего_Сохранения = new System.Windows.Forms.Label();
-			this.Список_Элементов = new System.Windows.Forms.TreeView();
+			this.Поле_Данных = new System.Windows.Forms.TreeView();
 			this.Главное_Меню.SuspendLayout();
 			this.SuspendLayout();
 			// 
@@ -555,23 +555,23 @@
 			this.Метка_Последнего_Сохранения.AutoSize = true;
 			this.Метка_Последнего_Сохранения.Location = new System.Drawing.Point(81, 484);
 			this.Метка_Последнего_Сохранения.Name = "Метка_Последнего_Сохранения";
-			this.Метка_Последнего_Сохранения.Size = new System.Drawing.Size(80, 17);
+			this.Метка_Последнего_Сохранения.Size = new System.Drawing.Size(188, 17);
 			this.Метка_Последнего_Сохранения.TabIndex = 126;
 			this.Метка_Последнего_Сохранения.Text = "Последнее_Сохранение";
 			// 
-			// Список_Элементов
+			// Поле_Данных
 			// 
-			this.Список_Элементов.Location = new System.Drawing.Point(5, 58);
-			this.Список_Элементов.Name = "Список_Элементов";
-			this.Список_Элементов.Size = new System.Drawing.Size(388, 179);
-			this.Список_Элементов.TabIndex = 127;
+			this.Поле_Данных.Location = new System.Drawing.Point(5, 58);
+			this.Поле_Данных.Name = "Поле_Данных";
+			this.Поле_Данных.Size = new System.Drawing.Size(388, 179);
+			this.Поле_Данных.TabIndex = 127;
 			// 
 			// Главная_Форма
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(996, 513);
-			this.Controls.Add(this.Список_Элементов);
+			this.Controls.Add(this.Поле_Данных);
 			this.Controls.Add(this.Метка_Последнего_Сохранения);
 			this.Controls.Add(this.Ссылка_URL);
 			this.Controls.Add(this.Кнопка_Показать_Длину_Пароля);
@@ -679,7 +679,7 @@
 		private System.Windows.Forms.Button Кнопка_Показать_Длину_Пароля;
 		private System.Windows.Forms.LinkLabel Ссылка_URL;
 		public System.Windows.Forms.Label Метка_Последнего_Сохранения;
-		private System.Windows.Forms.TreeView Список_Элементов;
+		private System.Windows.Forms.TreeView Поле_Данных;
 	}
 }
 
