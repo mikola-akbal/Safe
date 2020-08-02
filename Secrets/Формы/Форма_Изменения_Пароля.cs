@@ -5,35 +5,52 @@ namespace Секреты
 {
 	public partial class Форма_Изменения_Пароля : Form
 	{
-		public Форма_Изменения_Пароля()
+		private string Текущий_Пароль { get; set; }
+
+
+
+
+		public Форма_Изменения_Пароля(string Текущий_Пароль)
 		{
 			InitializeComponent();
 
 			Icon = Properties.Resources.Иконка_Приложения;
+
+			this.Текущий_Пароль = Текущий_Пароль;
 		}
 
-		private void Кнопка_Закрыть_Click(object sender, EventArgs e)
+
+
+
+		private void Кнопка_Отмена_Click(object sender, EventArgs e)
 		{
-			Close();
+			DialogResult = DialogResult.Cancel;
 		}
 
-		private void ChangeButton_Click(object sender, EventArgs e)
+
+
+
+		public string Новый_Пароль { get; set; }
+
+		private void Кнопка_Изменить_Click(object sender, EventArgs e)
 		{
-			if (Шифрование.Пароль != PreviousTextBox.Text)
+			if (Текущий_Пароль != Поле_Текущего_Пароля.Text)
 			{
-				MessageBox.Show("Текущий пароль не совпадает", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+				MessageBox.Show("Неправильный текущий пароль", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
 				return;
 			}
 
-			if (ConfirmTextBox.Text != NewTextBox.Text)
+			if (Поле_Подтверждения.Text != Поле_Нового_Пароля.Text)
 			{
-				MessageBox.Show("Подтверждение не совпадает с новым паролем", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+				MessageBox.Show("Новый пароль и подтверждение не совпадают", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
 				return;
 			}
 
-			Шифрование.Изменить_Пароль(NewTextBox.Text);
+			Новый_Пароль = Поле_Нового_Пароля.Text;
 
-			Close();
+			DialogResult = DialogResult.OK;
 		}
 	}
 }

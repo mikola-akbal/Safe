@@ -30,7 +30,7 @@
 		{
 			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Форма_О_Программе));
 			this.LockerPictureBox = new System.Windows.Forms.PictureBox();
-			this.OKButton = new System.Windows.Forms.Button();
+			this.Кнопка_OK = new System.Windows.Forms.Button();
 			this.AboutTextBox = new System.Windows.Forms.TextBox();
 			((System.ComponentModel.ISupportInitialize)(this.LockerPictureBox)).BeginInit();
 			this.SuspendLayout();
@@ -44,15 +44,15 @@
 			this.LockerPictureBox.TabIndex = 0;
 			this.LockerPictureBox.TabStop = false;
 			// 
-			// OKButton
+			// Кнопка_OK
 			// 
-			this.OKButton.DialogResult = System.Windows.Forms.DialogResult.OK;
-			this.OKButton.Location = new System.Drawing.Point(12, 109);
-			this.OKButton.Name = "OKButton";
-			this.OKButton.Size = new System.Drawing.Size(64, 64);
-			this.OKButton.TabIndex = 3;
-			this.OKButton.Text = "OK";
-			this.OKButton.UseVisualStyleBackColor = true;
+			this.Кнопка_OK.DialogResult = System.Windows.Forms.DialogResult.OK;
+			this.Кнопка_OK.Location = new System.Drawing.Point(12, 109);
+			this.Кнопка_OK.Name = "Кнопка_OK";
+			this.Кнопка_OK.Size = new System.Drawing.Size(64, 64);
+			this.Кнопка_OK.TabIndex = 3;
+			this.Кнопка_OK.Text = "OK";
+			this.Кнопка_OK.UseVisualStyleBackColor = true;
 			// 
 			// AboutTextBox
 			// 
@@ -71,7 +71,7 @@
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(506, 185);
 			this.Controls.Add(this.AboutTextBox);
-			this.Controls.Add(this.OKButton);
+			this.Controls.Add(this.Кнопка_OK);
 			this.Controls.Add(this.LockerPictureBox);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
@@ -91,7 +91,7 @@
 		#endregion
 
 		private System.Windows.Forms.PictureBox LockerPictureBox;
-		private System.Windows.Forms.Button OKButton;
+		private System.Windows.Forms.Button Кнопка_OK;
 		private System.Windows.Forms.TextBox AboutTextBox;
 	}
 }

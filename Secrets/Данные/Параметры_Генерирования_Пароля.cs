@@ -10,55 +10,70 @@ namespace Секреты
 		/// <summary>
 		/// Длина
 		/// </summary>
+		/// 
+		/// <remarks>
+		/// 80 случайных знаков достаточно
+		/// 95 знаков алфавита ^ 80 = 1.7 * 10^158 - вариаций больше, чем в 512-ти битах
+		/// </remarks>
 		[JsonProperty("Length")]
-		public int Длина { get; set; }
+		public int Длина { get; set; } = 80;
+
+
+
+
+		/// Как правило используемые по умолчанию включены
 
 		/// <summary>
 		/// Большие латинские
 		/// </summary>
 		[JsonProperty("Latin_Upper")]
-		public bool Большие_Латинские { get; set; }
+		public bool Большие_Латинские { get; set; } = true;
 
 		/// <summary>
 		/// Маленькие латинские
 		/// </summary>
 		[JsonProperty("Latin_Lower")]
-		public bool Маленькие_Латинские { get; set; }
+		public bool Маленькие_Латинские { get; set; } = true;
 
 		/// <summary>
 		/// Числа
 		/// </summary>
 		[JsonProperty("Numbers")]
-		public bool Числа { get; set; }
+		public bool Числа { get; set; } = true;
 
 		/// <summary>
 		/// Подчёркивание
 		/// </summary>
 		[JsonProperty("Underline")]
-		public bool Подчёркивание { get; set; }
+		public bool Подчёркивание { get; set; } = true;
 
 		/// <summary>
 		/// Специальные
 		/// </summary>
 		[JsonProperty("Special")]
-		public bool Специальные { get; set; }
+		public bool Специальные { get; set; } = true;
+
+
+
+
+		/// Проблемные по умолчанию отключены
 
 		/// <summary>
 		/// Двойная кавычка
 		/// </summary>
 		[JsonProperty("Double_Quote")]
-		public bool Двойная_Кавычка { get; set; }
+		public bool Двойная_Кавычка { get; set; } = false;
 
 		/// <summary>
 		/// Одинарная кавычка
 		/// </summary>
 		[JsonProperty("Single_Quote")]
-		public bool Одинарная_Кавычка { get; set; }
+		public bool Одинарная_Кавычка { get; set; } = false;
 
 		/// <summary>
 		/// Обратный слэш
 		/// </summary>
 		[JsonProperty("Back_Slash")]
-		public bool Обратный_Слэш { get; set; }
+		public bool Обратный_Слэш { get; set; } = false;
 	}
 }

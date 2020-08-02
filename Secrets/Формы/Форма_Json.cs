@@ -1,59 +1,54 @@
 ﻿using System;
-using System.Drawing;
 using System.Windows.Forms;
 
 namespace Секреты
 {
 	public partial class Форма_Json : Form
 	{
-		public Форма_Json()
+		private Данные Исходные_Данные { get; set; }
+
+
+
+
+		public Форма_Json(Данные Исходные_Данные)
 		{
 			InitializeComponent();
 
 			Icon = Properties.Resources.Иконка_Приложения;
+
+			this.Исходные_Данные = Исходные_Данные;
+
+			Поле_Json.Text = Исходные_Данные.Получить_В_Виде_Json_Строки();
 		}
+
+
+
 
 		private void Форма_Json_Load(object sender, EventArgs e)
 		{
-			JsonTextBox.Text = Data.Получить_Json();
-			JsonTextBox.Select(0, 0);
+			Поле_Json.Select(0, 0);
 		}
 
-		private void Форма_Json_FormClosing(object sender, FormClosingEventArgs e)
+
+
+
+		public Данные Изменённые_Данные { get; set; }
+
+		private void Кнопка_OK_Click(object sender, EventArgs e)
 		{
-			if (!JsonTextBox.Modified)
-			{
-				return;
-			}
+			string Json_Строка = Поле_Json.Text;
 
-			var Ответ = MessageBox.Show("Внести изменения?", "Вопрос", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
+			Изменённые_Данные.Установить_Из_Json_Строки(Json_Строка);
 
-			if (Ответ == DialogResult.Cancel)
-			{
-				e.Cancel = true;
-				return;
-			}
-
-			if (Ответ == DialogResult.Yes)
-			{
-				Data.Установить_Json(JsonTextBox.Text);
-				Состояние.Modified = true;
-				Состояние.UpdateListBox();
-			}
-
-			JsonTextBox.Modified = false;
+			DialogResult = DialogResult.OK;
 		}
 
-		private void JsonTextBox_ModifiedChanged(object sender, EventArgs e)
+
+
+
+		private void Кнопка_Отмена_Click(object sender, EventArgs e)
 		{
-			if (JsonTextBox.Modified)
-			{
-				JsonTextBox.BackColor = Color.LightPink;
-			}
-			else
-			{
-				JsonTextBox.BackColor = Color.LightGreen;
-			}
+			DialogResult = DialogResult.Cancel;
 		}
 	}
 }

@@ -6,109 +6,155 @@ namespace Секреты
 {
 	public partial class Форма_Генерирования_Пароля : Form
 	{
-		public Форма_Генерирования_Пароля()
+		private Параметры_Генерирования_Пароля Параметры_Генерирования_Пароля { get; set; }
+
+		public Форма_Генерирования_Пароля(Параметры_Генерирования_Пароля Параметры_Генерирования_Пароля)
 		{
 			InitializeComponent();
 
 			Icon = Properties.Resources.Иконка_Приложения;
+
+			this.Параметры_Генерирования_Пароля = Параметры_Генерирования_Пароля;
+
+			Поле_Длины.Text = Параметры_Генерирования_Пароля.Длина.ToString();
+
+			Флажок_Большие_Латинские.Checked = Параметры_Генерирования_Пароля.Большие_Латинские;
+			Флажок_Маленькие_Латинские.Checked = Параметры_Генерирования_Пароля.Маленькие_Латинские;
+			Флажок_Числа.Checked = Параметры_Генерирования_Пароля.Числа;
+			Флажок_Подчёркивание.Checked = Параметры_Генерирования_Пароля.Подчёркивание;
+			Флажок_Специальные.Checked = Параметры_Генерирования_Пароля.Специальные;
+
+			Флажок_Двойная_Кавычка.Checked = Параметры_Генерирования_Пароля.Двойная_Кавычка;
+			Флажок_Одинарная_Кавычка.Checked = Параметры_Генерирования_Пароля.Одинарная_Кавычка;
+			Флажок_Обратный_Слэш.Checked = Параметры_Генерирования_Пароля.Обратный_Слэш;
 		}
 
-		// 95 символов - для обращения к элементу достаточно одного байта
-		private static List<char> LatinUpper = new List<char> { 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z' };
-		private static List<char> LatinLower = new List<char> { 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z' };
-		private static List<char> Numbers    = new List<char> { '0', '1', '2', '3', '4', '5', '6', '7', '8', '9' };
-		private const       char  Underline  = '_';
-		private static List<char> Special    = new List<char> { '~', '`', '!', '@', '#', '№', '$', '%', '^', '&', '*', '(', ')', '-', '+', '=', '|', '/', '.', '{', '}', '[', ']', ':', ';', ',', '<', '>', '?' };
+
+
+
+		private static List<char> Большие_Латинские   = new List<char> { 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z' };
+		private static List<char> Маленькие_Латинские = new List<char> { 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z' };
+		private static List<char> Числа               = new List<char> { '0', '1', '2', '3', '4', '5', '6', '7', '8', '9' };
+		private const       char  Подчёркивание       = '_';
+		private static List<char> Специальные         = new List<char> { '~', '`', '!', '@', '#', '№', '$', '%', '^', '&', '*', '(', ')', '-', '+', '=', '|', '/', '.', '{', '}', '[', ']', ':', ';', ',', '<', '>', '?' };
 
 		/* Двойная кавычка - " - отдельно
 		 * Она может воспринимацца как символ окончания строки
 		*/
-		private const       char  DoubleQuote = '"';
+		private const       char Двойная_Кавычка = '"';
 
 		/* Одинарная кавычка - ' - отдельно
 		 * Она может воспринимацца как символ окончания строки
 		*/
-		private const       char  SingleQuote = '\'';
+		private const       char Одинарная_Кавычка = '\'';
 
 		/* Обратный слэш - \ - отдельно
 		 * В C, C++, C# - это экранирующий символ, т.е. при вставке в код будет экранирование следующего символа
 		 * WordPress не разрешает, чтобы он присуцтвовал в пароле
 		*/
-		private const       char  BackSlash = '\\';
+		private const       char Обратный_Слэш = '\\';
+
+
+
 
 		private char[] Получить_Алфавит()
 		{
 			var Source = new List<char>();
 
-			if (LatinUpperCheckBox.Checked)
+			if (Флажок_Большие_Латинские.Checked)
 			{
-				Source.AddRange(LatinUpper);
+				Source.AddRange(Большие_Латинские);
 			}
 
-			if (LatinLowerCheckBox.Checked)
+			if (Флажок_Маленькие_Латинские.Checked)
 			{
-				Source.AddRange(LatinLower);
+				Source.AddRange(Маленькие_Латинские);
 			}
 
-			if (NumbersCheckBox.Checked)
+			if (Флажок_Числа.Checked)
 			{
-				Source.AddRange(Numbers);
+				Source.AddRange(Числа);
 			}
 
-			if (UnderlineCheckBox.Checked)
+			if (Флажок_Подчёркивание.Checked)
 			{
-				Source.Add(Underline);
+				Source.Add(Подчёркивание);
 			}
 
-			if (SpecialCheckBox.Checked)
+			if (Флажок_Специальные.Checked)
 			{
-				Source.AddRange(Special);
+				Source.AddRange(Специальные);
 			}
 
-			if (DoubleQuoteCheckBox.Checked)
+			if (Флажок_Двойная_Кавычка.Checked)
 			{
-				Source.Add(DoubleQuote);
+				Source.Add(Двойная_Кавычка);
 			}
 
-			if (SingleQuoteCheckBox.Checked)
+			if (Флажок_Одинарная_Кавычка.Checked)
 			{
-				Source.Add(SingleQuote);
+				Source.Add(Одинарная_Кавычка);
 			}
 
-			if (BackSlashCheckBox.Checked)
+			if (Флажок_Обратный_Слэш.Checked)
 			{
-				Source.Add(BackSlash);
+				Source.Add(Обратный_Слэш);
 			}
 
 			return Source.ToArray();
 		}
 
-		private void OKButton_Click(object sender, EventArgs e)
+		private void Кнопка_OK_Click(object sender, EventArgs e)
 		{
+			if (Поле_Длины.Text.Length == 0)
+			{
+				MessageBox.Show("Должна быть указана длина пароля", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+				return;
+			}
+
+			int Длина = int.Parse(Поле_Длины.Text);
+
+
+
+
 			var Алфавит = Получить_Алфавит();
 
 			if (Алфавит.Length <= 0)
 			{
 				MessageBox.Show("Должен быть выбран хотя бы один класс символов", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
 				return;
 			}
 
-			if (LengthTextBox.Text.Length == 0)
-			{
-				MessageBox.Show("Должна быть указана длина пароля", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
-				return;
-			}
-
-			int Длина = int.Parse(LengthTextBox.Text);
+			
 
 			string Пароль = Криптография.Генератор_Криптографически_Сильных_Паролей.Создать_Пароль(Алфавит, Длина);
 
 			Поле_Пароля.Text = Пароль;
 
+
+
+
+			Параметры_Генерирования_Пароля.Длина = Длина;
+
+			Параметры_Генерирования_Пароля.Большие_Латинские = Флажок_Большие_Латинские.Checked;
+			Параметры_Генерирования_Пароля.Маленькие_Латинские = Флажок_Маленькие_Латинские.Checked;
+			Параметры_Генерирования_Пароля.Числа = Флажок_Числа.Checked;
+			Параметры_Генерирования_Пароля.Подчёркивание = Флажок_Подчёркивание.Checked;
+			Параметры_Генерирования_Пароля.Специальные = Флажок_Специальные.Checked;
+
+			Параметры_Генерирования_Пароля.Двойная_Кавычка = Флажок_Двойная_Кавычка.Checked;
+			Параметры_Генерирования_Пароля.Одинарная_Кавычка = Флажок_Одинарная_Кавычка.Checked;
+			Параметры_Генерирования_Пароля.Обратный_Слэш = Флажок_Обратный_Слэш.Checked;
+
+
+
+
 			DialogResult = DialogResult.OK;
 		}
 
-		private void LengthTextBox_KeyPress(object sender, KeyPressEventArgs e)
+		private void Поле_Длины_KeyPress(object sender, KeyPressEventArgs e)
 		{
 			// Разрешаем ввод цифр
 			if (e.KeyChar >= '0' && e.KeyChar <= '9')
@@ -124,80 +170,6 @@ namespace Секреты
 
 			// Другие символы в этом поле вводить нельзя
 			e.Handled = true;
-		}
-
-		private void Форма_Генерирования_Пароля_Load(object sender, EventArgs e)
-		{
-			var ЗаписиListBox = Главная_Форма.Instance.ЗаписиListBox;
-			var SelectedЗапись = ЗаписиListBox.SelectedItem as Запись;
-
-			// Если у выбранного элемента параметры присуцтвуют - берём их
-			if (SelectedЗапись.Параметры_Генерирования_Пароля != null)
-			{
-				LengthTextBox.Text = SelectedЗапись.Параметры_Генерирования_Пароля.Длина.ToString();
-				LatinUpperCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Большие_Латинские;
-				LatinLowerCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Маленькие_Латинские;
-				NumbersCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Числа;
-				UnderlineCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Подчёркивание;
-				SpecialCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Специальные;
-				DoubleQuoteCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Двойная_Кавычка;
-				SingleQuoteCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Одинарная_Кавычка;
-				BackSlashCheckBox.Checked = SelectedЗапись.Параметры_Генерирования_Пароля.Обратный_Слэш;
-			}
-			// Если параметры отсуцтвуют - ставим по умолчанию
-			else
-			{
-				/* 80 случайных знаков достаточно
-				 * 95 ^ 80 = 1.7 * 10^158 - вариаций больше, чем в 512-ти битах
-				*/
-				LengthTextBox.Text = "80";
-
-				// Как правило используемые по умолчанию включены
-				LatinUpperCheckBox.Checked = true;
-				LatinLowerCheckBox.Checked = true;
-				NumbersCheckBox.Checked = true;
-				UnderlineCheckBox.Checked = true;
-				SpecialCheckBox.Checked = true;
-
-				// Проблемные по умолчанию отключены
-				DoubleQuoteCheckBox.Checked = false;
-				SingleQuoteCheckBox.Checked = false;
-				BackSlashCheckBox.Checked = false;
-
-				return;
-			}
-		}
-
-		private void Форма_Генерирования_Пароля_FormClosed(object sender, FormClosedEventArgs e)
-		{
-			if (DialogResult != DialogResult.OK)
-			{
-				return;
-			}
-
-			var ЗаписиListBox = Главная_Форма.Instance.ЗаписиListBox;
-			var SelectedЗапись = ЗаписиListBox.SelectedItem as Запись;
-
-			// Если объекта параметров ещё нет - создаём его
-			if (SelectedЗапись.Параметры_Генерирования_Пароля == null)
-			{
-				SelectedЗапись.Параметры_Генерирования_Пароля = new Параметры_Генерирования_Пароля();
-			}
-
-			// Устанавливаем параметры
-			SelectedЗапись.Параметры_Генерирования_Пароля.Длина = int.Parse(LengthTextBox.Text);
-			SelectedЗапись.Параметры_Генерирования_Пароля.Большие_Латинские = LatinUpperCheckBox.Checked;
-			SelectedЗапись.Параметры_Генерирования_Пароля.Маленькие_Латинские = LatinLowerCheckBox.Checked;
-			SelectedЗапись.Параметры_Генерирования_Пароля.Числа = NumbersCheckBox.Checked;
-			SelectedЗапись.Параметры_Генерирования_Пароля.Подчёркивание = UnderlineCheckBox.Checked;
-			SelectedЗапись.Параметры_Генерирования_Пароля.Специальные = SpecialCheckBox.Checked;
-			SelectedЗапись.Параметры_Генерирования_Пароля.Двойная_Кавычка = DoubleQuoteCheckBox.Checked;
-			SelectedЗапись.Параметры_Генерирования_Пароля.Одинарная_Кавычка = SingleQuoteCheckBox.Checked;
-			SelectedЗапись.Параметры_Генерирования_Пароля.Обратный_Слэш = BackSlashCheckBox.Checked;
-
-			// Устанавливаем признак модификации
-			Состояние.Modified = true;
-			Состояние.UpdateListBox();
 		}
 	}
 }
