@@ -139,5 +139,15 @@ namespace Секреты.Properties {
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Icon, аналогичного (Значок).
+        /// </summary>
+        internal static System.Drawing.Icon Иконка_Приложения {
+            get {
+                object obj = ResourceManager.GetObject("Иконка_Приложения", resourceCulture);
+                return ((System.Drawing.Icon)(obj));
+            }
+        }
     }
 }
