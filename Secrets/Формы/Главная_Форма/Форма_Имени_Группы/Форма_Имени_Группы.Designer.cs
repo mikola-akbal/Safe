@@ -40,6 +40,7 @@
 			this.Поле_Имени.Name = "Поле_Имени";
 			this.Поле_Имени.Size = new System.Drawing.Size(370, 24);
 			this.Поле_Имени.TabIndex = 0;
+			this.Поле_Имени.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.Поле_Имени_KeyPress);
 			// 
 			// Метка_Имени
 			// 
@@ -81,7 +82,7 @@
 			this.Controls.Add(this.Поле_Имени);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-			this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+			this.Margin = new System.Windows.Forms.Padding(4);
 			this.MaximizeBox = false;
 			this.MinimizeBox = false;
 			this.Name = "Форма_Имени_Группы";

@@ -49,6 +49,7 @@
 			this.Группы.Name = "Группы";
 			this.Группы.Size = new System.Drawing.Size(411, 262);
 			this.Группы.TabIndex = 1;
+			this.Группы.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.Группы_KeyPress);
 			// 
 			// Кнопка_OK
 			// 
@@ -81,7 +82,7 @@
 			this.Controls.Add(this.Метка_Выбора);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-			this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+			this.Margin = new System.Windows.Forms.Padding(4);
 			this.MaximizeBox = false;
 			this.MinimizeBox = false;
 			this.Name = "Форма_Выбора_Группы";

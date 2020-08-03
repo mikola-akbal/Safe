@@ -79,5 +79,14 @@ namespace Секреты
 		{
 			DialogResult = DialogResult.Cancel;
 		}
+
+		private void Группы_KeyPress(object sender, KeyPressEventArgs e)
+		{
+			// Если нажата Enter
+			if (e.KeyChar == (char)Keys.Enter)
+			{
+				Кнопка_OK.PerformClick();
+			}
+		}
 	}
 }

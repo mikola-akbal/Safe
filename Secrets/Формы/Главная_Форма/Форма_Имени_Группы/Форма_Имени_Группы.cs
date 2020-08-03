@@ -51,5 +51,14 @@ namespace Секреты
 		{
 			DialogResult = DialogResult.Cancel;
 		}
+
+		private void Поле_Имени_KeyPress(object sender, KeyPressEventArgs e)
+		{
+			// Если нажата Enter
+			if (e.KeyChar == (char)Keys.Enter)
+			{
+				Кнопка_OK.PerformClick();
+			}
+		}
 	}
 }
