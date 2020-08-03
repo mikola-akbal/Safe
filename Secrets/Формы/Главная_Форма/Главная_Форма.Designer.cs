@@ -490,6 +490,7 @@
 			// Поле_Данных
 			// 
 			this.Поле_Данных.ContextMenuStrip = this.Контекстное_Меню_Поля_Данных;
+			this.Поле_Данных.HideSelection = false;
 			this.Поле_Данных.Location = new System.Drawing.Point(5, 30);
 			this.Поле_Данных.Name = "Поле_Данных";
 			this.Поле_Данных.Size = new System.Drawing.Size(388, 449);
