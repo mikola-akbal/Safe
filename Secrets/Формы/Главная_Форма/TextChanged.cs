@@ -34,6 +34,14 @@ namespace Секреты
 			}
 		}
 
+		private void Подсветка_Поля_Имени()
+		{
+
+		}
+
+
+
+
 		private void Поле_Логина_TextChanged(object sender, EventArgs e)
 		{
 			var выбранная_Запись = Выбранная_Запись();
