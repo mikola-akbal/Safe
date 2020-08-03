@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Drawing;
 using System.Windows.Forms;
 
 namespace Секреты
@@ -233,7 +232,9 @@ namespace Секреты
 				return;
 			}
 
+			Данные = Форма_Json.Изменённые_Данные;
 
+			Вывести_Данные();
 		}
 
 
