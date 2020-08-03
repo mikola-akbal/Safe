@@ -28,10 +28,9 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Форма_О_Программе));
 			this.LockerPictureBox = new System.Windows.Forms.PictureBox();
 			this.Кнопка_OK = new System.Windows.Forms.Button();
-			this.AboutTextBox = new System.Windows.Forms.TextBox();
+			this.Поле_О_Программе = new System.Windows.Forms.TextBox();
 			((System.ComponentModel.ISupportInitialize)(this.LockerPictureBox)).BeginInit();
 			this.SuspendLayout();
 			// 
@@ -54,23 +53,23 @@
 			this.Кнопка_OK.Text = "OK";
 			this.Кнопка_OK.UseVisualStyleBackColor = true;
 			// 
-			// AboutTextBox
+			// Поле_О_Программе
 			// 
-			this.AboutTextBox.Location = new System.Drawing.Point(90, 12);
-			this.AboutTextBox.Multiline = true;
-			this.AboutTextBox.Name = "AboutTextBox";
-			this.AboutTextBox.ReadOnly = true;
-			this.AboutTextBox.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-			this.AboutTextBox.Size = new System.Drawing.Size(404, 161);
-			this.AboutTextBox.TabIndex = 4;
-			this.AboutTextBox.Text = resources.GetString("AboutTextBox.Text");
+			this.Поле_О_Программе.Location = new System.Drawing.Point(90, 12);
+			this.Поле_О_Программе.Multiline = true;
+			this.Поле_О_Программе.Name = "Поле_О_Программе";
+			this.Поле_О_Программе.ReadOnly = true;
+			this.Поле_О_Программе.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+			this.Поле_О_Программе.Size = new System.Drawing.Size(404, 161);
+			this.Поле_О_Программе.TabIndex = 4;
+			this.Поле_О_Программе.Text = "Текст в коде";
 			// 
 			// Форма_О_Программе
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(506, 185);
-			this.Controls.Add(this.AboutTextBox);
+			this.Controls.Add(this.Поле_О_Программе);
 			this.Controls.Add(this.Кнопка_OK);
 			this.Controls.Add(this.LockerPictureBox);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
@@ -92,6 +91,6 @@
 
 		private System.Windows.Forms.PictureBox LockerPictureBox;
 		private System.Windows.Forms.Button Кнопка_OK;
-		private System.Windows.Forms.TextBox AboutTextBox;
+		private System.Windows.Forms.TextBox Поле_О_Программе;
 	}
 }
