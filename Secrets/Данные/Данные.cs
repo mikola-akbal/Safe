@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Windows.Forms;
 using Newtonsoft.Json;
 
 namespace Секреты
@@ -36,12 +37,29 @@ namespace Секреты
 		/// <summary>
 		/// Устанавливает данные из JSON строки
 		/// </summary>
-		public void Установить_Из_Json_Строки(string Json_Строка)
+		public bool Установить_Из_Json_Строки(string Json_Строка)
 		{
-			var данные = JsonConvert.DeserializeObject<Данные>(Json_Строка);
+			Данные Данные;
 
-			Последнее_Сохранение = данные.Последнее_Сохранение;
-			Группы = данные.Группы;
+			try
+			{
+				Данные = JsonConvert.DeserializeObject<Данные>(Json_Строка);
+			}
+
+			catch (JsonSerializationException Исключение)
+			{
+				MessageBox.Show($"Ошибка преобразования Json строки в объект: \"{Исключение.Message}\"", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+				return false;
+			}
+
+
+
+
+			Последнее_Сохранение = Данные.Последнее_Сохранение;
+			Группы = Данные.Группы;
+
+			return true;
 		}
 
 		/// <summary>

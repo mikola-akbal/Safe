@@ -38,9 +38,12 @@ namespace Секреты
 		{
 			string Json_Строка = Поле_Json.Text;
 
-			Изменённые_Данные.Установить_Из_Json_Строки(Json_Строка);
+			bool Результат = Изменённые_Данные.Установить_Из_Json_Строки(Json_Строка);
 
-			DialogResult = DialogResult.OK;
+			if (Результат)
+			{
+				DialogResult = DialogResult.OK;
+			}
 		}
 
 
