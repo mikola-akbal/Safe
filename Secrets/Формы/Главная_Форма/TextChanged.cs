@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Drawing;
 
 namespace Секреты
 {
@@ -7,6 +6,11 @@ namespace Секреты
 	{
 		private void Поле_Имени_TextChanged(object sender, EventArgs e)
 		{
+			if (Выведение_Полей)
+			{
+				return;
+			}
+
 			var выбранная_Запись = Выбранная_Запись();
 
 			if (выбранная_Запись == null)
@@ -23,6 +27,11 @@ namespace Секреты
 
 		private void Поле_Логина_TextChanged(object sender, EventArgs e)
 		{
+			if (Выведение_Полей)
+			{
+				return;
+			}
+
 			var выбранная_Запись = Выбранная_Запись();
 
 			if (выбранная_Запись == null)
@@ -39,6 +48,11 @@ namespace Секреты
 
 		private void Поле_Email_TextChanged(object sender, EventArgs e)
 		{
+			if (Выведение_Полей)
+			{
+				return;
+			}
+
 			var выбранная_Запись = Выбранная_Запись();
 
 			if (выбранная_Запись == null)
@@ -60,6 +74,11 @@ namespace Секреты
 				Поле_Длины_Пароля.Text = Поле_Пароля.Text.Length.ToString();
 			}
 
+			if (Выведение_Полей)
+			{
+				return;
+			}
+
 			var выбранная_Запись = Выбранная_Запись();
 
 			if (выбранная_Запись == null)
@@ -76,6 +95,11 @@ namespace Секреты
 
 		private void Поле_Телефона_TextChanged(object sender, EventArgs e)
 		{
+			if (Выведение_Полей)
+			{
+				return;
+			}
+
 			var выбранная_Запись = Выбранная_Запись();
 
 			if (выбранная_Запись == null)
@@ -92,6 +116,11 @@ namespace Секреты
 
 		private void Поле_Серийного_Номера_TextChanged(object sender, EventArgs e)
 		{
+			if (Выведение_Полей)
+			{
+				return;
+			}
+
 			var выбранная_Запись = Выбранная_Запись();
 
 			if (выбранная_Запись == null)
@@ -117,6 +146,11 @@ namespace Секреты
 				Ссылка_URL.Enabled = false;
 			}
 
+			if (Выведение_Полей)
+			{
+				return;
+			}
+
 			var выбранная_Запись = Выбранная_Запись();
 
 			if (выбранная_Запись == null)
@@ -133,6 +167,11 @@ namespace Секреты
 
 		private void Поле_Информации_TextChanged(object sender, EventArgs e)
 		{
+			if (Выведение_Полей)
+			{
+				return;
+			}
+
 			var выбранная_Запись = Выбранная_Запись();
 
 			if (выбранная_Запись == null)
