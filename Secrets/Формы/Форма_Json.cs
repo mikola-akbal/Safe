@@ -32,7 +32,7 @@ namespace Секреты
 
 
 
-		public Данные Изменённые_Данные { get; set; }
+		public Данные Изменённые_Данные { get; set; } = new Данные();
 
 		private void Кнопка_OK_Click(object sender, EventArgs e)
 		{
