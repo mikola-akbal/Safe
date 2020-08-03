@@ -454,6 +454,7 @@
 			this.Поле_Длины_Пароля.Size = new System.Drawing.Size(86, 24);
 			this.Поле_Длины_Пароля.TabIndex = 123;
 			this.Поле_Длины_Пароля.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			this.Поле_Длины_Пароля.EnabledChanged += new System.EventHandler(this.Поле_Длины_Пароля_EnabledChanged);
 			// 
 			// Кнопка_Показать_Длину_Пароля
 			// 
