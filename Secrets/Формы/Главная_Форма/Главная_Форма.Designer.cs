@@ -565,6 +565,7 @@
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
 			this.MainMenuStrip = this.Главное_Меню;
 			this.Margin = new System.Windows.Forms.Padding(4);
+			this.MaximizeBox = false;
 			this.Name = "Главная_Форма";
 			this.Padding = new System.Windows.Forms.Padding(2);
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
