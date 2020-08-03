@@ -48,6 +48,13 @@ namespace Секреты
 				return;
 			}
 
+			if (Поле_Нового_Пароля.Text == Текущий_Пароль)
+			{
+				MessageBox.Show("Новый пароль совпадает с текущим", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+				return;
+			}
+
 			Новый_Пароль = Поле_Нового_Пароля.Text;
 
 			DialogResult = DialogResult.OK;
