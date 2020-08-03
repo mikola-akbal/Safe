@@ -75,8 +75,10 @@
 			this.Поле_Данных = new System.Windows.Forms.TreeView();
 			this.Контекстное_Меню_Поля_Данных = new System.Windows.Forms.ContextMenuStrip(this.components);
 			this.Пункт_Меню_Добавить_Группу = new System.Windows.Forms.ToolStripMenuItem();
+			this.Группа_Полей = new System.Windows.Forms.GroupBox();
 			this.Главное_Меню.SuspendLayout();
 			this.Контекстное_Меню_Поля_Данных.SuspendLayout();
+			this.Группа_Полей.SuspendLayout();
 			this.SuspendLayout();
 			// 
 			// Главное_Меню
@@ -89,7 +91,7 @@
 			this.Главное_Меню.Location = new System.Drawing.Point(2, 2);
 			this.Главное_Меню.Name = "Главное_Меню";
 			this.Главное_Меню.Padding = new System.Windows.Forms.Padding(9, 3, 0, 3);
-			this.Главное_Меню.Size = new System.Drawing.Size(992, 25);
+			this.Главное_Меню.Size = new System.Drawing.Size(975, 25);
 			this.Главное_Меню.TabIndex = 0;
 			this.Главное_Меню.Text = "Главная_ФормаMenuStrip";
 			// 
@@ -185,9 +187,9 @@
 			// 
 			this.Поле_Имени.BackColor = System.Drawing.Color.LightGreen;
 			this.Поле_Имени.ForeColor = System.Drawing.Color.Navy;
-			this.Поле_Имени.Location = new System.Drawing.Point(408, 58);
+			this.Поле_Имени.Location = new System.Drawing.Point(9, 40);
 			this.Поле_Имени.Name = "Поле_Имени";
-			this.Поле_Имени.Size = new System.Drawing.Size(582, 24);
+			this.Поле_Имени.Size = new System.Drawing.Size(554, 24);
 			this.Поле_Имени.TabIndex = 6;
 			this.Поле_Имени.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
 			this.Поле_Имени.TextChanged += new System.EventHandler(this.Поле_Имени_TextChanged);
@@ -195,7 +197,7 @@
 			// Метка_Имени
 			// 
 			this.Метка_Имени.AutoSize = true;
-			this.Метка_Имени.Location = new System.Drawing.Point(405, 38);
+			this.Метка_Имени.Location = new System.Drawing.Point(6, 20);
 			this.Метка_Имени.Name = "Метка_Имени";
 			this.Метка_Имени.Size = new System.Drawing.Size(44, 17);
 			this.Метка_Имени.TabIndex = 7;
@@ -205,9 +207,9 @@
 			// 
 			this.Поле_Логина.BackColor = System.Drawing.Color.LightGreen;
 			this.Поле_Логина.ForeColor = System.Drawing.Color.Navy;
-			this.Поле_Логина.Location = new System.Drawing.Point(440, 112);
+			this.Поле_Логина.Location = new System.Drawing.Point(39, 97);
 			this.Поле_Логина.Name = "Поле_Логина";
-			this.Поле_Логина.Size = new System.Drawing.Size(238, 24);
+			this.Поле_Логина.Size = new System.Drawing.Size(221, 24);
 			this.Поле_Логина.TabIndex = 8;
 			this.Поле_Логина.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
 			this.Поле_Логина.TextChanged += new System.EventHandler(this.Поле_Логина_TextChanged);
@@ -215,7 +217,7 @@
 			// Метка_Логина
 			// 
 			this.Метка_Логина.AutoSize = true;
-			this.Метка_Логина.Location = new System.Drawing.Point(407, 92);
+			this.Метка_Логина.Location = new System.Drawing.Point(6, 77);
 			this.Метка_Логина.Name = "Метка_Логина";
 			this.Метка_Логина.Size = new System.Drawing.Size(62, 17);
 			this.Метка_Логина.TabIndex = 9;
@@ -225,10 +227,10 @@
 			// 
 			this.Поле_Пароля.BackColor = System.Drawing.Color.LightGreen;
 			this.Поле_Пароля.ForeColor = System.Drawing.Color.Navy;
-			this.Поле_Пароля.Location = new System.Drawing.Point(440, 169);
+			this.Поле_Пароля.Location = new System.Drawing.Point(39, 153);
 			this.Поле_Пароля.Name = "Поле_Пароля";
 			this.Поле_Пароля.PasswordChar = '●';
-			this.Поле_Пароля.Size = new System.Drawing.Size(490, 24);
+			this.Поле_Пароля.Size = new System.Drawing.Size(464, 24);
 			this.Поле_Пароля.TabIndex = 10;
 			this.Поле_Пароля.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
 			this.Поле_Пароля.TextChanged += new System.EventHandler(this.Поле_Пароля_TextChanged);
@@ -236,7 +238,7 @@
 			// Метка_Пароля
 			// 
 			this.Метка_Пароля.AutoSize = true;
-			this.Метка_Пароля.Location = new System.Drawing.Point(407, 149);
+			this.Метка_Пароля.Location = new System.Drawing.Point(6, 133);
 			this.Метка_Пароля.Name = "Метка_Пароля";
 			this.Метка_Пароля.Size = new System.Drawing.Size(71, 17);
 			this.Метка_Пароля.TabIndex = 11;
@@ -245,7 +247,7 @@
 			// Кнопка_Показать_Пароль
 			// 
 			this.Кнопка_Показать_Пароль.Image = global::Секреты.Properties.Resources.Eye;
-			this.Кнопка_Показать_Пароль.Location = new System.Drawing.Point(936, 169);
+			this.Кнопка_Показать_Пароль.Location = new System.Drawing.Point(509, 152);
 			this.Кнопка_Показать_Пароль.Name = "Кнопка_Показать_Пароль";
 			this.Кнопка_Показать_Пароль.Size = new System.Drawing.Size(24, 24);
 			this.Кнопка_Показать_Пароль.TabIndex = 15;
@@ -255,7 +257,7 @@
 			// Метка_Email
 			// 
 			this.Метка_Email.AutoSize = true;
-			this.Метка_Email.Location = new System.Drawing.Point(719, 93);
+			this.Метка_Email.Location = new System.Drawing.Point(300, 77);
 			this.Метка_Email.Name = "Метка_Email";
 			this.Метка_Email.Size = new System.Drawing.Size(62, 17);
 			this.Метка_Email.TabIndex = 16;
@@ -265,9 +267,9 @@
 			// 
 			this.Поле_Email.BackColor = System.Drawing.Color.LightGreen;
 			this.Поле_Email.ForeColor = System.Drawing.Color.Navy;
-			this.Поле_Email.Location = new System.Drawing.Point(752, 113);
+			this.Поле_Email.Location = new System.Drawing.Point(333, 97);
 			this.Поле_Email.Name = "Поле_Email";
-			this.Поле_Email.Size = new System.Drawing.Size(238, 24);
+			this.Поле_Email.Size = new System.Drawing.Size(230, 24);
 			this.Поле_Email.TabIndex = 17;
 			this.Поле_Email.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
 			this.Поле_Email.TextChanged += new System.EventHandler(this.Поле_Email_TextChanged);
@@ -275,7 +277,7 @@
 			// Метка_Серийного_Номера
 			// 
 			this.Метка_Серийного_Номера.AutoSize = true;
-			this.Метка_Серийного_Номера.Location = new System.Drawing.Point(407, 266);
+			this.Метка_Серийного_Номера.Location = new System.Drawing.Point(6, 247);
 			this.Метка_Серийного_Номера.Name = "Метка_Серийного_Номера";
 			this.Метка_Серийного_Номера.Size = new System.Drawing.Size(71, 17);
 			this.Метка_Серийного_Номера.TabIndex = 21;
@@ -285,9 +287,9 @@
 			// 
 			this.Поле_Серийного_Номера.BackColor = System.Drawing.Color.LightGreen;
 			this.Поле_Серийного_Номера.ForeColor = System.Drawing.Color.Navy;
-			this.Поле_Серийного_Номера.Location = new System.Drawing.Point(440, 285);
+			this.Поле_Серийного_Номера.Location = new System.Drawing.Point(39, 266);
 			this.Поле_Серийного_Номера.Name = "Поле_Серийного_Номера";
-			this.Поле_Серийного_Номера.Size = new System.Drawing.Size(238, 24);
+			this.Поле_Серийного_Номера.Size = new System.Drawing.Size(221, 24);
 			this.Поле_Серийного_Номера.TabIndex = 20;
 			this.Поле_Серийного_Номера.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
 			this.Поле_Серийного_Номера.TextChanged += new System.EventHandler(this.Поле_Серийного_Номера_TextChanged);
@@ -296,9 +298,9 @@
 			// 
 			this.Поле_Телефона.BackColor = System.Drawing.Color.LightGreen;
 			this.Поле_Телефона.ForeColor = System.Drawing.Color.Navy;
-			this.Поле_Телефона.Location = new System.Drawing.Point(752, 226);
+			this.Поле_Телефона.Location = new System.Drawing.Point(333, 209);
 			this.Поле_Телефона.Name = "Поле_Телефона";
-			this.Поле_Телефона.Size = new System.Drawing.Size(238, 24);
+			this.Поле_Телефона.Size = new System.Drawing.Size(230, 24);
 			this.Поле_Телефона.TabIndex = 25;
 			this.Поле_Телефона.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
 			this.Поле_Телефона.TextChanged += new System.EventHandler(this.Поле_Телефона_TextChanged);
@@ -306,7 +308,7 @@
 			// Метка_Телефона
 			// 
 			this.Метка_Телефона.AutoSize = true;
-			this.Метка_Телефона.Location = new System.Drawing.Point(719, 206);
+			this.Метка_Телефона.Location = new System.Drawing.Point(300, 189);
 			this.Метка_Телефона.Name = "Метка_Телефона";
 			this.Метка_Телефона.Size = new System.Drawing.Size(80, 17);
 			this.Метка_Телефона.TabIndex = 24;
@@ -316,9 +318,9 @@
 			// 
 			this.Поле_URL.BackColor = System.Drawing.Color.LightGreen;
 			this.Поле_URL.ForeColor = System.Drawing.Color.Navy;
-			this.Поле_URL.Location = new System.Drawing.Point(752, 284);
+			this.Поле_URL.Location = new System.Drawing.Point(333, 267);
 			this.Поле_URL.Name = "Поле_URL";
-			this.Поле_URL.Size = new System.Drawing.Size(238, 24);
+			this.Поле_URL.Size = new System.Drawing.Size(230, 24);
 			this.Поле_URL.TabIndex = 25;
 			this.Поле_URL.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
 			this.Поле_URL.TextChanged += new System.EventHandler(this.Поле_URL_TextChanged);
@@ -326,7 +328,7 @@
 			// Метка_URL
 			// 
 			this.Метка_URL.AutoSize = true;
-			this.Метка_URL.Location = new System.Drawing.Point(719, 264);
+			this.Метка_URL.Location = new System.Drawing.Point(300, 247);
 			this.Метка_URL.Name = "Метка_URL";
 			this.Метка_URL.Size = new System.Drawing.Size(44, 17);
 			this.Метка_URL.TabIndex = 24;
@@ -336,11 +338,11 @@
 			// 
 			this.Поле_Информации.BackColor = System.Drawing.Color.LightGreen;
 			this.Поле_Информации.ForeColor = System.Drawing.Color.Navy;
-			this.Поле_Информации.Location = new System.Drawing.Point(440, 344);
+			this.Поле_Информации.Location = new System.Drawing.Point(39, 325);
 			this.Поле_Информации.Multiline = true;
 			this.Поле_Информации.Name = "Поле_Информации";
 			this.Поле_Информации.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-			this.Поле_Информации.Size = new System.Drawing.Size(550, 164);
+			this.Поле_Информации.Size = new System.Drawing.Size(524, 143);
 			this.Поле_Информации.TabIndex = 29;
 			this.Поле_Информации.WordWrap = false;
 			this.Поле_Информации.TextChanged += new System.EventHandler(this.Поле_Информации_TextChanged);
@@ -348,7 +350,7 @@
 			// Метка_Информации
 			// 
 			this.Метка_Информации.AutoSize = true;
-			this.Метка_Информации.Location = new System.Drawing.Point(407, 323);
+			this.Метка_Информации.Location = new System.Drawing.Point(6, 304);
 			this.Метка_Информации.Name = "Метка_Информации";
 			this.Метка_Информации.Size = new System.Drawing.Size(107, 17);
 			this.Метка_Информации.TabIndex = 28;
@@ -357,7 +359,7 @@
 			// Кнопка_Скопировать_Информацию
 			// 
 			this.Кнопка_Скопировать_Информацию.Image = global::Секреты.Properties.Resources.Copy;
-			this.Кнопка_Скопировать_Информацию.Location = new System.Drawing.Point(410, 343);
+			this.Кнопка_Скопировать_Информацию.Location = new System.Drawing.Point(9, 324);
 			this.Кнопка_Скопировать_Информацию.Name = "Кнопка_Скопировать_Информацию";
 			this.Кнопка_Скопировать_Информацию.Size = new System.Drawing.Size(24, 24);
 			this.Кнопка_Скопировать_Информацию.TabIndex = 30;
@@ -367,7 +369,7 @@
 			// Кнопка_Скопировать_Телефон
 			// 
 			this.Кнопка_Скопировать_Телефон.Image = global::Секреты.Properties.Resources.Copy;
-			this.Кнопка_Скопировать_Телефон.Location = new System.Drawing.Point(722, 226);
+			this.Кнопка_Скопировать_Телефон.Location = new System.Drawing.Point(303, 209);
 			this.Кнопка_Скопировать_Телефон.Name = "Кнопка_Скопировать_Телефон";
 			this.Кнопка_Скопировать_Телефон.Size = new System.Drawing.Size(24, 24);
 			this.Кнопка_Скопировать_Телефон.TabIndex = 26;
@@ -377,7 +379,7 @@
 			// Кнопка_Скопировать_URL
 			// 
 			this.Кнопка_Скопировать_URL.Image = global::Секреты.Properties.Resources.Copy;
-			this.Кнопка_Скопировать_URL.Location = new System.Drawing.Point(722, 284);
+			this.Кнопка_Скопировать_URL.Location = new System.Drawing.Point(303, 267);
 			this.Кнопка_Скопировать_URL.Name = "Кнопка_Скопировать_URL";
 			this.Кнопка_Скопировать_URL.Size = new System.Drawing.Size(24, 24);
 			this.Кнопка_Скопировать_URL.TabIndex = 120;
@@ -387,7 +389,7 @@
 			// Кнопка_Скопировать_Серийный_Номер
 			// 
 			this.Кнопка_Скопировать_Серийный_Номер.Image = global::Секреты.Properties.Resources.Copy;
-			this.Кнопка_Скопировать_Серийный_Номер.Location = new System.Drawing.Point(410, 284);
+			this.Кнопка_Скопировать_Серийный_Номер.Location = new System.Drawing.Point(9, 265);
 			this.Кнопка_Скопировать_Серийный_Номер.Name = "Кнопка_Скопировать_Серийный_Номер";
 			this.Кнопка_Скопировать_Серийный_Номер.Size = new System.Drawing.Size(24, 24);
 			this.Кнопка_Скопировать_Серийный_Номер.TabIndex = 22;
@@ -397,7 +399,7 @@
 			// Кнопка_Скопировать_Email
 			// 
 			this.Кнопка_Скопировать_Email.Image = global::Секреты.Properties.Resources.Copy;
-			this.Кнопка_Скопировать_Email.Location = new System.Drawing.Point(722, 113);
+			this.Кнопка_Скопировать_Email.Location = new System.Drawing.Point(303, 96);
 			this.Кнопка_Скопировать_Email.Name = "Кнопка_Скопировать_Email";
 			this.Кнопка_Скопировать_Email.Size = new System.Drawing.Size(24, 24);
 			this.Кнопка_Скопировать_Email.TabIndex = 18;
@@ -407,7 +409,7 @@
 			// Кнопка_Скопировать_Пароль
 			// 
 			this.Кнопка_Скопировать_Пароль.Image = global::Секреты.Properties.Resources.Copy;
-			this.Кнопка_Скопировать_Пароль.Location = new System.Drawing.Point(410, 168);
+			this.Кнопка_Скопировать_Пароль.Location = new System.Drawing.Point(9, 152);
 			this.Кнопка_Скопировать_Пароль.Name = "Кнопка_Скопировать_Пароль";
 			this.Кнопка_Скопировать_Пароль.Size = new System.Drawing.Size(24, 24);
 			this.Кнопка_Скопировать_Пароль.TabIndex = 14;
@@ -417,7 +419,7 @@
 			// Кнопка_Скопировать_Логин
 			// 
 			this.Кнопка_Скопировать_Логин.Image = global::Секреты.Properties.Resources.Copy;
-			this.Кнопка_Скопировать_Логин.Location = new System.Drawing.Point(410, 112);
+			this.Кнопка_Скопировать_Логин.Location = new System.Drawing.Point(9, 97);
 			this.Кнопка_Скопировать_Логин.Name = "Кнопка_Скопировать_Логин";
 			this.Кнопка_Скопировать_Логин.Size = new System.Drawing.Size(24, 24);
 			this.Кнопка_Скопировать_Логин.TabIndex = 12;
@@ -427,7 +429,7 @@
 			// Кнопка_Сгенерировать_Пароль
 			// 
 			this.Кнопка_Сгенерировать_Пароль.Image = global::Секреты.Properties.Resources.Binary;
-			this.Кнопка_Сгенерировать_Пароль.Location = new System.Drawing.Point(966, 169);
+			this.Кнопка_Сгенерировать_Пароль.Location = new System.Drawing.Point(539, 152);
 			this.Кнопка_Сгенерировать_Пароль.Name = "Кнопка_Сгенерировать_Пароль";
 			this.Кнопка_Сгенерировать_Пароль.Size = new System.Drawing.Size(24, 24);
 			this.Кнопка_Сгенерировать_Пароль.TabIndex = 121;
@@ -437,7 +439,7 @@
 			// Метка_Длины_Пароля
 			// 
 			this.Метка_Длины_Пароля.AutoSize = true;
-			this.Метка_Длины_Пароля.Location = new System.Drawing.Point(492, 206);
+			this.Метка_Длины_Пароля.Location = new System.Drawing.Point(98, 189);
 			this.Метка_Длины_Пароля.Name = "Метка_Длины_Пароля";
 			this.Метка_Длины_Пароля.Size = new System.Drawing.Size(125, 17);
 			this.Метка_Длины_Пароля.TabIndex = 122;
@@ -446,7 +448,7 @@
 			// Поле_Длины_Пароля
 			// 
 			this.Поле_Длины_Пароля.Enabled = false;
-			this.Поле_Длины_Пароля.Location = new System.Drawing.Point(495, 226);
+			this.Поле_Длины_Пароля.Location = new System.Drawing.Point(101, 209);
 			this.Поле_Длины_Пароля.Name = "Поле_Длины_Пароля";
 			this.Поле_Длины_Пароля.ReadOnly = true;
 			this.Поле_Длины_Пароля.Size = new System.Drawing.Size(86, 24);
@@ -456,7 +458,7 @@
 			// Кнопка_Показать_Длину_Пароля
 			// 
 			this.Кнопка_Показать_Длину_Пароля.Image = global::Секреты.Properties.Resources.Eye;
-			this.Кнопка_Показать_Длину_Пароля.Location = new System.Drawing.Point(587, 226);
+			this.Кнопка_Показать_Длину_Пароля.Location = new System.Drawing.Point(193, 209);
 			this.Кнопка_Показать_Длину_Пароля.Name = "Кнопка_Показать_Длину_Пароля";
 			this.Кнопка_Показать_Длину_Пароля.Size = new System.Drawing.Size(24, 24);
 			this.Кнопка_Показать_Длину_Пароля.TabIndex = 124;
@@ -469,7 +471,7 @@
 			this.Ссылка_URL.AutoSize = true;
 			this.Ссылка_URL.LinkBehavior = System.Windows.Forms.LinkBehavior.NeverUnderline;
 			this.Ссылка_URL.LinkColor = System.Drawing.Color.Blue;
-			this.Ссылка_URL.Location = new System.Drawing.Point(790, 311);
+			this.Ссылка_URL.Location = new System.Drawing.Point(363, 294);
 			this.Ссылка_URL.Name = "Ссылка_URL";
 			this.Ссылка_URL.Size = new System.Drawing.Size(170, 17);
 			this.Ссылка_URL.TabIndex = 125;
@@ -511,42 +513,52 @@
 			this.Пункт_Меню_Добавить_Группу.Text = "Добавить группу";
 			this.Пункт_Меню_Добавить_Группу.Click += new System.EventHandler(this.Пункт_Меню_Добавить_Группу_Click);
 			// 
+			// Группа_Полей
+			// 
+			this.Группа_Полей.Controls.Add(this.Метка_Имени);
+			this.Группа_Полей.Controls.Add(this.Поле_Имени);
+			this.Группа_Полей.Controls.Add(this.Метка_Логина);
+			this.Группа_Полей.Controls.Add(this.Поле_Логина);
+			this.Группа_Полей.Controls.Add(this.Кнопка_Скопировать_Информацию);
+			this.Группа_Полей.Controls.Add(this.Ссылка_URL);
+			this.Группа_Полей.Controls.Add(this.Поле_Информации);
+			this.Группа_Полей.Controls.Add(this.Кнопка_Скопировать_Логин);
+			this.Группа_Полей.Controls.Add(this.Метка_Информации);
+			this.Группа_Полей.Controls.Add(this.Кнопка_Показать_Длину_Пароля);
+			this.Группа_Полей.Controls.Add(this.Метка_Email);
+			this.Группа_Полей.Controls.Add(this.Поле_Длины_Пароля);
+			this.Группа_Полей.Controls.Add(this.Кнопка_Скопировать_URL);
+			this.Группа_Полей.Controls.Add(this.Поле_Email);
+			this.Группа_Полей.Controls.Add(this.Поле_URL);
+			this.Группа_Полей.Controls.Add(this.Метка_Длины_Пароля);
+			this.Группа_Полей.Controls.Add(this.Метка_URL);
+			this.Группа_Полей.Controls.Add(this.Кнопка_Скопировать_Email);
+			this.Группа_Полей.Controls.Add(this.Кнопка_Скопировать_Серийный_Номер);
+			this.Группа_Полей.Controls.Add(this.Кнопка_Скопировать_Телефон);
+			this.Группа_Полей.Controls.Add(this.Метка_Серийного_Номера);
+			this.Группа_Полей.Controls.Add(this.Поле_Серийного_Номера);
+			this.Группа_Полей.Controls.Add(this.Кнопка_Сгенерировать_Пароль);
+			this.Группа_Полей.Controls.Add(this.Поле_Телефона);
+			this.Группа_Полей.Controls.Add(this.Метка_Пароля);
+			this.Группа_Полей.Controls.Add(this.Метка_Телефона);
+			this.Группа_Полей.Controls.Add(this.Поле_Пароля);
+			this.Группа_Полей.Controls.Add(this.Кнопка_Скопировать_Пароль);
+			this.Группа_Полей.Controls.Add(this.Кнопка_Показать_Пароль);
+			this.Группа_Полей.Location = new System.Drawing.Point(399, 30);
+			this.Группа_Полей.Name = "Группа_Полей";
+			this.Группа_Полей.Size = new System.Drawing.Size(569, 474);
+			this.Группа_Полей.TabIndex = 128;
+			this.Группа_Полей.TabStop = false;
+			this.Группа_Полей.Text = "Поля";
+			// 
 			// Главная_Форма
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(996, 513);
+			this.ClientSize = new System.Drawing.Size(979, 513);
+			this.Controls.Add(this.Группа_Полей);
 			this.Controls.Add(this.Поле_Данных);
 			this.Controls.Add(this.Метка_Последнего_Сохранения);
-			this.Controls.Add(this.Ссылка_URL);
-			this.Controls.Add(this.Кнопка_Показать_Длину_Пароля);
-			this.Controls.Add(this.Поле_Длины_Пароля);
-			this.Controls.Add(this.Метка_Длины_Пароля);
-			this.Controls.Add(this.Кнопка_Сгенерировать_Пароль);
-			this.Controls.Add(this.Кнопка_Скопировать_Информацию);
-			this.Controls.Add(this.Поле_Информации);
-			this.Controls.Add(this.Метка_Информации);
-			this.Controls.Add(this.Кнопка_Скопировать_URL);
-			this.Controls.Add(this.Поле_URL);
-			this.Controls.Add(this.Метка_URL);
-			this.Controls.Add(this.Кнопка_Скопировать_Телефон);
-			this.Controls.Add(this.Поле_Телефона);
-			this.Controls.Add(this.Метка_Телефона);
-			this.Controls.Add(this.Кнопка_Скопировать_Серийный_Номер);
-			this.Controls.Add(this.Метка_Серийного_Номера);
-			this.Controls.Add(this.Поле_Серийного_Номера);
-			this.Controls.Add(this.Кнопка_Скопировать_Email);
-			this.Controls.Add(this.Поле_Email);
-			this.Controls.Add(this.Метка_Email);
-			this.Controls.Add(this.Кнопка_Показать_Пароль);
-			this.Controls.Add(this.Кнопка_Скопировать_Пароль);
-			this.Controls.Add(this.Кнопка_Скопировать_Логин);
-			this.Controls.Add(this.Метка_Пароля);
-			this.Controls.Add(this.Поле_Пароля);
-			this.Controls.Add(this.Метка_Логина);
-			this.Controls.Add(this.Поле_Логина);
-			this.Controls.Add(this.Метка_Имени);
-			this.Controls.Add(this.Поле_Имени);
 			this.Controls.Add(this.Главное_Меню);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
@@ -562,6 +574,8 @@
 			this.Главное_Меню.ResumeLayout(false);
 			this.Главное_Меню.PerformLayout();
 			this.Контекстное_Меню_Поля_Данных.ResumeLayout(false);
+			this.Группа_Полей.ResumeLayout(false);
+			this.Группа_Полей.PerformLayout();
 			this.ResumeLayout(false);
 			this.PerformLayout();
 
@@ -618,6 +632,7 @@
 		private System.Windows.Forms.ToolStripSeparator toolStripMenuItem2;
 		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_В_Виде_Json;
 		private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
+		private System.Windows.Forms.GroupBox Группа_Полей;
 	}
 }
 
