@@ -77,5 +77,28 @@ namespace Секреты
 		{
 			return string.Compare(Первая.Имя, Вторая.Имя, ignoreCase: true);
 		}
+
+
+
+
+		/// <summary>
+		/// Возвращает представление Группы в виде JSON строки
+		/// </summary>
+		public string Получить_В_Виде_Json_Строки()
+		{
+			return JsonConvert.SerializeObject(this, Formatting.Indented);
+		}
+
+		/// <summary>
+		/// Устанавливает поля Группы из JSON строки
+		/// </summary>
+		public void Установить_Из_Json_Строки(string Json_Строка)
+		{
+			var группа = JsonConvert.DeserializeObject<Группа>(Json_Строка);
+
+			Id = группа.Id;
+			Имя = группа.Имя;
+			Записи = группа.Записи;
+		}
 	}
 }
