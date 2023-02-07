@@ -1,11 +1,12 @@
 ﻿using Newtonsoft.Json;
+using System;
 
 namespace Секреты
 {
 	/// <summary>
-	/// Параметры генерирования пароля
+	/// Генерирование Пароля
 	/// </summary>
-	public partial class Параметры_Генерирования_Пароля
+	public partial class Генерирование_Пароля
 	{
 		/// <summary>
 		/// Длина
@@ -16,7 +17,7 @@ namespace Секреты
 		/// 95 знаков алфавита ^ 80 = 1.7 * 10^158 - вариаций больше, чем в 512-ти битах
 		/// </remarks>
 		[JsonProperty("Length")]
-		public int Длина { get; set; } = 80;
+		public Int32 Длина { get; set; } = 80;
 
 
 
@@ -53,11 +54,16 @@ namespace Секреты
 
 
 
+		/// Проблемные по умолчанию отключены
+
+
+
+
 		/// <summary>
 		/// Подчёркивание
 		/// </summary>
 		[JsonProperty("Underline")]
-		public bool Подчёркивание { get; set; } = true;
+		public bool Подчёркивание { get; set; } = false;
 
 
 
@@ -66,12 +72,7 @@ namespace Секреты
 		/// Специальные
 		/// </summary>
 		[JsonProperty("Special")]
-		public bool Специальные { get; set; } = true;
-
-
-
-
-		/// Проблемные по умолчанию отключены
+		public bool Специальные { get; set; } = false;
 
 
 
