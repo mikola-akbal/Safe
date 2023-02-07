@@ -11,13 +11,13 @@ namespace Секреты
 	public partial class Группа
 	{
 		/// <summary>
-		/// Id группы
+		/// Id Группы
 		/// </summary>
 		[JsonProperty("Id")]
 		public Guid Id { get; set; }
 
 		/// <summary>
-		/// Имя группы
+		/// Имя Группы
 		/// </summary>
 		[JsonProperty("Name")]
 		public string Имя { get; set; }
