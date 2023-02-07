@@ -1,0 +1,31 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using Newtonsoft.Json;
+
+namespace Секреты
+{
+	/// <summary>
+	/// Группа
+	/// </summary>
+	public partial class Группа
+	{
+		/// <summary>
+		/// Id группы
+		/// </summary>
+		[JsonProperty("Id")]
+		public Guid Id { get; set; }
+
+		/// <summary>
+		/// Имя группы
+		/// </summary>
+		[JsonProperty("Name")]
+		public string Имя { get; set; }
+
+		/// <summary>
+		/// Записи
+		/// </summary>
+		[JsonProperty("Entries")]
+		public List<Запись> Записи { get; set; } = new List<Запись>();
+	}
+}
