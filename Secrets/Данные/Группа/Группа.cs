@@ -16,11 +16,17 @@ namespace Секреты
 		[JsonProperty("Id")]
 		public Guid Id { get; set; }
 
+
+
+
 		/// <summary>
 		/// Имя Группы
 		/// </summary>
 		[JsonProperty("Name")]
 		public string Имя { get; set; }
+
+
+
 
 		/// <summary>
 		/// Записи
