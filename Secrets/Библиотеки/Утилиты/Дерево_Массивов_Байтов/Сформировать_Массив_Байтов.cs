@@ -1,10 +1,6 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace Секреты
+namespace Утилиты
 {
 	public partial class Дерево_Массивов_Байтов
 	{
