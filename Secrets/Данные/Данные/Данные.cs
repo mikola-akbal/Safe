@@ -10,7 +10,7 @@ namespace Секреты
 	public partial class Данные
 	{
 		/// <summary>
-		/// Время последнего сохранения
+		/// Время последнего сохранения - UTC
 		/// </summary>
 		[JsonProperty("Last_Save")]
 		public DateTime Последнее_Сохранение { get; set; }
