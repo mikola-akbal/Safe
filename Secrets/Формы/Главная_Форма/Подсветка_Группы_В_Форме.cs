@@ -4,7 +4,7 @@ namespace Секреты
 {
 	public partial class Главная_Форма
 	{
-		private void Подсветка_Группы(Группа Группа)
+		private void Подсветка_Группы_В_Форме(Группа Группа)
 		{
 			if (Группа == null)
 			{

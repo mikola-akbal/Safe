@@ -28,14 +28,21 @@ using System.Runtime.InteropServices;
 //      Дополнительный номер версии
 //      Номер сборки
 //      Редакция
-//
+
 // Можно задать все значения или принять номера сборки и редакции по умолчанию 
 // используя "*", как показано ниже:
 // [assembly: AssemblyVersion("1.0.*")]
 
+// Version information for an assembly consists of the following four values:
+// Major Version
+// Minor Version
+// Build Number
+// Revision
+
 /// При любом изменении формата Хранилища - увеличиваем Major
 /// Minor не используем
 /// Изменения функциональности - увеличиваем Revision
-[assembly: AssemblyVersion("4.0.0.0")]
+
+[assembly: AssemblyVersion("4.0.0.1")]
 
 //[assembly: AssemblyFileVersion("1.0.0.0")]

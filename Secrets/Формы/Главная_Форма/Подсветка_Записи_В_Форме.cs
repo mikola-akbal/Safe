@@ -4,7 +4,7 @@ namespace Секреты
 {
 	public partial class Главная_Форма
 	{
-		private void Подсветка_Записи(Запись Запись)
+		private void Подсветка_Записи_В_Форме(Запись Запись)
 		{
 			if (Запись == null)
 			{
