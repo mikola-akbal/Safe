@@ -32,7 +32,7 @@ namespace Секреты
 		/// Записи
 		/// </summary>
 		[JsonProperty("Entries")]
-		public readonly List<Запись> Записи;
+		public List<Запись> Записи { get; set; }
 
 
 
