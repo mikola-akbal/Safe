@@ -1,7 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using Newtonsoft.Json;
 
 namespace Секреты
 {
@@ -13,7 +12,6 @@ namespace Секреты
 		/// <summary>
 		/// Id Группы
 		/// </summary>
-		[JsonProperty("Id")]
 		public Guid Id { get; set; }
 
 
@@ -22,7 +20,6 @@ namespace Секреты
 		/// <summary>
 		/// Имя Группы
 		/// </summary>
-		[JsonProperty("Name")]
 		public string Имя { get; set; }
 
 
@@ -31,7 +28,6 @@ namespace Секреты
 		/// <summary>
 		/// Записи
 		/// </summary>
-		[JsonProperty("Entries")]
 		public List<Запись> Записи { get; set; }
 
 

@@ -1,6 +1,5 @@
 ﻿using System;
 using System.Collections.Generic;
-using Newtonsoft.Json;
 
 namespace Секреты
 {
@@ -12,7 +11,6 @@ namespace Секреты
 		/// <summary>
 		/// Время последнего сохранения - UTC
 		/// </summary>
-		[JsonProperty("Last_Save")]
 		public DateTime Последнее_Сохранение { get; set; }
 
 
@@ -21,7 +19,6 @@ namespace Секреты
 		/// <summary>
 		/// Группы
 		/// </summary>
-		[JsonProperty("Groups")]
 		public List<Группа> Группы { get; set; }
 
 

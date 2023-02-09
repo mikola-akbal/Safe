@@ -1,5 +1,4 @@
 ﻿using System;
-using Newtonsoft.Json;
 
 namespace Секреты
 {
@@ -11,7 +10,6 @@ namespace Секреты
 		/// <summary>
 		/// Id Записи
 		/// </summary>
-		[JsonProperty("Id")]
 		public Guid Id { get; set; }
 
 
@@ -20,7 +18,6 @@ namespace Секреты
 		/// <summary>
 		/// Имя Записи
 		/// </summary>
-		[JsonProperty("Name")]
 		public string Имя { get; set; }
 
 
@@ -29,7 +26,6 @@ namespace Секреты
 		/// <summary>
 		/// Логин
 		/// </summary>
-		[JsonProperty("Login")]
 		public string Логин { get; set; }
 
 
@@ -38,7 +34,6 @@ namespace Секреты
 		/// <summary>
 		/// Пароль
 		/// </summary>
-		[JsonProperty("Password")]
 		public string Пароль { get; set; }
 
 
@@ -47,7 +42,6 @@ namespace Секреты
 		/// <summary>
 		/// Электронная почта
 		/// </summary>
-		[JsonProperty("Email")]
 		public string Email { get; set; }
 
 
@@ -56,7 +50,6 @@ namespace Секреты
 		/// <summary>
 		/// Телефон
 		/// </summary>
-		[JsonProperty("Phone")]
 		public string Телефон { get; set; }
 
 
@@ -65,7 +58,6 @@ namespace Секреты
 		/// <summary>
 		/// Серийный номер
 		/// </summary>
-		[JsonProperty("Serial")]
 		public string Серийный_Номер { get; set; }
 
 
@@ -74,7 +66,6 @@ namespace Секреты
 		/// <summary>
 		/// URL
 		/// </summary>
-		[JsonProperty("URL")]
 		public string URL { get; set; }
 
 
@@ -83,7 +74,6 @@ namespace Секреты
 		/// <summary>
 		/// Информация
 		/// </summary>
-		[JsonProperty("Information")]
 		public string Информация { get; set; }
 
 
@@ -92,7 +82,6 @@ namespace Секреты
 		/// <summary>
 		/// Параметры генерирования пароля
 		/// </summary>
-		[JsonProperty("Generate_Password_Parameters")]
 		public Генерирование_Пароля Генерирование_Пароля { get; set; } = new Генерирование_Пароля();
 	}
 }
