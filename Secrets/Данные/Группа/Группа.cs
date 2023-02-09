@@ -32,6 +32,23 @@ namespace Секреты
 		/// Записи
 		/// </summary>
 		[JsonProperty("Entries")]
-		public List<Запись> Записи { get; set; } = new List<Запись>();
+		public readonly List<Запись> Записи;
+
+
+
+
+		public Группа()
+		{
+			Записи = new List<Запись>();
+		}
+
+
+
+
+		/// <param name="Начальная_Ёмкость">Начальная ёмкость списка записей</param>
+		public Группа(int Начальная_Ёмкость)
+		{
+			Записи = new List<Запись>(capacity: Начальная_Ёмкость);
+		}
 	}
 }
