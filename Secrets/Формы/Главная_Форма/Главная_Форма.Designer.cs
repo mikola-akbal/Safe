@@ -36,8 +36,6 @@
 			this.Пункт_Меню_Выход = new System.Windows.Forms.ToolStripMenuItem();
 			this.Пункт_Меню_Данные = new System.Windows.Forms.ToolStripMenuItem();
 			this.Пункт_Меню_Добавить_Группу_2 = new System.Windows.Forms.ToolStripMenuItem();
-			this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
-			this.Пункт_Меню_В_Виде_Json = new System.Windows.Forms.ToolStripMenuItem();
 			this.Пункт_Меню_Пароль = new System.Windows.Forms.ToolStripMenuItem();
 			this.Пункт_Меню_Изменить_Пароль = new System.Windows.Forms.ToolStripMenuItem();
 			this.Пункт_Меню_Справка = new System.Windows.Forms.ToolStripMenuItem();
@@ -127,9 +125,7 @@
 			// Пункт_Меню_Данные
 			// 
 			this.Пункт_Меню_Данные.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.Пункт_Меню_Добавить_Группу_2,
-            this.toolStripMenuItem2,
-            this.Пункт_Меню_В_Виде_Json});
+            this.Пункт_Меню_Добавить_Группу_2});
 			this.Пункт_Меню_Данные.Name = "Пункт_Меню_Данные";
 			this.Пункт_Меню_Данные.Size = new System.Drawing.Size(62, 19);
 			this.Пункт_Меню_Данные.Text = "Данные";
@@ -137,21 +133,9 @@
 			// Пункт_Меню_Добавить_Группу_2
 			// 
 			this.Пункт_Меню_Добавить_Группу_2.Name = "Пункт_Меню_Добавить_Группу_2";
-			this.Пункт_Меню_Добавить_Группу_2.Size = new System.Drawing.Size(167, 22);
+			this.Пункт_Меню_Добавить_Группу_2.Size = new System.Drawing.Size(180, 22);
 			this.Пункт_Меню_Добавить_Группу_2.Text = "Добавить группу";
 			this.Пункт_Меню_Добавить_Группу_2.Click += new System.EventHandler(this.Пункт_Меню_Добавить_Группу_2_Click);
-			// 
-			// toolStripMenuItem2
-			// 
-			this.toolStripMenuItem2.Name = "toolStripMenuItem2";
-			this.toolStripMenuItem2.Size = new System.Drawing.Size(164, 6);
-			// 
-			// Пункт_Меню_В_Виде_Json
-			// 
-			this.Пункт_Меню_В_Виде_Json.Name = "Пункт_Меню_В_Виде_Json";
-			this.Пункт_Меню_В_Виде_Json.Size = new System.Drawing.Size(167, 22);
-			this.Пункт_Меню_В_Виде_Json.Text = "В виде Json";
-			this.Пункт_Меню_В_Виде_Json.Click += new System.EventHandler(this.Пункт_Меню_В_Виде_Json_Click);
 			// 
 			// Пункт_Меню_Пароль
 			// 
@@ -631,8 +615,6 @@
 		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Добавить_Группу;
 		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Данные;
 		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Добавить_Группу_2;
-		private System.Windows.Forms.ToolStripSeparator toolStripMenuItem2;
-		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_В_Виде_Json;
 		private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
 		private System.Windows.Forms.GroupBox Группа_Полей;
 	}
