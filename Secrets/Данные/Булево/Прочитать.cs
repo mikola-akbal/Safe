@@ -1,0 +1,37 @@
+﻿using System;
+
+namespace Секреты
+{
+	public static partial class Булево
+	{
+		/// <summary>
+		/// Читает и возвращает булево значение из массива байтов
+		/// </summary>
+		/// 
+		/// <remarks>
+		/// Один байт, содержащий 0x01 или 0x00
+		/// </remarks>
+		public static bool Прочитать(byte[] Массив_Булевых, ref Int32 Смещение)
+		{
+			byte Значение = Массив_Булевых[Смещение];
+
+			Смещение += sizeof(byte);
+
+
+
+
+			if (Значение == 0x01)
+			{
+				return true;
+			}
+			else if (Значение == 0x00)
+			{
+				return false;
+			}
+			else
+			{
+				throw new ArgumentException($"Значение = {Значение}");
+			}
+		}
+	}
+}
