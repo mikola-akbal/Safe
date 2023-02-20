@@ -7,37 +7,146 @@ namespace Секреты
 	{
 		private void Кнопка_Скопировать_Логин_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetText(Поле_Логина.Text);
+			string Текст = Поле_Логина.Text;
+
+			if (Текст == null ||
+				Текст == string.Empty)
+			{
+				Clipboard.Clear();
+
+				return;
+			}
+
+
+
+
+			Clipboard.SetText(Текст);
 		}
+
+
+
 
 		private void Кнопка_Скопировать_Email_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetText(Поле_Email.Text);
+			string Текст = Поле_Email.Text;
+
+			if (Текст == null ||
+				Текст == string.Empty)
+			{
+				Clipboard.Clear();
+
+				return;
+			}
+
+
+
+
+			Clipboard.SetText(Текст);
 		}
+
+
+
 
 		private void Кнопка_Скопировать_Пароль_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetText(Поле_Пароля.Text);
+			string Текст = Поле_Пароля.Text;
+
+			if (Текст == null ||
+				Текст == string.Empty)
+			{
+				Clipboard.Clear();
+
+				return;
+			}
+
+
+
+
+			Clipboard.SetText(Текст);
 		}
+
+
+
 
 		private void Кнопка_Скопировать_Серийный_Номер_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetText(Поле_Серийного_Номера.Text);
+			string Текст = Поле_Серийного_Номера.Text;
+
+			if (Текст == null ||
+				Текст == string.Empty)
+			{
+				Clipboard.Clear();
+
+				return;
+			}
+
+
+
+
+			Clipboard.SetText(Текст);
 		}
+
+
+
 
 		private void Кнопка_Скопировать_Телефон_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetText(Поле_Телефона.Text);
+			string Текст = Поле_Телефона.Text;
+
+			if (Текст == null ||
+				Текст == string.Empty)
+			{
+				Clipboard.Clear();
+
+				return;
+			}
+
+
+
+
+			Clipboard.SetText(Текст);
 		}
+
+
+
 
 		private void Кнопка_Скопировать_URL_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetText(Поле_URL.Text);
+			string Текст = Поле_URL.Text;
+
+			if (Текст == null ||
+				Текст == string.Empty)
+			{
+				Clipboard.Clear();
+
+				return;
+			}
+
+
+
+
+			Clipboard.SetText(Текст);
 		}
+
+
+
 
 		private void Кнопка_Скопировать_Информацию_Click(object sender, EventArgs e)
 		{
-			Clipboard.SetText(Поле_Информации.Text);
+			string Текст = Поле_Информации.Text;
+
+			if (Текст == null ||
+				Текст == string.Empty)
+			{
+				Clipboard.Clear();
+
+				return;
+			}
+
+
+
+
+			Clipboard.SetText(Текст);
 		}
 	}
 }
