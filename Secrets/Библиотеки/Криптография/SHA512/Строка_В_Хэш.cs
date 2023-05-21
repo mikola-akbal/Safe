@@ -2,22 +2,29 @@
 
 namespace Криптография
 {
-	public partial class SHA256
+	public
+	static
+	partial
+	class
+	SHA512
 	{
 		/// <summary>
-		/// Возвращает хэш SHA256, сформированный из шестнадцатеричной строки.
-		/// Строка должна иметь длину 64 знака и содержать только шестнадцатеричные цифры.
+		/// Возвращает хэш SHA512, сформированный из шестнадцатеричной строки.
+		/// Строка должна иметь длину 128 знаков и содержать только шестнадцатеричные цифры.
 		/// </summary>
-		public static byte[] Строку_В_Хэш(string Строка)
+		public
+		static
+		byte[]
+		Строка_В_Хэш(string Строка)
 		{
 			if (Строка == null)
 			{
 				throw new ArgumentNullException("Строка == null");
 			}
 
-			if (Строка.Length != 64)
+			if (Строка.Length != 128)
 			{
-				throw new ArgumentOutOfRangeException($"Строка.Length ({Строка.Length}) != 64");
+				throw new ArgumentOutOfRangeException($"Строка.Length ({Строка.Length}) != 128");
 			}
 
 
