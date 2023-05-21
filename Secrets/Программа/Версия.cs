@@ -9,9 +9,12 @@ namespace Секреты
 		private static Version Поле_Версии;
 
 		/// <summary>
-		/// Версия Клиента
+		/// Версия
 		/// </summary>
-		public static Version Версия
+		public
+		static
+		Version
+		Версия
 		{
 			get
 			{
