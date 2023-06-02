@@ -1,8 +1,15 @@
 ﻿using System;
 
+
+
+
 namespace Секреты
 {
-	public static partial class Строка
+	public
+	static
+	partial
+	class
+	Строка
 	{
 		/// <summary>
 		/// Читает и возвращает строку из массива байтов
@@ -11,7 +18,14 @@ namespace Секреты
 		/// <remarks>
 		/// В случае строки нулевой длины возвращает null
 		/// </remarks>
-		public static string Прочитать(byte[] Массив_Байтов, ref Int32 Смещение)
+		public
+		static
+		string
+		Прочитать
+		(
+			byte[] Массив_Байтов,
+			ref Int32 Смещение
+		)
 		{
 			Int32 Длина_В_Знаках_UTF_16_LE = BitConverter.ToInt32(Массив_Байтов, startIndex: Смещение);
 
