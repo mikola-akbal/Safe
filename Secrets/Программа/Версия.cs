@@ -2,11 +2,24 @@
 using System.IO;
 using System.Reflection;
 
+
+
+
 namespace Секреты
 {
-	public static partial class Программа
+	public
+	static
+	partial
+	class
+	Программа
 	{
-		private static Version Поле_Версии;
+		private
+		static
+		Version
+		Поле_Версии;
+
+
+
 
 		/// <summary>
 		/// Версия

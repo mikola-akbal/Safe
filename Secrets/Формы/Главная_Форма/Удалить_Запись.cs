@@ -1,11 +1,19 @@
 ﻿using System;
 using System.Windows.Forms;
 
+
+
+
 namespace Секреты
 {
-	public partial class Главная_Форма
+	public
+	partial
+	class
+	Главная_Форма
 	{
-		private void Удалить_Запись(Запись Запись)
+		private
+		void
+		Удалить_Запись(Запись Запись)
 		{
 			var Ответ = MessageBox.Show($"Удалить запись \"{Запись.Имя}\"?", "Вопрос", MessageBoxButtons.OKCancel, MessageBoxIcon.Question);
 

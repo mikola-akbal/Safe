@@ -3,7 +3,11 @@
 	/// <summary>
 	/// Файл
 	/// </summary>
-	public static partial class Файл
+	public
+	static
+	partial
+	class
+	Файл
 	{
 
 	}

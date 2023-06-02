@@ -1,8 +1,14 @@
 ﻿using System.Windows.Forms;
 
+
+
+
 namespace Секреты
 {
-	public partial class Главная_Форма
+	public
+	partial
+	class
+	Главная_Форма
 	{
 		/// <summary>
 		/// Находит Главную Форму, если она есть - вызов главным потоком.

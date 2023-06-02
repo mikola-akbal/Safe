@@ -1,8 +1,15 @@
 ﻿using System;
 
+
+
+
 namespace Секреты
 {
-	public static partial class Булево
+	public
+	static
+	partial
+	class
+	Булево
 	{
 		/// <summary>
 		/// Помещает булево значение в массив байтов
@@ -11,7 +18,15 @@ namespace Секреты
 		/// <remarks>
 		/// Один байт, содержащий 0x01 или 0x00
 		/// </remarks>
-		public static void Поместить(byte[] Массив_Байтов, ref Int32 Смещение, bool Значение)
+		public
+		static
+		void
+		Поместить
+		(
+			byte[] Массив_Байтов,
+			ref Int32 Смещение,
+			bool Значение
+		)
 		{
 			if (Значение)
 			{

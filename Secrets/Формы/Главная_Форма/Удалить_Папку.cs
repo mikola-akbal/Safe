@@ -6,7 +6,10 @@ using System.Windows.Forms;
 
 namespace Секреты
 {
-	public partial class Главная_Форма
+	public
+	partial
+	class
+	Главная_Форма
 	{
 		private
 		void

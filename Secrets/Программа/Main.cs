@@ -1,9 +1,16 @@
 ﻿using System;
 using System.Windows.Forms;
 
+
+
+
 namespace Секреты
 {
-	public static partial class Программа
+	public
+	static
+	partial
+	class
+	Программа
 	{
 		/// <summary>
 		/// Главная точка входа для приложения

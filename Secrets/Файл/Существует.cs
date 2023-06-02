@@ -1,13 +1,23 @@
 ﻿using System.IO;
 
+
+
+
 namespace Секреты
 {
-	public static partial class Файл
+	public
+	static
+	partial
+	class
+	Файл
 	{
 		/// <summary>
-		/// Существует ли файл?
+		/// Возвращает bool - существует ли файл?
 		/// </summary>
-		public static bool Существует()
+		public
+		static
+		bool
+		Существует()
 		{
 			if (File.Exists(Путь))
 			{

@@ -1,8 +1,15 @@
 ﻿using System;
 
+
+
+
 namespace Секреты
 {
-	public static partial class Неотрицательный_Int32
+	public
+	static
+	partial
+	class
+	Неотрицательный_Int32
 	{
 		/// <summary>
 		/// Читает и возвращает Неотрицательный Int32 из массива байтов
@@ -11,7 +18,14 @@ namespace Секреты
 		/// <remarks>
 		/// Проверяет неотрицателен ли прочитанный Int32
 		/// </remarks>
-		public static Int32 Прочитать(byte[] Массив_Байтов, ref Int32 Смещение)
+		public
+		static
+		Int32
+		Прочитать
+		(
+			byte[] Массив_Байтов,
+			ref Int32 Смещение
+		)
 		{
 			Int32 Значение = BitConverter.ToInt32(Массив_Байтов, startIndex: Смещение);
 

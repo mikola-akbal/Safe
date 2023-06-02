@@ -1,6 +1,9 @@
 ﻿namespace Секреты
 {
-	public partial class Главная_Форма
+	public
+	partial
+	class
+	Главная_Форма
 	{
 		private void Вывести_Последнее_Сохранение()
 		{

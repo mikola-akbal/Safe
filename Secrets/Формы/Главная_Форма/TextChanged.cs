@@ -1,8 +1,14 @@
 ﻿using System;
 
+
+
+
 namespace Секреты
 {
-	public partial class Главная_Форма
+	public
+	partial
+	class
+	Главная_Форма
 	{
 		private void Поле_Имени_TextChanged(object sender, EventArgs e)
 		{

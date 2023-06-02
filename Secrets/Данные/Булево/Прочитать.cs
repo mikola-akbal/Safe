@@ -1,8 +1,15 @@
 ﻿using System;
 
+
+
+
 namespace Секреты
 {
-	public static partial class Булево
+	public
+	static
+	partial
+	class
+	Булево
 	{
 		/// <summary>
 		/// Читает и возвращает булево значение из массива байтов
@@ -11,7 +18,14 @@ namespace Секреты
 		/// <remarks>
 		/// Один байт, содержащий 0x01 или 0x00
 		/// </remarks>
-		public static bool Прочитать(byte[] Массив_Булевых, ref Int32 Смещение)
+		public
+		static
+		bool
+		Прочитать
+		(
+			byte[] Массив_Булевых,
+			ref Int32 Смещение
+		)
 		{
 			byte Значение = Массив_Булевых[Смещение];
 

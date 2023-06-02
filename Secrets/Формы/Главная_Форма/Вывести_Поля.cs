@@ -1,6 +1,9 @@
 ﻿namespace Секреты
 {
-	public partial class Главная_Форма
+	public
+	partial
+	class
+	Главная_Форма
 	{
 		/// <summary>
 		/// Флаг, показывающий, что идёт выведение полей.

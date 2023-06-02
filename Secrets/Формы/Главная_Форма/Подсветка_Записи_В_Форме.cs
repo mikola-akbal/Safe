@@ -1,8 +1,14 @@
 ﻿using System.Drawing;
 
+
+
+
 namespace Секреты
 {
-	public partial class Главная_Форма
+	public
+	partial
+	class
+	Главная_Форма
 	{
 		private void Подсветка_Записи_В_Форме(Запись Запись)
 		{

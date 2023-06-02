@@ -3,9 +3,16 @@ using System.IO;
 using Криптография;
 using System;
 
+
+
+
 namespace Секреты
 {
-	public static partial class Файл
+	public
+	static
+	partial
+	class
+	Файл
 	{
 		/// <summary>
 		/// Читает и возвращает Данные из Файла

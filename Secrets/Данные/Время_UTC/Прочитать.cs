@@ -1,13 +1,27 @@
 ﻿using System;
 
+
+
+
 namespace Секреты
 {
-	public static partial class Время_UTC
+	public
+	static
+	partial
+	class
+	Время_UTC
 	{
 		/// <summary>
 		/// Читает и возвращает Время UTC из массива байтов
 		/// </summary>
-		public static DateTime Прочитать(byte[] Массив_Байтов, ref Int32 Смещение)
+		public
+		static
+		DateTime
+		Прочитать
+		(
+			byte[] Массив_Байтов,
+			ref Int32 Смещение
+		)
 		{
 			Int64 Тики;
 

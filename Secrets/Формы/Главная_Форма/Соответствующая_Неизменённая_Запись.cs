@@ -1,6 +1,9 @@
 ﻿namespace Секреты
 {
-	public partial class Главная_Форма
+	public
+	partial
+	class
+	Главная_Форма
 	{
 		private Запись Соответствующая_Неизменённая_Запись(Запись Запись)
 		{

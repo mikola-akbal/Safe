@@ -1,6 +1,9 @@
 ﻿namespace Секреты
 {
-	public partial class Главная_Форма
+	public
+	partial
+	class
+	Главная_Форма
 	{
 		private void Подсветка_Данных_В_Форме()
 		{

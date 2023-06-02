@@ -1,8 +1,13 @@
 ﻿namespace Секреты
 {
-	public partial class Главная_Форма
+	public
+	partial
+	class
+	Главная_Форма
 	{
-		private void Сохранить()
+		private
+		void
+		Сохранить()
 		{
 			Данные.Сортировать_По_Алфавиту();
 

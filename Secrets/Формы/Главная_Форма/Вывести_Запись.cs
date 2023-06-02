@@ -2,9 +2,15 @@
 using System.Drawing;
 using System.Windows.Forms;
 
+
+
+
 namespace Секреты
 {
-	public partial class Главная_Форма
+	public
+	partial
+	class
+	Главная_Форма
 	{
 		private void Вывести_Запись(TreeNode Узел_Папки, Запись Запись)
 		{

@@ -1,8 +1,14 @@
 ﻿using System.Drawing;
 
+
+
+
 namespace Секреты
 {
-	public partial class Главная_Форма
+	public
+	partial
+	class
+	Главная_Форма
 	{
 		private readonly Color Цвет_Изменений_Нет = Color.LightGreen;
 		private readonly Color Цвет_Есть_Изменения = Color.LightPink;

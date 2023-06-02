@@ -4,9 +4,16 @@ using System.IO;
 using Криптография;
 using Утилиты;
 
+
+
+
 namespace Секреты
 {
-	public static partial class Файл
+	public
+	static
+	partial
+	class
+	Файл
 	{
 		/// <summary>
 		/// Сохраняет Данные в Файл
@@ -15,7 +22,14 @@ namespace Секреты
 		/// <remarks>
 		/// Устанавливает время последнего сохранения в сейчас
 		/// </remarks>
-		public static void Сохранить(Данные Данные, string Пароль)
+		public
+		static
+		void
+		Сохранить
+		(
+			Данные Данные,
+			string Пароль
+		)
 		{
 			byte[] Байты_Major = Неотрицательный_Int32.В_Массив_Байтов(Программа.Версия.Major);
 

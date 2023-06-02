@@ -1,13 +1,23 @@
 ﻿using System;
 
+
+
+
 namespace Секреты
 {
-	public static partial class Время_UTC
+	public
+	static
+	partial
+	class
+	Время_UTC
 	{
 		/// <summary>
 		/// Возвращает Время UTC как массив байтов
 		/// </summary>
-		public static byte[] В_Массив_Байтов(DateTime Время)
+		public
+		static
+		byte[]
+		В_Массив_Байтов(DateTime Время)
 		{
 			if (Время.Kind != DateTimeKind.Utc)
 			{

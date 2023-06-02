@@ -1,5 +1,8 @@
 ﻿using System;
 
+
+
+
 namespace Секреты
 {
 	/// <summary>
@@ -9,7 +12,11 @@ namespace Секреты
 	/// <remarks>
 	/// Неотрицательный диапазон Int32
 	/// </remarks>
-	public static partial class Неотрицательный_Int32
+	public
+	static
+	partial
+	class
+	Неотрицательный_Int32
 	{
 
 	}
