@@ -1,6 +1,9 @@
 ﻿namespace Секреты
 {
-	public partial class Генерирование_Пароля
+	public
+	partial
+	class
+	Генерирование_Пароля
 	{
 		/// <summary>
 		/// Проверяет одинаковое ли Генерирование Пароля

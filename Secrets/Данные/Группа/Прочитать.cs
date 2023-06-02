@@ -1,9 +1,15 @@
 ﻿using System;
 using Утилиты;
 
+
+
+
 namespace Секреты
 {
-	public partial class Группа
+	public
+	partial
+	class
+	Группа
 	{
 		/// <summary>
 		/// Читает и возвращает Группу из массива байтов

@@ -6,7 +6,10 @@ using Утилиты;
 
 namespace Секреты
 {
-	public partial class Генерирование_Пароля
+	public
+	partial
+	class
+	Генерирование_Пароля
 	{
 		/// <summary>
 		/// Возвращает Генерирование Пароля в виде дерева байтов

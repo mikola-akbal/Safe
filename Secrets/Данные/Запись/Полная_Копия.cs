@@ -1,8 +1,14 @@
 ﻿using System;
 
+
+
+
 namespace Секреты
 {
-	public partial class Запись
+	public
+	partial
+	class
+	Запись
 	{
 		/// <summary>
 		/// Возвращает полную копию этой Записи

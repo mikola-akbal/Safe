@@ -1,11 +1,17 @@
 ﻿using System;
 
+
+
+
 namespace Секреты
 {
 	/// <summary>
 	/// Запись
 	/// </summary>
-	public partial class Запись
+	public
+	partial
+	class
+	Запись
 	{
 		/// <summary>
 		/// Id Записи

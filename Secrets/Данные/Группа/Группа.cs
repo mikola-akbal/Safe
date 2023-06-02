@@ -2,12 +2,18 @@
 using System.Collections.Generic;
 using System.Linq;
 
+
+
+
 namespace Секреты
 {
 	/// <summary>
 	/// Группа
 	/// </summary>
-	public partial class Группа
+	public
+	partial
+	class
+	Группа
 	{
 		/// <summary>
 		/// Id Группы

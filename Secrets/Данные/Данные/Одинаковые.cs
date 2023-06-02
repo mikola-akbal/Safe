@@ -3,9 +3,15 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Windows.Forms;
 
+
+
+
 namespace Секреты
 {
-	public partial class Данные
+	public
+	partial
+	class
+	Данные
 	{
 		/// <summary>
 		/// Проверяет одинаковы ли данные

@@ -1,8 +1,14 @@
 ﻿using System;
 
+
+
+
 namespace Секреты
 {
-	public partial class Генерирование_Пароля
+	public
+	partial
+	class
+	Генерирование_Пароля
 	{
 		/// <summary>
 		/// Возвращает полную копию этого Генерирования Пароля

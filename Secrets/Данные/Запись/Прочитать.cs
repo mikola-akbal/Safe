@@ -1,14 +1,27 @@
 ﻿using System;
 using Утилиты;
 
+
+
+
 namespace Секреты
 {
-	public partial class Запись
+	public
+	partial
+	class
+	Запись
 	{
 		/// <summary>
 		/// Читает и возвращает Запись из массива байтов
 		/// </summary>
-		public static Запись Прочитать(byte[] Массив_Байтов, ref Int32 Смещение)
+		public
+		static
+		Запись
+		Прочитать
+		(
+			byte[] Массив_Байтов,
+			ref Int32 Смещение
+		)
 		{
 			var Запись = new Запись();
 

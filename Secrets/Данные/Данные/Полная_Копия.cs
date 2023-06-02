@@ -1,9 +1,15 @@
 ﻿using System;
 using System.Collections.Generic;
 
+
+
+
 namespace Секреты
 {
-	public partial class Данные
+	public
+	partial
+	class
+	Данные
 	{
 		/// <summary>
 		/// Возвращает полную копию этих Данных

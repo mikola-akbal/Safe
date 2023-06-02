@@ -2,9 +2,15 @@
 using System.Collections.Generic;
 using System.Linq;
 
+
+
+
 namespace Секреты
 {
-	public partial class Группа
+	public
+	partial
+	class
+	Группа
 	{
 		public void Сортировать_По_Алфавиту()
 		{

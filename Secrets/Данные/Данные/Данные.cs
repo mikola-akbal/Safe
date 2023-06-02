@@ -1,12 +1,18 @@
 ﻿using System;
 using System.Collections.Generic;
 
+
+
+
 namespace Секреты
 {
 	/// <summary>
 	/// Данные
 	/// </summary>
-	public partial class Данные
+	public
+	partial
+	class
+	Данные
 	{
 		/// <summary>
 		/// Время последнего сохранения - UTC

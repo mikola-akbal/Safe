@@ -1,11 +1,17 @@
 ﻿using System;
 
+
+
+
 namespace Секреты
 {
 	/// <summary>
 	/// Генерирование Пароля
 	/// </summary>
-	public partial class Генерирование_Пароля
+	public
+	partial
+	class
+	Генерирование_Пароля
 	{
 		/// <summary>
 		/// Длина

@@ -7,7 +7,10 @@ using Утилиты;
 
 namespace Секреты
 {
-	public partial class Группа
+	public
+	partial
+	class
+	Группа
 	{
 		/// <summary>
 		/// Возвращает Группу в виде дерева байтов
