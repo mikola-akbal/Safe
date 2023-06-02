@@ -1,6 +1,5 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
 
 
 
@@ -8,15 +7,15 @@ using System.Linq;
 namespace Секреты
 {
 	/// <summary>
-	/// Группа
+	/// Папка
 	/// </summary>
 	public
 	partial
 	class
-	Группа
+	Папка
 	{
 		/// <summary>
-		/// Id Группы
+		/// Id Папки
 		/// </summary>
 		public Guid Id { get; set; }
 
@@ -24,7 +23,7 @@ namespace Секреты
 
 
 		/// <summary>
-		/// Имя Группы
+		/// Имя Папки
 		/// </summary>
 		public string Имя { get; set; }
 
@@ -39,7 +38,8 @@ namespace Секреты
 
 
 
-		public Группа()
+		public
+		Папка()
 		{
 			Записи = new List<Запись>();
 		}
@@ -48,7 +48,8 @@ namespace Секреты
 
 
 		/// <param name="Начальная_Ёмкость">Начальная ёмкость списка Записей</param>
-		public Группа(int Начальная_Ёмкость)
+		public
+		Папка(int Начальная_Ёмкость)
 		{
 			Записи = new List<Запись>(capacity: Начальная_Ёмкость);
 		}

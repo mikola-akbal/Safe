@@ -1,6 +1,6 @@
 ﻿namespace Секреты
 {
-	partial class Форма_Имени_Группы
+	partial class Форма_Выбора_Папки
 	{
 		/// <summary>
 		/// Required designer variable.
@@ -28,34 +28,34 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			this.Поле_Имени = new System.Windows.Forms.TextBox();
-			this.Метка_Имени = new System.Windows.Forms.Label();
+			this.Метка_Выбора = new System.Windows.Forms.Label();
+			this.Папки = new System.Windows.Forms.TreeView();
 			this.Кнопка_OK = new System.Windows.Forms.Button();
 			this.Кнопка_Отмена = new System.Windows.Forms.Button();
 			this.SuspendLayout();
 			// 
-			// Поле_Имени
+			// Метка_Выбора
 			// 
-			this.Поле_Имени.Location = new System.Drawing.Point(15, 29);
-			this.Поле_Имени.Name = "Поле_Имени";
-			this.Поле_Имени.Size = new System.Drawing.Size(370, 24);
-			this.Поле_Имени.TabIndex = 0;
-			this.Поле_Имени.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.Поле_Имени_KeyPress);
+			this.Метка_Выбора.AutoSize = true;
+			this.Метка_Выбора.Location = new System.Drawing.Point(12, 9);
+			this.Метка_Выбора.Name = "Метка_Выбора";
+			this.Метка_Выбора.Size = new System.Drawing.Size(143, 17);
+			this.Метка_Выбора.TabIndex = 0;
+			this.Метка_Выбора.Text = "Выберите папку:";
 			// 
-			// Метка_Имени
+			// Папки
 			// 
-			this.Метка_Имени.AutoSize = true;
-			this.Метка_Имени.Location = new System.Drawing.Point(12, 9);
-			this.Метка_Имени.Name = "Метка_Имени";
-			this.Метка_Имени.Size = new System.Drawing.Size(107, 17);
-			this.Метка_Имени.TabIndex = 1;
-			this.Метка_Имени.Text = "Имя группы:";
+			this.Папки.Location = new System.Drawing.Point(15, 29);
+			this.Папки.Name = "Папки";
+			this.Папки.Size = new System.Drawing.Size(411, 262);
+			this.Папки.TabIndex = 1;
+			this.Папки.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.Папки_KeyPress);
 			// 
 			// Кнопка_OK
 			// 
-			this.Кнопка_OK.Location = new System.Drawing.Point(15, 68);
+			this.Кнопка_OK.Location = new System.Drawing.Point(14, 308);
 			this.Кнопка_OK.Name = "Кнопка_OK";
-			this.Кнопка_OK.Size = new System.Drawing.Size(129, 32);
+			this.Кнопка_OK.Size = new System.Drawing.Size(137, 29);
 			this.Кнопка_OK.TabIndex = 2;
 			this.Кнопка_OK.Text = "OK";
 			this.Кнопка_OK.UseVisualStyleBackColor = true;
@@ -63,32 +63,32 @@
 			// 
 			// Кнопка_Отмена
 			// 
-			this.Кнопка_Отмена.Location = new System.Drawing.Point(256, 68);
+			this.Кнопка_Отмена.Location = new System.Drawing.Point(290, 308);
 			this.Кнопка_Отмена.Name = "Кнопка_Отмена";
-			this.Кнопка_Отмена.Size = new System.Drawing.Size(129, 32);
+			this.Кнопка_Отмена.Size = new System.Drawing.Size(137, 29);
 			this.Кнопка_Отмена.TabIndex = 3;
 			this.Кнопка_Отмена.Text = "Отмена";
 			this.Кнопка_Отмена.UseVisualStyleBackColor = true;
 			this.Кнопка_Отмена.Click += new System.EventHandler(this.Кнопка_Отмена_Click);
 			// 
-			// Форма_Имени_Группы
+			// Форма_Выбора_Папки
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(401, 118);
+			this.ClientSize = new System.Drawing.Size(442, 352);
 			this.Controls.Add(this.Кнопка_Отмена);
 			this.Controls.Add(this.Кнопка_OK);
-			this.Controls.Add(this.Метка_Имени);
-			this.Controls.Add(this.Поле_Имени);
+			this.Controls.Add(this.Папки);
+			this.Controls.Add(this.Метка_Выбора);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.MaximizeBox = false;
 			this.MinimizeBox = false;
-			this.Name = "Форма_Имени_Группы";
+			this.Name = "Форма_Выбора_Папки";
 			this.ShowInTaskbar = false;
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Имя группы";
+			this.Text = "Выберите папку";
 			this.ResumeLayout(false);
 			this.PerformLayout();
 
@@ -96,8 +96,8 @@
 
 		#endregion
 
-		private System.Windows.Forms.TextBox Поле_Имени;
-		private System.Windows.Forms.Label Метка_Имени;
+		private System.Windows.Forms.Label Метка_Выбора;
+		private System.Windows.Forms.TreeView Папки;
 		private System.Windows.Forms.Button Кнопка_OK;
 		private System.Windows.Forms.Button Кнопка_Отмена;
 	}

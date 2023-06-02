@@ -207,14 +207,14 @@ namespace Секреты
 
 
 
-		private void Пункт_Меню_Добавить_Группу_Click(object sender, EventArgs e)
+		private void Пункт_Меню_Добавить_Папку_Click(object sender, EventArgs e)
 		{
-			Добавить_Группу();
+			Добавить_Папку();
 		}
 
-		private void Пункт_Меню_Добавить_Группу_2_Click(object sender, EventArgs e)
+		private void Пункт_Меню_Добавить_Папку_2_Click(object sender, EventArgs e)
 		{
-			Добавить_Группу();
+			Добавить_Папку();
 		}
 
 

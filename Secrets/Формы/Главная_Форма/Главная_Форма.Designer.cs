@@ -35,7 +35,7 @@
 			this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
 			this.Пункт_Меню_Выход = new System.Windows.Forms.ToolStripMenuItem();
 			this.Пункт_Меню_Данные = new System.Windows.Forms.ToolStripMenuItem();
-			this.Пункт_Меню_Добавить_Группу_2 = new System.Windows.Forms.ToolStripMenuItem();
+			this.Пункт_Меню_Добавить_Папку_2 = new System.Windows.Forms.ToolStripMenuItem();
 			this.Пункт_Меню_Пароль = new System.Windows.Forms.ToolStripMenuItem();
 			this.Пункт_Меню_Изменить_Пароль = new System.Windows.Forms.ToolStripMenuItem();
 			this.Пункт_Меню_Справка = new System.Windows.Forms.ToolStripMenuItem();
@@ -72,7 +72,7 @@
 			this.Метка_Последнего_Сохранения = new System.Windows.Forms.Label();
 			this.Поле_Данных = new System.Windows.Forms.TreeView();
 			this.Контекстное_Меню_Поля_Данных = new System.Windows.Forms.ContextMenuStrip(this.components);
-			this.Пункт_Меню_Добавить_Группу = new System.Windows.Forms.ToolStripMenuItem();
+			this.Пункт_Меню_Добавить_Папку = new System.Windows.Forms.ToolStripMenuItem();
 			this.Группа_Полей = new System.Windows.Forms.GroupBox();
 			this.Главное_Меню.SuspendLayout();
 			this.Контекстное_Меню_Поля_Данных.SuspendLayout();
@@ -125,17 +125,17 @@
 			// Пункт_Меню_Данные
 			// 
 			this.Пункт_Меню_Данные.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.Пункт_Меню_Добавить_Группу_2});
+            this.Пункт_Меню_Добавить_Папку_2});
 			this.Пункт_Меню_Данные.Name = "Пункт_Меню_Данные";
 			this.Пункт_Меню_Данные.Size = new System.Drawing.Size(62, 19);
 			this.Пункт_Меню_Данные.Text = "Данные";
 			// 
-			// Пункт_Меню_Добавить_Группу_2
+			// Пункт_Меню_Добавить_Папку_2
 			// 
-			this.Пункт_Меню_Добавить_Группу_2.Name = "Пункт_Меню_Добавить_Группу_2";
-			this.Пункт_Меню_Добавить_Группу_2.Size = new System.Drawing.Size(180, 22);
-			this.Пункт_Меню_Добавить_Группу_2.Text = "Добавить группу";
-			this.Пункт_Меню_Добавить_Группу_2.Click += new System.EventHandler(this.Пункт_Меню_Добавить_Группу_2_Click);
+			this.Пункт_Меню_Добавить_Папку_2.Name = "Пункт_Меню_Добавить_Папку_2";
+			this.Пункт_Меню_Добавить_Папку_2.Size = new System.Drawing.Size(180, 22);
+			this.Пункт_Меню_Добавить_Папку_2.Text = "Добавить папку";
+			this.Пункт_Меню_Добавить_Папку_2.Click += new System.EventHandler(this.Пункт_Меню_Добавить_Папку_2_Click);
 			// 
 			// Пункт_Меню_Пароль
 			// 
@@ -487,16 +487,16 @@
 			// Контекстное_Меню_Поля_Данных
 			// 
 			this.Контекстное_Меню_Поля_Данных.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.Пункт_Меню_Добавить_Группу});
+            this.Пункт_Меню_Добавить_Папку});
 			this.Контекстное_Меню_Поля_Данных.Name = "Контекстное_Меню_Поля_Данных";
 			this.Контекстное_Меню_Поля_Данных.Size = new System.Drawing.Size(168, 26);
 			// 
-			// Пункт_Меню_Добавить_Группу
+			// Пункт_Меню_Добавить_Папку
 			// 
-			this.Пункт_Меню_Добавить_Группу.Name = "Пункт_Меню_Добавить_Группу";
-			this.Пункт_Меню_Добавить_Группу.Size = new System.Drawing.Size(167, 22);
-			this.Пункт_Меню_Добавить_Группу.Text = "Добавить группу";
-			this.Пункт_Меню_Добавить_Группу.Click += new System.EventHandler(this.Пункт_Меню_Добавить_Группу_Click);
+			this.Пункт_Меню_Добавить_Папку.Name = "Пункт_Меню_Добавить_Папку";
+			this.Пункт_Меню_Добавить_Папку.Size = new System.Drawing.Size(167, 22);
+			this.Пункт_Меню_Добавить_Папку.Text = "Добавить папку";
+			this.Пункт_Меню_Добавить_Папку.Click += new System.EventHandler(this.Пункт_Меню_Добавить_Папку_Click);
 			// 
 			// Группа_Полей
 			// 
@@ -612,9 +612,9 @@
 		public System.Windows.Forms.Label Метка_Последнего_Сохранения;
 		private System.Windows.Forms.TreeView Поле_Данных;
 		private System.Windows.Forms.ContextMenuStrip Контекстное_Меню_Поля_Данных;
-		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Добавить_Группу;
+		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Добавить_Папку;
 		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Данные;
-		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Добавить_Группу_2;
+		private System.Windows.Forms.ToolStripMenuItem Пункт_Меню_Добавить_Папку_2;
 		private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
 		private System.Windows.Forms.GroupBox Группа_Полей;
 	}
