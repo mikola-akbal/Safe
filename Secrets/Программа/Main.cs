@@ -39,9 +39,9 @@ namespace Секреты
 
 
 
-			var Форма_Входа = new Форма_Входа();
+			var Form_Вход = new Form_Вход();
 
-			Форма_Входа.Show();
+			Form_Вход.Show();
 
 
 

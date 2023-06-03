@@ -1,6 +1,6 @@
 ﻿namespace Секреты
 {
-	partial class Форма_Генерирования_Пароля
+	partial class Form_Генерирование_Пароля
 	{
 		/// <summary>
 		/// Required designer variable.
@@ -203,7 +203,7 @@
 			this.Флажок_Подчёркивание.Text = "_";
 			this.Флажок_Подчёркивание.UseVisualStyleBackColor = true;
 			// 
-			// Форма_Генерирования_Пароля
+			// Form_Генерирование_Пароля
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -219,7 +219,7 @@
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.MaximizeBox = false;
 			this.MinimizeBox = false;
-			this.Name = "Форма_Генерирования_Пароля";
+			this.Name = "Form_Генерирование_Пароля";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.Text = "Генерирование пароля";
 			this.Группа_Символов.ResumeLayout(false);

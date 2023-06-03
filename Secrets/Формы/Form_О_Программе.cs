@@ -2,11 +2,14 @@
 using System.Text;
 using System.Windows.Forms;
 
+
+
+
 namespace Секреты
 {
-	public partial class Форма_О_Программе : Form
+	public partial class Form_О_Программе : Form
 	{
-		public Форма_О_Программе()
+		public Form_О_Программе()
 		{
 			InitializeComponent();
 

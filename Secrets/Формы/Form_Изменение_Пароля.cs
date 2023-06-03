@@ -1,16 +1,19 @@
 ﻿using System;
 using System.Windows.Forms;
 
+
+
+
 namespace Секреты
 {
-	public partial class Форма_Изменения_Пароля : Form
+	public partial class Form_Изменение_Пароля : Form
 	{
 		private string Текущий_Пароль { get; set; }
 
 
 
 
-		public Форма_Изменения_Пароля(string Текущий_Пароль)
+		public Form_Изменение_Пароля(string Текущий_Пароль)
 		{
 			InitializeComponent();
 

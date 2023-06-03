@@ -1,6 +1,6 @@
 ﻿namespace Секреты
 {
-	partial class Форма_Входа
+	partial class Form_Вход
 	{
 		/// <summary>
 		/// Required designer variable.
@@ -28,7 +28,7 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Форма_Входа));
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form_Вход));
 			this.EnterМетка_Пароля = new System.Windows.Forms.Label();
 			this.Поле_Пароля = new System.Windows.Forms.TextBox();
 			this.Кнопка_Войти = new System.Windows.Forms.Button();
@@ -75,7 +75,7 @@
 			this.Кнопка_Закрыть.UseVisualStyleBackColor = true;
 			this.Кнопка_Закрыть.Click += new System.EventHandler(this.Кнопка_Закрыть_Click);
 			// 
-			// Форма_Входа
+			// Form_Вход
 			// 
 			this.AcceptButton = this.Кнопка_Войти;
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
@@ -89,10 +89,10 @@
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
 			this.MaximizeBox = false;
-			this.Name = "Форма_Входа";
+			this.Name = "Form_Вход";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "Вход";
-			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Форма_Входа_FormClosed);
+			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Form_Вход_FormClosed);
 			this.ResumeLayout(false);
 			this.PerformLayout();
 

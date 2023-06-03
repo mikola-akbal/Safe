@@ -1,6 +1,6 @@
 ﻿namespace Секреты
 {
-	partial class Форма_О_Программе
+	partial class Form_О_Программе
 	{
 		/// <summary>
 		/// Required designer variable.
@@ -64,7 +64,7 @@
 			this.Поле_О_Программе.TabIndex = 4;
 			this.Поле_О_Программе.Text = "Текст в коде";
 			// 
-			// Форма_О_Программе
+			// Form_О_Программе
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -77,7 +77,7 @@
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.MaximizeBox = false;
 			this.MinimizeBox = false;
-			this.Name = "Форма_О_Программе";
+			this.Name = "Form_О_Программе";
 			this.ShowInTaskbar = false;
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.Text = "Про Секреты";

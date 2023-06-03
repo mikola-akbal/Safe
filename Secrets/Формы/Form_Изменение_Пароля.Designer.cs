@@ -1,6 +1,6 @@
 ﻿namespace Секреты
 {
-	partial class Форма_Изменения_Пароля
+	partial class Form_Изменение_Пароля
 	{
 		/// <summary>
 		/// Required designer variable.
@@ -115,7 +115,7 @@
 			this.Кнопка_Отмена.UseVisualStyleBackColor = true;
 			this.Кнопка_Отмена.Click += new System.EventHandler(this.Кнопка_Отмена_Click);
 			// 
-			// Форма_Изменения_Пароля
+			// Form_Изменение_Пароля
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -133,7 +133,7 @@
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.MaximizeBox = false;
 			this.MinimizeBox = false;
-			this.Name = "Форма_Изменения_Пароля";
+			this.Name = "Form_Изменение_Пароля";
 			this.ShowInTaskbar = false;
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.Text = "Сменить пароль";
