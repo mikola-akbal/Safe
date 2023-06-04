@@ -1,0 +1,61 @@
+﻿using System;
+
+
+
+
+namespace Секреты.Сущности
+{
+	/// <summary>
+	/// Строковый Секрет
+	/// </summary>
+	public
+	partial
+	class
+	Строковый_Секрет
+	{
+		/// <summary>
+		/// Id Строкового Секрета
+		/// </summary>
+		public
+		Guid
+		Id
+		{ get; set; }
+
+
+
+
+		/// <summary>
+		/// Имя Строкового Секрета
+		/// </summary>
+		public
+		string
+		Имя
+		{ get; set; }
+
+
+
+
+		/// <summary>
+		/// Значение Строкового Секрета
+		/// </summary>
+		public
+		string
+		Значение
+		{ get; set; }
+
+
+
+
+		/// <summary>
+		/// Генерирование Пароля, связанное со Строковым Секретом
+		/// </summary>
+		/// 
+		/// <remarks>
+		/// Опционально - может отсутствовать
+		/// </remarks>
+		public
+		Генерирование_Пароля
+		Генерирование_Пароля
+		{ get; set; }
+	}
+}
