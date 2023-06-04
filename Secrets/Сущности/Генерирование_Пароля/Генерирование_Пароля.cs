@@ -14,6 +14,17 @@ namespace Секреты.Сущности
 	Генерирование_Пароля
 	{
 		/// <summary>
+		/// Id Генерирования Пароля
+		/// </summary>
+		public
+		Guid
+		Id
+		{ get; set; }
+
+
+
+
+		/// <summary>
 		/// Длина
 		/// </summary>
 		/// 

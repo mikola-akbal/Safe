@@ -3,7 +3,7 @@
 
 
 
-namespace Секреты.Сущности
+namespace Секреты.Типы
 {
 	public
 	static
