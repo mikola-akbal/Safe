@@ -24,28 +24,6 @@ namespace Секреты
 
 
 
-			if (!Файл.Существует())
-			{
-				var Ответ = MessageBox.Show("Файл секретов не обнаружен. Создать пустой файл с пустым паролем?", "Вопрос", MessageBoxButtons.OKCancel, MessageBoxIcon.Question);
-
-				if (Ответ != DialogResult.OK)
-				{
-					return;
-				}
-
-				Файл.Создать_Пустой_Файл_С_Пустым_Паролем();
-			}
-
-
-
-
-			var Form_Вход = new Form_Вход();
-
-			Form_Вход.Show();
-
-
-
-
 			Application.Run();
 		}
 	}
