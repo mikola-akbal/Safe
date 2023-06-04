@@ -43,6 +43,6 @@ using System.Runtime.InteropServices;
 /// Minor не используем
 /// Изменения функциональности - увеличиваем Revision
 
-[assembly: AssemblyVersion("4.0.0.4")]
+[assembly: AssemblyVersion("5.0.0.0")]
 
 //[assembly: AssemblyFileVersion("1.0.0.0")]
