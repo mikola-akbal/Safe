@@ -1,0 +1,92 @@
+﻿using System;
+using System.IO;
+using Криптография;
+using Утилиты;
+using Секреты.Сущности;
+using Секреты.Типы;
+
+
+
+
+namespace Секреты
+{
+	public
+	static
+	partial
+	class
+	Хранилище
+	{
+		/// <summary>
+		/// Сохраняет Данные в Хранилище
+		/// </summary>
+		/// 
+		/// <remarks>
+		/// Устанавливает Время Сохранения в текущее
+		/// </remarks>
+		public
+		static
+		void
+		Сохранить
+		(
+			Данные Данные,
+			string Пароль
+		)
+		{
+			if (Данные == null)
+			{
+				throw new ArgumentNullException("Данные == null");
+			}
+
+			if (Пароль == null)
+			{
+				throw new ArgumentNullException("Пароль == null");
+			}
+
+
+
+
+			byte[]
+			Байты_Версии_Major_Программы =
+			Int32_Больший_Или_Равный_Нулю.В_Массив_Байтов(Программа.Версия.Major);
+
+
+
+
+			Данные.Время_Сохранения = DateTime.UtcNow;
+
+
+
+
+			byte[]
+			Байты_Данных =
+			Данные.В_Массив_Байтов();
+
+
+
+
+			byte[] Зашифрованный_Пакет;
+
+			using (var Шифратор = new Зашифрованный_Пакет("SHA256", Пароль))
+			{
+				Зашифрованный_Пакет = Шифратор.Зашифровать(Байты_Данных);
+			}
+
+
+
+
+			using (var Файловый_Поток = new FileStream
+											(
+												path: Путь,
+												mode: FileMode.Create,
+												access: FileAccess.Write,
+												share: FileShare.Read,
+												bufferSize: 4096
+											))
+			{
+				Файловый_Поток.Записать(Байты_Версии_Major_Программы);
+
+				Файловый_Поток.Записать(Зашифрованный_Пакет);
+			}
+		}
+	}
+}
