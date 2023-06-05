@@ -26,6 +26,28 @@ namespace Секреты.Сущности
 
 
 		/// <summary>
+		/// Имя Записи
+		/// </summary>
+		public
+		string
+		Имя
+		{ get; set; }
+
+
+
+
+		/// <summary>
+		/// Комментарий Записи
+		/// </summary>
+		public
+		string
+		Комментарий
+		{ get; set; }
+
+
+
+
+		/// <summary>
 		/// Строковые Секреты
 		/// </summary>
 		public
