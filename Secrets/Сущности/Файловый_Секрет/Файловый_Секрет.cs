@@ -42,5 +42,16 @@ namespace Секреты.Сущности
 		byte[]
 		Значение
 		{ get; set; }
+
+
+
+
+		/// <summary>
+		/// Комментарий Файлового Секрета
+		/// </summary>
+		public
+		string
+		Комментарий
+		{ get; set; }
 	}
 }
