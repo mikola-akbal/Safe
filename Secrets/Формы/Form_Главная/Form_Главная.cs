@@ -29,5 +29,13 @@ namespace Секреты.Формы
 		{
 			Application.Exit();
 		}
+
+
+
+
+		private void Button_Очистить_Фильтр_Click(object sender, EventArgs e)
+		{
+			TextBox_Фильтр.Text = null;
+		}
 	}
 }
