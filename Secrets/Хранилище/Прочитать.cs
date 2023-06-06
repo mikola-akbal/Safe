@@ -21,7 +21,7 @@ namespace Секреты
 		/// </summary>
 		public
 		static
-		Данные
+		Сущности.Данные
 		Прочитать(string Пароль)
 		{
 			if (Пароль == null)
