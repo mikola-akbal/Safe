@@ -1,7 +1,7 @@
 ﻿namespace Секреты.Типы
 {
 	/// <summary>
-	/// Класс, определяющий формат, в котором Guid хранится в Файле
+	/// Guid
 	/// </summary>
 	public
 	static

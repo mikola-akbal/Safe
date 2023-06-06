@@ -1,7 +1,7 @@
 ﻿namespace Секреты.Типы
 {
 	/// <summary>
-	/// Класс, определяющий формат, в котором Bool хранится в Файле
+	/// Bool
 	/// </summary>
 	public
 	static
