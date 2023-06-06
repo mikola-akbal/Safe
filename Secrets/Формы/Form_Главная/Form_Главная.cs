@@ -1,11 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 
@@ -13,9 +6,13 @@ using System.Windows.Forms;
 
 namespace Секреты.Формы
 {
-	public partial class Form_Главная : Form
+	public
+	partial
+	class
+	Form_Главная : Form
 	{
-		public Form_Главная()
+		public
+		Form_Главная()
 		{
 			InitializeComponent();
 
@@ -25,7 +22,9 @@ namespace Секреты.Формы
 
 
 
-		private void Form_Главная_FormClosed(object sender, FormClosedEventArgs e)
+		private
+		void
+		Form_Главная_FormClosed(object sender, FormClosedEventArgs e)
 		{
 			Application.Exit();
 		}
@@ -33,7 +32,9 @@ namespace Секреты.Формы
 
 
 
-		private void Button_Очистить_Фильтр_Click(object sender, EventArgs e)
+		private
+		void
+		Button_Очистить_Фильтр_Click(object sender, EventArgs e)
 		{
 			TextBox_Фильтр.Text = null;
 		}
