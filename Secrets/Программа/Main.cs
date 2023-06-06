@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Windows.Forms;
+using Секреты.Формы;
 
 
 
@@ -20,6 +21,47 @@ namespace Секреты
 		{
 			Application.EnableVisualStyles();
 			Application.SetCompatibleTextRenderingDefault(false);
+
+
+
+
+			if (Хранилище.Существует == false)
+			{
+				var
+				Ответ =
+				MessageBox.Show
+				(
+					text: "Файл хранилища не обнаружен. Создать пустое хранилище с пустым паролем?",
+					caption: "Вопрос",
+					buttons: MessageBoxButtons.OKCancel,
+					icon: MessageBoxIcon.Question
+				);
+
+
+
+
+				if (Ответ != DialogResult.OK)
+				{
+					return;
+				}
+
+
+
+
+				Хранилище.Создать();
+			}
+
+
+
+
+			var
+			Form_Вход =
+			new Form_Вход();
+
+
+
+
+			Form_Вход.Show();
 
 
 
