@@ -8,6 +8,9 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
+
+
+
 namespace Секреты.Формы
 {
 	public partial class Form_Главная : Form
@@ -15,6 +18,16 @@ namespace Секреты.Формы
 		public Form_Главная()
 		{
 			InitializeComponent();
+
+			Icon = Properties.Resources.Иконка_Приложения;
+		}
+
+
+
+
+		private void Form_Главная_FormClosed(object sender, FormClosedEventArgs e)
+		{
+			Application.Exit();
 		}
 	}
 }

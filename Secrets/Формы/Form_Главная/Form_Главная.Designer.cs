@@ -28,19 +28,188 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
+			this.SplitContainer_Главный = new System.Windows.Forms.SplitContainer();
+			this.SplitContainer_Фильтр_И_Папки_Записи = new System.Windows.Forms.SplitContainer();
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения = new System.Windows.Forms.SplitContainer();
+			this.TextBox_Фильтр = new System.Windows.Forms.TextBox();
+			this.Button_Очистить_Фильтр = new System.Windows.Forms.Button();
+			this.treeView1 = new System.Windows.Forms.TreeView();
+			this.MenuStrip_Главное = new System.Windows.Forms.MenuStrip();
+			this.ToolStripMenuItem_Файл = new System.Windows.Forms.ToolStripMenuItem();
+			this.ToolStripMenuItem_Данные = new System.Windows.Forms.ToolStripMenuItem();
+			this.ToolStripMenuItem_Справка = new System.Windows.Forms.ToolStripMenuItem();
+			this.ToolStripMenuItem_О_Программе = new System.Windows.Forms.ToolStripMenuItem();
+			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Главный)).BeginInit();
+			this.SplitContainer_Главный.Panel1.SuspendLayout();
+			this.SplitContainer_Главный.SuspendLayout();
+			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Фильтр_И_Папки_Записи)).BeginInit();
+			this.SplitContainer_Фильтр_И_Папки_Записи.Panel1.SuspendLayout();
+			this.SplitContainer_Фильтр_И_Папки_Записи.Panel2.SuspendLayout();
+			this.SplitContainer_Фильтр_И_Папки_Записи.SuspendLayout();
+			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения)).BeginInit();
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.Panel1.SuspendLayout();
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.Panel2.SuspendLayout();
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.SuspendLayout();
+			this.MenuStrip_Главное.SuspendLayout();
 			this.SuspendLayout();
+			// 
+			// SplitContainer_Главный
+			// 
+			this.SplitContainer_Главный.Dock = System.Windows.Forms.DockStyle.Fill;
+			this.SplitContainer_Главный.Location = new System.Drawing.Point(0, 24);
+			this.SplitContainer_Главный.Name = "SplitContainer_Главный";
+			// 
+			// SplitContainer_Главный.Panel1
+			// 
+			this.SplitContainer_Главный.Panel1.Controls.Add(this.SplitContainer_Фильтр_И_Папки_Записи);
+			this.SplitContainer_Главный.Size = new System.Drawing.Size(740, 466);
+			this.SplitContainer_Главный.SplitterDistance = 297;
+			this.SplitContainer_Главный.TabIndex = 0;
+			// 
+			// SplitContainer_Фильтр_И_Папки_Записи
+			// 
+			this.SplitContainer_Фильтр_И_Папки_Записи.Dock = System.Windows.Forms.DockStyle.Fill;
+			this.SplitContainer_Фильтр_И_Папки_Записи.FixedPanel = System.Windows.Forms.FixedPanel.Panel1;
+			this.SplitContainer_Фильтр_И_Папки_Записи.Location = new System.Drawing.Point(0, 0);
+			this.SplitContainer_Фильтр_И_Папки_Записи.Name = "SplitContainer_Фильтр_И_Папки_Записи";
+			this.SplitContainer_Фильтр_И_Папки_Записи.Orientation = System.Windows.Forms.Orientation.Horizontal;
+			// 
+			// SplitContainer_Фильтр_И_Папки_Записи.Panel1
+			// 
+			this.SplitContainer_Фильтр_И_Папки_Записи.Panel1.Controls.Add(this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения);
+			// 
+			// SplitContainer_Фильтр_И_Папки_Записи.Panel2
+			// 
+			this.SplitContainer_Фильтр_И_Папки_Записи.Panel2.Controls.Add(this.treeView1);
+			this.SplitContainer_Фильтр_И_Папки_Записи.Size = new System.Drawing.Size(297, 466);
+			this.SplitContainer_Фильтр_И_Папки_Записи.SplitterDistance = 31;
+			this.SplitContainer_Фильтр_И_Папки_Записи.SplitterWidth = 1;
+			this.SplitContainer_Фильтр_И_Папки_Записи.TabIndex = 0;
+			// 
+			// SplitContainer_Поле_Фильтра_И_Кнопка_Очищения
+			// 
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.Dock = System.Windows.Forms.DockStyle.Fill;
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.FixedPanel = System.Windows.Forms.FixedPanel.Panel2;
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.Location = new System.Drawing.Point(0, 0);
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.Name = "SplitContainer_Поле_Фильтра_И_Кнопка_Очищения";
+			// 
+			// SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.Panel1
+			// 
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.Panel1.Controls.Add(this.TextBox_Фильтр);
+			// 
+			// SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.Panel2
+			// 
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.Panel2.Controls.Add(this.Button_Очистить_Фильтр);
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.Size = new System.Drawing.Size(297, 31);
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.SplitterDistance = 256;
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.SplitterWidth = 1;
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.TabIndex = 0;
+			// 
+			// TextBox_Фильтр
+			// 
+			this.TextBox_Фильтр.Location = new System.Drawing.Point(3, 3);
+			this.TextBox_Фильтр.Name = "TextBox_Фильтр";
+			this.TextBox_Фильтр.Size = new System.Drawing.Size(247, 24);
+			this.TextBox_Фильтр.TabIndex = 0;
+			// 
+			// Button_Очистить_Фильтр
+			// 
+			this.Button_Очистить_Фильтр.Location = new System.Drawing.Point(11, 3);
+			this.Button_Очистить_Фильтр.Name = "Button_Очистить_Фильтр";
+			this.Button_Очистить_Фильтр.Size = new System.Drawing.Size(29, 25);
+			this.Button_Очистить_Фильтр.TabIndex = 0;
+			this.Button_Очистить_Фильтр.UseVisualStyleBackColor = true;
+			// 
+			// treeView1
+			// 
+			this.treeView1.Dock = System.Windows.Forms.DockStyle.Fill;
+			this.treeView1.Location = new System.Drawing.Point(0, 0);
+			this.treeView1.Name = "treeView1";
+			this.treeView1.Size = new System.Drawing.Size(297, 434);
+			this.treeView1.TabIndex = 0;
+			// 
+			// MenuStrip_Главное
+			// 
+			this.MenuStrip_Главное.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.ToolStripMenuItem_Файл,
+            this.ToolStripMenuItem_Данные,
+            this.ToolStripMenuItem_Справка});
+			this.MenuStrip_Главное.Location = new System.Drawing.Point(0, 0);
+			this.MenuStrip_Главное.Name = "MenuStrip_Главное";
+			this.MenuStrip_Главное.Size = new System.Drawing.Size(740, 24);
+			this.MenuStrip_Главное.TabIndex = 1;
+			this.MenuStrip_Главное.Text = "menuStrip1";
+			// 
+			// ToolStripMenuItem_Файл
+			// 
+			this.ToolStripMenuItem_Файл.Name = "ToolStripMenuItem_Файл";
+			this.ToolStripMenuItem_Файл.Size = new System.Drawing.Size(48, 20);
+			this.ToolStripMenuItem_Файл.Text = "Файл";
+			// 
+			// ToolStripMenuItem_Данные
+			// 
+			this.ToolStripMenuItem_Данные.Name = "ToolStripMenuItem_Данные";
+			this.ToolStripMenuItem_Данные.Size = new System.Drawing.Size(62, 20);
+			this.ToolStripMenuItem_Данные.Text = "Данные";
+			// 
+			// ToolStripMenuItem_Справка
+			// 
+			this.ToolStripMenuItem_Справка.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.ToolStripMenuItem_О_Программе});
+			this.ToolStripMenuItem_Справка.Name = "ToolStripMenuItem_Справка";
+			this.ToolStripMenuItem_Справка.Size = new System.Drawing.Size(65, 20);
+			this.ToolStripMenuItem_Справка.Text = "Справка";
+			// 
+			// ToolStripMenuItem_О_Программе
+			// 
+			this.ToolStripMenuItem_О_Программе.Name = "ToolStripMenuItem_О_Программе";
+			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(149, 22);
+			this.ToolStripMenuItem_О_Программе.Text = "О программе";
 			// 
 			// Form_Главная
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(487, 294);
+			this.ClientSize = new System.Drawing.Size(740, 490);
+			this.Controls.Add(this.SplitContainer_Главный);
+			this.Controls.Add(this.MenuStrip_Главное);
+			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+			this.MainMenuStrip = this.MenuStrip_Главное;
+			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "Form_Главная";
-			this.Text = "Form_Главная";
+			this.Text = "Секреты";
+			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Form_Главная_FormClosed);
+			this.SplitContainer_Главный.Panel1.ResumeLayout(false);
+			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Главный)).EndInit();
+			this.SplitContainer_Главный.ResumeLayout(false);
+			this.SplitContainer_Фильтр_И_Папки_Записи.Panel1.ResumeLayout(false);
+			this.SplitContainer_Фильтр_И_Папки_Записи.Panel2.ResumeLayout(false);
+			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Фильтр_И_Папки_Записи)).EndInit();
+			this.SplitContainer_Фильтр_И_Папки_Записи.ResumeLayout(false);
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.Panel1.ResumeLayout(false);
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.Panel1.PerformLayout();
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.Panel2.ResumeLayout(false);
+			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения)).EndInit();
+			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения.ResumeLayout(false);
+			this.MenuStrip_Главное.ResumeLayout(false);
+			this.MenuStrip_Главное.PerformLayout();
 			this.ResumeLayout(false);
+			this.PerformLayout();
 
 		}
 
 		#endregion
+
+		private System.Windows.Forms.SplitContainer SplitContainer_Главный;
+		private System.Windows.Forms.MenuStrip MenuStrip_Главное;
+		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Файл;
+		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Данные;
+		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Справка;
+		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_О_Программе;
+		private System.Windows.Forms.SplitContainer SplitContainer_Фильтр_И_Папки_Записи;
+		private System.Windows.Forms.SplitContainer SplitContainer_Поле_Фильтра_И_Кнопка_Очищения;
+		private System.Windows.Forms.TextBox TextBox_Фильтр;
+		private System.Windows.Forms.Button Button_Очистить_Фильтр;
+		private System.Windows.Forms.TreeView treeView1;
 	}
 }
