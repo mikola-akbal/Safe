@@ -69,5 +69,15 @@ namespace Секреты.Properties {
                 return ((System.Drawing.Icon)(obj));
             }
         }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Очистить_Фильтр_16 {
+            get {
+                object obj = ResourceManager.GetObject("Очистить_Фильтр_16", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
     }
 }

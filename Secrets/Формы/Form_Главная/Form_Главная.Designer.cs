@@ -117,6 +117,7 @@
 			// 
 			// Button_Очистить_Фильтр
 			// 
+			this.Button_Очистить_Фильтр.Image = global::Секреты.Properties.Resources.Очистить_Фильтр_16;
 			this.Button_Очистить_Фильтр.Location = new System.Drawing.Point(0, -1);
 			this.Button_Очистить_Фильтр.Name = "Button_Очистить_Фильтр";
 			this.Button_Очистить_Фильтр.Size = new System.Drawing.Size(26, 26);
