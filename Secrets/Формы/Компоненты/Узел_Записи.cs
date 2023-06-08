@@ -27,9 +27,9 @@ namespace Секреты.Формы
 		public
 		Узел_Записи()
 		{
-			ImageIndex = Компоненты.Индекс_Изображения_Записи;
+			ImageKey = "Запись";
 
-			SelectedImageIndex = Компоненты.Индекс_Изображения_Записи;
+			SelectedImageKey = "Запись";
 		}
 	}
 }

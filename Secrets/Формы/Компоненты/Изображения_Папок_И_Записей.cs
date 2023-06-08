@@ -1,5 +1,4 @@
-﻿using System.ComponentModel;
-using System.Drawing;
+﻿using System.Drawing;
 using System.Windows.Forms;
 
 
@@ -19,12 +18,6 @@ namespace Секреты.Формы
 		/// <summary>
 		/// Изображения Папок и Записей
 		/// </summary>
-		/// 
-		/// <remarks>
-		/// Для обновления изображений требуется добавить их в свойствах
-		/// Form_Изображения_Папок_И_Записей.ImageList -
-		/// тела изображений сохраняются в файле .resx в формате Base64
-		/// </remarks>
 		public
 		static
 		ImageList
@@ -79,22 +72,16 @@ namespace Секреты.Формы
 
 			ImageList.TransparentColor = Color.Transparent;
 
-			var resources =
-			new ComponentResourceManager(typeof(Form_Изображения_Папок_И_Записей));
-
-			ImageList.ImageStream =
-			((ImageListStreamer)(resources.GetObject("ImageList_Изображения_Папок_И_Записей.ImageStream")));
-
-			ImageList.Images.SetKeyName
+			ImageList.Images.Add
 			(
-				index: Индекс_Изображения_Папки,
-				name: "Папка_16.png"
+				key: "Папка",
+				image: Properties.Resources.Папка_16
 			);
 
-			ImageList.Images.SetKeyName
+			ImageList.Images.Add
 			(
-				index: Индекс_Изображения_Записи,
-				name: "Запись_16.png"
+				key: "Запись",
+				image: Properties.Resources.Запись_16
 			);
 
 
@@ -103,27 +90,5 @@ namespace Секреты.Формы
 			return
 			ImageList;
 		}
-
-
-
-
-		/// <summary>
-		/// Индекс изображения Папки
-		/// </summary>
-		public
-		const
-		int
-		Индекс_Изображения_Папки = 0;
-
-
-
-
-		/// <summary>
-		/// Индекс изображения Записи
-		/// </summary>
-		public
-		const
-		int
-		Индекс_Изображения_Записи = 1;
 	}
 }

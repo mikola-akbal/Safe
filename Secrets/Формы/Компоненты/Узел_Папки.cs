@@ -27,9 +27,9 @@ namespace Секреты.Формы
 		public
 		Узел_Папки()
 		{
-			ImageIndex = Компоненты.Индекс_Изображения_Папки;
+			ImageKey = "Папка";
 
-			SelectedImageIndex = Компоненты.Индекс_Изображения_Папки;
+			SelectedImageKey = "Папка";
 		}
 	}
 }
