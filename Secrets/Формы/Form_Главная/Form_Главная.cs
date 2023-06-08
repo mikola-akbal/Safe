@@ -17,6 +17,8 @@ namespace Секреты.Формы
 			InitializeComponent();
 
 			Icon = Properties.Resources.Иконка_Приложения;
+
+			TreeView_Папки_И_Записи.ImageList = Компоненты.Изображения_Папок_И_Записей;
 		}
 
 

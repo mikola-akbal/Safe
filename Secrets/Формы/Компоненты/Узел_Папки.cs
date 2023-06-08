@@ -1,10 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Diagnostics;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 
@@ -19,10 +13,23 @@ namespace Секреты.Формы
 	class
 	Узел_Папки : TreeNode
 	{
+		/// <summary>
+		/// Id Папки
+		/// </summary>
+		public
+		Guid
+		Id_Папки
+		{ get; set; }
+
+
+
+
 		public
 		Узел_Папки()
 		{
+			ImageIndex = Компоненты.Индекс_Изображения_Папки;
 
+			SelectedImageIndex = Компоненты.Индекс_Изображения_Папки;
 		}
 	}
 }

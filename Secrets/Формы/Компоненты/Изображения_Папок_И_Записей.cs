@@ -85,9 +85,17 @@ namespace Секреты.Формы
 			ImageList.ImageStream =
 			((ImageListStreamer)(resources.GetObject("ImageList_Изображения_Папок_И_Записей.ImageStream")));
 
-			ImageList.Images.SetKeyName(0, "Папка_16.png");
+			ImageList.Images.SetKeyName
+			(
+				index: Индекс_Изображения_Папки,
+				name: "Папка_16.png"
+			);
 
-			ImageList.Images.SetKeyName(1, "Запись_16.png");
+			ImageList.Images.SetKeyName
+			(
+				index: Индекс_Изображения_Записи,
+				name: "Запись_16.png"
+			);
 
 
 
@@ -95,5 +103,27 @@ namespace Секреты.Формы
 			return
 			ImageList;
 		}
+
+
+
+
+		/// <summary>
+		/// Индекс изображения Папки
+		/// </summary>
+		public
+		const
+		int
+		Индекс_Изображения_Папки = 0;
+
+
+
+
+		/// <summary>
+		/// Индекс изображения Записи
+		/// </summary>
+		public
+		const
+		int
+		Индекс_Изображения_Записи = 1;
 	}
 }
