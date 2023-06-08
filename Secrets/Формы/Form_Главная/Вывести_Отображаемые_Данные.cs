@@ -1,14 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
-
-
-
-
-namespace Секреты.Формы
+﻿namespace Секреты.Формы
 {
 	public
 	partial
@@ -19,6 +9,15 @@ namespace Секреты.Формы
 		void
 		Вывести_Отображаемые_Данные()
 		{
+			// Сначала удаляем то подмножество, которое исчезло из формы,
+			// а потом добаляем то подмножество, которое добавилось
+			// 
+			// Можно удалить всё, и добавить с нуля - это проще,
+			// но это создаёт неудобство пользователю - раскрытые узлы сворачиваются
+
+
+
+
 
 		}
 	}
