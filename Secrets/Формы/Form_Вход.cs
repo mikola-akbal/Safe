@@ -7,7 +7,7 @@ using Секреты.Формы;
 
 
 
-namespace Секреты
+namespace Секреты.Формы
 {
 	public partial class Form_Вход : Form
 	{

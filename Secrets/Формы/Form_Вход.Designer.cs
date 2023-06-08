@@ -1,4 +1,4 @@
-﻿namespace Секреты
+﻿namespace Секреты.Формы
 {
 	partial class Form_Вход
 	{
