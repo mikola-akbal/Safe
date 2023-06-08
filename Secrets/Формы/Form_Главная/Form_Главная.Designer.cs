@@ -33,7 +33,7 @@
 			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения = new System.Windows.Forms.SplitContainer();
 			this.TextBox_Фильтр = new System.Windows.Forms.TextBox();
 			this.Button_Очистить_Фильтр = new System.Windows.Forms.Button();
-			this.treeView1 = new System.Windows.Forms.TreeView();
+			this.TreeView_Папки_И_Записи = new System.Windows.Forms.TreeView();
 			this.MenuStrip_Главное = new System.Windows.Forms.MenuStrip();
 			this.ToolStripMenuItem_Файл = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_Данные = new System.Windows.Forms.ToolStripMenuItem();
@@ -82,7 +82,7 @@
 			// 
 			// SplitContainer_Фильтр_И_Папки_Записи.Panel2
 			// 
-			this.SplitContainer_Фильтр_И_Папки_Записи.Panel2.Controls.Add(this.treeView1);
+			this.SplitContainer_Фильтр_И_Папки_Записи.Panel2.Controls.Add(this.TreeView_Папки_И_Записи);
 			this.SplitContainer_Фильтр_И_Папки_Записи.Size = new System.Drawing.Size(243, 456);
 			this.SplitContainer_Фильтр_И_Папки_Записи.SplitterDistance = 25;
 			this.SplitContainer_Фильтр_И_Папки_Записи.TabIndex = 0;
@@ -114,6 +114,7 @@
 			this.TextBox_Фильтр.Size = new System.Drawing.Size(214, 24);
 			this.TextBox_Фильтр.TabIndex = 0;
 			this.TextBox_Фильтр.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			this.TextBox_Фильтр.TextChanged += new System.EventHandler(this.TextBox_Фильтр_TextChanged);
 			// 
 			// Button_Очистить_Фильтр
 			// 
@@ -125,13 +126,13 @@
 			this.Button_Очистить_Фильтр.UseVisualStyleBackColor = true;
 			this.Button_Очистить_Фильтр.Click += new System.EventHandler(this.Button_Очистить_Фильтр_Click);
 			// 
-			// treeView1
+			// TreeView_Папки_И_Записи
 			// 
-			this.treeView1.Dock = System.Windows.Forms.DockStyle.Fill;
-			this.treeView1.Location = new System.Drawing.Point(0, 0);
-			this.treeView1.Name = "treeView1";
-			this.treeView1.Size = new System.Drawing.Size(243, 427);
-			this.treeView1.TabIndex = 0;
+			this.TreeView_Папки_И_Записи.Dock = System.Windows.Forms.DockStyle.Fill;
+			this.TreeView_Папки_И_Записи.Location = new System.Drawing.Point(0, 0);
+			this.TreeView_Папки_И_Записи.Name = "TreeView_Папки_И_Записи";
+			this.TreeView_Папки_И_Записи.Size = new System.Drawing.Size(243, 427);
+			this.TreeView_Папки_И_Записи.TabIndex = 0;
 			// 
 			// MenuStrip_Главное
 			// 
@@ -215,6 +216,6 @@
 		private System.Windows.Forms.SplitContainer SplitContainer_Поле_Фильтра_И_Кнопка_Очищения;
 		private System.Windows.Forms.TextBox TextBox_Фильтр;
 		private System.Windows.Forms.Button Button_Очистить_Фильтр;
-		private System.Windows.Forms.TreeView treeView1;
+		private System.Windows.Forms.TreeView TreeView_Папки_И_Записи;
 	}
 }

@@ -38,5 +38,17 @@ namespace Секреты.Формы
 		{
 			TextBox_Фильтр.Text = null;
 		}
+
+
+
+
+		private
+		void
+		TextBox_Фильтр_TextChanged(object sender, EventArgs e)
+		{
+			Данные.Применить_Фильтр(TextBox_Фильтр.Text);
+
+			Вывести_Отображаемые_Данные();
+		}
 	}
 }
