@@ -36,10 +36,10 @@
 			this.TreeView_Папки_И_Записи = new System.Windows.Forms.TreeView();
 			this.MenuStrip_Главное = new System.Windows.Forms.MenuStrip();
 			this.ToolStripMenuItem_Файл = new System.Windows.Forms.ToolStripMenuItem();
+			this.ToolStripMenuItem_Свойства = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_Данные = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_Справка = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_О_Программе = new System.Windows.Forms.ToolStripMenuItem();
-			this.ToolStripMenuItem_Свойства = new System.Windows.Forms.ToolStripMenuItem();
 			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Главный)).BeginInit();
 			this.SplitContainer_Главный.Panel1.SuspendLayout();
 			this.SplitContainer_Главный.SuspendLayout();
@@ -155,6 +155,12 @@
 			this.ToolStripMenuItem_Файл.Size = new System.Drawing.Size(48, 20);
 			this.ToolStripMenuItem_Файл.Text = "Файл";
 			// 
+			// ToolStripMenuItem_Свойства
+			// 
+			this.ToolStripMenuItem_Свойства.Name = "ToolStripMenuItem_Свойства";
+			this.ToolStripMenuItem_Свойства.Size = new System.Drawing.Size(125, 22);
+			this.ToolStripMenuItem_Свойства.Text = "Свойства";
+			// 
 			// ToolStripMenuItem_Данные
 			// 
 			this.ToolStripMenuItem_Данные.Name = "ToolStripMenuItem_Данные";
@@ -172,14 +178,8 @@
 			// ToolStripMenuItem_О_Программе
 			// 
 			this.ToolStripMenuItem_О_Программе.Name = "ToolStripMenuItem_О_Программе";
-			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(180, 22);
+			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(149, 22);
 			this.ToolStripMenuItem_О_Программе.Text = "О программе";
-			// 
-			// ToolStripMenuItem_Свойства
-			// 
-			this.ToolStripMenuItem_Свойства.Name = "ToolStripMenuItem_Свойства";
-			this.ToolStripMenuItem_Свойства.Size = new System.Drawing.Size(180, 22);
-			this.ToolStripMenuItem_Свойства.Text = "Свойства";
 			// 
 			// Form_Главная
 			// 
