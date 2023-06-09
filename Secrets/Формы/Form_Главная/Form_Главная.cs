@@ -48,7 +48,7 @@ namespace Секреты.Формы
 		void
 		TextBox_Фильтр_TextChanged(object sender, EventArgs e)
 		{
-			База_Данных.Применить_Фильтр(TextBox_Фильтр.Text);
+			База_Данных.Отображаемая.Применить_Фильтр(TextBox_Фильтр.Text);
 
 			Вывести_Отображаемые_Данные();
 		}
