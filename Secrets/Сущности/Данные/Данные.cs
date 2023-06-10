@@ -44,9 +44,14 @@ namespace Секреты.Сущности
 		/// <summary>
 		/// Корневые Записи
 		/// </summary>
+		/// 
+		/// <remarks>
+		/// Всегда не равны null
+		/// </remarks>
 		public
 		List<Запись>
 		Корневые_Записи
-		{ get; set; }
+		{ get; set; } =
+		new List<Запись>(capacity: 0);
 	}
 }
