@@ -27,10 +27,15 @@ namespace Секреты.Сущности
 		/// <summary>
 		/// Имя Файлового Секрета
 		/// </summary>
+		/// 
+		/// <remarks>
+		/// Всегда не равно null
+		/// </remarks>
 		public
 		string
 		Имя
-		{ get; set; }
+		{ get; set; } =
+		"";
 
 
 
@@ -38,10 +43,15 @@ namespace Секреты.Сущности
 		/// <summary>
 		/// Значение Файлового Секрета
 		/// </summary>
+		/// 
+		/// <remarks>
+		/// Всегда не равно null
+		/// </remarks>
 		public
 		byte[]
 		Значение
-		{ get; set; }
+		{ get; set; } =
+		new byte[0];
 
 
 
@@ -49,9 +59,14 @@ namespace Секреты.Сущности
 		/// <summary>
 		/// Комментарий Файлового Секрета
 		/// </summary>
+		/// 
+		/// <remarks>
+		/// Всегда не равен null
+		/// </remarks>
 		public
 		string
 		Комментарий
-		{ get; set; }
+		{ get; set; } =
+		"";
 	}
 }

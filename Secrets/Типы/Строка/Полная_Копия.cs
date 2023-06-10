@@ -14,6 +14,8 @@ namespace Секреты.Типы
 		/// <summary>
 		/// Создаёт и возвращает полную копию строки
 		/// </summary>
+		/// 
+		/// <param name="Строка">Копируемая строка, не равная null</param>
 		public
 		static
 		string
@@ -21,7 +23,9 @@ namespace Секреты.Типы
 		{
 			if (Строка == null)
 			{
-				return null;
+				throw
+				new
+				ArgumentNullException($"Строка == null");
 			}
 
 

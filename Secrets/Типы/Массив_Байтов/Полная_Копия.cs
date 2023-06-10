@@ -1,4 +1,9 @@
-﻿namespace Секреты.Типы
+﻿using System;
+
+
+
+
+namespace Секреты.Типы
 {
 	public
 	static
@@ -9,14 +14,18 @@
 		/// <summary>
 		/// Создаёт и возвращает полную копию массива байтов
 		/// </summary>
+		/// 
+		/// <param name="Массив">Массив, не равный null</param>
 		public
 		static
 		byte[]
-		Полная_Копия(byte[] Массив_Байтов)
+		Полная_Копия(byte[] Массив)
 		{
-			if (Массив_Байтов == null)
+			if (Массив == null)
 			{
-				return null;
+				throw
+				new
+				ArgumentNullException($"Массив_Байтов == null");
 			}
 
 
@@ -24,12 +33,13 @@
 
 			byte[]
 			Полная_Копия =
-			(byte[])Массив_Байтов.Clone();
+			(byte[])Массив.Clone();
 
 
 
 
-			return Полная_Копия;
+			return
+			Полная_Копия;
 		}
 	}
 }

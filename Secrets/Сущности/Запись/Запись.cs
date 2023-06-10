@@ -28,10 +28,15 @@ namespace Секреты.Сущности
 		/// <summary>
 		/// Имя Записи
 		/// </summary>
+		/// 
+		/// <remarks>
+		/// Всегда не равно null
+		/// </remarks>
 		public
 		string
 		Имя
-		{ get; set; }
+		{ get; set; } =
+		"";
 
 
 
@@ -39,10 +44,15 @@ namespace Секреты.Сущности
 		/// <summary>
 		/// Комментарий Записи
 		/// </summary>
+		/// 
+		/// <remarks>
+		/// Всегда не равен null
+		/// </remarks>
 		public
 		string
 		Комментарий
-		{ get; set; }
+		{ get; set; } =
+		"";
 
 
 
