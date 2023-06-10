@@ -28,10 +28,15 @@ namespace Секреты.Сущности
 		/// <summary>
 		/// Корневые Папки
 		/// </summary>
+		/// 
+		/// <remarks>
+		/// Всегда не равны null
+		/// </remarks>
 		public
 		List<Папка>
 		Корневые_Папки
-		{ get; set; }
+		{ get; set; } =
+		new List<Папка>(capacity: 0);
 
 
 
