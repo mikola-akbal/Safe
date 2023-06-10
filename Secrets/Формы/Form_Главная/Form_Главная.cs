@@ -30,27 +30,5 @@ namespace Секреты.Формы
 		{
 			Application.Exit();
 		}
-
-
-
-
-		private
-		void
-		Button_Очистить_Фильтр_Click(object sender, EventArgs e)
-		{
-			TextBox_Фильтр.Text = null;
-		}
-
-
-
-
-		private
-		void
-		TextBox_Фильтр_TextChanged(object sender, EventArgs e)
-		{
-			База_Данных.Отображаемая.Применить_Фильтр(TextBox_Фильтр.Text);
-
-			Отобразить_Данные();
-		}
 	}
 }
