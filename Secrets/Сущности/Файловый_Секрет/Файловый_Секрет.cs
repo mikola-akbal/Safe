@@ -35,7 +35,7 @@ namespace Секреты.Сущности
 		string
 		Имя
 		{ get; set; } =
-		"";
+		String.Empty;
 
 
 
@@ -67,6 +67,6 @@ namespace Секреты.Сущности
 		string
 		Комментарий
 		{ get; set; } =
-		"";
+		String.Empty;
 	}
 }

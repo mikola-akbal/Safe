@@ -14,7 +14,7 @@ namespace Секреты.Формы
 		void
 		Button_Очистить_Фильтр_Click(object sender, EventArgs e)
 		{
-			TextBox_Фильтр.Text = null;
+			TextBox_Фильтр.Text = String.Empty;
 		}
 	}
 }

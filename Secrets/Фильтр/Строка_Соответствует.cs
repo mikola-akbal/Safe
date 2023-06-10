@@ -26,13 +26,24 @@ namespace Секреты
 			string Фильтр
 		)
 		{
+			if (Строка == null)
+			{
+				throw
+				new
+				ArgumentNullException($"Строка == null");
+			}
+
 			if (Фильтр == null)
 			{
-				return
-				true;
+				throw
+				new
+				ArgumentNullException($"Фильтр == null");
 			}
 
-			if (Фильтр == "")
+
+
+
+			if (Фильтр == String.Empty)
 			{
 				return
 				true;
@@ -41,7 +52,7 @@ namespace Секреты
 
 
 
-			if (Строка == null)
+			if (Строка == String.Empty)
 			{
 				return
 				false;

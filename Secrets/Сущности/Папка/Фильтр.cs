@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
 
 
 
@@ -23,11 +24,15 @@ namespace Секреты.Сущности
 		{
 			if (Фильтр == null)
 			{
-				return
-				Полная_Копия();
+				throw
+				new
+				ArgumentNullException($"Фильтр == null");
 			}
 
-			if (Фильтр == "")
+
+
+
+			if (Фильтр == String.Empty)
 			{
 				return
 				Полная_Копия();

@@ -1,4 +1,9 @@
-﻿namespace Секреты.Сущности
+﻿using System;
+
+
+
+
+namespace Секреты.Сущности
 {
 	public
 	partial
@@ -18,11 +23,15 @@
 		{
 			if (Фильтр == null)
 			{
-				return
-				Полная_Копия();
+				throw
+				new
+				ArgumentNullException($"Фильтр == null");
 			}
 
-			if (Фильтр == "")
+
+
+
+			if (Фильтр == String.Empty)
 			{
 				return
 				Полная_Копия();

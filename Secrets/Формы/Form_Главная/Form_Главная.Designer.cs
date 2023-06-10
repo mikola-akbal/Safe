@@ -136,6 +136,7 @@
 			// 
 			// TreeView_Папки_И_Записи
 			// 
+			this.TreeView_Папки_И_Записи.ContextMenuStrip = this.ContextMenuStrip_Папки_И_Записи;
 			this.TreeView_Папки_И_Записи.Dock = System.Windows.Forms.DockStyle.Fill;
 			this.TreeView_Папки_И_Записи.Location = new System.Drawing.Point(0, 0);
 			this.TreeView_Папки_И_Записи.Name = "TreeView_Папки_И_Записи";
