@@ -50,10 +50,15 @@ namespace Секреты.Сущности
 		/// <summary>
 		/// Вложенные Папки
 		/// </summary>
+		/// 
+		/// <remarks>
+		/// Всегда не равны null
+		/// </remarks>
 		public
 		List<Папка>
 		Вложенные_Папки
-		{ get; set; }
+		{ get; set; } =
+		new List<Папка>(capacity: 0);
 
 
 
@@ -61,9 +66,14 @@ namespace Секреты.Сущности
 		/// <summary>
 		/// Вложенные Записи
 		/// </summary>
+		/// 
+		/// <remarks>
+		/// Всегда не равны null
+		/// </remarks>
 		public
 		List<Запись>
 		Вложенные_Записи
-		{ get; set; }
+		{ get; set; } =
+		new List<Запись>(capacity: 0);
 	}
 }

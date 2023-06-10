@@ -50,10 +50,15 @@ namespace Секреты.Сущности
 		/// <summary>
 		/// Строковые Секреты
 		/// </summary>
+		/// 
+		/// <remarks>
+		/// Всегда не равны null
+		/// </remarks>
 		public
 		List<Строковый_Секрет>
 		Строковые_Секреты
-		{ get; set; }
+		{ get; set; } =
+		new List<Строковый_Секрет>(capacity: 0);
 
 
 
@@ -61,9 +66,14 @@ namespace Секреты.Сущности
 		/// <summary>
 		/// Файловые Секреты
 		/// </summary>
+		/// 
+		/// <remarks>
+		/// Всегда не равны null
+		/// </remarks>
 		public
 		List<Файловый_Секрет>
 		Файловые_Секреты
-		{ get; set; }
+		{ get; set; } =
+		new List<Файловый_Секрет>(capacity: 0);
 	}
 }
