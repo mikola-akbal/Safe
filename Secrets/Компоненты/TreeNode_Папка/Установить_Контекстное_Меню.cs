@@ -30,7 +30,7 @@ namespace Секреты.Компоненты
 
 			Пункт_Меню.Image = Properties.Resources.Удалить_Папку_16;
 
-			//Пункт_Меню.Click += delegate (object sender, EventArgs e) { Удалить_Папку(Папка); };
+			Пункт_Меню.Click += delegate (object sender, EventArgs e) { Удалить(); };
 
 			Контекстное_Меню.Items.Add(Пункт_Меню);
 
