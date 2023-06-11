@@ -11,7 +11,7 @@ namespace Секреты.Компоненты
 	/// </summary>
 	public
 	class
-	Узел_Папки : TreeNode
+	TreeNode_Папка : TreeNode
 	{
 		/// <summary>
 		/// Id Папки
@@ -25,7 +25,7 @@ namespace Секреты.Компоненты
 
 
 		public
-		Узел_Папки()
+		TreeNode_Папка()
 		{
 			ImageKey = "Папка";
 

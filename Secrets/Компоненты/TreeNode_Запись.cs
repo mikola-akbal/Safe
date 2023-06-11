@@ -11,7 +11,7 @@ namespace Секреты.Компоненты
 	/// </summary>
 	public
 	class
-	Узел_Записи : TreeNode
+	TreeNode_Запись : TreeNode
 	{
 		/// <summary>
 		/// Id Записи
@@ -25,7 +25,7 @@ namespace Секреты.Компоненты
 
 
 		public
-		Узел_Записи()
+		TreeNode_Запись()
 		{
 			ImageKey = "Запись";
 
