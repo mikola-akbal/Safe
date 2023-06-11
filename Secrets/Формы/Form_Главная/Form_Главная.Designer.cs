@@ -34,7 +34,7 @@
 			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения = new System.Windows.Forms.SplitContainer();
 			this.TextBox_Фильтр = new System.Windows.Forms.TextBox();
 			this.Button_Очистить_Фильтр = new System.Windows.Forms.Button();
-			this.TreeView_Папки_И_Записи = new System.Windows.Forms.TreeView();
+			this.TreeView_Папки_И_Записи = new Секреты.Компоненты.TreeView_Папки_И_Записи();
 			this.MenuStrip_Главное = new System.Windows.Forms.MenuStrip();
 			this.ToolStripMenuItem_Файл = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_Свойства = new System.Windows.Forms.ToolStripMenuItem();
@@ -277,7 +277,7 @@
 		private System.Windows.Forms.SplitContainer SplitContainer_Поле_Фильтра_И_Кнопка_Очищения;
 		private System.Windows.Forms.TextBox TextBox_Фильтр;
 		private System.Windows.Forms.Button Button_Очистить_Фильтр;
-		private System.Windows.Forms.TreeView TreeView_Папки_И_Записи;
+		private Секреты.Компоненты.TreeView_Папки_И_Записи TreeView_Папки_И_Записи;
 		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Свойства;
 		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Добавить_Корневую_Папку;
 		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Добавить_Корневую_Запись;
