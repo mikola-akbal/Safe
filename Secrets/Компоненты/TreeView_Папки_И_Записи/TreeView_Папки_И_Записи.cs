@@ -16,6 +16,8 @@ namespace Секреты.Компоненты
 		public
 		TreeView_Папки_И_Записи()
 		{
+			ImageList = Компоненты.Изображения.Папки_И_Записи;
+
 			TreeViewNodeSorter = new Упорядочить();
 		}
 	}

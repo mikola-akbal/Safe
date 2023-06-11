@@ -1,5 +1,4 @@
-﻿using System;
-using System.Windows.Forms;
+﻿using System.Windows.Forms;
 
 
 
@@ -17,8 +16,6 @@ namespace Секреты.Формы
 			InitializeComponent();
 
 			Icon = Properties.Resources.Иконка_Приложения;
-
-			TreeView_Папки_И_Записи.ImageList = Компоненты.Изображения.Папки_И_Записи;
 		}
 
 

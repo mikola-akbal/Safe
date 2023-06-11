@@ -13,7 +13,7 @@ namespace Секреты.Компоненты
 		/// <summary>
 		/// Создаёт и добавляет TreeNode Корневой Папки
 		/// </summary>
-		public
+		private
 		TreeNode_Папка
 		Добавить_TreeNode_Корневой_Папки(Guid Id_Корневой_Папки)
 		{
