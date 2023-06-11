@@ -8,9 +8,10 @@ using System.Windows.Forms;
 namespace Секреты.Компоненты
 {
 	/// <summary>
-	/// Дерево Папок и Записей
+	/// TreeView Папок и Записей
 	/// </summary>
 	public
+	partial
 	class
 	TreeView_Папки_И_Записи : TreeView
 	{

@@ -7,9 +7,10 @@ using System.Windows.Forms;
 namespace Секреты.Компоненты
 {
 	/// <summary>
-	/// Узел Папки
+	/// TreeNode Папки
 	/// </summary>
 	public
+	partial
 	class
 	TreeNode_Папка : TreeNode
 	{
