@@ -14,7 +14,7 @@ namespace Секреты.Компоненты
 		/// Находит в TreeView_Папки_И_Записи TreeNode Корневой Папки и возвращает его.
 		/// Возвращает null, если TreeNode Корневой Папки с таким Id не найден.
 		/// </summary>
-		public
+		private
 		TreeNode_Папка
 		Найти_TreeNode_Корневой_Папки(Guid Id_Корневой_Папки)
 		{

@@ -10,6 +10,7 @@ namespace Секреты.Компоненты
 	/// Узел Записи
 	/// </summary>
 	public
+	partial
 	class
 	TreeNode_Запись : TreeNode
 	{
