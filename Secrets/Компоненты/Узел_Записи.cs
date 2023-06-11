@@ -4,7 +4,7 @@ using System.Windows.Forms;
 
 
 
-namespace Секреты.Формы
+namespace Секреты.Компоненты
 {
 	/// <summary>
 	/// Узел Записи
