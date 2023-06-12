@@ -24,6 +24,16 @@ namespace Секреты.Формы
 
 		private
 		void
+		Form_Главная_Load(object sender, EventArgs e)
+		{
+			TreeView_Папки_И_Записи.Отобразить(Секреты.Данные.Изменяемые);
+		}
+
+
+
+
+		private
+		void
 		Form_Главная_FormClosed(object sender, FormClosedEventArgs e)
 		{
 			Application.Exit();

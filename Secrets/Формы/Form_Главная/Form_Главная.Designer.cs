@@ -195,13 +195,13 @@
 			// ToolStripMenuItem_Свойства
 			// 
 			this.ToolStripMenuItem_Свойства.Name = "ToolStripMenuItem_Свойства";
-			this.ToolStripMenuItem_Свойства.Size = new System.Drawing.Size(180, 22);
+			this.ToolStripMenuItem_Свойства.Size = new System.Drawing.Size(133, 22);
 			this.ToolStripMenuItem_Свойства.Text = "Свойства";
 			// 
 			// ToolStripMenuItem_Сохранить
 			// 
 			this.ToolStripMenuItem_Сохранить.Name = "ToolStripMenuItem_Сохранить";
-			this.ToolStripMenuItem_Сохранить.Size = new System.Drawing.Size(180, 22);
+			this.ToolStripMenuItem_Сохранить.Size = new System.Drawing.Size(133, 22);
 			this.ToolStripMenuItem_Сохранить.Text = "Сохранить";
 			this.ToolStripMenuItem_Сохранить.Click += new System.EventHandler(this.ToolStripMenuItem_Сохранить_Click);
 			// 
@@ -241,7 +241,7 @@
 			// ToolStripMenuItem_О_Программе
 			// 
 			this.ToolStripMenuItem_О_Программе.Name = "ToolStripMenuItem_О_Программе";
-			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(180, 22);
+			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(149, 22);
 			this.ToolStripMenuItem_О_Программе.Text = "О программе";
 			// 
 			// Form_Главная
@@ -257,6 +257,7 @@
 			this.Name = "Form_Главная";
 			this.Text = "Секреты";
 			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Form_Главная_FormClosed);
+			this.Load += new System.EventHandler(this.Form_Главная_Load);
 			this.SplitContainer_Главный.Panel1.ResumeLayout(false);
 			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Главный)).EndInit();
 			this.SplitContainer_Главный.ResumeLayout(false);
