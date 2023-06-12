@@ -46,5 +46,15 @@ namespace Секреты.Формы
 		{
 			Добавить_Корневую_Запись();
 		}
+
+
+
+
+		private
+		void
+		ToolStripMenuItem_Сохранить_Click(object sender, EventArgs e)
+		{
+
+		}
 	}
 }
