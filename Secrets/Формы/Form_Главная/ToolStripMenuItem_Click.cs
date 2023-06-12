@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Windows.Forms;
 
 
 
@@ -54,7 +55,7 @@ namespace Секреты.Формы
 		void
 		ToolStripMenuItem_Сохранить_Click(object sender, EventArgs e)
 		{
-
+			Сохранить();
 		}
 	}
 }

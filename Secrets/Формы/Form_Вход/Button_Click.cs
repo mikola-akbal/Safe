@@ -1,35 +1,20 @@
 ﻿using System;
 using System.Security.Cryptography;
 using System.Windows.Forms;
-using Секреты.Сущности;
-using Секреты.Формы;
 
 
 
 
 namespace Секреты.Формы
 {
-	public partial class Form_Вход : Form
+	public
+	partial
+	class
+	Form_Вход
 	{
 		private
-		bool
-		Закрыть_Приложение_При_Закрытии_Формы = true;
-
-
-
-
-		public
-		Form_Вход()
-		{
-			InitializeComponent();
-
-			Icon = Properties.Resources.Иконка_Приложения;
-		}
-
-
-
-
-		private void Button_Отмена_Click(object sender, EventArgs e)
+		void
+		Button_Отмена_Click(object sender, EventArgs e)
 		{
 			Close();
 		}
@@ -37,18 +22,9 @@ namespace Секреты.Формы
 
 
 
-		private void Form_Вход_FormClosed(object sender, FormClosedEventArgs e)
-		{
-			if (Закрыть_Приложение_При_Закрытии_Формы)
-			{
-				Application.Exit();
-			}
-		}
-
-
-
-
-		private void Button_Войти_Click(object sender, EventArgs e)
+		private
+		void
+		Button_Войти_Click(object sender, EventArgs e)
 		{
 			string
 			Пароль =
