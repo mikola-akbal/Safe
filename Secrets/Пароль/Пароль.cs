@@ -10,6 +10,7 @@ namespace Секреты
 	/// </summary>
 	public
 	static
+	partial
 	class
 	Пароль
 	{
