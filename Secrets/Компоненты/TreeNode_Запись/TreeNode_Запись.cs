@@ -7,7 +7,7 @@ using System.Windows.Forms;
 namespace Секреты.Компоненты
 {
 	/// <summary>
-	/// Узел Записи
+	/// TreeNode Записи
 	/// </summary>
 	public
 	partial
