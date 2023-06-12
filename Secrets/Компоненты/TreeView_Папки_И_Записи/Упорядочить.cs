@@ -10,7 +10,7 @@ namespace Секреты.Компоненты
 	public
 	partial
 	class
-	TreeView_Папки_И_Записи : TreeView
+	TreeView_Папки_И_Записи
 	{
 		private
 		class
