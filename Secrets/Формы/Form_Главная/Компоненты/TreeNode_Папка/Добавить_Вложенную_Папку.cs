@@ -20,6 +20,9 @@ namespace Секреты.Формы
 			class
 			TreeNode_Папка
 			{
+				/// <summary>
+				/// Добавляет в TreeNode_Папка новую Вложенную Папку
+				/// </summary>
 				private
 				void
 				Добавить_Вложенную_Папку()

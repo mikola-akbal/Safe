@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Windows.Forms;
 
 
 
@@ -15,7 +14,7 @@ namespace Секреты.Формы
 		void
 		ToolStripMenuItem_Добавить_Корневую_Папку_Click(object sender, EventArgs e)
 		{
-			Добавить_Корневую_Папку();
+			TreeView_Папки_И_Записи.Добавить_Корневую_Папку();
 		}
 
 
@@ -25,7 +24,7 @@ namespace Секреты.Формы
 		void
 		ToolStripMenuItem_Добавить_Корневую_Запись_Click(object sender, EventArgs e)
 		{
-			Добавить_Корневую_Запись();
+			TreeView_Папки_И_Записи.Добавить_Корневую_Запись();
 		}
 
 
@@ -35,7 +34,7 @@ namespace Секреты.Формы
 		void
 		ToolStripMenuItem_Добавить_Корневую_Папку_2_Click(object sender, EventArgs e)
 		{
-			Добавить_Корневую_Папку();
+			TreeView_Папки_И_Записи.Добавить_Корневую_Папку();
 		}
 
 
@@ -45,7 +44,7 @@ namespace Секреты.Формы
 		void
 		ToolStripMenuItem_Добавить_Корневую_Запись_2_Click(object sender, EventArgs e)
 		{
-			Добавить_Корневую_Запись();
+			TreeView_Папки_И_Записи.Добавить_Корневую_Запись();
 		}
 
 
