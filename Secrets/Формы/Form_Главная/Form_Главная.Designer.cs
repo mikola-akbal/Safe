@@ -199,26 +199,26 @@
 			// ToolStripMenuItem_Свойства
 			// 
 			this.ToolStripMenuItem_Свойства.Name = "ToolStripMenuItem_Свойства";
-			this.ToolStripMenuItem_Свойства.Size = new System.Drawing.Size(180, 22);
+			this.ToolStripMenuItem_Свойства.Size = new System.Drawing.Size(133, 22);
 			this.ToolStripMenuItem_Свойства.Text = "Свойства";
 			// 
 			// ToolStripMenuItem_Сохранить
 			// 
 			this.ToolStripMenuItem_Сохранить.Image = global::Секреты.Properties.Resources.Сохранить_16;
 			this.ToolStripMenuItem_Сохранить.Name = "ToolStripMenuItem_Сохранить";
-			this.ToolStripMenuItem_Сохранить.Size = new System.Drawing.Size(180, 22);
+			this.ToolStripMenuItem_Сохранить.Size = new System.Drawing.Size(133, 22);
 			this.ToolStripMenuItem_Сохранить.Text = "Сохранить";
 			this.ToolStripMenuItem_Сохранить.Click += new System.EventHandler(this.ToolStripMenuItem_Сохранить_Click);
 			// 
 			// toolStripMenuItem1
 			// 
 			this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-			this.toolStripMenuItem1.Size = new System.Drawing.Size(177, 6);
+			this.toolStripMenuItem1.Size = new System.Drawing.Size(130, 6);
 			// 
 			// ToolStripMenuItem_Закрыть
 			// 
 			this.ToolStripMenuItem_Закрыть.Name = "ToolStripMenuItem_Закрыть";
-			this.ToolStripMenuItem_Закрыть.Size = new System.Drawing.Size(180, 22);
+			this.ToolStripMenuItem_Закрыть.Size = new System.Drawing.Size(133, 22);
 			this.ToolStripMenuItem_Закрыть.Text = "Закрыть";
 			this.ToolStripMenuItem_Закрыть.Click += new System.EventHandler(this.ToolStripMenuItem_Закрыть_Click);
 			// 
@@ -257,8 +257,9 @@
 			// 
 			// ToolStripMenuItem_О_Программе
 			// 
+			this.ToolStripMenuItem_О_Программе.Image = global::Секреты.Properties.Resources.Помощь_16;
 			this.ToolStripMenuItem_О_Программе.Name = "ToolStripMenuItem_О_Программе";
-			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(149, 22);
+			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(180, 22);
 			this.ToolStripMenuItem_О_Программе.Text = "О программе";
 			// 
 			// Form_Главная
