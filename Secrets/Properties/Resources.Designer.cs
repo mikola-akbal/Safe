@@ -103,6 +103,16 @@ namespace Секреты.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Переместить_16 {
+            get {
+                object obj = ResourceManager.GetObject("Переместить_16", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Удалить_Запись_16 {
             get {
                 object obj = ResourceManager.GetObject("Удалить_Запись_16", resourceCulture);
