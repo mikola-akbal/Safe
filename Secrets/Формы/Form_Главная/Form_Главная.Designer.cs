@@ -204,6 +204,7 @@
 			// 
 			// ToolStripMenuItem_Сохранить
 			// 
+			this.ToolStripMenuItem_Сохранить.Image = global::Секреты.Properties.Resources.Сохранить_16;
 			this.ToolStripMenuItem_Сохранить.Name = "ToolStripMenuItem_Сохранить";
 			this.ToolStripMenuItem_Сохранить.Size = new System.Drawing.Size(180, 22);
 			this.ToolStripMenuItem_Сохранить.Text = "Сохранить";
