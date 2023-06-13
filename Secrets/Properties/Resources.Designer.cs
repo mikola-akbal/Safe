@@ -113,19 +113,9 @@ namespace Секреты.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Удалить_Запись_16 {
+        internal static System.Drawing.Bitmap Удалить_16 {
             get {
-                object obj = ResourceManager.GetObject("Удалить_Запись_16", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap Удалить_Папку_16 {
-            get {
-                object obj = ResourceManager.GetObject("Удалить_Папку_16", resourceCulture);
+                object obj = ResourceManager.GetObject("Удалить_16", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

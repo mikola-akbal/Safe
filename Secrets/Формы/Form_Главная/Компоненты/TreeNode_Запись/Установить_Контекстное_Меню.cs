@@ -38,7 +38,7 @@ namespace Секреты.Формы
 
 					Пункт_Меню.Text = $"Удалить запись";
 
-					Пункт_Меню.Image = Properties.Resources.Удалить_Запись_16;
+					Пункт_Меню.Image = Properties.Resources.Удалить_16;
 
 					Пункт_Меню.Click += delegate (object sender, EventArgs e) { Удалить(); };
 

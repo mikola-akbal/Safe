@@ -93,7 +93,7 @@ namespace Секреты.Формы
 
 					Пункт_Меню_Удалить_Папку.Text = $"Удалить папку";
 
-					Пункт_Меню_Удалить_Папку.Image = Properties.Resources.Удалить_Папку_16;
+					Пункт_Меню_Удалить_Папку.Image = Properties.Resources.Удалить_16;
 
 					Пункт_Меню_Удалить_Папку.Click += delegate (object sender, EventArgs e) { Удалить_Папку(); };
 
