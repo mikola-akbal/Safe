@@ -31,6 +31,8 @@ namespace Секреты.Компоненты
 			ImageKey = "Папка";
 
 			SelectedImageKey = "Папка";
+
+			StateImageKey = "Папка";
 		}
 	}
 }

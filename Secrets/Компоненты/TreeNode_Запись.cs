@@ -31,6 +31,8 @@ namespace Секреты.Компоненты
 			ImageKey = "Запись";
 
 			SelectedImageKey = "Запись";
+
+			StateImageKey = "Запись";
 		}
 	}
 }
