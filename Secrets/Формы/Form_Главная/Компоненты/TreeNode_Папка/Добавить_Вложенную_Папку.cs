@@ -59,6 +59,11 @@ namespace Секреты.Формы
 
 
 					TreeNode_Вложенной_Папки.Отобразить(Вложенная_Папка);
+
+
+
+
+					TreeView.SelectedNode = TreeNode_Вложенной_Папки;
 				}
 			}
 		}
