@@ -56,5 +56,15 @@ namespace Секреты.Формы
 		{
 			Сохранить();
 		}
+
+
+
+
+		private
+		void
+		ToolStripMenuItem_Закрыть_Click(object sender, EventArgs e)
+		{
+			Close();
+		}
 	}
 }
