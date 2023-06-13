@@ -75,7 +75,7 @@ namespace Секреты.Формы
 
 					Пункт_Меню_Переместить_Папку.Image = Properties.Resources.Переместить_16;
 
-					//Пункт_Меню_Переместить_Папку.Click += delegate (object sender, EventArgs e) { Переместить_Папку(); };
+					Пункт_Меню_Переместить_Папку.Click += delegate (object sender, EventArgs e) { Переместить_Папку(); };
 
 					Контекстное_Меню.Items.Add(Пункт_Меню_Переместить_Папку);
 

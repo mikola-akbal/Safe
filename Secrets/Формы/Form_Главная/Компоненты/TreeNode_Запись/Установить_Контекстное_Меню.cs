@@ -33,16 +33,36 @@ namespace Секреты.Формы
 
 
 					var
-					Пункт_Меню =
+					Пункт_Меню_Переместить_Запись =
 					new ToolStripMenuItem();
 
-					Пункт_Меню.Text = $"Удалить запись";
+					Пункт_Меню_Переместить_Запись.Text = $"Переместить запись";
 
-					Пункт_Меню.Image = Properties.Resources.Удалить_16;
+					Пункт_Меню_Переместить_Запись.Image = Properties.Resources.Переместить_16;
 
-					Пункт_Меню.Click += delegate (object sender, EventArgs e) { Удалить(); };
+					Пункт_Меню_Переместить_Запись.Click += delegate (object sender, EventArgs e) { Переместить_Запись(); };
 
-					Контекстное_Меню.Items.Add(Пункт_Меню);
+					Контекстное_Меню.Items.Add(Пункт_Меню_Переместить_Запись);
+
+
+
+
+					Контекстное_Меню.Items.Add(new ToolStripSeparator());
+
+
+
+
+					var
+					Пункт_Меню_Удалить_Запись =
+					new ToolStripMenuItem();
+
+					Пункт_Меню_Удалить_Запись.Text = $"Удалить запись";
+
+					Пункт_Меню_Удалить_Запись.Image = Properties.Resources.Удалить_16;
+
+					Пункт_Меню_Удалить_Запись.Click += delegate (object sender, EventArgs e) { Удалить(); };
+
+					Контекстное_Меню.Items.Add(Пункт_Меню_Удалить_Запись);
 
 
 
