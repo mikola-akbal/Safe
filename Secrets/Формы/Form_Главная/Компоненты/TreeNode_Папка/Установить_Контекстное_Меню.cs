@@ -68,6 +68,26 @@ namespace Секреты.Формы
 
 
 					var
+					Пункт_Меню_Переместить_Папку =
+					new ToolStripMenuItem();
+
+					Пункт_Меню_Переместить_Папку.Text = $"Переместить папку";
+
+					//Пункт_Меню_Переместить_Папку.Image = Properties.Resources.Переместить_Папку_16;
+
+					//Пункт_Меню_Переместить_Папку.Click += delegate (object sender, EventArgs e) { Переместить_Папку(); };
+
+					Контекстное_Меню.Items.Add(Пункт_Меню_Переместить_Папку);
+
+
+
+
+					Контекстное_Меню.Items.Add(new ToolStripSeparator());
+
+
+
+
+					var
 					Пункт_Меню_Удалить_Папку =
 					new ToolStripMenuItem();
 
