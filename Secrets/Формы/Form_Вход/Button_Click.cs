@@ -87,5 +87,15 @@ namespace Секреты.Формы
 
 			Form_Главная.Show();
 		}
+
+
+
+
+		private
+		void
+		Button_О_Программе_Click(object sender, EventArgs e)
+		{
+
+		}
 	}
 }

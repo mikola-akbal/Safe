@@ -33,6 +33,44 @@ namespace Секреты.Формы
 			InitializeComponent();
 
 			Icon = Properties.Resources.Иконка_Приложения;
+
+			Установить_Положение_Кнопок_OK_И_Отмена();
+		}
+
+
+
+
+		private
+		void
+		SplitContainer_Главный_Panel2_SizeChanged(object sender, EventArgs e)
+		{
+			Установить_Положение_Кнопок_OK_И_Отмена();
+		}
+
+
+
+
+		private
+		void
+		Установить_Положение_Кнопок_OK_И_Отмена()
+		{
+			int
+			Ширина_Свободного_Пространства =
+			SplitContainer_Главный.Panel2.Width - Button_OK.Width - Button_Отмена.Width;
+
+
+
+
+			int
+			Интервал =
+			Ширина_Свободного_Пространства / 3;
+
+
+
+
+			Button_OK.Left = Интервал;
+
+			Button_Отмена.Left = Button_OK.Right + Интервал;
 		}
 	}
 }
