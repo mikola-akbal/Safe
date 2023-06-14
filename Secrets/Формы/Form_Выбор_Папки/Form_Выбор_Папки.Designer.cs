@@ -176,6 +176,7 @@
 			this.Name = "Form_Выбор_Папки";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "Выберите папку";
+			this.Load += new System.EventHandler(this.Form_Выбор_Папки_Load);
 			this.SplitContainer_Главный.Panel1.ResumeLayout(false);
 			this.SplitContainer_Главный.Panel2.ResumeLayout(false);
 			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Главный)).EndInit();

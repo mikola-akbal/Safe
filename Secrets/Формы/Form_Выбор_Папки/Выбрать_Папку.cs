@@ -60,8 +60,39 @@ namespace Секреты.Формы
 
 
 
+			var
+			Выбранный_TreeNode =
+			Form_Выбор_Папки.TreeView_Папки.SelectedNode;
+
+
+
+
+			if (Выбранный_TreeNode == null)
+			{
+				throw
+				new
+				Exception($"Выбранный_TreeNode == null - так быть не должно");
+			}
+
+			if (!(Выбранный_TreeNode is Form_Выбор_Папки.Компоненты.TreeNode_Папка))
+			{
+				throw
+				new
+				Exception($"Выбранный_TreeNode не является TreeNode_Папка - так быть не должно");
+			}
+
+
+
+
+			var
+			Выбранный_TreeNode_Папки =
+			Выбранный_TreeNode as Form_Выбор_Папки.Компоненты.TreeNode_Папка;
+
+
+
+
 			return
-			null; // Доделать
+			Выбранный_TreeNode_Папки.Id_Папки;
 		}
 	}
 }

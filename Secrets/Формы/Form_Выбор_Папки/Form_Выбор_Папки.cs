@@ -42,6 +42,16 @@ namespace Секреты.Формы
 
 		private
 		void
+		Form_Выбор_Папки_Load(object sender, EventArgs e)
+		{
+			TreeView_Папки.Отобразить(Данные);
+		}
+
+
+
+
+		private
+		void
 		SplitContainer_Главный_Panel2_SizeChanged(object sender, EventArgs e)
 		{
 			Установить_Положение_Кнопок_OK_И_Отмена();
@@ -68,9 +78,19 @@ namespace Секреты.Формы
 
 
 
+			SplitContainer_Главный.Panel2.SuspendLayout();
+
+
+
+
 			Button_OK.Left = Интервал;
 
 			Button_Отмена.Left = Button_OK.Right + Интервал;
+
+
+
+
+			SplitContainer_Главный.Panel2.ResumeLayout();
 		}
 	}
 }

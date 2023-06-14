@@ -25,6 +25,14 @@ namespace Секреты.Формы
 		void
 		Button_OK_Click(object sender, EventArgs e)
 		{
+			if (TreeView_Папки.SelectedNode == null)
+			{
+				return;
+			}
+
+
+
+
 			DialogResult = DialogResult.OK;
 		}
 

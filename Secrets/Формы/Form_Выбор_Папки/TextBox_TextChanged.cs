@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Windows.Forms;
 
 
 
@@ -15,7 +14,7 @@ namespace Секреты.Формы
 		void
 		TextBox_Фильтр_TextChanged(object sender, EventArgs e)
 		{
-
+			TreeView_Папки.Отобразить(Данные.Фильтр(TextBox_Фильтр.Text));
 		}
 	}
 }
