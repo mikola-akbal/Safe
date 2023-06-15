@@ -21,6 +21,8 @@
 				public
 				TreeView_Папки()
 				{
+					ImageList = Изображения;
+
 					Создать_TreeNode_Корень();
 				}
 			}

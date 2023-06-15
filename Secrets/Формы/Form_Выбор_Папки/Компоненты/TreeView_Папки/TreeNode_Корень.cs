@@ -21,7 +21,7 @@ namespace Секреты.Формы
 			TreeView_Папки
 			{
 				private
-				TreeNode_Папка
+				TreeNode_Корень
 				TreeNode_Корень
 				{
 					get
@@ -43,7 +43,7 @@ namespace Секреты.Формы
 				{
 					var
 					TreeNode_Корень =
-					new TreeNode_Папка();
+					new TreeNode_Корень();
 
 
 
@@ -63,7 +63,7 @@ namespace Секреты.Формы
 				/// Находит всегда. Если не находит - выбрасывает исключение.
 				/// </summary>
 				private
-				TreeNode_Папка
+				TreeNode_Корень
 				Найти_TreeNode_Корень()
 				{
 					if (Nodes.Count != 1)
@@ -83,11 +83,11 @@ namespace Секреты.Формы
 
 
 
-					if (!(Единственный_TreeNode is TreeNode_Папка))
+					if (!(Единственный_TreeNode is TreeNode_Корень))
 					{
 						throw
 						new
-						Exception($"Единственный_TreeNode не является TreeNode_Папка. Тип Единственный_TreeNode = {Единственный_TreeNode.GetType().FullName}.");
+						Exception($"Единственный_TreeNode не является TreeNode_Корень. Тип Единственный_TreeNode = {Единственный_TreeNode.GetType().FullName}.");
 					}
 
 
@@ -95,7 +95,7 @@ namespace Секреты.Формы
 
 					var
 					TreeNode_Корень =
-					Единственный_TreeNode as TreeNode_Папка;
+					Единственный_TreeNode as TreeNode_Корень;
 
 
 
