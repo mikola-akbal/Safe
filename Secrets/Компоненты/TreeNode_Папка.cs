@@ -4,35 +4,42 @@ using System.Windows.Forms;
 
 
 
-namespace Секреты.Компоненты
+namespace Секреты
 {
-	/// <summary>
-	/// TreeNode Папки
-	/// </summary>
 	public
+	static
 	partial
 	class
-	TreeNode_Папка : TreeNode
+	Компоненты
 	{
 		/// <summary>
-		/// Id Папки
+		/// TreeNode Папки
 		/// </summary>
 		public
-		Guid
-		Id_Папки
-		{ get; set; }
-
-
-
-
-		public
-		TreeNode_Папка()
+		partial
+		class
+		TreeNode_Папка : TreeNode
 		{
-			ImageKey = "Папка";
+			/// <summary>
+			/// Id Папки
+			/// </summary>
+			public
+			Guid
+			Id_Папки
+			{ get; set; }
 
-			SelectedImageKey = "Папка";
 
-			StateImageKey = "Папка";
+
+
+			public
+			TreeNode_Папка()
+			{
+				ImageKey = "Папка";
+
+				SelectedImageKey = "Папка";
+
+				StateImageKey = "Папка";
+			}
 		}
 	}
 }

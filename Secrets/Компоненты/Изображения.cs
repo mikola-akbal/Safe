@@ -4,36 +4,34 @@ using System.Windows.Forms;
 
 
 
-namespace Секреты.Компоненты
+namespace Секреты
 {
-	/// <summary>
-	/// Изображения
-	/// </summary>
 	public
 	static
+	partial
 	class
-	Изображения
+	Компоненты
 	{
 		/// <summary>
-		/// Изображения Папок и Записей
+		/// Изображения
 		/// </summary>
-		public
+		private
 		static
 		ImageList
-		Папки_И_Записи
+		Изображения
 		{
 			get
 			{
-				if (папки_и_записи == null)
+				if (изображения == null)
 				{
-					папки_и_записи = Создать_Папки_И_Записи();
+					изображения = Создать_Изображения();
 				}
 
 
 
 
 				return
-				папки_и_записи;
+				изображения;
 			}
 		}
 
@@ -43,7 +41,7 @@ namespace Секреты.Компоненты
 		private
 		static
 		ImageList
-		папки_и_записи = null;
+		изображения = null;
 
 
 
@@ -51,7 +49,7 @@ namespace Секреты.Компоненты
 		private
 		static
 		ImageList
-		Создать_Папки_И_Записи()
+		Создать_Изображения()
 		{
 			var
 			ImageList =

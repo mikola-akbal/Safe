@@ -19,7 +19,7 @@ namespace Секреты.Формы
 			/// <summary>
 			/// Изображения
 			/// </summary>
-			public
+			private
 			static
 			ImageList
 			Изображения

@@ -4,35 +4,42 @@ using System.Windows.Forms;
 
 
 
-namespace Секреты.Компоненты
+namespace Секреты
 {
-	/// <summary>
-	/// TreeNode Записи
-	/// </summary>
 	public
+	static
 	partial
 	class
-	TreeNode_Запись : TreeNode
+	Компоненты
 	{
 		/// <summary>
-		/// Id Записи
+		/// TreeNode Записи
 		/// </summary>
 		public
-		Guid
-		Id_Записи
-		{ get; set; }
-
-
-
-
-		public
-		TreeNode_Запись()
+		partial
+		class
+		TreeNode_Запись : TreeNode
 		{
-			ImageKey = "Запись";
+			/// <summary>
+			/// Id Записи
+			/// </summary>
+			public
+			Guid
+			Id_Записи
+			{ get; set; }
 
-			SelectedImageKey = "Запись";
 
-			StateImageKey = "Запись";
+
+
+			public
+			TreeNode_Запись()
+			{
+				ImageKey = "Запись";
+
+				SelectedImageKey = "Запись";
+
+				StateImageKey = "Запись";
+			}
 		}
 	}
 }

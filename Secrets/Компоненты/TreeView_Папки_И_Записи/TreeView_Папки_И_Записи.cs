@@ -3,22 +3,29 @@
 
 
 
-namespace Секреты.Компоненты
+namespace Секреты
 {
-	/// <summary>
-	/// TreeView Папок и Записей
-	/// </summary>
 	public
+	static
 	partial
 	class
-	TreeView_Папки_И_Записи : TreeView
+	Компоненты
 	{
+		/// <summary>
+		/// TreeView Папок и Записей
+		/// </summary>
 		public
-		TreeView_Папки_И_Записи()
+		partial
+		class
+		TreeView_Папки_И_Записи : TreeView
 		{
-			ImageList = Секреты.Компоненты.Изображения.Папки_И_Записи;
+			public
+			TreeView_Папки_И_Записи()
+			{
+				ImageList = Изображения;
 
-			TreeViewNodeSorter = new Упорядочить();
+				TreeViewNodeSorter = new Упорядочить();
+			}
 		}
 	}
 }
