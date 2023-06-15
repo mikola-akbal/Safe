@@ -21,7 +21,7 @@ namespace Секреты.Формы
 			TreeView_Папки
 			{
 				/// <summary>
-				/// Находит в TreeView_Папки_И_Записи TreeNode Корневой Папки и возвращает его.
+				/// Находит в TreeView_Папки TreeNode Корневой Папки и возвращает его.
 				/// Возвращает null, если TreeNode Корневой Папки с таким Id не найден.
 				/// </summary>
 				private
@@ -30,7 +30,7 @@ namespace Секреты.Формы
 				{
 					var
 					Корневые_TreeNode =
-					Nodes;
+					TreeNode_Корень.Nodes;
 
 
 

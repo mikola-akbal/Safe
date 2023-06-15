@@ -36,7 +36,7 @@ namespace Секреты.Формы
 
 					TreeNode_Корневой_Папки.Id_Папки = Id_Корневой_Папки;
 
-					Nodes.Add(TreeNode_Корневой_Папки);
+					TreeNode_Корень.Nodes.Add(TreeNode_Корневой_Папки);
 
 
 

@@ -18,7 +18,11 @@
 			class
 			TreeView_Папки : Секреты.Компоненты.TreeView_Папки_И_Записи
 			{
-
+				public
+				TreeView_Папки()
+				{
+					Создать_TreeNode_Корень();
+				}
 			}
 		}
 	}

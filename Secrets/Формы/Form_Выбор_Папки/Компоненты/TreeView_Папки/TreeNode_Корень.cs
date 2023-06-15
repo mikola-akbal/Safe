@@ -1,0 +1,119 @@
+﻿using System;
+
+
+
+
+namespace Секреты.Формы
+{
+	public
+	partial
+	class
+	Form_Выбор_Папки
+	{
+		private
+		partial
+		class
+		Компоненты
+		{
+			public
+			partial
+			class
+			TreeView_Папки
+			{
+				private
+				TreeNode_Папка
+				TreeNode_Корень
+				{
+					get
+					{
+						return
+						Найти_TreeNode_Корень();
+					}
+				}
+
+
+
+
+				/// <summary>
+				/// Создаёт TreeNode Корень
+				/// </summary>
+				private
+				void
+				Создать_TreeNode_Корень()
+				{
+					var
+					TreeNode_Корень =
+					new TreeNode_Папка();
+
+
+
+
+					TreeNode_Корень.Id_Папки = Guid.Empty;
+
+					TreeNode_Корень.Text = "Корень";
+
+					Nodes.Add(TreeNode_Корень);
+				}
+
+
+
+
+				/// <summary>
+				/// Находит в TreeView_Папки TreeNode Корень и возвращает его.
+				/// Находит всегда. Если не находит - выбрасывает исключение.
+				/// </summary>
+				private
+				TreeNode_Папка
+				Найти_TreeNode_Корень()
+				{
+					if (Nodes.Count != 1)
+					{
+						throw
+						new
+						Exception($"Nodes.Count ({Nodes.Count}) != 1");
+					}
+
+
+
+
+					var
+					Единственный_TreeNode =
+					Nodes[0];
+
+
+
+
+					if (!(Единственный_TreeNode is TreeNode_Папка))
+					{
+						throw
+						new
+						Exception($"Единственный_TreeNode не является TreeNode_Папка. Тип Единственный_TreeNode = {Единственный_TreeNode.GetType().FullName}.");
+					}
+
+
+
+
+					var
+					TreeNode_Корень =
+					Единственный_TreeNode as TreeNode_Папка;
+
+
+
+
+					if (TreeNode_Корень.Id_Папки != Guid.Empty)
+					{
+						throw
+						new
+						Exception($"TreeNode_Корень.Id_Папки ({TreeNode_Корень.Id_Папки}) != Guid.Empty");
+					}
+
+
+
+
+					return
+					TreeNode_Корень;
+				}
+			}
+		}
+	}
+}
