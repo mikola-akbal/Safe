@@ -26,7 +26,7 @@ namespace Секреты.Формы
 		void
 		Form_Главная_Load(object sender, EventArgs e)
 		{
-			TreeView_Папки_И_Записи.Отобразить(Секреты.Данные.Изменяемые);
+			TreeView_Папки_И_Записи.Отобразить();
 		}
 
 

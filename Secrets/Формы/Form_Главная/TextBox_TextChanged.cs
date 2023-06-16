@@ -14,7 +14,7 @@ namespace Секреты.Формы
 		void
 		TextBox_Фильтр_TextChanged(object sender, EventArgs e)
 		{
-			TreeView_Папки_И_Записи.Отобразить(Секреты.Данные.Изменяемые.Фильтр(TextBox_Фильтр.Text));
+			TreeView_Папки_И_Записи.Отобразить();
 		}
 	}
 }
