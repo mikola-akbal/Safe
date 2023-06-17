@@ -26,9 +26,9 @@ namespace Секреты.Формы
 				/// Id Папки
 				/// </summary>
 				public
+				readonly
 				Guid
-				Id_Папки
-				{ get; set; }
+				Id_Папки;
 
 
 

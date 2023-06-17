@@ -28,16 +28,18 @@ namespace Секреты.Формы
 				/// Id Записи
 				/// </summary>
 				public
+				readonly
 				Guid
-				Id_Записи
-				{ get; set; }
+				Id_Записи;
 
 
 
 
 				public
-				TreeNode_Запись()
+				TreeNode_Запись(Guid Id_Записи)
 				{
+					this.Id_Записи = Id_Записи;
+
 					ImageKey = "Запись";
 
 					SelectedImageKey = "Запись";

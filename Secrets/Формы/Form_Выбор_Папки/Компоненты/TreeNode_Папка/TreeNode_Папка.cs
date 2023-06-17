@@ -28,16 +28,18 @@ namespace Секреты.Формы
 				/// Id Папки
 				/// </summary>
 				public
+				readonly
 				Guid
-				Id_Папки
-				{ get; set; }
+				Id_Папки;
 
 
 
 
 				public
-				TreeNode_Папка()
+				TreeNode_Папка(Guid Id_Папки)
 				{
+					this.Id_Папки = Id_Папки;
+
 					ImageKey = "Папка";
 
 					SelectedImageKey = "Папка";

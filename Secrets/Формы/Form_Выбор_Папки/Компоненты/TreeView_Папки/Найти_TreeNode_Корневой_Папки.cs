@@ -28,13 +28,6 @@ namespace Секреты.Формы
 				TreeNode_Папка
 				Найти_TreeNode_Корневой_Папки(Guid Id_Корневой_Папки)
 				{
-					var
-					Корневые_TreeNode =
-					TreeNode_Корень.Nodes;
-
-
-
-
 					foreach (var Корневой_TreeNode in Корневые_TreeNode)
 					{
 						if (Корневой_TreeNode is TreeNode_Папка)

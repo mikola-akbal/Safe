@@ -1,4 +1,9 @@
-﻿namespace Секреты.Формы
+﻿using System;
+
+
+
+
+namespace Секреты.Формы
 {
 	public
 	partial
@@ -18,7 +23,7 @@
 			TreeNode_Корень : TreeNode_Папка
 			{
 				public
-				TreeNode_Корень()
+				TreeNode_Корень() : base(Guid.Empty)
 				{
 					ImageKey = "Корень";
 

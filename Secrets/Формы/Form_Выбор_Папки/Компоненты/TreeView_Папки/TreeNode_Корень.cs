@@ -48,8 +48,6 @@ namespace Секреты.Формы
 
 
 
-					TreeNode_Корень.Id_Папки = Guid.Empty;
-
 					TreeNode_Корень.Text = "Корень";
 
 					Nodes.Add(TreeNode_Корень);

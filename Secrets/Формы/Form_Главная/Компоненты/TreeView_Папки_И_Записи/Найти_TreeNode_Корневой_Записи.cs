@@ -28,13 +28,6 @@ namespace Секреты.Формы
 				TreeNode_Запись
 				Найти_TreeNode_Корневой_Записи(Guid Id_Корневой_Записи)
 				{
-					var
-					Корневые_TreeNode =
-					Nodes;
-
-
-
-
 					foreach (var Корневой_TreeNode in Корневые_TreeNode)
 					{
 						if (Корневой_TreeNode is TreeNode_Запись)

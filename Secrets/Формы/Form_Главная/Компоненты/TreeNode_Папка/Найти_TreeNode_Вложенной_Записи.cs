@@ -29,13 +29,6 @@ namespace Секреты.Формы
 				TreeNode_Запись
 				Найти_TreeNode_Вложенной_Записи(Guid Id_Вложенной_Записи)
 				{
-					var
-					Вложенные_TreeNode =
-					Nodes;
-
-
-
-
 					foreach (var Вложенный_TreeNode in Вложенные_TreeNode)
 					{
 						if (Вложенный_TreeNode is TreeNode_Запись)

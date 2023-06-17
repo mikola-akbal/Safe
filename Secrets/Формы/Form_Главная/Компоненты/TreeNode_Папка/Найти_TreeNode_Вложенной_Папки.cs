@@ -29,13 +29,6 @@ namespace Секреты.Формы
 				TreeNode_Папка
 				Найти_TreeNode_Вложенной_Папки(Guid Id_Вложенной_Папки)
 				{
-					var
-					Вложенные_TreeNode =
-					Nodes;
-
-
-
-
 					foreach (var Вложенный_TreeNode in Вложенные_TreeNode)
 					{
 						if (Вложенный_TreeNode is TreeNode_Папка)
