@@ -26,7 +26,7 @@ namespace Секреты.Формы
 				/// </summary>
 				private
 				void
-				После_Выбора
+				TreeView_AfterSelect
 				(
 					object sender,
 					TreeViewEventArgs TreeViewEventArgs
@@ -81,7 +81,33 @@ namespace Секреты.Формы
 					}
 					else if (TreeViewEventArgs.Node is TreeNode_Запись)
 					{
+						var
+						Выбранный_TreeNode_Записи =
+						TreeViewEventArgs.Node as TreeNode_Запись;
 
+
+
+
+						var
+						Panel_Запись =
+						new Panel_Запись(Выбранный_TreeNode_Записи.Id_Записи);
+
+
+
+
+						Form_Главная.SplitContainer_Главный.Panel2.SuspendLayout();
+
+
+
+
+						Form_Главная.SplitContainer_Главный.Panel2.Controls.Clear();
+
+						Form_Главная.SplitContainer_Главный.Panel2.Controls.Add(Panel_Запись);
+
+
+
+
+						Form_Главная.SplitContainer_Главный.Panel2.ResumeLayout();
 					}
 					else
 					{

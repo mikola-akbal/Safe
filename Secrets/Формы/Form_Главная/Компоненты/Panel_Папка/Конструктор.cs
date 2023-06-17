@@ -51,13 +51,24 @@ namespace Секреты.Формы
 
 
 
-					SizeChanged += new EventHandler(Изменён_Размер);
+					SizeChanged += new EventHandler(Panel_SizeChanged);
 
 					Dock = DockStyle.Fill;
 
 					Name = "Panel_Папка";
 
 					TabIndex = 0;
+
+
+
+
+					Controls.Add(Label_Имя);
+
+					Controls.Add(TextBox_Имя);
+
+					Controls.Add(Label_Комментарий);
+
+					Controls.Add(TextBox_Комментарий);
 
 
 
@@ -138,7 +149,7 @@ namespace Секреты.Формы
 					new Size
 					(
 						width: 100,
-						height: 120
+						height: 92
 					);
 
 					TextBox_Комментарий.ScrollBars = ScrollBars.Both;
@@ -146,17 +157,6 @@ namespace Секреты.Формы
 					TextBox_Комментарий.TextChanged += new EventHandler(TextBox_Комментарий_TextChanged);
 
 					TextBox_Комментарий.TabIndex = 3;
-
-
-
-
-					Controls.Add(Label_Имя);
-
-					Controls.Add(TextBox_Имя);
-
-					Controls.Add(Label_Комментарий);
-
-					Controls.Add(TextBox_Комментарий);
 
 
 

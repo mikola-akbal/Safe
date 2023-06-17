@@ -20,18 +20,18 @@ namespace Секреты.Формы
 			public
 			partial
 			class
-			Panel_Папка
+			Panel_Запись
 			{
 				/// <summary>
 				/// Обработчик события "SizeChanged"
 				/// </summary>
 				private
 				void
-				Изменён_Размер(object sender, EventArgs e)
+				TabPage_Основное_SizeChanged(object sender, EventArgs e)
 				{
-					TextBox_Имя.Width = Width - TextBox_Имя.Left - 5;
+					TextBox_Запись_Имя.Width = TabPage_Основное.Width - TextBox_Запись_Имя.Left - 5;
 
-					TextBox_Комментарий.Width = Width - TextBox_Комментарий.Left - 5;
+					TextBox_Запись_Комментарий.Width = TabPage_Основное.Width - TextBox_Запись_Комментарий.Left - 5;
 				}
 			}
 		}

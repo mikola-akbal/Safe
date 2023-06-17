@@ -21,53 +21,93 @@ namespace Секреты.Формы
 			class
 			Panel_Запись : Panel
 			{
-				///// <summary>
-				///// Id Записи
-				///// </summary>
-				//public
-				//readonly
-				//Guid
-				//Id_Записи;
+				/// <summary>
+				/// Id Записи
+				/// </summary>
+				public
+				readonly
+				Guid
+				Id_Записи;
 
 
 
 
-				///// <summary>
-				///// Label "Имя записи"
-				///// </summary>
-				//private
-				//Label
-				//Label_Имя;
+				/// <summary>
+				/// Главный TabControl
+				/// </summary>
+				private
+				TabControl
+				TabControl_Главный;
 
 
 
 
-				///// <summary>
-				///// TextBox с именем Записи
-				///// </summary>
-				//private
-				//TextBox
-				//TextBox_Имя;
+				/// <summary>
+				/// TabPage "Основное"
+				/// </summary>
+				private
+				TabPage
+				TabPage_Основное;
 
 
 
 
-				///// <summary>
-				///// Label "Комментарий"
-				///// </summary>
-				//private
-				//Label
-				//Label_Комментарий;
+				/// <summary>
+				/// TabPage "Строковые секреты"
+				/// </summary>
+				private
+				TabPage
+				TabPage_Строковые_Секреты;
 
 
 
 
-				///// <summary>
-				///// TextBox с комментарием Записи
-				///// </summary>
-				//private
-				//TextBox
-				//TextBox_Комментарий;
+				/// <summary>
+				/// TabPage "Файловые секреты"
+				/// </summary>
+				private
+				TabPage
+				TabPage_Файловые_Секреты;
+
+
+
+
+				/// <summary>
+				/// Label "Имя записи"
+				/// </summary>
+				private
+				Label
+				Label_Запись_Имя;
+
+
+
+
+				/// <summary>
+				/// TextBox с именем Записи
+				/// </summary>
+				private
+				TextBox
+				TextBox_Запись_Имя;
+
+
+
+
+				/// <summary>
+				/// Label "Комментарий записи"
+				/// </summary>
+				private
+				Label
+				Label_Запись_Комментарий;
+
+
+
+
+				/// <summary>
+				/// TextBox с комментарием Записи
+				/// </summary>
+				private
+				TextBox
+				TextBox_Запись_Комментарий;
 			}
 		}
 	}
