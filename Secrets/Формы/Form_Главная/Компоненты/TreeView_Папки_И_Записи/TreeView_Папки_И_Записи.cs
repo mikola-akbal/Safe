@@ -21,11 +21,15 @@ namespace Секреты.Формы
 			public
 			partial
 			class
-			TreeView_Папки_И_Записи : Секреты.Компоненты.TreeView_Папки_И_Записи
+			TreeView_Папки_И_Записи : TreeView
 			{
 				public
 				TreeView_Папки_И_Записи()
 				{
+					ImageList = Изображения;
+
+					TreeViewNodeSorter = new Упорядочить();
+
 					AfterSelect += new TreeViewEventHandler(После_Выбора);
 				}
 			}

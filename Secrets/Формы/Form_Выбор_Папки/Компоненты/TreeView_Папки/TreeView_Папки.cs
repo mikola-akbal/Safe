@@ -1,4 +1,9 @@
-﻿namespace Секреты.Формы
+﻿using System.Windows.Forms;
+
+
+
+
+namespace Секреты.Формы
 {
 	public
 	partial
@@ -16,12 +21,14 @@
 			public
 			partial
 			class
-			TreeView_Папки : Секреты.Компоненты.TreeView_Папки_И_Записи
+			TreeView_Папки : TreeView
 			{
 				public
 				TreeView_Папки()
 				{
 					ImageList = Изображения;
+
+					TreeViewNodeSorter = new Упорядочить();
 
 					Создать_TreeNode_Корень();
 				}
