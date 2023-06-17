@@ -62,17 +62,6 @@ namespace Секреты.Формы
 
 
 
-					Controls.Add(Label_Имя);
-
-					Controls.Add(TextBox_Имя);
-
-					Controls.Add(Label_Комментарий);
-
-					Controls.Add(TextBox_Комментарий);
-
-
-
-
 					Label_Имя.Name = "Label_Имя";
 
 					Label_Имя.Text = "Имя папки:";
@@ -157,6 +146,17 @@ namespace Секреты.Формы
 					TextBox_Комментарий.TextChanged += new EventHandler(TextBox_Комментарий_TextChanged);
 
 					TextBox_Комментарий.TabIndex = 3;
+
+
+
+
+					Controls.Add(Label_Имя);
+
+					Controls.Add(TextBox_Имя);
+
+					Controls.Add(Label_Комментарий);
+
+					Controls.Add(TextBox_Комментарий);
 
 
 

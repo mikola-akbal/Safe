@@ -68,17 +68,6 @@ namespace Секреты.Формы
 
 
 
-					Controls.Add(TabControl_Главный);
-
-					TabControl_Главный.Controls.Add(TabPage_Основное);
-
-					TabControl_Главный.Controls.Add(TabPage_Строковые_Секреты);
-
-					TabControl_Главный.Controls.Add(TabPage_Файловые_Секреты);
-
-
-
-
 					TabControl_Главный.Name = "TabControl_Главный";
 
 					TabControl_Главный.Dock = DockStyle.Fill;
@@ -125,20 +114,9 @@ namespace Секреты.Формы
 
 
 
-					TabPage_Основное.Controls.Add(Label_Запись_Имя);
-
-					TabPage_Основное.Controls.Add(TextBox_Запись_Имя);
-
-					TabPage_Основное.Controls.Add(Label_Запись_Комментарий);
-
-					TabPage_Основное.Controls.Add(TextBox_Запись_Комментарий);
-
-
-
-
 					Label_Запись_Имя.Name = "Label_Запись_Имя";
 
-					Label_Запись_Имя.Text = "Имя папки:";
+					Label_Запись_Имя.Text = "Имя записи:";
 
 					Label_Запись_Имя.Location =
 					new Point
@@ -220,6 +198,25 @@ namespace Секреты.Формы
 					TextBox_Запись_Комментарий.TextChanged += new EventHandler(TextBox_Запись_Комментарий_TextChanged);
 
 					TextBox_Запись_Комментарий.TabIndex = 3;
+
+
+
+
+					Controls.Add(TabControl_Главный);
+
+					TabControl_Главный.Controls.Add(TabPage_Основное);
+
+					TabControl_Главный.Controls.Add(TabPage_Строковые_Секреты);
+
+					TabControl_Главный.Controls.Add(TabPage_Файловые_Секреты);
+
+					TabPage_Основное.Controls.Add(Label_Запись_Имя);
+
+					TabPage_Основное.Controls.Add(TextBox_Запись_Имя);
+
+					TabPage_Основное.Controls.Add(Label_Запись_Комментарий);
+
+					TabPage_Основное.Controls.Add(TextBox_Запись_Комментарий);
 
 
 
