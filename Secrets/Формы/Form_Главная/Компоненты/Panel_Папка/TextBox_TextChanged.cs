@@ -66,6 +66,8 @@ namespace Секреты.Формы
 
 
 					TreeNode_Папки.Text = Папка.Имя;
+
+					Form_Главная.TreeView_Папки_И_Записи.Sort();
 				}
 
 
