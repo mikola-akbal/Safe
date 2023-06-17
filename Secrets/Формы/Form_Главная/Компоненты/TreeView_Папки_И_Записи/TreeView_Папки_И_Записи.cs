@@ -31,6 +31,8 @@ namespace Секреты.Формы
 					TreeViewNodeSorter = new Упорядочить();
 
 					AfterSelect += new TreeViewEventHandler(После_Выбора);
+
+					HideSelection = false;
 				}
 			}
 		}

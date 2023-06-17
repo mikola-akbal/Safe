@@ -30,6 +30,8 @@ namespace Секреты.Формы
 
 					TreeViewNodeSorter = new Упорядочить();
 
+					HideSelection = false;
+
 					Создать_TreeNode_Корень();
 				}
 			}
