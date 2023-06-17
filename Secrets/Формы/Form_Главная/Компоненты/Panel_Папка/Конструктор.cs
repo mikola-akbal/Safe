@@ -46,6 +46,11 @@ namespace Секреты.Формы
 
 
 
+					Отобразить();
+
+
+
+
 					SizeChanged += new EventHandler(Изменён_Размер);
 
 					Dock = DockStyle.Fill;
@@ -93,6 +98,8 @@ namespace Секреты.Формы
 
 					TextBox_Имя.TextAlign = HorizontalAlignment.Center;
 
+					TextBox_Имя.TextChanged += new EventHandler(TextBox_Имя_TextChanged);
+
 					TextBox_Имя.TabIndex = 1;
 
 
@@ -135,6 +142,8 @@ namespace Секреты.Формы
 					);
 
 					TextBox_Комментарий.ScrollBars = ScrollBars.Both;
+
+					TextBox_Комментарий.TextChanged += new EventHandler(TextBox_Комментарий_TextChanged);
 
 					TextBox_Комментарий.TabIndex = 3;
 
