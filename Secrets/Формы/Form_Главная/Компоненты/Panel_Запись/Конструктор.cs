@@ -72,7 +72,9 @@ namespace Секреты.Формы
 
 					TabControl_Главный.Dock = DockStyle.Fill;
 
-					TabControl_Главный.SelectedTab = TabPage_Строковые_Секреты;
+					TabControl_Главный.SelectedIndex = Выбранная_Закладка;
+
+					TabControl_Главный.SelectedIndexChanged += new EventHandler(TabControl_Главный_SelectedIndexChanged);
 
 					TabControl_Главный.TabIndex = 0;
 
