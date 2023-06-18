@@ -63,6 +63,15 @@ namespace Секреты.Формы
 
 					Name = "Panel_Запись";
 
+					Padding =
+					new Padding
+					(
+						left: 5,
+						top: 5,
+						right: 3,
+						bottom: 4
+					);
+
 					TabIndex = 0;
 
 
