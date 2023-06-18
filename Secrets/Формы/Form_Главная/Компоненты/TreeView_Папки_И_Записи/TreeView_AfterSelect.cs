@@ -39,21 +39,36 @@ namespace Секреты.Формы
 						ArgumentNullException($"TreeViewEventArgs == null");
 					}
 
-					if (TreeViewEventArgs.Node == null)
+
+
+
+					var
+					Выбранный_TreeNode =
+					TreeViewEventArgs.Node;
+
+
+
+
+					if (Выбранный_TreeNode == null)
 					{
 						throw
 						new
-						ArgumentNullException($"TreeViewEventArgs.Node == null");
+						ArgumentNullException($"Выбранный_TreeNode == null");
 					}
 
 
 
 
-					if (TreeViewEventArgs.Node is TreeNode_Папка)
+					Подсветка();
+
+
+
+
+					if (Выбранный_TreeNode is TreeNode_Папка)
 					{
 						var
 						Выбранный_TreeNode_Папки =
-						TreeViewEventArgs.Node as TreeNode_Папка;
+						Выбранный_TreeNode as TreeNode_Папка;
 
 
 
@@ -79,11 +94,11 @@ namespace Секреты.Формы
 
 						Form_Главная.SplitContainer_Главный.Panel2.ResumeLayout();
 					}
-					else if (TreeViewEventArgs.Node is TreeNode_Запись)
+					else if (Выбранный_TreeNode is TreeNode_Запись)
 					{
 						var
 						Выбранный_TreeNode_Записи =
-						TreeViewEventArgs.Node as TreeNode_Запись;
+						Выбранный_TreeNode as TreeNode_Запись;
 
 
 
@@ -113,7 +128,7 @@ namespace Секреты.Формы
 					{
 						throw
 						new
-						Exception($"TreeViewEventArgs.Node может быть объектом класса TreeNode_Папка или TreeNode_Запись, ничем иным. Тип объекта = {TreeViewEventArgs.Node.GetType().FullName}.");
+						Exception($"Выбранный_TreeNode может быть объектом класса TreeNode_Папка или TreeNode_Запись, ничем иным. Тип объекта = {Выбранный_TreeNode.GetType().FullName}.");
 					}
 				}
 			}
