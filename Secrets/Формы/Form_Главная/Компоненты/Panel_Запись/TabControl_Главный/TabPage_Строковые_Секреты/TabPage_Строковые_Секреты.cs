@@ -37,10 +37,30 @@ namespace Секреты.Формы
 						/// <summary>
 						/// Id Записи
 						/// </summary>
-						public
+						private
 						readonly
 						Guid
 						Id_Записи;
+
+
+
+
+						/// <summary>
+						/// SplitContainer "Строковые секреты"
+						/// </summary>
+						private
+						SplitContainer
+						SplitContainer_Строковые_Секреты;
+
+
+
+
+						/// <summary>
+						/// ListBox "Строковые секреты"
+						/// </summary>
+						private
+						ListBox_Строковые_Секреты
+						ListBox_Строковые_Секреты_;
 					}
 				}
 			}

@@ -32,7 +32,7 @@ namespace Секреты.Формы
 					/// <summary>
 					/// Id Записи
 					/// </summary>
-					public
+					private
 					readonly
 					Guid
 					Id_Записи;

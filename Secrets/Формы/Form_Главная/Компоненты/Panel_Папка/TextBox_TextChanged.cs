@@ -1,6 +1,4 @@
 ﻿using System;
-using System.Drawing;
-using System.Windows.Forms;
 
 
 
@@ -43,7 +41,7 @@ namespace Секреты.Формы
 
 
 
-					Папка.Имя = TextBox_Имя.Text;
+					Папка.Имя = Типы.Строка.Полная_Копия(TextBox_Имя.Text);
 
 
 
@@ -65,7 +63,7 @@ namespace Секреты.Формы
 
 
 
-					TreeNode_Папки.Text = Папка.Имя;
+					TreeNode_Папки.Text = TextBox_Имя.Text;
 				}
 
 
@@ -92,7 +90,7 @@ namespace Секреты.Формы
 
 
 
-					Папка.Комментарий = TextBox_Комментарий.Text;
+					Папка.Комментарий = Типы.Строка.Полная_Копия(TextBox_Комментарий.Text);
 				}
 			}
 		}

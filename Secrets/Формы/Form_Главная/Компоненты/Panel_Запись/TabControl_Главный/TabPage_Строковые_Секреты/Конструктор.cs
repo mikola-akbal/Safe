@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Drawing;
+using System.Windows.Forms;
 
 
 
@@ -39,6 +40,13 @@ namespace Секреты.Формы
 
 
 
+							SplitContainer_Строковые_Секреты = new SplitContainer();
+
+							ListBox_Строковые_Секреты_ = new ListBox_Строковые_Секреты(Id_Записи);
+
+
+
+
 							SuspendLayout();
 
 
@@ -51,6 +59,24 @@ namespace Секреты.Формы
 							BackColor = SystemColors.Control;
 
 							TabIndex = 1;
+
+
+
+
+							SplitContainer_Строковые_Секреты.Name = "SplitContainer_Строковые_Секреты";
+
+							SplitContainer_Строковые_Секреты.Dock = DockStyle.Fill;
+
+							SplitContainer_Строковые_Секреты.Orientation = Orientation.Vertical;
+
+							SplitContainer_Строковые_Секреты.TabIndex = 0;
+
+
+
+
+							SplitContainer_Строковые_Секреты.Panel1.Controls.Add(ListBox_Строковые_Секреты_);
+
+							Controls.Add(SplitContainer_Строковые_Секреты);
 
 
 
