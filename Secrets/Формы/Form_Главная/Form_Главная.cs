@@ -14,6 +14,8 @@ namespace Секреты.Формы
 		public
 		Form_Главная()
 		{
+			единственный_экземпляр = this;
+
 			InitializeComponent();
 
 			Icon = Properties.Resources.Иконка_Приложения;
@@ -27,55 +29,6 @@ namespace Секреты.Формы
 		Form_Главная_Load(object sender, EventArgs e)
 		{
 			TreeView_Папки_И_Записи.Отобразить();
-		}
-
-
-
-
-		private
-		void
-		Form_Главная_FormClosing(object sender, FormClosingEventArgs e)
-		{
-			if (Секреты.Данные.Изменены == false &&
-				Секреты.Пароль.Изменён == false)
-			{
-				return;
-			}
-
-
-
-
-			var
-			Ответ =
-			MessageBox.Show
-			(
-				text: $"Сохранить перед закрытием?",
-				caption: "Вопрос",
-				buttons: MessageBoxButtons.YesNoCancel,
-				icon: MessageBoxIcon.Question
-			);
-
-
-
-
-			if (Ответ == DialogResult.Cancel)
-			{
-				e.Cancel = true;
-
-				return;
-			}
-
-
-
-
-			if (Ответ == DialogResult.Yes)
-			{
-				Хранилище.Сохранить
-				(
-					Данные: Секреты.Данные.Изменяемые,
-					Пароль: Секреты.Пароль.Изменяемый
-				);
-			}
 		}
 
 

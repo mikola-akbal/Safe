@@ -26,7 +26,7 @@ namespace Секреты.Формы
 				{
 					string
 					Фильтр =
-					Form_Главная.TextBox_Фильтр.Text;
+					Form_Главная.Единственный_Экземпляр.TextBox_Фильтр.Text;
 
 
 
