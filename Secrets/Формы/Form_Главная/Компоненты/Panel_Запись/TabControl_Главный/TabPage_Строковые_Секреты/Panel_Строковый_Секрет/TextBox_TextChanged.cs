@@ -62,24 +62,22 @@ namespace Секреты.Формы
 
 
 
-								//var
-								//TreeNode_Папки =
-								//Form_Главная.Единственный_Экземпляр.TreeView_Папки_И_Записи.Найти_TreeNode_Папки(Id_Папки);
+								var
+								TreeView_Строковые_Секреты =
+								TabPage_Строковые_Секреты.TreeView_Строковые_Секреты.Найти();
 
 
 
 
-								//// Может быть не найден из-за фильтра
-
-								//if (TreeNode_Папки == null)
-								//{
-								//	return;
-								//}
+								if (TreeView_Строковые_Секреты == null)
+								{
+									return;
+								}
 
 
 
 
-								//TreeNode_Папки.Text = TextBox_Имя.Text;
+								TreeView_Строковые_Секреты.Отобразить();
 							}
 
 

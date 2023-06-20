@@ -72,6 +72,8 @@ namespace Секреты.Формы
 
 								Dock = DockStyle.Fill;
 
+								SizeChanged += new EventHandler(Panel_SizeChanged);
+
 								TabIndex = 0;
 
 
@@ -157,13 +159,13 @@ namespace Секреты.Формы
 
 
 
-								Label_Комментарий.Text = "Комментарий:";
+								Label_Комментарий.Text = "Комментарий строкового секрета:";
 
 								Label_Комментарий.Location =
 								new Point
 								(
 									x: 5,
-									y: TextBox_Имя.Bottom + 16
+									y: TextBox_Значение.Bottom + 16
 								);
 
 								Label_Комментарий.AutoSize = true;

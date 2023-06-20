@@ -90,19 +90,29 @@ namespace Секреты.Формы
 
 
 
-									//Form_Главная.Единственный_Экземпляр.SplitContainer_Главный.Panel2.SuspendLayout();
+									var
+									TabPage_Строковые_Секреты =
+									TabControl_Главный.TabPage_Строковые_Секреты.Найти();
 
 
 
 
-									//Form_Главная.Единственный_Экземпляр.SplitContainer_Главный.Panel2.Controls.Clear();
-
-									//Form_Главная.Единственный_Экземпляр.SplitContainer_Главный.Panel2.Controls.Add(Panel_Строковый_Секрет);
-
-
+									if (TabPage_Строковые_Секреты != null)
+									{
+										TabPage_Строковые_Секреты.SplitContainer_Строковые_Секреты.Panel2.SuspendLayout();
 
 
-									//Form_Главная.Единственный_Экземпляр.SplitContainer_Главный.Panel2.ResumeLayout();
+
+
+										TabPage_Строковые_Секреты.SplitContainer_Строковые_Секреты.Panel2.Controls.Clear();
+
+										TabPage_Строковые_Секреты.SplitContainer_Строковые_Секреты.Panel2.Controls.Add(Panel_Строковый_Секрет);
+
+
+
+
+										TabPage_Строковые_Секреты.SplitContainer_Строковые_Секреты.Panel2.ResumeLayout();
+									}
 								}
 								else
 								{

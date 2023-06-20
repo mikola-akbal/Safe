@@ -35,7 +35,7 @@ namespace Секреты.Формы
 						class
 						TreeView_Строковые_Секреты
 						{
-							private
+							public
 							void
 							Отобразить()
 							{

@@ -111,7 +111,7 @@ namespace Секреты.Формы
 
 
 
-							Label_Комментарий.Text = "Комментарий:";
+							Label_Комментарий.Text = "Комментарий записи:";
 
 							Label_Комментарий.Location =
 							new Point
