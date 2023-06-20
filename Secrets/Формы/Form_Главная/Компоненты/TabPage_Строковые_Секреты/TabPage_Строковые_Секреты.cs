@@ -1,0 +1,57 @@
+﻿using System;
+using System.Windows.Forms;
+
+
+
+
+namespace Секреты.Формы
+{
+	public
+	partial
+	class
+	Form_Главная
+	{
+		private
+		partial
+		class
+		Компоненты
+		{
+			/// <summary>
+			/// TabPage "Строковые секреты"
+			/// </summary>
+			public
+			partial
+			class
+			TabPage_Строковые_Секреты : TabPage
+			{
+				/// <summary>
+				/// Id Записи
+				/// </summary>
+				private
+				readonly
+				Guid
+				Id_Записи;
+
+
+
+
+				/// <summary>
+				/// SplitContainer "Строковые Секреты"
+				/// </summary>
+				public
+				SplitContainer
+				SplitContainer_Строковые_Секреты;
+
+
+
+
+				/// <summary>
+				/// TreeView "Строковые Секреты"
+				/// </summary>
+				public
+				TreeView_Строковые_Секреты
+				TreeView_Строковые_Секреты_;
+			}
+		}
+	}
+}

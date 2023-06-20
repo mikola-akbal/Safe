@@ -1,0 +1,37 @@
+﻿using System;
+using System.Windows.Forms;
+
+
+
+
+namespace Секреты.Формы
+{
+	public
+	partial
+	class
+	Form_Главная
+	{
+		private
+		partial
+		class
+		Компоненты
+		{
+			/// <summary>
+			/// TabPage "Файловые секреты"
+			/// </summary>
+			public
+			partial
+			class
+			TabPage_Файловые_Секреты : TabPage
+			{
+				/// <summary>
+				/// Id Записи
+				/// </summary>
+				private
+				readonly
+				Guid
+				Id_Записи;
+			}
+		}
+	}
+}

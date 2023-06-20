@@ -74,7 +74,7 @@ namespace Секреты.Формы
 				Exception($"Выбранный_TreeNode == null - так быть не должно");
 			}
 
-			if (!(Выбранный_TreeNode is Form_Выбор_Папки.Компоненты.TreeView_Папки.TreeNode_Папка))
+			if (!(Выбранный_TreeNode is Компоненты.TreeNode_Папка))
 			{
 				throw
 				new
@@ -86,7 +86,7 @@ namespace Секреты.Формы
 
 			var
 			Выбранный_TreeNode_Папки =
-			Выбранный_TreeNode as Form_Выбор_Папки.Компоненты.TreeView_Папки.TreeNode_Папка;
+			Выбранный_TreeNode as Компоненты.TreeNode_Папка;
 
 
 

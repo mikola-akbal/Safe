@@ -16,6 +16,9 @@ namespace Секреты.Формы
 		class
 		Компоненты
 		{
+			/// <summary>
+			/// Panel "Запись"
+			/// </summary>
 			public
 			partial
 			class
@@ -35,7 +38,7 @@ namespace Секреты.Формы
 				/// <summary>
 				/// TabControl "Главный"
 				/// </summary>
-				private
+				public
 				TabControl_Главный
 				TabControl_Главный_;
 			}
