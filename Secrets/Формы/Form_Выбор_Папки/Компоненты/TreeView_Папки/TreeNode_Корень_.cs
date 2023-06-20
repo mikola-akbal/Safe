@@ -22,7 +22,7 @@ namespace Секреты.Формы
 			{
 				private
 				TreeNode_Корень
-				TreeNode_Корень
+				TreeNode_Корень_
 				{
 					get
 					{

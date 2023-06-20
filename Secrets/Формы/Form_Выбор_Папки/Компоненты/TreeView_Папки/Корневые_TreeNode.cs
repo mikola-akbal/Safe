@@ -34,7 +34,7 @@ namespace Секреты.Формы
 					get
 					{
 						return
-						TreeNode_Корень.Nodes;
+						TreeNode_Корень_.Nodes;
 					}
 				}
 			}
