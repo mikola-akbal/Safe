@@ -124,11 +124,7 @@ namespace Секреты.Формы
 
 
 
-						if (TreeNode_Корневой_Папки != null)
-						{
-							TreeNode_Корневой_Папки.Отобразить(Корневая_Папка);
-						}
-						else
+						if (TreeNode_Корневой_Папки == null)
 						{
 							TreeNode_Корневой_Папки =
 							new TreeNode_Папка(Корневая_Папка.Id);
