@@ -58,6 +58,12 @@ namespace Секреты.Формы
 
 								Dock = DockStyle.Fill;
 
+								ImageList = Изображения;
+
+								ShowRootLines = false;
+
+								ShowLines = false;
+
 								TabIndex = 0;
 
 
