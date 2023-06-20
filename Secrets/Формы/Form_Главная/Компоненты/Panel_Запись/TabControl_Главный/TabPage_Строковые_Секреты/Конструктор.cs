@@ -70,6 +70,12 @@ namespace Секреты.Формы
 
 
 
+							SplitContainer_Строковые_Секреты.Panel1.Padding =
+							new Padding(all: 5);
+
+
+
+
 							SplitContainer_Строковые_Секреты.Panel1.Controls.Add(TreeView_Строковые_Секреты_);
 
 							Controls.Add(SplitContainer_Строковые_Секреты);
