@@ -61,8 +61,6 @@ namespace Секреты.Формы
 
 
 
-							Name = "TabPage_Основное";
-
 							Text = "Основное";
 
 							BackColor = SystemColors.Control;
@@ -73,8 +71,6 @@ namespace Секреты.Формы
 
 
 
-
-							Label_Имя.Name = "Label_Имя";
 
 							Label_Имя.Text = "Имя записи:";
 
@@ -99,8 +95,6 @@ namespace Секреты.Формы
 								y: Label_Имя.Bottom - 3
 							);
 
-							TextBox_Имя.Name = "TextBox_Имя";
-
 							TextBox_Имя.Size =
 							new Size
 							(
@@ -116,8 +110,6 @@ namespace Секреты.Формы
 
 
 
-
-							Label_Комментарий.Name = "Label_Комментарий";
 
 							Label_Комментарий.Text = "Комментарий:";
 
@@ -141,8 +133,6 @@ namespace Секреты.Формы
 								x: 5,
 								y: Label_Комментарий.Bottom - 3
 							);
-
-							TextBox_Комментарий.Name = "TextBox_Комментарий";
 
 							TextBox_Комментарий.Multiline = true;
 

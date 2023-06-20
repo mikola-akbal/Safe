@@ -40,6 +40,9 @@ namespace Секреты.Формы
 				{
 					this.Id_Папки = Id_Папки;
 
+
+
+
 					ImageKey = "Папка";
 
 					SelectedImageKey = "Папка";

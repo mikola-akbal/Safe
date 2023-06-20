@@ -41,8 +41,6 @@ namespace Секреты.Формы
 
 					Dock = DockStyle.Fill;
 
-					Name = "Panel_Запись";
-
 					Padding =
 					new Padding
 					(

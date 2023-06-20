@@ -40,6 +40,9 @@ namespace Секреты.Формы
 				{
 					this.Id_Записи = Id_Записи;
 
+
+
+
 					ImageKey = "Запись";
 
 					SelectedImageKey = "Запись";

@@ -44,8 +44,6 @@ namespace Секреты.Формы
 
 
 
-							Name = "TabPage_Файловые_Секреты";
-
 							Text = "Файловые секреты";
 
 							BackColor = SystemColors.Control;

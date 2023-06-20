@@ -48,8 +48,6 @@ namespace Секреты.Формы
 
 
 
-						Name = "TabControl_Главный";
-
 						Dock = DockStyle.Fill;
 
 						SelectedIndex = Выбранная_Закладка;
