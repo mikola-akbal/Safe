@@ -274,9 +274,9 @@
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "Form_Главная";
 			this.Text = "Секреты";
-			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Form_Главная_FormClosing);
-			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Form_Главная_FormClosed);
-			this.Load += new System.EventHandler(this.Form_Главная_Load);
+			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Form_FormClosing);
+			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Form_FormClosed);
+			this.Load += new System.EventHandler(this.Form_Load);
 			this.SplitContainer_Главный.Panel1.ResumeLayout(false);
 			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Главный)).EndInit();
 			this.SplitContainer_Главный.ResumeLayout(false);

@@ -35,7 +35,7 @@ namespace Секреты.Формы
 					{
 						throw
 						new
-						Exception($"Папка == null - так быть не должно");
+						Exception($"Папка == null - так быть не должно. Id_Папки = {Id_Папки}.");
 					}
 
 
@@ -47,15 +47,13 @@ namespace Секреты.Формы
 
 
 					var
-					TreeNode_Папки =
-					Form_Главная.Единственный_Экземпляр.TreeView_Папки_И_Записи.Найти_TreeNode_Папки(Id_Папки);
+					Form_Главная =
+					Секреты.Формы.Form_Главная.Найти();
 
 
 
 
-					// Может быть не найден из-за фильтра
-
-					if (TreeNode_Папки == null)
+					if (Form_Главная == null)
 					{
 						return;
 					}
@@ -63,7 +61,7 @@ namespace Секреты.Формы
 
 
 
-					TreeNode_Папки.Text = TextBox_Имя.Text;
+					Form_Главная.TreeView_Папки_И_Записи.Отобразить();
 				}
 
 
@@ -84,7 +82,7 @@ namespace Секреты.Формы
 					{
 						throw
 						new
-						Exception($"Папка == null - так быть не должно");
+						Exception($"Папка == null - так быть не должно. Id_Папки = {Id_Папки}.");
 					}
 
 

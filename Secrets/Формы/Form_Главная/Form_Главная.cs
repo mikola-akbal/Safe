@@ -14,11 +14,11 @@ namespace Секреты.Формы
 		public
 		Form_Главная()
 		{
-			единственный_экземпляр = this;
-
 			InitializeComponent();
 
 			Icon = Properties.Resources.Иконка_Приложения;
+
+			Единственный_Экземпляр = this;
 		}
 
 
@@ -26,19 +26,9 @@ namespace Секреты.Формы
 
 		private
 		void
-		Form_Главная_Load(object sender, EventArgs e)
+		Form_Load(object sender, EventArgs e)
 		{
 			TreeView_Папки_И_Записи.Отобразить();
-		}
-
-
-
-
-		private
-		void
-		Form_Главная_FormClosed(object sender, FormClosedEventArgs e)
-		{
-			Application.Exit();
 		}
 	}
 }

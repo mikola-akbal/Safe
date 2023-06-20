@@ -24,9 +24,24 @@ namespace Секреты.Формы
 				void
 				Отобразить()
 				{
+					var
+					Form_Главная =
+					Секреты.Формы.Form_Главная.Найти();
+
+
+
+
+					if (Form_Главная == null)
+					{
+						return;
+					}
+
+
+
+
 					string
 					Фильтр =
-					Form_Главная.Единственный_Экземпляр.TextBox_Фильтр.Text;
+					Form_Главная.TextBox_Фильтр.Text;
 
 
 
@@ -48,16 +63,6 @@ namespace Секреты.Формы
 				void
 				Отобразить(Сущности.Данные Данные)
 				{
-					if (Данные == null)
-					{
-						throw
-						new
-						ArgumentNullException($"Данные == null");
-					}
-
-
-
-
 					SuspendLayout();
 
 

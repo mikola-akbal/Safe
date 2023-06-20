@@ -12,11 +12,13 @@ namespace Секреты.Формы
 	{
 		private
 		void
-		Form_Главная_FormClosing(object sender, FormClosingEventArgs e)
+		Form_FormClosing(object sender, FormClosingEventArgs FormClosingEventArgs)
 		{
 			if (Секреты.Данные.Изменены == false &&
-				Секреты.Пароль.Изменён == false)
+				Секреты.Пароль.Изменён  == false)
 			{
+				Единственный_Экземпляр = null;
+
 				return;
 			}
 
@@ -38,7 +40,7 @@ namespace Секреты.Формы
 
 			if (Ответ == DialogResult.Cancel)
 			{
-				e.Cancel = true;
+				FormClosingEventArgs.Cancel = true;
 
 				return;
 			}
@@ -54,6 +56,11 @@ namespace Секреты.Формы
 					Пароль: Секреты.Пароль.Изменяемый
 				);
 			}
+
+
+
+
+			Единственный_Экземпляр = null;
 		}
 	}
 }

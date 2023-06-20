@@ -80,19 +80,29 @@ namespace Секреты.Формы
 
 
 
-						Form_Главная.Единственный_Экземпляр.SplitContainer_Главный.Panel2.SuspendLayout();
+						var
+						Form_Главная =
+						Секреты.Формы.Form_Главная.Найти();
 
 
 
 
-						Form_Главная.Единственный_Экземпляр.SplitContainer_Главный.Panel2.Controls.Clear();
-
-						Form_Главная.Единственный_Экземпляр.SplitContainer_Главный.Panel2.Controls.Add(Panel_Папка);
-
-
+						if (Form_Главная != null)
+						{
+							Form_Главная.SplitContainer_Главный.Panel2.SuspendLayout();
 
 
-						Form_Главная.Единственный_Экземпляр.SplitContainer_Главный.Panel2.ResumeLayout();
+
+
+							Form_Главная.SplitContainer_Главный.Panel2.Controls.Clear();
+
+							Form_Главная.SplitContainer_Главный.Panel2.Controls.Add(Panel_Папка);
+
+
+
+
+							Form_Главная.SplitContainer_Главный.Panel2.ResumeLayout();
+						}
 					}
 					else if (Выбранный_TreeNode is TreeNode_Запись)
 					{
@@ -110,19 +120,29 @@ namespace Секреты.Формы
 
 
 
-						Form_Главная.Единственный_Экземпляр.SplitContainer_Главный.Panel2.SuspendLayout();
+						var
+						Form_Главная =
+						Секреты.Формы.Form_Главная.Найти();
 
 
 
 
-						Form_Главная.Единственный_Экземпляр.SplitContainer_Главный.Panel2.Controls.Clear();
-
-						Form_Главная.Единственный_Экземпляр.SplitContainer_Главный.Panel2.Controls.Add(Panel_Запись);
-
-
+						if (Form_Главная != null)
+						{
+							Form_Главная.SplitContainer_Главный.Panel2.SuspendLayout();
 
 
-						Form_Главная.Единственный_Экземпляр.SplitContainer_Главный.Panel2.ResumeLayout();
+
+
+							Form_Главная.SplitContainer_Главный.Panel2.Controls.Clear();
+
+							Form_Главная.SplitContainer_Главный.Panel2.Controls.Add(Panel_Запись);
+
+
+
+
+							Form_Главная.SplitContainer_Главный.Panel2.ResumeLayout();
+						}
 					}
 					else
 					{
