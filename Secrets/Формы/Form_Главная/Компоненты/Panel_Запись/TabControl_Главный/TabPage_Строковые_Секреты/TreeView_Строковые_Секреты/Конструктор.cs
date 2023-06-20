@@ -64,6 +64,8 @@ namespace Секреты.Формы
 
 								ShowLines = false;
 
+								AfterSelect += new TreeViewEventHandler(TreeView_AfterSelect);
+
 								TabIndex = 0;
 
 
