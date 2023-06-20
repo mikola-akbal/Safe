@@ -42,7 +42,7 @@ namespace Секреты.Формы
 
 							SplitContainer_Строковые_Секреты = new SplitContainer();
 
-							ListBox_Строковые_Секреты_ = new ListBox_Строковые_Секреты(Id_Записи);
+							TreeView_Строковые_Секреты_ = new TreeView_Строковые_Секреты(Id_Записи);
 
 
 
@@ -51,8 +51,6 @@ namespace Секреты.Формы
 
 
 
-
-							Name = "TabPage_Строковые_Секреты";
 
 							Text = "Строковые секреты";
 
@@ -63,8 +61,6 @@ namespace Секреты.Формы
 
 
 
-							SplitContainer_Строковые_Секреты.Name = "SplitContainer_Строковые_Секреты";
-
 							SplitContainer_Строковые_Секреты.Dock = DockStyle.Fill;
 
 							SplitContainer_Строковые_Секреты.Orientation = Orientation.Vertical;
@@ -74,7 +70,7 @@ namespace Секреты.Формы
 
 
 
-							SplitContainer_Строковые_Секреты.Panel1.Controls.Add(ListBox_Строковые_Секреты_);
+							SplitContainer_Строковые_Секреты.Panel1.Controls.Add(TreeView_Строковые_Секреты_);
 
 							Controls.Add(SplitContainer_Строковые_Секреты);
 

@@ -46,7 +46,7 @@ namespace Секреты.Формы
 
 
 						/// <summary>
-						/// SplitContainer "Строковые секреты"
+						/// SplitContainer "Строковые Секреты"
 						/// </summary>
 						private
 						SplitContainer
@@ -56,11 +56,11 @@ namespace Секреты.Формы
 
 
 						/// <summary>
-						/// ListBox "Строковые секреты"
+						/// TreeView "Строковые Секреты"
 						/// </summary>
 						private
-						ListBox_Строковые_Секреты
-						ListBox_Строковые_Секреты_;
+						TreeView_Строковые_Секреты
+						TreeView_Строковые_Секреты_;
 					}
 				}
 			}
