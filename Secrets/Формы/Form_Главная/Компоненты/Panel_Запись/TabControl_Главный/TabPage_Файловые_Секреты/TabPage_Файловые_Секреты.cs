@@ -29,7 +29,7 @@ namespace Секреты.Формы
 					/// <summary>
 					/// TabPage "Файловые секреты"
 					/// </summary>
-					private
+					public
 					partial
 					class
 					TabPage_Файловые_Секреты : TabPage

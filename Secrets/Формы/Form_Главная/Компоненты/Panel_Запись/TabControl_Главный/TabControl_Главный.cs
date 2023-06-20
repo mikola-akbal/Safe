@@ -43,7 +43,7 @@ namespace Секреты.Формы
 					/// <summary>
 					/// TabPage "Основное"
 					/// </summary>
-					private
+					public
 					TabPage_Основное
 					TabPage_Основное_;
 
@@ -53,7 +53,7 @@ namespace Секреты.Формы
 					/// <summary>
 					/// TabPage "Строковые секреты"
 					/// </summary>
-					private
+					public
 					TabPage_Строковые_Секреты
 					TabPage_Строковые_Секреты_;
 
@@ -63,7 +63,7 @@ namespace Секреты.Формы
 					/// <summary>
 					/// TabPage "Файловые секреты"
 					/// </summary>
-					private
+					public
 					TabPage_Файловые_Секреты
 					TabPage_Файловые_Секреты_;
 				}

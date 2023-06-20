@@ -26,7 +26,7 @@ namespace Секреты.Формы
 				class
 				TabControl_Главный
 				{
-					private
+					public
 					partial
 					class
 					TabPage_Файловые_Секреты
