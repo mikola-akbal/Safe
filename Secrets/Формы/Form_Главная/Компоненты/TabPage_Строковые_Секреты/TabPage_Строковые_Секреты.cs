@@ -50,7 +50,7 @@ namespace Секреты.Формы
 				/// </summary>
 				public
 				TreeView_Строковые_Секреты
-				TreeView_Строковые_Секреты_;
+				TreeView_Строковые_Секреты;
 			}
 		}
 	}

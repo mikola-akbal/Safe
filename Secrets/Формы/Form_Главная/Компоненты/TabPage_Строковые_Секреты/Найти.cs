@@ -73,7 +73,7 @@
 
 
 					return
-					Panel_Запись.TabControl_Главный_.TabPage_Строковые_Секреты_;
+					Panel_Запись.TabControl_Главный.TabPage_Строковые_Секреты;
 				}
 			}
 		}

@@ -79,7 +79,7 @@ namespace Секреты.Формы
 
 
 					return
-					Panel_Запись.TabControl_Главный_.TabPage_Строковые_Секреты_.TreeView_Строковые_Секреты_;
+					Panel_Запись.TabControl_Главный.TabPage_Строковые_Секреты.TreeView_Строковые_Секреты;
 				}
 			}
 		}

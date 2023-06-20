@@ -32,7 +32,7 @@ namespace Секреты.Формы
 
 					SplitContainer_Строковые_Секреты = new SplitContainer();
 
-					TreeView_Строковые_Секреты_ = new TreeView_Строковые_Секреты(Id_Записи);
+					TreeView_Строковые_Секреты = new TreeView_Строковые_Секреты(Id_Записи);
 
 
 
@@ -66,7 +66,7 @@ namespace Секреты.Формы
 
 
 
-					SplitContainer_Строковые_Секреты.Panel1.Controls.Add(TreeView_Строковые_Секреты_);
+					SplitContainer_Строковые_Секреты.Panel1.Controls.Add(TreeView_Строковые_Секреты);
 
 					Controls.Add(SplitContainer_Строковые_Секреты);
 

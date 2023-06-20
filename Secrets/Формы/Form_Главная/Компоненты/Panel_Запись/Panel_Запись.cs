@@ -40,7 +40,7 @@ namespace Секреты.Формы
 				/// </summary>
 				public
 				TabControl_Главный
-				TabControl_Главный_;
+				TabControl_Главный;
 			}
 		}
 	}

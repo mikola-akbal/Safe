@@ -29,7 +29,7 @@ namespace Секреты.Формы
 
 
 
-					TabControl_Главный_ = new TabControl_Главный(Id_Записи);
+					TabControl_Главный = new TabControl_Главный(Id_Записи);
 
 
 
@@ -55,7 +55,7 @@ namespace Секреты.Формы
 
 
 
-					Controls.Add(TabControl_Главный_);
+					Controls.Add(TabControl_Главный);
 
 
 

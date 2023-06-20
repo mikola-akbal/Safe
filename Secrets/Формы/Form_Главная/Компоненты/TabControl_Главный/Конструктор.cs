@@ -29,11 +29,11 @@ namespace Секреты.Формы
 
 
 
-					TabPage_Основное_ = new TabPage_Основное(Id_Записи);
+					TabPage_Основное = new TabPage_Основное(Id_Записи);
 
-					TabPage_Строковые_Секреты_ = new TabPage_Строковые_Секреты(Id_Записи);
+					TabPage_Строковые_Секреты = new TabPage_Строковые_Секреты(Id_Записи);
 
-					TabPage_Файловые_Секреты_ = new TabPage_Файловые_Секреты(Id_Записи);
+					TabPage_Файловые_Секреты = new TabPage_Файловые_Секреты(Id_Записи);
 
 
 
@@ -54,11 +54,11 @@ namespace Секреты.Формы
 
 
 
-					Controls.Add(TabPage_Основное_);
+					Controls.Add(TabPage_Основное);
 
-					Controls.Add(TabPage_Строковые_Секреты_);
+					Controls.Add(TabPage_Строковые_Секреты);
 
-					Controls.Add(TabPage_Файловые_Секреты_);
+					Controls.Add(TabPage_Файловые_Секреты);
 
 
 

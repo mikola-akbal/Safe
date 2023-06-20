@@ -40,7 +40,7 @@ namespace Секреты.Формы
 				/// </summary>
 				public
 				TabPage_Основное
-				TabPage_Основное_;
+				TabPage_Основное;
 
 
 
@@ -50,7 +50,7 @@ namespace Секреты.Формы
 				/// </summary>
 				public
 				TabPage_Строковые_Секреты
-				TabPage_Строковые_Секреты_;
+				TabPage_Строковые_Секреты;
 
 
 
@@ -60,7 +60,7 @@ namespace Секреты.Формы
 				/// </summary>
 				public
 				TabPage_Файловые_Секреты
-				TabPage_Файловые_Секреты_;
+				TabPage_Файловые_Секреты;
 			}
 		}
 	}
