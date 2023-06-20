@@ -31,24 +31,6 @@ namespace Секреты.Формы
 				readonly
 				Guid
 				Id_Папки;
-
-
-
-
-				public
-				TreeNode_Папка(Guid Id_Папки)
-				{
-					this.Id_Папки = Id_Папки;
-
-
-
-
-					ImageKey = "Папка";
-
-					SelectedImageKey = "Папка";
-
-					StateImageKey = "Папка";
-				}
 			}
 		}
 	}

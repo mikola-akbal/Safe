@@ -31,24 +31,6 @@ namespace Секреты.Формы
 				readonly
 				Guid
 				Id_Записи;
-
-
-
-
-				public
-				TreeNode_Запись(Guid Id_Записи)
-				{
-					this.Id_Записи = Id_Записи;
-
-
-
-
-					ImageKey = "Запись";
-
-					SelectedImageKey = "Запись";
-
-					StateImageKey = "Запись";
-				}
 			}
 		}
 	}
