@@ -37,7 +37,7 @@ namespace Секреты
 				readonly
 				Color
 				Текст =
-				Color.White;
+				SystemColors.HighlightText;
 
 
 
@@ -50,12 +50,7 @@ namespace Секреты
 				readonly
 				Color
 				Фон =
-				Color.FromArgb
-				(
-					red:	0x00,
-					green:	0x78,
-					blue:	0xD7
-				);
+				SystemColors.Highlight;
 			}
 
 
@@ -77,7 +72,7 @@ namespace Секреты
 				readonly
 				Color
 				Текст =
-				Color.Black;
+				SystemColors.WindowText;
 
 
 
@@ -90,7 +85,7 @@ namespace Секреты
 				readonly
 				Color
 				Фон =
-				Color.Transparent;
+				SystemColors.Window;
 			}
 		}
 	}

@@ -15,9 +15,6 @@
 			class
 			TreeNode_Запись
 			{
-				/// <summary>
-				/// Подсветка TreeNode Записи
-				/// </summary>
 				public
 				void
 				Подсветка()
