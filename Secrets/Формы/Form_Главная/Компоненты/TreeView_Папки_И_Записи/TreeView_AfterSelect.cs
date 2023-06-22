@@ -21,9 +21,6 @@ namespace Секреты.Формы
 			class
 			TreeView_Папки_И_Записи
 			{
-				/// <summary>
-				/// Обработчик события "AfterSelect"
-				/// </summary>
 				private
 				void
 				TreeView_AfterSelect

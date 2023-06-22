@@ -26,13 +26,13 @@ namespace Секреты.Формы
 				public
 				TreeView_Папки()
 				{
+					Создать_TreeNode_Корень();
+
 					ImageList = Изображения;
 
 					TreeViewNodeSorter = new Упорядочить();
 
-					HideSelection = false;
-
-					Создать_TreeNode_Корень();
+					AfterSelect += new TreeViewEventHandler(TreeView_AfterSelect);
 				}
 			}
 		}
