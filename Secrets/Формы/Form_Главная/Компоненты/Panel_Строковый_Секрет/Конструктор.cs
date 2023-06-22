@@ -40,6 +40,8 @@ namespace Секреты.Формы
 
 					TextBox_Значение = new TextBox();
 
+					Button_Видимость = new Button();
+
 					Label_Комментарий = new Label();
 
 					TextBox_Комментарий = new TextBox();
@@ -149,7 +151,32 @@ namespace Секреты.Формы
 
 					TextBox_Значение.TextChanged += new EventHandler(TextBox_Значение_TextChanged);
 
+					TextBox_Значение.PasswordChar = Char_Скрытый_Символ;
+
 					TextBox_Значение.TabIndex = 3;
+
+
+
+
+					Button_Видимость.Text = String.Empty;
+
+					Button_Видимость.Size =
+					new Size
+					(
+						width: 26,
+						height: 26
+					);
+
+					Button_Видимость.Location =
+					new Point
+					(
+						x: Button_Копировать.Left,
+						y: TextBox_Значение.Bottom - Button_Видимость.Height + 1
+					);
+
+					Button_Видимость.Image = Properties.Resources.Глаз_16;
+
+					Button_Видимость.Click += new EventHandler(Button_Видимость_Click);
 
 
 
@@ -199,6 +226,8 @@ namespace Секреты.Формы
 					Controls.Add(Button_Копировать);
 
 					Controls.Add(TextBox_Значение);
+
+					Controls.Add(Button_Видимость);
 
 					Controls.Add(Label_Комментарий);
 

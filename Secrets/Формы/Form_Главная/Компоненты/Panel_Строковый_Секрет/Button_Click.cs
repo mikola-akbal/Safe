@@ -45,6 +45,23 @@ namespace Секреты.Формы
 
 					Clipboard.SetText(Значение);
 				}
+
+
+
+
+				private
+				void
+				Button_Видимость_Click(object sender, EventArgs e)
+				{
+					if (TextBox_Значение.PasswordChar == 0)
+					{
+						TextBox_Значение.PasswordChar = Char_Скрытый_Символ;
+					}
+					else
+					{
+						TextBox_Значение.PasswordChar = (Char)0;
+					}
+				}
 			}
 		}
 	}

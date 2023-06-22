@@ -66,6 +66,16 @@ namespace Секреты.Формы
 
 
 				/// <summary>
+				/// Button "Копировать"
+				/// </summary>
+				private
+				Button
+				Button_Копировать;
+
+
+
+
+				/// <summary>
 				/// TextBox со значением Строкового Секрета
 				/// </summary>
 				private
@@ -76,11 +86,11 @@ namespace Секреты.Формы
 
 
 				/// <summary>
-				/// Button "Копировать"
+				/// Button "Видимость"
 				/// </summary>
 				private
 				Button
-				Button_Копировать;
+				Button_Видимость;
 
 
 
@@ -101,6 +111,18 @@ namespace Секреты.Формы
 				private
 				TextBox
 				TextBox_Комментарий;
+
+
+
+
+				/// <summary>
+				/// Char скрытого символа
+				/// </summary>
+				private
+				const
+				Char
+				Char_Скрытый_Символ =
+				'●';
 			}
 		}
 	}
