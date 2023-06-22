@@ -36,9 +36,9 @@ namespace Секреты.Формы
 
 					Label_Значение = new Label();
 
-					TextBox_Значение = new TextBox();
-
 					Button_Копировать = new Button();
+
+					TextBox_Значение = new TextBox();
 
 					Label_Комментарий = new Label();
 
@@ -89,12 +89,7 @@ namespace Секреты.Формы
 						y: Label_Имя.Bottom - 3
 					);
 
-					TextBox_Имя.Size =
-					new Size
-					(
-						width: 100,
-						height: 24
-					);
+					TextBox_Имя.Height = 24;
 
 					TextBox_Имя.TextAlign = HorizontalAlignment.Center;
 
@@ -121,34 +116,14 @@ namespace Секреты.Формы
 
 
 
-					TextBox_Значение.Location =
-					new Point
-					(
-						x: 5,
-						y: Label_Значение.Bottom - 3
-					);
-
-					TextBox_Значение.Multiline = true;
-
-					TextBox_Значение.Size =
-					new Size
-					(
-						width: 100,
-						height: 92
-					);
-
-					TextBox_Значение.ScrollBars = ScrollBars.Both;
-
-					TextBox_Значение.TextChanged += new EventHandler(TextBox_Значение_TextChanged);
-
-					TextBox_Значение.TabIndex = 3;
-
-
-
-
 					Button_Копировать.Text = String.Empty;
 
-					Button_Копировать.Top = TextBox_Значение.Top - 1;
+					Button_Копировать.Location =
+					new Point
+					(
+						x: 5 - 1,
+						y: Label_Значение.Bottom - 4
+					);
 
 					Button_Копировать.Size =
 					new Size
@@ -160,6 +135,21 @@ namespace Секреты.Формы
 					Button_Копировать.Image = Properties.Resources.Копировать_16;
 
 					Button_Копировать.Click += new EventHandler(Button_Копировать_Click);
+
+
+
+
+					TextBox_Значение.Top = Label_Значение.Bottom - 3;
+
+					TextBox_Значение.Multiline = true;
+
+					TextBox_Значение.Height = 92;
+
+					TextBox_Значение.ScrollBars = ScrollBars.Both;
+
+					TextBox_Значение.TextChanged += new EventHandler(TextBox_Значение_TextChanged);
+
+					TextBox_Значение.TabIndex = 3;
 
 
 
@@ -189,12 +179,7 @@ namespace Секреты.Формы
 
 					TextBox_Комментарий.Multiline = true;
 
-					TextBox_Комментарий.Size =
-					new Size
-					(
-						width: 100,
-						height: 92
-					);
+					TextBox_Комментарий.Height = 92;
 
 					TextBox_Комментарий.ScrollBars = ScrollBars.Both;
 
@@ -211,9 +196,9 @@ namespace Секреты.Формы
 
 					Controls.Add(Label_Значение);
 
-					Controls.Add(TextBox_Значение);
-
 					Controls.Add(Button_Копировать);
+
+					Controls.Add(TextBox_Значение);
 
 					Controls.Add(Label_Комментарий);
 
