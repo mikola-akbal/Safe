@@ -23,17 +23,7 @@ namespace Секреты.Формы
 			class
 			TreeView_Папки : TreeView
 			{
-				public
-				TreeView_Папки()
-				{
-					Создать_TreeNode_Корень();
 
-					ImageList = Изображения;
-
-					TreeViewNodeSorter = new Упорядочить();
-
-					AfterSelect += new TreeViewEventHandler(TreeView_AfterSelect);
-				}
 			}
 		}
 	}

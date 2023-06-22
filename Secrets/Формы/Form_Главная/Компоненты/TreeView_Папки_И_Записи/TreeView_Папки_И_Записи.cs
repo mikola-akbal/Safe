@@ -23,15 +23,7 @@ namespace Секреты.Формы
 			class
 			TreeView_Папки_И_Записи : TreeView
 			{
-				public
-				TreeView_Папки_И_Записи()
-				{
-					ImageList = Изображения;
 
-					TreeViewNodeSorter = new Упорядочить();
-
-					AfterSelect += new TreeViewEventHandler(TreeView_AfterSelect);
-				}
 			}
 		}
 	}
