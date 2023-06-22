@@ -62,6 +62,16 @@ namespace Секреты.Формы
 						TextBox_Значение.PasswordChar = (Char)0;
 					}
 				}
+
+
+
+
+				private
+				void
+				Button_Генерирование_Пароля_Click(object sender, EventArgs e)
+				{
+
+				}
 			}
 		}
 	}

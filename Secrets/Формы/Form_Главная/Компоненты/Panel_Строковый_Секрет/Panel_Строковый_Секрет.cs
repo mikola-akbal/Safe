@@ -76,6 +76,16 @@ namespace Секреты.Формы
 
 
 				/// <summary>
+				/// Button "Генерирование пароля"
+				/// </summary>
+				private
+				Button
+				Button_Генерирование_Пароля;
+
+
+
+
+				/// <summary>
 				/// TextBox со значением Строкового Секрета
 				/// </summary>
 				private

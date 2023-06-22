@@ -38,6 +38,8 @@ namespace Секреты.Формы
 
 					Button_Копировать = new Button();
 
+					Button_Генерирование_Пароля = new Button();
+
 					TextBox_Значение = new TextBox();
 
 					Button_Видимость = new Button();
@@ -141,7 +143,28 @@ namespace Секреты.Формы
 
 
 
-					TextBox_Значение.Top = Label_Значение.Bottom - 3;
+					Button_Генерирование_Пароля.Text = String.Empty;
+
+					Button_Генерирование_Пароля.Top = Button_Копировать.Top;
+
+					Button_Генерирование_Пароля.Size =
+					new Size
+					(
+						width: 26,
+						height: 26
+					);
+
+					Button_Генерирование_Пароля.Click += new EventHandler(Button_Генерирование_Пароля_Click);
+
+
+
+
+					TextBox_Значение.Location =
+					new Point
+					(
+						x: Button_Копировать.Right + 5 - 1,
+						y: Label_Значение.Bottom - 3
+					);
 
 					TextBox_Значение.Multiline = true;
 
@@ -224,6 +247,8 @@ namespace Секреты.Формы
 					Controls.Add(Label_Значение);
 
 					Controls.Add(Button_Копировать);
+
+					Controls.Add(Button_Генерирование_Пароля);
 
 					Controls.Add(TextBox_Значение);
 

@@ -81,6 +81,16 @@ namespace Секреты.Properties {
         }
         
         /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Зелёные_Нули_И_Единицы_16 {
+            get {
+                object obj = ResourceManager.GetObject("Зелёные_Нули_И_Единицы_16", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Icon, аналогичного (Значок).
         /// </summary>
         internal static System.Drawing.Icon Иконка_Приложения {
@@ -146,6 +156,16 @@ namespace Секреты.Properties {
         internal static System.Drawing.Bitmap Помощь_16 {
             get {
                 object obj = ResourceManager.GetObject("Помощь_16", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Серые_Нули_И_Единицы_16 {
+            get {
+                object obj = ResourceManager.GetObject("Серые_Нули_И_Единицы_16", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

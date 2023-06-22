@@ -28,9 +28,9 @@ namespace Секреты.Формы
 				{
 					TextBox_Имя.Width = Width - TextBox_Имя.Left - 5;
 
-					TextBox_Значение.Left = Button_Копировать.Right + 5 - 1;
+					Button_Генерирование_Пароля.Left = TextBox_Имя.Right - Button_Генерирование_Пароля.Width + 1;
 
-					TextBox_Значение.Width = Width - TextBox_Значение.Left - 5;
+					TextBox_Значение.Width = Button_Генерирование_Пароля.Left - TextBox_Значение.Left - 5 + 1;
 
 					TextBox_Комментарий.Width = Width - TextBox_Комментарий.Left - 5;
 				}
