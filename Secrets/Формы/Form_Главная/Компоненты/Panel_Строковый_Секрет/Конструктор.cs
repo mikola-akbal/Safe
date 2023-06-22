@@ -38,6 +38,8 @@ namespace Секреты.Формы
 
 					TextBox_Значение = new TextBox();
 
+					Button_Копировать = new Button();
+
 					Label_Комментарий = new Label();
 
 					TextBox_Комментарий = new TextBox();
@@ -144,6 +146,24 @@ namespace Секреты.Формы
 
 
 
+					Button_Копировать.Text = String.Empty;
+
+					Button_Копировать.Top = TextBox_Значение.Top - 1;
+
+					Button_Копировать.Size =
+					new Size
+					(
+						width: 26,
+						height: 26
+					);
+
+					Button_Копировать.Image = Properties.Resources.Копировать_16;
+
+					Button_Копировать.Click += new EventHandler(Button_Копировать_Click);
+
+
+
+
 					Label_Комментарий.Text = "Комментарий строкового секрета:";
 
 					Label_Комментарий.Location =
@@ -192,6 +212,8 @@ namespace Секреты.Формы
 					Controls.Add(Label_Значение);
 
 					Controls.Add(TextBox_Значение);
+
+					Controls.Add(Button_Копировать);
 
 					Controls.Add(Label_Комментарий);
 

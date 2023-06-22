@@ -76,6 +76,16 @@ namespace Секреты.Формы
 
 
 				/// <summary>
+				/// Button "Копировать"
+				/// </summary>
+				private
+				Button
+				Button_Копировать;
+
+
+
+
+				/// <summary>
 				/// Label "Комментарий"
 				/// </summary>
 				private
