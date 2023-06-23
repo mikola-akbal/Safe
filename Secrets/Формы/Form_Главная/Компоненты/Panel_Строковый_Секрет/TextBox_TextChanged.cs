@@ -25,6 +25,14 @@ namespace Секреты.Формы
 				void
 				TextBox_Имя_TextChanged(object sender, EventArgs e)
 				{
+					if (Отображение)
+					{
+						return;
+					}
+
+
+
+
 					var
 					Строковый_Секрет =
 					Секреты.Данные.Изменяемые.Найти_Строковый_Секрет(Id_Строкового_Секрета);
@@ -72,6 +80,14 @@ namespace Секреты.Формы
 				void
 				TextBox_Значение_TextChanged(object sender, EventArgs e)
 				{
+					if (Отображение)
+					{
+						return;
+					}
+
+
+
+
 					var
 					Строковый_Секрет =
 					Секреты.Данные.Изменяемые.Найти_Строковый_Секрет(Id_Строкового_Секрета);
@@ -99,6 +115,14 @@ namespace Секреты.Формы
 				void
 				TextBox_Комментарий_TextChanged(object sender, EventArgs e)
 				{
+					if (Отображение)
+					{
+						return;
+					}
+
+
+
+
 					var
 					Строковый_Секрет =
 					Секреты.Данные.Изменяемые.Найти_Строковый_Секрет(Id_Строкового_Секрета);
