@@ -70,7 +70,14 @@ namespace Секреты.Формы
 				void
 				Button_Генерирование_Пароля_Click(object sender, EventArgs e)
 				{
+					var
+					Form_Генерирование_Пароля =
+					new Form_Генерирование_Пароля(Id_Строкового_Секрета);
 
+
+
+
+					Form_Генерирование_Пароля.ShowDialog();
 				}
 			}
 		}
