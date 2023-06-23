@@ -46,7 +46,7 @@
 			// 
 			// Button_OK
 			// 
-			this.Button_OK.Location = new System.Drawing.Point(14, 191);
+			this.Button_OK.Location = new System.Drawing.Point(11, 186);
 			this.Button_OK.Name = "Button_OK";
 			this.Button_OK.Size = new System.Drawing.Size(117, 36);
 			this.Button_OK.TabIndex = 0;
@@ -56,7 +56,7 @@
 			// 
 			// Button_Отмена
 			// 
-			this.Button_Отмена.Location = new System.Drawing.Point(144, 191);
+			this.Button_Отмена.Location = new System.Drawing.Point(138, 186);
 			this.Button_Отмена.Name = "Button_Отмена";
 			this.Button_Отмена.Size = new System.Drawing.Size(117, 36);
 			this.Button_Отмена.TabIndex = 1;
@@ -69,7 +69,7 @@
 			this.TextBox_Длина.ForeColor = System.Drawing.Color.Green;
 			this.TextBox_Длина.Location = new System.Drawing.Point(144, 12);
 			this.TextBox_Длина.Name = "TextBox_Длина";
-			this.TextBox_Длина.Size = new System.Drawing.Size(94, 24);
+			this.TextBox_Длина.Size = new System.Drawing.Size(110, 24);
 			this.TextBox_Длина.TabIndex = 2;
 			this.TextBox_Длина.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
 			this.TextBox_Длина.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.TextBox_Длина_KeyPress);
@@ -77,7 +77,7 @@
 			// Label_Длина
 			// 
 			this.Label_Длина.AutoSize = true;
-			this.Label_Длина.Location = new System.Drawing.Point(12, 15);
+			this.Label_Длина.Location = new System.Drawing.Point(13, 15);
 			this.Label_Длина.Name = "Label_Длина";
 			this.Label_Длина.Size = new System.Drawing.Size(125, 17);
 			this.Label_Длина.TabIndex = 3;
@@ -86,7 +86,7 @@
 			// CheckBox_Большие_Латинские
 			// 
 			this.CheckBox_Большие_Латинские.AutoSize = true;
-			this.CheckBox_Большие_Латинские.Location = new System.Drawing.Point(14, 23);
+			this.CheckBox_Большие_Латинские.Location = new System.Drawing.Point(13, 23);
 			this.CheckBox_Большие_Латинские.Name = "CheckBox_Большие_Латинские";
 			this.CheckBox_Большие_Латинские.Size = new System.Drawing.Size(72, 21);
 			this.CheckBox_Большие_Латинские.TabIndex = 5;
@@ -103,9 +103,9 @@
 			this.GroupBox_Алфавит.Controls.Add(this.CheckBox_Маленькие_Латинские);
 			this.GroupBox_Алфавит.Controls.Add(this.CheckBox_Подчёркивание);
 			this.GroupBox_Алфавит.Controls.Add(this.CheckBox_Большие_Латинские);
-			this.GroupBox_Алфавит.Location = new System.Drawing.Point(15, 42);
+			this.GroupBox_Алфавит.Location = new System.Drawing.Point(12, 40);
 			this.GroupBox_Алфавит.Name = "GroupBox_Алфавит";
-			this.GroupBox_Алфавит.Size = new System.Drawing.Size(245, 136);
+			this.GroupBox_Алфавит.Size = new System.Drawing.Size(242, 136);
 			this.GroupBox_Алфавит.TabIndex = 6;
 			this.GroupBox_Алфавит.TabStop = false;
 			this.GroupBox_Алфавит.Text = "Алфавит";
@@ -113,7 +113,7 @@
 			// CheckBox_Обратный_Слэш
 			// 
 			this.CheckBox_Обратный_Слэш.AutoSize = true;
-			this.CheckBox_Обратный_Слэш.Location = new System.Drawing.Point(104, 104);
+			this.CheckBox_Обратный_Слэш.Location = new System.Drawing.Point(103, 104);
 			this.CheckBox_Обратный_Слэш.Name = "CheckBox_Обратный_Слэш";
 			this.CheckBox_Обратный_Слэш.Size = new System.Drawing.Size(36, 21);
 			this.CheckBox_Обратный_Слэш.TabIndex = 13;
@@ -123,7 +123,7 @@
 			// CheckBox_Одинарная_Кавычка
 			// 
 			this.CheckBox_Одинарная_Кавычка.AutoSize = true;
-			this.CheckBox_Одинарная_Кавычка.Location = new System.Drawing.Point(104, 77);
+			this.CheckBox_Одинарная_Кавычка.Location = new System.Drawing.Point(103, 77);
 			this.CheckBox_Одинарная_Кавычка.Name = "CheckBox_Одинарная_Кавычка";
 			this.CheckBox_Одинарная_Кавычка.Size = new System.Drawing.Size(36, 21);
 			this.CheckBox_Одинарная_Кавычка.TabIndex = 12;
@@ -133,7 +133,7 @@
 			// CheckBox_Двойная_Кавычка
 			// 
 			this.CheckBox_Двойная_Кавычка.AutoSize = true;
-			this.CheckBox_Двойная_Кавычка.Location = new System.Drawing.Point(104, 50);
+			this.CheckBox_Двойная_Кавычка.Location = new System.Drawing.Point(103, 50);
 			this.CheckBox_Двойная_Кавычка.Name = "CheckBox_Двойная_Кавычка";
 			this.CheckBox_Двойная_Кавычка.Size = new System.Drawing.Size(36, 21);
 			this.CheckBox_Двойная_Кавычка.TabIndex = 11;
@@ -143,7 +143,7 @@
 			// CheckBox_Числа
 			// 
 			this.CheckBox_Числа.AutoSize = true;
-			this.CheckBox_Числа.Location = new System.Drawing.Point(14, 77);
+			this.CheckBox_Числа.Location = new System.Drawing.Point(13, 77);
 			this.CheckBox_Числа.Name = "CheckBox_Числа";
 			this.CheckBox_Числа.Size = new System.Drawing.Size(72, 21);
 			this.CheckBox_Числа.TabIndex = 9;
@@ -153,7 +153,7 @@
 			// CheckBox_Специальные
 			// 
 			this.CheckBox_Специальные.AutoSize = true;
-			this.CheckBox_Специальные.Location = new System.Drawing.Point(104, 23);
+			this.CheckBox_Специальные.Location = new System.Drawing.Point(103, 23);
 			this.CheckBox_Специальные.Name = "CheckBox_Специальные";
 			this.CheckBox_Специальные.Size = new System.Drawing.Size(135, 21);
 			this.CheckBox_Специальные.TabIndex = 8;
@@ -163,7 +163,7 @@
 			// CheckBox_Маленькие_Латинские
 			// 
 			this.CheckBox_Маленькие_Латинские.AutoSize = true;
-			this.CheckBox_Маленькие_Латинские.Location = new System.Drawing.Point(14, 50);
+			this.CheckBox_Маленькие_Латинские.Location = new System.Drawing.Point(13, 50);
 			this.CheckBox_Маленькие_Латинские.Name = "CheckBox_Маленькие_Латинские";
 			this.CheckBox_Маленькие_Латинские.Size = new System.Drawing.Size(72, 21);
 			this.CheckBox_Маленькие_Латинские.TabIndex = 7;
@@ -173,7 +173,7 @@
 			// CheckBox_Подчёркивание
 			// 
 			this.CheckBox_Подчёркивание.AutoSize = true;
-			this.CheckBox_Подчёркивание.Location = new System.Drawing.Point(14, 104);
+			this.CheckBox_Подчёркивание.Location = new System.Drawing.Point(13, 104);
 			this.CheckBox_Подчёркивание.Name = "CheckBox_Подчёркивание";
 			this.CheckBox_Подчёркивание.Size = new System.Drawing.Size(36, 21);
 			this.CheckBox_Подчёркивание.TabIndex = 6;
@@ -184,7 +184,7 @@
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(275, 241);
+			this.ClientSize = new System.Drawing.Size(266, 233);
 			this.Controls.Add(this.GroupBox_Алфавит);
 			this.Controls.Add(this.Label_Длина);
 			this.Controls.Add(this.TextBox_Длина);
