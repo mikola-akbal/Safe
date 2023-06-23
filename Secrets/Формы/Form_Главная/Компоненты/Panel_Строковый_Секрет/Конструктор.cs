@@ -41,11 +41,13 @@ namespace Секреты.Формы
 
 					Button_Копировать = new Button();
 
-					Button_Генерирование_Пароля = new Button();
+					Button_Значение_Выбор = new Button();
 
 					TextBox_Значение = new TextBox();
 
 					Button_Видимость = new Button();
+
+					Button_Генерирование_Пароля = new Button();
 
 					Label_Комментарий = new Label();
 
@@ -172,20 +174,22 @@ namespace Секреты.Формы
 
 
 
-					Button_Генерирование_Пароля.Text = String.Empty;
+					Button_Значение_Выбор.Text = String.Empty;
 
-					Button_Генерирование_Пароля.Top = Button_Копировать.Top;
+					Button_Значение_Выбор.Top = Button_Копировать.Top;
 
-					Button_Генерирование_Пароля.Size =
+					Button_Значение_Выбор.Size =
 					new Size
 					(
 						width: 26,
 						height: 26
 					);
 
-					Button_Генерирование_Пароля.Click += new EventHandler(Button_Генерирование_Пароля_Click);
+					Button_Значение_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
 
-					Button_Генерирование_Пароля.TabIndex = TabIndex++;
+					Button_Значение_Выбор.Click += new EventHandler(Button_Значение_Выбор_Click);
+
+					Button_Значение_Выбор.TabIndex = TabIndex++;
 
 
 
@@ -237,6 +241,24 @@ namespace Секреты.Формы
 
 
 
+					Button_Генерирование_Пароля.Text = String.Empty;
+
+					Button_Генерирование_Пароля.Top = Button_Видимость.Top;
+
+					Button_Генерирование_Пароля.Size =
+					new Size
+					(
+						width: 26,
+						height: 26
+					);
+
+					Button_Генерирование_Пароля.Click += new EventHandler(Button_Генерирование_Пароля_Click);
+
+					Button_Генерирование_Пароля.TabIndex = TabIndex++;
+
+
+
+
 					Label_Комментарий.Text = "Комментарий строкового секрета:";
 
 					Label_Комментарий.Location =
@@ -283,11 +305,13 @@ namespace Секреты.Формы
 
 					Controls.Add(Button_Копировать);
 
-					Controls.Add(Button_Генерирование_Пароля);
+					Controls.Add(Button_Значение_Выбор);
 
 					Controls.Add(TextBox_Значение);
 
 					Controls.Add(Button_Видимость);
+
+					Controls.Add(Button_Генерирование_Пароля);
 
 					Controls.Add(Label_Комментарий);
 

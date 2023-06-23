@@ -31,9 +31,11 @@ namespace Секреты.Формы
 
 					TextBox_Имя.Width = Button_Имя_Выбор.Left - TextBox_Имя.Left - 4;
 
-					Button_Генерирование_Пароля.Left = Width - Button_Генерирование_Пароля.Width - 4;
+					Button_Значение_Выбор.Left = Width - Button_Значение_Выбор.Width - 4;
 
-					TextBox_Значение.Width = Button_Генерирование_Пароля.Left - TextBox_Значение.Left - 4;
+					TextBox_Значение.Width = Button_Значение_Выбор.Left - TextBox_Значение.Left - 4;
+
+					Button_Генерирование_Пароля.Left = Button_Значение_Выбор.Left;
 
 					TextBox_Комментарий.Width = Width - TextBox_Комментарий.Left - 5;
 				}

@@ -127,6 +127,8 @@ namespace Секреты.Формы
 
 
 
+					Контекстное_Меню.Font = Font;
+
 					Контекстное_Меню.ShowImageMargin = false;
 
 
@@ -141,6 +143,16 @@ namespace Секреты.Формы
 											y: Button_Имя_Выбор.Height
 										)
 					);
+				}
+
+
+
+
+				private
+				void
+				Button_Значение_Выбор_Click(object sender, EventArgs e)
+				{
+
 				}
 			}
 		}

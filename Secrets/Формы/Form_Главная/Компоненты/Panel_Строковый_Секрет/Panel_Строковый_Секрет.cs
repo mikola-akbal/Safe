@@ -87,11 +87,11 @@ namespace Секреты.Формы
 
 
 				/// <summary>
-				/// Button "Генерирование пароля"
+				/// Button "Значение->Выбор"
 				/// </summary>
 				private
 				Button
-				Button_Генерирование_Пароля;
+				Button_Значение_Выбор;
 
 
 
@@ -112,6 +112,16 @@ namespace Секреты.Формы
 				private
 				Button
 				Button_Видимость;
+
+
+
+
+				/// <summary>
+				/// Button "Генерирование пароля"
+				/// </summary>
+				private
+				Button
+				Button_Генерирование_Пароля;
 
 
 
