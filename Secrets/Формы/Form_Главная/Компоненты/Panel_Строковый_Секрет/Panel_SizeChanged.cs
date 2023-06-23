@@ -27,7 +27,9 @@ namespace Секреты.Формы
 				void
 				Panel_SizeChanged(object sender, EventArgs e)
 				{
-					TextBox_Имя.Width = Width - TextBox_Имя.Left - 5;
+					Button_Имя_Выбор.Left = Width - Button_Имя_Выбор.Width - 4;
+
+					TextBox_Имя.Width = Button_Имя_Выбор.Left - TextBox_Имя.Left - 4;
 
 					Button_Генерирование_Пароля.Left = Width - Button_Генерирование_Пароля.Width - 4;
 

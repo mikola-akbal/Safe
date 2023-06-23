@@ -57,6 +57,16 @@ namespace Секреты.Формы
 
 
 				/// <summary>
+				/// Button "Имя->Выбор"
+				/// </summary>
+				private
+				Button
+				Button_Имя_Выбор;
+
+
+
+
+				/// <summary>
 				/// Label "Значение строкового секрета"
 				/// </summary>
 				private

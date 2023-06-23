@@ -35,6 +35,8 @@ namespace Секреты.Формы
 
 					TextBox_Имя = new TextBox();
 
+					Button_Имя_Выбор = new Button();
+
 					Label_Значение = new Label();
 
 					Button_Копировать = new Button();
@@ -105,6 +107,26 @@ namespace Секреты.Формы
 					TextBox_Имя.TextChanged += new EventHandler(TextBox_Имя_TextChanged);
 
 					TextBox_Имя.TabIndex = TabIndex++;
+
+
+
+
+					Button_Имя_Выбор.Text = String.Empty;
+
+					Button_Имя_Выбор.Top = TextBox_Имя.Top - 1;
+
+					Button_Имя_Выбор.Size =
+					new Size
+					(
+						width: 26,
+						height: 26
+					);
+
+					Button_Имя_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
+
+					Button_Имя_Выбор.Click += new EventHandler(Button_Имя_Выбор_Click);
+
+					Button_Имя_Выбор.TabIndex = TabIndex++;
 
 
 
@@ -254,6 +276,8 @@ namespace Секреты.Формы
 					Controls.Add(Label_Имя);
 
 					Controls.Add(TextBox_Имя);
+
+					Controls.Add(Button_Имя_Выбор);
 
 					Controls.Add(Label_Значение);
 
