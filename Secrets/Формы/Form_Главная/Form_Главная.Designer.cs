@@ -259,8 +259,9 @@
 			// 
 			this.ToolStripMenuItem_О_Программе.Image = global::Секреты.Properties.Resources.Помощь_16;
 			this.ToolStripMenuItem_О_Программе.Name = "ToolStripMenuItem_О_Программе";
-			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(149, 22);
+			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(180, 22);
 			this.ToolStripMenuItem_О_Программе.Text = "О программе";
+			this.ToolStripMenuItem_О_Программе.Click += new System.EventHandler(this.ToolStripMenuItem_О_Программе_Click);
 			// 
 			// Form_Главная
 			// 

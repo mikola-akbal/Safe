@@ -95,7 +95,14 @@ namespace Секреты.Формы
 		void
 		Button_О_Программе_Click(object sender, EventArgs e)
 		{
+			var
+			Form_О_Программе =
+			new Секреты.Формы.Form_О_Программе();
 
+
+
+
+			Form_О_Программе.ShowDialog();
 		}
 	}
 }
