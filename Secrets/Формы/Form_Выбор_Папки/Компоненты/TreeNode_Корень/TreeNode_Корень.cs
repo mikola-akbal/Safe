@@ -5,7 +5,8 @@
 	class
 	Form_Выбор_Папки
 	{
-		private
+		public
+		static
 		partial
 		class
 		Компоненты

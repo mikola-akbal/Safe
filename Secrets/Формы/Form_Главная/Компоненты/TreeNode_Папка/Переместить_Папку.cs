@@ -12,7 +12,8 @@ namespace Секреты.Формы
 	class
 	Form_Главная
 	{
-		private
+		public
+		static
 		partial
 		class
 		Компоненты
