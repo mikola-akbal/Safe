@@ -25,55 +25,23 @@
 				Найти()
 				{
 					var
-					Form_Главная =
-					Секреты.Формы.Form_Главная.Найти();
+					TabControl_Главный =
+					Секреты.Формы.Form_Главная.Компоненты.TabControl_Главный.Найти();
 
 
 
 
-					if (Form_Главная == null)
+					if (TabControl_Главный == null)
 					{
 						return
 						null;
 					}
-
-
-
-
-					if (Form_Главная.SplitContainer_Главный.Panel2.Controls.Count != 1)
-					{
-						return
-						null;
-					}
-
-
-
-
-					var
-					Control_0 =
-					Form_Главная.SplitContainer_Главный.Panel2.Controls[0];
-
-
-
-
-					if ((Control_0 is Panel_Запись) == false)
-					{
-						return
-						null;
-					}
-
-
-
-
-					var
-					Panel_Запись =
-					Control_0 as Panel_Запись;
 
 
 
 
 					return
-					Panel_Запись.TabControl_Главный.TabPage_Строковые_Секреты;
+					TabControl_Главный.TabPage_Строковые_Секреты;
 				}
 			}
 		}
