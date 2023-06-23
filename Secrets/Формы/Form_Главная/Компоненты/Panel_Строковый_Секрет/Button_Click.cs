@@ -19,7 +19,7 @@ namespace Секреты.Формы
 			public
 			partial
 			class
-			GroupBox_Значение_Строкового_Секрета
+			Panel_Строковый_Секрет
 			{
 				private
 				void

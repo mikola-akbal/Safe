@@ -34,7 +34,15 @@ namespace Секреты.Формы
 
 					TextBox_Имя = new TextBox();
 
-					GroupBox_Значение_Строкового_Секрета = new GroupBox_Значение_Строкового_Секрета(Id_Строкового_Секрета);
+					Label_Значение = new Label();
+
+					Button_Копировать = new Button();
+
+					Button_Генерирование_Пароля = new Button();
+
+					TextBox_Значение = new TextBox();
+
+					Button_Видимость = new Button();
 
 					Label_Комментарий = new Label();
 
@@ -60,6 +68,12 @@ namespace Секреты.Формы
 
 
 
+					int
+					TabIndex = 0;
+
+
+
+
 					Label_Имя.Text = "Имя строкового секрета:";
 
 					Label_Имя.Location =
@@ -71,7 +85,7 @@ namespace Секреты.Формы
 
 					Label_Имя.AutoSize = true;
 
-					Label_Имя.TabIndex = 0;
+					Label_Имя.TabIndex = TabIndex++;
 
 
 
@@ -89,19 +103,113 @@ namespace Секреты.Формы
 
 					TextBox_Имя.TextChanged += new EventHandler(TextBox_Имя_TextChanged);
 
-					TextBox_Имя.TabIndex = 1;
+					TextBox_Имя.TabIndex = TabIndex++;
 
 
 
 
-					GroupBox_Значение_Строкового_Секрета.Location =
+					Label_Значение.Text = "Значение строкового секрета:";
+
+					Label_Значение.Location =
 					new Point
 					(
 						x: 5,
-						y: TextBox_Имя.Bottom + 21
+						y: TextBox_Имя.Bottom + 32
 					);
 
-					GroupBox_Значение_Строкового_Секрета.TabIndex = 2;
+					Label_Значение.AutoSize = true;
+
+					Label_Значение.TabIndex = TabIndex++;
+
+
+
+
+					Button_Копировать.Text = String.Empty;
+
+					Button_Копировать.Location =
+					new Point
+					(
+						x: 4,
+						y: Label_Значение.Bottom - 4
+					);
+
+					Button_Копировать.Size =
+					new Size
+					(
+						width: 26,
+						height: 26
+					);
+
+					Button_Копировать.Image = Properties.Resources.Копировать_16;
+
+					Button_Копировать.Click += new EventHandler(Button_Копировать_Click);
+
+					Button_Копировать.TabIndex = TabIndex++;
+
+
+
+
+					Button_Генерирование_Пароля.Text = String.Empty;
+
+					Button_Генерирование_Пароля.Top = Button_Копировать.Top;
+
+					Button_Генерирование_Пароля.Size =
+					new Size
+					(
+						width: 26,
+						height: 26
+					);
+
+					Button_Генерирование_Пароля.Click += new EventHandler(Button_Генерирование_Пароля_Click);
+
+					Button_Генерирование_Пароля.TabIndex = TabIndex++;
+
+
+
+
+					TextBox_Значение.Location =
+					new Point
+					(
+						x: Button_Копировать.Right + 5 - 1,
+						y: Button_Копировать.Top + 1
+					);
+
+					TextBox_Значение.Multiline = true;
+
+					TextBox_Значение.Height = 92;
+
+					TextBox_Значение.ScrollBars = ScrollBars.Both;
+
+					TextBox_Значение.TextChanged += new EventHandler(TextBox_Значение_TextChanged);
+
+					TextBox_Значение.PasswordChar = Char_Скрытый_Символ;
+
+					TextBox_Значение.TabIndex = TabIndex++;
+
+
+
+
+					Button_Видимость.Text = String.Empty;
+
+					Button_Видимость.Size =
+					new Size
+					(
+						width: 26,
+						height: 26
+					);
+
+					Button_Видимость.Location =
+					new Point
+					(
+						x: Button_Копировать.Left,
+						y: TextBox_Значение.Bottom - Button_Видимость.Height + 1
+					);
+
+					Button_Видимость.Image = Properties.Resources.Глаз_16;
+
+					Button_Видимость.Click += new EventHandler(Button_Видимость_Click);
+
+					Button_Видимость.TabIndex = TabIndex++;
 
 
 
@@ -112,12 +220,12 @@ namespace Секреты.Формы
 					new Point
 					(
 						x: 5,
-						y: GroupBox_Значение_Строкового_Секрета.Bottom + 16
+						y: TextBox_Значение.Bottom + 32
 					);
 
 					Label_Комментарий.AutoSize = true;
 
-					Label_Комментарий.TabIndex = 3;
+					Label_Комментарий.TabIndex = TabIndex++;
 
 
 
@@ -137,7 +245,7 @@ namespace Секреты.Формы
 
 					TextBox_Комментарий.TextChanged += new EventHandler(TextBox_Комментарий_TextChanged);
 
-					TextBox_Комментарий.TabIndex = 4;
+					TextBox_Комментарий.TabIndex = TabIndex++;
 
 
 
@@ -146,7 +254,15 @@ namespace Секреты.Формы
 
 					Controls.Add(TextBox_Имя);
 
-					Controls.Add(GroupBox_Значение_Строкового_Секрета);
+					Controls.Add(Label_Значение);
+
+					Controls.Add(Button_Копировать);
+
+					Controls.Add(Button_Генерирование_Пароля);
+
+					Controls.Add(TextBox_Значение);
+
+					Controls.Add(Button_Видимость);
 
 					Controls.Add(Label_Комментарий);
 

@@ -49,7 +49,20 @@ namespace Секреты.Формы
 
 					SelectedIndexChanged += new EventHandler(TabControl_SelectedIndexChanged);
 
+
+
+
+					int
 					TabIndex = 0;
+
+
+
+
+					TabPage_Основное.TabIndex = TabIndex++;
+
+					TabPage_Строковые_Секреты.TabIndex = TabIndex++;
+
+					TabPage_Файловые_Секреты.TabIndex = TabIndex++;
 
 
 

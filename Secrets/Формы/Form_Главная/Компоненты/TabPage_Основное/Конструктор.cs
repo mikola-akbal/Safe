@@ -57,6 +57,10 @@ namespace Секреты.Формы
 
 					SizeChanged += new EventHandler(TabPage_SizeChanged);
 
+
+
+
+					int
 					TabIndex = 0;
 
 
@@ -73,7 +77,7 @@ namespace Секреты.Формы
 
 					Label_Имя.AutoSize = true;
 
-					Label_Имя.TabIndex = 0;
+					Label_Имя.TabIndex = TabIndex++;
 
 
 
@@ -96,7 +100,7 @@ namespace Секреты.Формы
 
 					TextBox_Имя.TextChanged += new EventHandler(TextBox_Имя_TextChanged);
 
-					TextBox_Имя.TabIndex = 1;
+					TextBox_Имя.TabIndex = TabIndex++;
 
 
 
@@ -107,12 +111,12 @@ namespace Секреты.Формы
 					new Point
 					(
 						x: 5,
-						y: TextBox_Имя.Bottom + 16
+						y: TextBox_Имя.Bottom + 32
 					);
 
 					Label_Комментарий.AutoSize = true;
 
-					Label_Комментарий.TabIndex = 2;
+					Label_Комментарий.TabIndex = TabIndex++;
 
 
 
@@ -137,7 +141,7 @@ namespace Секреты.Формы
 
 					TextBox_Комментарий.TextChanged += new EventHandler(TextBox_Комментарий_TextChanged);
 
-					TextBox_Комментарий.TabIndex = 3;
+					TextBox_Комментарий.TabIndex = TabIndex++;
 
 
 

@@ -46,8 +46,6 @@ namespace Секреты.Формы
 
 					BackColor = SystemColors.Control;
 
-					TabIndex = 1;
-
 
 
 

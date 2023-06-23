@@ -56,11 +56,51 @@ namespace Секреты.Формы
 
 
 				/// <summary>
-				/// GroupBox "Значение Строкового Секрета"
+				/// Label "Значение строкового секрета"
 				/// </summary>
 				private
-				GroupBox_Значение_Строкового_Секрета
-				GroupBox_Значение_Строкового_Секрета;
+				Label
+				Label_Значение;
+
+
+
+
+				/// <summary>
+				/// Button "Копировать"
+				/// </summary>
+				private
+				Button
+				Button_Копировать;
+
+
+
+
+				/// <summary>
+				/// Button "Генерирование пароля"
+				/// </summary>
+				private
+				Button
+				Button_Генерирование_Пароля;
+
+
+
+
+				/// <summary>
+				/// TextBox со значением Строкового Секрета
+				/// </summary>
+				private
+				TextBox
+				TextBox_Значение;
+
+
+
+
+				/// <summary>
+				/// Button "Видимость"
+				/// </summary>
+				private
+				Button
+				Button_Видимость;
 
 
 
@@ -81,6 +121,18 @@ namespace Секреты.Формы
 				private
 				TextBox
 				TextBox_Комментарий;
+
+
+
+
+				/// <summary>
+				/// Char скрытого символа
+				/// </summary>
+				private
+				const
+				Char
+				Char_Скрытый_Символ =
+				'●';
 			}
 		}
 	}
