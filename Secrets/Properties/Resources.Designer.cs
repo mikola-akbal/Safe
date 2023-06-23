@@ -103,9 +103,9 @@ namespace Секреты.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Иконка_Приложения_100 {
+        internal static System.Drawing.Bitmap Картинка_Приложения_100 {
             get {
-                object obj = ResourceManager.GetObject("Иконка_Приложения_100", resourceCulture);
+                object obj = ResourceManager.GetObject("Картинка_Приложения_100", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

@@ -46,7 +46,7 @@
 			// 
 			// PictureBox_Иконка_Приложения
 			// 
-			this.PictureBox_Иконка_Приложения.Image = global::Секреты.Properties.Resources.Иконка_Приложения_100;
+			this.PictureBox_Иконка_Приложения.Image = global::Секреты.Properties.Resources.Картинка_Приложения_100;
 			this.PictureBox_Иконка_Приложения.Location = new System.Drawing.Point(12, 12);
 			this.PictureBox_Иконка_Приложения.Name = "PictureBox_Иконка_Приложения";
 			this.PictureBox_Иконка_Приложения.Size = new System.Drawing.Size(100, 100);
