@@ -61,7 +61,7 @@ namespace Секреты.Формы
 
 					Пункт_Меню_Удалить_Запись.Image = Properties.Resources.Удалить_16;
 
-					Пункт_Меню_Удалить_Запись.Click += delegate (object sender, EventArgs e) { Удалить(); };
+					Пункт_Меню_Удалить_Запись.Click += delegate (object sender, EventArgs e) { Удалить_Запись(); };
 
 					Контекстное_Меню.Items.Add(Пункт_Меню_Удалить_Запись);
 
