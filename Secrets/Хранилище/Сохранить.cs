@@ -31,12 +31,16 @@ namespace Секреты
 		{
 			if (Данные == null)
 			{
-				throw new ArgumentNullException("Данные == null");
+				throw
+				new
+				ArgumentNullException("Данные == null");
 			}
 
 			if (Пароль == null)
 			{
-				throw new ArgumentNullException("Пароль == null");
+				throw
+				new
+				ArgumentNullException("Пароль == null");
 			}
 
 
@@ -66,24 +70,43 @@ namespace Секреты
 
 
 
-			byte[] Зашифрованный_Пакет;
+			byte[]
+			Зашифрованный_Пакет;
 
-			using (var Шифратор = new Зашифрованный_Пакет("SHA256", Пароль))
+
+
+
+			using
+			(
+				var
+				Шифратор =
+				new Зашифрованный_Пакет
+				(
+					Хэш:		"SHA256",
+					Пароль:		Пароль
+				)
+			)
 			{
-				Зашифрованный_Пакет = Шифратор.Зашифровать(Байты_Данных);
+				Зашифрованный_Пакет =
+				Шифратор.Зашифровать(Байты_Данных);
 			}
 
 
 
 
-			using (var Файловый_Поток = new FileStream
-											(
-												path: Путь,
-												mode: FileMode.Create,
-												access: FileAccess.Write,
-												share: FileShare.Read,
-												bufferSize: 4096
-											))
+			using
+			(
+				var
+				Файловый_Поток =
+				new FileStream
+				(
+					path:			Путь,
+					mode:			FileMode.Create,
+					access:			FileAccess.Write,
+					share:			FileShare.Read,
+					bufferSize:		4096
+				)
+			)
 			{
 				Файловый_Поток.Записать(Байты_Версии_Major_Программы);
 

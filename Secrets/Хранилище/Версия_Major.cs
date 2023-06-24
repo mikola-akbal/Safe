@@ -35,11 +35,11 @@ namespace Секреты
 				Файловый_Поток =
 				new FileStream
 				(
-					path: Путь,
-					mode: FileMode.Open,
-					access: FileAccess.Read,
-					share: FileShare.Read,
-					bufferSize: 4096
+					path:			Путь,
+					mode:			FileMode.Open,
+					access:			FileAccess.Read,
+					share:			FileShare.Read,
+					bufferSize:		4096
 				)
 			)
 			{

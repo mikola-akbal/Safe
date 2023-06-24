@@ -26,7 +26,9 @@ namespace Секреты
 		{
 			if (Пароль == null)
 			{
-				throw new ArgumentNullException("Пароль == null");
+				throw
+				new
+				ArgumentNullException("Пароль == null");
 			}
 
 
@@ -34,14 +36,19 @@ namespace Секреты
 
 			byte[] Содержимое_Файла;
 
-			using (var Файловый_Поток = new FileStream
-											(
-												path: Путь,
-												mode: FileMode.Open,
-												access: FileAccess.Read,
-												share: FileShare.Read,
-												bufferSize: 4096
-											))
+			using
+			(
+				var
+				Файловый_Поток =
+				new FileStream
+				(
+					path:			Путь,
+					mode:			FileMode.Open,
+					access:			FileAccess.Read,
+					share:			FileShare.Read,
+					bufferSize:		4096
+				)
+			)
 			{
 				if (Файловый_Поток.Length > Int32.MaxValue)
 				{
@@ -87,7 +94,9 @@ namespace Секреты
 
 			if (Программа.Версия.Major != Версия_Major_Хранилища)
 			{
-				throw new Exception($"Программа ({Программа.Версия.Major}) и Хранилище ({Версия_Major_Хранилища}) с разными версиями Major - несовместимы");
+				throw
+				new
+				Exception($"Программа ({Программа.Версия.Major}) и Хранилище ({Версия_Major_Хранилища}) с разными версиями Major - несовместимы");
 			}
 
 			/* Major Программы и Хранилища равны - т.е. текущий формат */
@@ -97,14 +106,23 @@ namespace Секреты
 
 			byte[] Байты_Данных;
 
-			using (var Дешифратор = new Зашифрованный_Пакет("SHA256", Пароль))
+			using
+			(
+				var
+				Дешифратор =
+				new Зашифрованный_Пакет
+				(
+					Хэш:		"SHA256",
+					Пароль:		Пароль
+				)
+			)
 			{
 				Байты_Данных =
 				Дешифратор.Дешифровать
 				(
-					Буфер: Содержимое_Файла,
-					Смещение: Смещение,
-					Длина: Содержимое_Файла.Length - Смещение
+					Буфер:		Содержимое_Файла,
+					Смещение:	Смещение,
+					Длина:		Содержимое_Файла.Length - Смещение
 				);
 			}
 
@@ -118,7 +136,8 @@ namespace Секреты
 
 
 
-			return Данные;
+			return
+			Данные;
 		}
 	}
 }
