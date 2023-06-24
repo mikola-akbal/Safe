@@ -40,16 +40,16 @@
 			this.ToolStripMenuItem_Добавить_Корневую_Запись_2 = new System.Windows.Forms.ToolStripMenuItem();
 			this.MenuStrip_Главное = new System.Windows.Forms.MenuStrip();
 			this.ToolStripMenuItem_Файл = new System.Windows.Forms.ToolStripMenuItem();
-			this.ToolStripMenuItem_Свойства = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_Сохранить = new System.Windows.Forms.ToolStripMenuItem();
 			this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
 			this.ToolStripMenuItem_Закрыть = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_Данные = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_Добавить_Корневую_Папку = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_Добавить_Корневую_Запись = new System.Windows.Forms.ToolStripMenuItem();
+			this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
+			this.ToolStripMenuItem_Свойства = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_Справка = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_О_Программе = new System.Windows.Forms.ToolStripMenuItem();
-			this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
 			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Главный)).BeginInit();
 			this.SplitContainer_Главный.Panel1.SuspendLayout();
 			this.SplitContainer_Главный.SuspendLayout();
@@ -189,8 +189,6 @@
 			// ToolStripMenuItem_Файл
 			// 
 			this.ToolStripMenuItem_Файл.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.ToolStripMenuItem_Свойства,
-            this.toolStripMenuItem2,
             this.ToolStripMenuItem_Сохранить,
             this.toolStripMenuItem1,
             this.ToolStripMenuItem_Закрыть});
@@ -198,31 +196,23 @@
 			this.ToolStripMenuItem_Файл.Size = new System.Drawing.Size(48, 20);
 			this.ToolStripMenuItem_Файл.Text = "Файл";
 			// 
-			// ToolStripMenuItem_Свойства
-			// 
-			this.ToolStripMenuItem_Свойства.Image = global::Секреты.Properties.Resources.Свойства_16;
-			this.ToolStripMenuItem_Свойства.Name = "ToolStripMenuItem_Свойства";
-			this.ToolStripMenuItem_Свойства.Size = new System.Drawing.Size(180, 22);
-			this.ToolStripMenuItem_Свойства.Text = "Свойства";
-			this.ToolStripMenuItem_Свойства.Click += new System.EventHandler(this.ToolStripMenuItem_Свойства_Click);
-			// 
 			// ToolStripMenuItem_Сохранить
 			// 
 			this.ToolStripMenuItem_Сохранить.Image = global::Секреты.Properties.Resources.Сохранить_16;
 			this.ToolStripMenuItem_Сохранить.Name = "ToolStripMenuItem_Сохранить";
-			this.ToolStripMenuItem_Сохранить.Size = new System.Drawing.Size(180, 22);
+			this.ToolStripMenuItem_Сохранить.Size = new System.Drawing.Size(133, 22);
 			this.ToolStripMenuItem_Сохранить.Text = "Сохранить";
 			this.ToolStripMenuItem_Сохранить.Click += new System.EventHandler(this.ToolStripMenuItem_Сохранить_Click);
 			// 
 			// toolStripMenuItem1
 			// 
 			this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-			this.toolStripMenuItem1.Size = new System.Drawing.Size(177, 6);
+			this.toolStripMenuItem1.Size = new System.Drawing.Size(130, 6);
 			// 
 			// ToolStripMenuItem_Закрыть
 			// 
 			this.ToolStripMenuItem_Закрыть.Name = "ToolStripMenuItem_Закрыть";
-			this.ToolStripMenuItem_Закрыть.Size = new System.Drawing.Size(180, 22);
+			this.ToolStripMenuItem_Закрыть.Size = new System.Drawing.Size(133, 22);
 			this.ToolStripMenuItem_Закрыть.Text = "Закрыть";
 			this.ToolStripMenuItem_Закрыть.Click += new System.EventHandler(this.ToolStripMenuItem_Закрыть_Click);
 			// 
@@ -230,7 +220,9 @@
 			// 
 			this.ToolStripMenuItem_Данные.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.ToolStripMenuItem_Добавить_Корневую_Папку,
-            this.ToolStripMenuItem_Добавить_Корневую_Запись});
+            this.ToolStripMenuItem_Добавить_Корневую_Запись,
+            this.toolStripMenuItem2,
+            this.ToolStripMenuItem_Свойства});
 			this.ToolStripMenuItem_Данные.Name = "ToolStripMenuItem_Данные";
 			this.ToolStripMenuItem_Данные.Size = new System.Drawing.Size(62, 20);
 			this.ToolStripMenuItem_Данные.Text = "Данные";
@@ -251,6 +243,19 @@
 			this.ToolStripMenuItem_Добавить_Корневую_Запись.Text = "Добавить корневую запись";
 			this.ToolStripMenuItem_Добавить_Корневую_Запись.Click += new System.EventHandler(this.ToolStripMenuItem_Добавить_Корневую_Запись_Click);
 			// 
+			// toolStripMenuItem2
+			// 
+			this.toolStripMenuItem2.Name = "toolStripMenuItem2";
+			this.toolStripMenuItem2.Size = new System.Drawing.Size(221, 6);
+			// 
+			// ToolStripMenuItem_Свойства
+			// 
+			this.ToolStripMenuItem_Свойства.Image = global::Секреты.Properties.Resources.Свойства_16;
+			this.ToolStripMenuItem_Свойства.Name = "ToolStripMenuItem_Свойства";
+			this.ToolStripMenuItem_Свойства.Size = new System.Drawing.Size(224, 22);
+			this.ToolStripMenuItem_Свойства.Text = "Свойства";
+			this.ToolStripMenuItem_Свойства.Click += new System.EventHandler(this.ToolStripMenuItem_Свойства_Click);
+			// 
 			// ToolStripMenuItem_Справка
 			// 
 			this.ToolStripMenuItem_Справка.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
@@ -263,14 +268,9 @@
 			// 
 			this.ToolStripMenuItem_О_Программе.Image = global::Секреты.Properties.Resources.Помощь_16;
 			this.ToolStripMenuItem_О_Программе.Name = "ToolStripMenuItem_О_Программе";
-			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(149, 22);
+			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(180, 22);
 			this.ToolStripMenuItem_О_Программе.Text = "О программе";
 			this.ToolStripMenuItem_О_Программе.Click += new System.EventHandler(this.ToolStripMenuItem_О_Программе_Click);
-			// 
-			// toolStripMenuItem2
-			// 
-			this.toolStripMenuItem2.Name = "toolStripMenuItem2";
-			this.toolStripMenuItem2.Size = new System.Drawing.Size(177, 6);
 			// 
 			// Form_Главная
 			// 
@@ -320,7 +320,6 @@
 		private System.Windows.Forms.TextBox TextBox_Фильтр;
 		private System.Windows.Forms.Button Button_Очистить_Фильтр;
 		private Form_Главная.Компоненты.TreeView_Папки_И_Записи TreeView_Папки_И_Записи;
-		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Свойства;
 		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Добавить_Корневую_Папку;
 		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Добавить_Корневую_Запись;
 		private System.Windows.Forms.ContextMenuStrip ContextMenuStrip_Папки_И_Записи;
@@ -330,5 +329,6 @@
 		private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
 		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Закрыть;
 		private System.Windows.Forms.ToolStripSeparator toolStripMenuItem2;
+		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Свойства;
 	}
 }
