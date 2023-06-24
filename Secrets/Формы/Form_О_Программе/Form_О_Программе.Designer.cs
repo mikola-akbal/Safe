@@ -78,7 +78,7 @@
 			this.MinimizeBox = false;
 			this.Name = "Form_О_Программе";
 			this.ShowInTaskbar = false;
-			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.Text = "О программе Секреты";
 			((System.ComponentModel.ISupportInitialize)(this.PictureBox_Иконка_Приложения)).EndInit();
 			this.ResumeLayout(false);
