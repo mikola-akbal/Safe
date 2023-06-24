@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Drawing;
 using System.Windows.Forms;
 
@@ -105,21 +106,33 @@ namespace Секреты.Формы
 
 
 					var
+					Список =
+					new List<string>(Имена_Строковых_Секретов);
+
+
+
+
+					Список.Sort();
+
+
+
+
+					var
 					Контекстное_Меню =
 					new ContextMenuStrip();
 
 
 
 
-					foreach (string Имя_Строкового_Секрета in Имена_Строковых_Секретов)
+					foreach (string Имя in Список)
 					{
 						var
 						Пункт_Меню =
 						new ToolStripMenuItem();
 
-						Пункт_Меню.Text = Имя_Строкового_Секрета;
+						Пункт_Меню.Text = Имя;
 
-						Пункт_Меню.Click += delegate (object sender_2, EventArgs e_2) { TextBox_Имя.Text = Имя_Строкового_Секрета; };
+						Пункт_Меню.Click += delegate (object sender_2, EventArgs e_2) { TextBox_Имя.Text = Имя; };
 
 						Контекстное_Меню.Items.Add(Пункт_Меню);
 					}
@@ -216,21 +229,33 @@ namespace Секреты.Формы
 
 
 					var
+					Список =
+					new List<string>(Значения_Строковых_Секретов);
+
+
+
+
+					Список.Sort();
+
+
+
+
+					var
 					Контекстное_Меню =
 					new ContextMenuStrip();
 
 
 
 
-					foreach (string Значение_Строкового_Секрета in Значения_Строковых_Секретов)
+					foreach (string Значение in Список)
 					{
 						var
 						Пункт_Меню =
 						new ToolStripMenuItem();
 
-						Пункт_Меню.Text = Значение_Строкового_Секрета;
+						Пункт_Меню.Text = Значение;
 
-						Пункт_Меню.Click += delegate (object sender_2, EventArgs e_2) { TextBox_Значение.Text = Значение_Строкового_Секрета; };
+						Пункт_Меню.Click += delegate (object sender_2, EventArgs e_2) { TextBox_Значение.Text = Значение; };
 
 						Контекстное_Меню.Items.Add(Пункт_Меню);
 					}
