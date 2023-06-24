@@ -152,7 +152,108 @@ namespace Секреты.Формы
 				void
 				Button_Значение_Выбор_Click(object sender, EventArgs e)
 				{
+					var
+					Строковый_Секрет =
+					Секреты.Данные.Изменяемые.Найти_Строковый_Секрет(Id_Строкового_Секрета);
 
+
+
+
+					if (Строковый_Секрет == null)
+					{
+						throw
+						new
+						Exception($"Строковый_Секрет == null - так быть не должно. Id_Строкового_Секрета = {Id_Строкового_Секрета}.");
+					}
+
+
+
+
+					bool
+					Встречается_Пароль =
+					Строковый_Секрет.Имя.IndexOf
+					(
+						value: "Пароль",
+						comparisonType: StringComparison.InvariantCultureIgnoreCase
+					) >= 0;
+
+
+
+
+					bool
+					Встречается_Password =
+					Строковый_Секрет.Имя.IndexOf
+					(
+						value: "Password",
+						comparisonType: StringComparison.InvariantCultureIgnoreCase
+					) >= 0;
+
+
+
+
+					if (Встречается_Пароль ||
+						Встречается_Password)
+					{
+						return;
+					}
+
+
+
+
+					var
+					Значения_Строковых_Секретов =
+					Секреты.Данные.Изменяемые.Получить_Значения_Строковых_Секретов(Строковый_Секрет.Имя);
+
+
+
+
+					if (Значения_Строковых_Секретов.Count == 0)
+					{
+						return;
+					}
+
+
+
+
+					var
+					Контекстное_Меню =
+					new ContextMenuStrip();
+
+
+
+
+					foreach (string Значение_Строкового_Секрета in Значения_Строковых_Секретов)
+					{
+						var
+						Пункт_Меню =
+						new ToolStripMenuItem();
+
+						Пункт_Меню.Text = Значение_Строкового_Секрета;
+
+						Пункт_Меню.Click += delegate (object sender_2, EventArgs e_2) { TextBox_Значение.Text = Значение_Строкового_Секрета; };
+
+						Контекстное_Меню.Items.Add(Пункт_Меню);
+					}
+
+
+
+
+					Контекстное_Меню.Font = Font;
+
+					Контекстное_Меню.ShowImageMargin = false;
+
+
+
+
+					Контекстное_Меню.Show
+					(
+						control:	Button_Значение_Выбор,
+						position:	new Point
+										(
+											x: (-1) * Контекстное_Меню.Width + Button_Значение_Выбор.Width - 1,
+											y: Button_Значение_Выбор.Height
+										)
+					);
 				}
 			}
 		}
