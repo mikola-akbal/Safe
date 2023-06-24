@@ -83,5 +83,22 @@ namespace Секреты.Формы
 
 			Form_О_Программе.ShowDialog();
 		}
+
+
+
+
+		private
+		void
+		ToolStripMenuItem_Свойства_Click(object sender, EventArgs e)
+		{
+			var
+			Form_Свойства =
+			new Form_Свойства();
+
+
+
+
+			Form_Свойства.ShowDialog();
+		}
 	}
 }
