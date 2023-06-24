@@ -31,13 +31,25 @@
 			this.Button_OK = new System.Windows.Forms.Button();
 			this.Label_Размер_Хранилища = new System.Windows.Forms.Label();
 			this.Panel_Свойства = new System.Windows.Forms.Panel();
+			this.TextBox_Время_Сохранения = new System.Windows.Forms.TextBox();
+			this.Label_Время_Сохранения = new System.Windows.Forms.Label();
+			this.TextBox_Количество_Файловых_Секретов = new System.Windows.Forms.TextBox();
+			this.Label_Количество_Файловых_Секретов = new System.Windows.Forms.Label();
+			this.TextBox_Количество_Строковых_Секретов = new System.Windows.Forms.TextBox();
+			this.Label_Количество_Строковых_Секретов = new System.Windows.Forms.Label();
+			this.TextBox_Количество_Записей = new System.Windows.Forms.TextBox();
+			this.Label_Количество_Записей = new System.Windows.Forms.Label();
+			this.TextBox_Количество_Папок = new System.Windows.Forms.TextBox();
+			this.Label_Количество_Папок = new System.Windows.Forms.Label();
 			this.TextBox_Размер_Хранилища = new System.Windows.Forms.TextBox();
+			this.TextBox_Версия_Хранилища = new System.Windows.Forms.TextBox();
+			this.Label_Версия_Хранилища = new System.Windows.Forms.Label();
 			this.Panel_Свойства.SuspendLayout();
 			this.SuspendLayout();
 			// 
 			// Button_OK
 			// 
-			this.Button_OK.Location = new System.Drawing.Point(208, 316);
+			this.Button_OK.Location = new System.Drawing.Point(195, 260);
 			this.Button_OK.Name = "Button_OK";
 			this.Button_OK.Size = new System.Drawing.Size(142, 36);
 			this.Button_OK.TabIndex = 0;
@@ -48,7 +60,7 @@
 			// Label_Размер_Хранилища
 			// 
 			this.Label_Размер_Хранилища.AutoSize = true;
-			this.Label_Размер_Хранилища.Location = new System.Drawing.Point(17, 16);
+			this.Label_Размер_Хранилища.Location = new System.Drawing.Point(13, 47);
 			this.Label_Размер_Хранилища.Name = "Label_Размер_Хранилища";
 			this.Label_Размер_Хранилища.Size = new System.Drawing.Size(161, 17);
 			this.Label_Размер_Хранилища.TabIndex = 1;
@@ -58,27 +70,147 @@
 			// 
 			this.Panel_Свойства.AutoScroll = true;
 			this.Panel_Свойства.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+			this.Panel_Свойства.Controls.Add(this.TextBox_Версия_Хранилища);
+			this.Panel_Свойства.Controls.Add(this.Label_Версия_Хранилища);
+			this.Panel_Свойства.Controls.Add(this.TextBox_Время_Сохранения);
+			this.Panel_Свойства.Controls.Add(this.Label_Время_Сохранения);
+			this.Panel_Свойства.Controls.Add(this.TextBox_Количество_Файловых_Секретов);
+			this.Panel_Свойства.Controls.Add(this.Label_Количество_Файловых_Секретов);
+			this.Panel_Свойства.Controls.Add(this.TextBox_Количество_Строковых_Секретов);
+			this.Panel_Свойства.Controls.Add(this.Label_Количество_Строковых_Секретов);
+			this.Panel_Свойства.Controls.Add(this.TextBox_Количество_Записей);
+			this.Panel_Свойства.Controls.Add(this.Label_Количество_Записей);
+			this.Panel_Свойства.Controls.Add(this.TextBox_Количество_Папок);
+			this.Panel_Свойства.Controls.Add(this.Label_Количество_Папок);
 			this.Panel_Свойства.Controls.Add(this.TextBox_Размер_Хранилища);
 			this.Panel_Свойства.Controls.Add(this.Label_Размер_Хранилища);
 			this.Panel_Свойства.Location = new System.Drawing.Point(12, 12);
 			this.Panel_Свойства.Name = "Panel_Свойства";
-			this.Panel_Свойства.Size = new System.Drawing.Size(489, 221);
+			this.Panel_Свойства.Size = new System.Drawing.Size(525, 233);
 			this.Panel_Свойства.TabIndex = 2;
+			// 
+			// TextBox_Время_Сохранения
+			// 
+			this.TextBox_Время_Сохранения.Location = new System.Drawing.Point(297, 14);
+			this.TextBox_Время_Сохранения.Name = "TextBox_Время_Сохранения";
+			this.TextBox_Время_Сохранения.ReadOnly = true;
+			this.TextBox_Время_Сохранения.Size = new System.Drawing.Size(212, 24);
+			this.TextBox_Время_Сохранения.TabIndex = 12;
+			this.TextBox_Время_Сохранения.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			// 
+			// Label_Время_Сохранения
+			// 
+			this.Label_Время_Сохранения.AutoSize = true;
+			this.Label_Время_Сохранения.Location = new System.Drawing.Point(13, 17);
+			this.Label_Время_Сохранения.Name = "Label_Время_Сохранения";
+			this.Label_Время_Сохранения.Size = new System.Drawing.Size(161, 17);
+			this.Label_Время_Сохранения.TabIndex = 11;
+			this.Label_Время_Сохранения.Text = "Время сохранения:";
+			// 
+			// TextBox_Количество_Файловых_Секретов
+			// 
+			this.TextBox_Количество_Файловых_Секретов.Location = new System.Drawing.Point(297, 194);
+			this.TextBox_Количество_Файловых_Секретов.Name = "TextBox_Количество_Файловых_Секретов";
+			this.TextBox_Количество_Файловых_Секретов.ReadOnly = true;
+			this.TextBox_Количество_Файловых_Секретов.Size = new System.Drawing.Size(212, 24);
+			this.TextBox_Количество_Файловых_Секретов.TabIndex = 10;
+			this.TextBox_Количество_Файловых_Секретов.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
+			// 
+			// Label_Количество_Файловых_Секретов
+			// 
+			this.Label_Количество_Файловых_Секретов.AutoSize = true;
+			this.Label_Количество_Файловых_Секретов.Location = new System.Drawing.Point(13, 197);
+			this.Label_Количество_Файловых_Секретов.Name = "Label_Количество_Файловых_Секретов";
+			this.Label_Количество_Файловых_Секретов.Size = new System.Drawing.Size(269, 17);
+			this.Label_Количество_Файловых_Секретов.TabIndex = 9;
+			this.Label_Количество_Файловых_Секретов.Text = "Количество файловых секретов:";
+			// 
+			// TextBox_Количество_Строковых_Секретов
+			// 
+			this.TextBox_Количество_Строковых_Секретов.Location = new System.Drawing.Point(297, 164);
+			this.TextBox_Количество_Строковых_Секретов.Name = "TextBox_Количество_Строковых_Секретов";
+			this.TextBox_Количество_Строковых_Секретов.ReadOnly = true;
+			this.TextBox_Количество_Строковых_Секретов.Size = new System.Drawing.Size(212, 24);
+			this.TextBox_Количество_Строковых_Секретов.TabIndex = 8;
+			this.TextBox_Количество_Строковых_Секретов.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
+			// 
+			// Label_Количество_Строковых_Секретов
+			// 
+			this.Label_Количество_Строковых_Секретов.AutoSize = true;
+			this.Label_Количество_Строковых_Секретов.Location = new System.Drawing.Point(13, 167);
+			this.Label_Количество_Строковых_Секретов.Name = "Label_Количество_Строковых_Секретов";
+			this.Label_Количество_Строковых_Секретов.Size = new System.Drawing.Size(278, 17);
+			this.Label_Количество_Строковых_Секретов.TabIndex = 7;
+			this.Label_Количество_Строковых_Секретов.Text = "Количество строковых секретов:";
+			// 
+			// TextBox_Количество_Записей
+			// 
+			this.TextBox_Количество_Записей.Location = new System.Drawing.Point(297, 134);
+			this.TextBox_Количество_Записей.Name = "TextBox_Количество_Записей";
+			this.TextBox_Количество_Записей.ReadOnly = true;
+			this.TextBox_Количество_Записей.Size = new System.Drawing.Size(212, 24);
+			this.TextBox_Количество_Записей.TabIndex = 6;
+			this.TextBox_Количество_Записей.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
+			// 
+			// Label_Количество_Записей
+			// 
+			this.Label_Количество_Записей.AutoSize = true;
+			this.Label_Количество_Записей.Location = new System.Drawing.Point(13, 137);
+			this.Label_Количество_Записей.Name = "Label_Количество_Записей";
+			this.Label_Количество_Записей.Size = new System.Drawing.Size(179, 17);
+			this.Label_Количество_Записей.TabIndex = 5;
+			this.Label_Количество_Записей.Text = "Количество записей:";
+			// 
+			// TextBox_Количество_Папок
+			// 
+			this.TextBox_Количество_Папок.Location = new System.Drawing.Point(297, 104);
+			this.TextBox_Количество_Папок.Name = "TextBox_Количество_Папок";
+			this.TextBox_Количество_Папок.ReadOnly = true;
+			this.TextBox_Количество_Папок.Size = new System.Drawing.Size(212, 24);
+			this.TextBox_Количество_Папок.TabIndex = 4;
+			this.TextBox_Количество_Папок.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
+			// 
+			// Label_Количество_Папок
+			// 
+			this.Label_Количество_Папок.AutoSize = true;
+			this.Label_Количество_Папок.Location = new System.Drawing.Point(13, 107);
+			this.Label_Количество_Папок.Name = "Label_Количество_Папок";
+			this.Label_Количество_Папок.Size = new System.Drawing.Size(161, 17);
+			this.Label_Количество_Папок.TabIndex = 3;
+			this.Label_Количество_Папок.Text = "Количество папок:";
 			// 
 			// TextBox_Размер_Хранилища
 			// 
-			this.TextBox_Размер_Хранилища.Location = new System.Drawing.Point(184, 13);
+			this.TextBox_Размер_Хранилища.Location = new System.Drawing.Point(297, 44);
 			this.TextBox_Размер_Хранилища.Name = "TextBox_Размер_Хранилища";
 			this.TextBox_Размер_Хранилища.ReadOnly = true;
-			this.TextBox_Размер_Хранилища.Size = new System.Drawing.Size(153, 24);
+			this.TextBox_Размер_Хранилища.Size = new System.Drawing.Size(212, 24);
 			this.TextBox_Размер_Хранилища.TabIndex = 2;
 			this.TextBox_Размер_Хранилища.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			// 
+			// TextBox_Версия_Хранилища
+			// 
+			this.TextBox_Версия_Хранилища.Location = new System.Drawing.Point(297, 74);
+			this.TextBox_Версия_Хранилища.Name = "TextBox_Версия_Хранилища";
+			this.TextBox_Версия_Хранилища.ReadOnly = true;
+			this.TextBox_Версия_Хранилища.Size = new System.Drawing.Size(212, 24);
+			this.TextBox_Версия_Хранилища.TabIndex = 14;
+			this.TextBox_Версия_Хранилища.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+			// 
+			// Label_Версия_Хранилища
+			// 
+			this.Label_Версия_Хранилища.AutoSize = true;
+			this.Label_Версия_Хранилища.Location = new System.Drawing.Point(13, 77);
+			this.Label_Версия_Хранилища.Name = "Label_Версия_Хранилища";
+			this.Label_Версия_Хранилища.Size = new System.Drawing.Size(161, 17);
+			this.Label_Версия_Хранилища.TabIndex = 13;
+			this.Label_Версия_Хранилища.Text = "Версия хранилища:";
 			// 
 			// Form_Свойства
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(558, 377);
+			this.ClientSize = new System.Drawing.Size(551, 309);
 			this.Controls.Add(this.Panel_Свойства);
 			this.Controls.Add(this.Button_OK);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
@@ -102,5 +234,17 @@
 		private System.Windows.Forms.Label Label_Размер_Хранилища;
 		private System.Windows.Forms.Panel Panel_Свойства;
 		private System.Windows.Forms.TextBox TextBox_Размер_Хранилища;
+		private System.Windows.Forms.TextBox TextBox_Количество_Папок;
+		private System.Windows.Forms.Label Label_Количество_Папок;
+		private System.Windows.Forms.TextBox TextBox_Количество_Записей;
+		private System.Windows.Forms.Label Label_Количество_Записей;
+		private System.Windows.Forms.TextBox TextBox_Количество_Строковых_Секретов;
+		private System.Windows.Forms.Label Label_Количество_Строковых_Секретов;
+		private System.Windows.Forms.TextBox TextBox_Количество_Файловых_Секретов;
+		private System.Windows.Forms.Label Label_Количество_Файловых_Секретов;
+		private System.Windows.Forms.TextBox TextBox_Время_Сохранения;
+		private System.Windows.Forms.Label Label_Время_Сохранения;
+		private System.Windows.Forms.TextBox TextBox_Версия_Хранилища;
+		private System.Windows.Forms.Label Label_Версия_Хранилища;
 	}
 }

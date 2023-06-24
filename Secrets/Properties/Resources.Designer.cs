@@ -173,6 +173,16 @@ namespace Секреты.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Свойства_16 {
+            get {
+                object obj = ResourceManager.GetObject("Свойства_16", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Серые_Нули_И_Единицы_16 {
             get {
                 object obj = ResourceManager.GetObject("Серые_Нули_И_Единицы_16", resourceCulture);

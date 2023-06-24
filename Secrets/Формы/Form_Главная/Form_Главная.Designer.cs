@@ -49,6 +49,7 @@
 			this.ToolStripMenuItem_Добавить_Корневую_Запись = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_Справка = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_О_Программе = new System.Windows.Forms.ToolStripMenuItem();
+			this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
 			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Главный)).BeginInit();
 			this.SplitContainer_Главный.Panel1.SuspendLayout();
 			this.SplitContainer_Главный.SuspendLayout();
@@ -189,6 +190,7 @@
 			// 
 			this.ToolStripMenuItem_Файл.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.ToolStripMenuItem_Свойства,
+            this.toolStripMenuItem2,
             this.ToolStripMenuItem_Сохранить,
             this.toolStripMenuItem1,
             this.ToolStripMenuItem_Закрыть});
@@ -198,6 +200,7 @@
 			// 
 			// ToolStripMenuItem_Свойства
 			// 
+			this.ToolStripMenuItem_Свойства.Image = global::Секреты.Properties.Resources.Свойства_16;
 			this.ToolStripMenuItem_Свойства.Name = "ToolStripMenuItem_Свойства";
 			this.ToolStripMenuItem_Свойства.Size = new System.Drawing.Size(180, 22);
 			this.ToolStripMenuItem_Свойства.Text = "Свойства";
@@ -264,6 +267,11 @@
 			this.ToolStripMenuItem_О_Программе.Text = "О программе";
 			this.ToolStripMenuItem_О_Программе.Click += new System.EventHandler(this.ToolStripMenuItem_О_Программе_Click);
 			// 
+			// toolStripMenuItem2
+			// 
+			this.toolStripMenuItem2.Name = "toolStripMenuItem2";
+			this.toolStripMenuItem2.Size = new System.Drawing.Size(177, 6);
+			// 
 			// Form_Главная
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
@@ -321,5 +329,6 @@
 		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Сохранить;
 		private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
 		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Закрыть;
+		private System.Windows.Forms.ToolStripSeparator toolStripMenuItem2;
 	}
 }
