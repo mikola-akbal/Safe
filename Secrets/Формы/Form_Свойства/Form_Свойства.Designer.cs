@@ -37,7 +37,7 @@
 			// 
 			// Button_OK
 			// 
-			this.Button_OK.Location = new System.Drawing.Point(195, 277);
+			this.Button_OK.Location = new System.Drawing.Point(205, 270);
 			this.Button_OK.Name = "Button_OK";
 			this.Button_OK.Size = new System.Drawing.Size(142, 36);
 			this.Button_OK.TabIndex = 0;
@@ -81,7 +81,7 @@
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(553, 331);
+			this.ClientSize = new System.Drawing.Size(549, 317);
 			this.Controls.Add(this.DataGridView_Свойства);
 			this.Controls.Add(this.Button_OK);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
