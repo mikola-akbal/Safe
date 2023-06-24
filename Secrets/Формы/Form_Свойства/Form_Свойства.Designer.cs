@@ -44,12 +44,14 @@
 			this.TextBox_Количество_Папок = new System.Windows.Forms.TextBox();
 			this.Label_Количество_Папок = new System.Windows.Forms.Label();
 			this.TextBox_Размер_Хранилища = new System.Windows.Forms.TextBox();
+			this.TextBox_Количество_Символов = new System.Windows.Forms.TextBox();
+			this.Label_Количество_Символов = new System.Windows.Forms.Label();
 			this.Panel_Свойства.SuspendLayout();
 			this.SuspendLayout();
 			// 
 			// Button_OK
 			// 
-			this.Button_OK.Location = new System.Drawing.Point(195, 260);
+			this.Button_OK.Location = new System.Drawing.Point(198, 292);
 			this.Button_OK.Name = "Button_OK";
 			this.Button_OK.Size = new System.Drawing.Size(142, 36);
 			this.Button_OK.TabIndex = 0;
@@ -71,6 +73,8 @@
 			// 
 			this.Panel_Свойства.AutoScroll = true;
 			this.Panel_Свойства.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+			this.Panel_Свойства.Controls.Add(this.TextBox_Количество_Символов);
+			this.Panel_Свойства.Controls.Add(this.Label_Количество_Символов);
 			this.Panel_Свойства.Controls.Add(this.TextBox_Версия_Хранилища);
 			this.Panel_Свойства.Controls.Add(this.Label_Версия_Хранилища);
 			this.Panel_Свойства.Controls.Add(this.TextBox_Время_Сохранения);
@@ -87,7 +91,7 @@
 			this.Panel_Свойства.Controls.Add(this.Label_Размер_Хранилища);
 			this.Panel_Свойства.Location = new System.Drawing.Point(12, 12);
 			this.Panel_Свойства.Name = "Panel_Свойства";
-			this.Panel_Свойства.Size = new System.Drawing.Size(525, 233);
+			this.Panel_Свойства.Size = new System.Drawing.Size(525, 265);
 			this.Panel_Свойства.TabIndex = 2;
 			// 
 			// TextBox_Версия_Хранилища
@@ -220,11 +224,31 @@
 			this.TextBox_Размер_Хранилища.TabIndex = 2;
 			this.TextBox_Размер_Хранилища.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
 			// 
+			// TextBox_Количество_Символов
+			// 
+			this.TextBox_Количество_Символов.ForeColor = System.Drawing.Color.DarkMagenta;
+			this.TextBox_Количество_Символов.Location = new System.Drawing.Point(297, 224);
+			this.TextBox_Количество_Символов.Name = "TextBox_Количество_Символов";
+			this.TextBox_Количество_Символов.ReadOnly = true;
+			this.TextBox_Количество_Символов.Size = new System.Drawing.Size(212, 24);
+			this.TextBox_Количество_Символов.TabIndex = 16;
+			this.TextBox_Количество_Символов.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
+			// 
+			// Label_Количество_Символов
+			// 
+			this.Label_Количество_Символов.AutoSize = true;
+			this.Label_Количество_Символов.ForeColor = System.Drawing.Color.DarkMagenta;
+			this.Label_Количество_Символов.Location = new System.Drawing.Point(13, 227);
+			this.Label_Количество_Символов.Name = "Label_Количество_Символов";
+			this.Label_Количество_Символов.Size = new System.Drawing.Size(251, 17);
+			this.Label_Количество_Символов.TabIndex = 15;
+			this.Label_Количество_Символов.Text = "Количество символов UTF-16:";
+			// 
 			// Form_Свойства
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(551, 309);
+			this.ClientSize = new System.Drawing.Size(551, 345);
 			this.Controls.Add(this.Panel_Свойства);
 			this.Controls.Add(this.Button_OK);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
@@ -260,5 +284,7 @@
 		private System.Windows.Forms.Label Label_Время_Сохранения;
 		private System.Windows.Forms.TextBox TextBox_Версия_Хранилища;
 		private System.Windows.Forms.Label Label_Версия_Хранилища;
+		private System.Windows.Forms.TextBox TextBox_Количество_Символов;
+		private System.Windows.Forms.Label Label_Количество_Символов;
 	}
 }
