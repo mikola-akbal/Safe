@@ -48,6 +48,8 @@
 			this.ToolStripMenuItem_Добавить_Корневую_Запись = new System.Windows.Forms.ToolStripMenuItem();
 			this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
 			this.ToolStripMenuItem_Свойства = new System.Windows.Forms.ToolStripMenuItem();
+			this.ToolStripMenuItem_Пароль = new System.Windows.Forms.ToolStripMenuItem();
+			this.ToolStripMenuItem_Изменить_Пароль = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_Справка = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_О_Программе = new System.Windows.Forms.ToolStripMenuItem();
 			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Главный)).BeginInit();
@@ -179,6 +181,7 @@
 			this.MenuStrip_Главное.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.ToolStripMenuItem_Файл,
             this.ToolStripMenuItem_Данные,
+            this.ToolStripMenuItem_Пароль,
             this.ToolStripMenuItem_Справка});
 			this.MenuStrip_Главное.Location = new System.Drawing.Point(0, 0);
 			this.MenuStrip_Главное.Name = "MenuStrip_Главное";
@@ -256,6 +259,21 @@
 			this.ToolStripMenuItem_Свойства.Text = "Свойства";
 			this.ToolStripMenuItem_Свойства.Click += new System.EventHandler(this.ToolStripMenuItem_Свойства_Click);
 			// 
+			// ToolStripMenuItem_Пароль
+			// 
+			this.ToolStripMenuItem_Пароль.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.ToolStripMenuItem_Изменить_Пароль});
+			this.ToolStripMenuItem_Пароль.Name = "ToolStripMenuItem_Пароль";
+			this.ToolStripMenuItem_Пароль.Size = new System.Drawing.Size(61, 20);
+			this.ToolStripMenuItem_Пароль.Text = "Пароль";
+			// 
+			// ToolStripMenuItem_Изменить_Пароль
+			// 
+			this.ToolStripMenuItem_Изменить_Пароль.Name = "ToolStripMenuItem_Изменить_Пароль";
+			this.ToolStripMenuItem_Изменить_Пароль.Size = new System.Drawing.Size(180, 22);
+			this.ToolStripMenuItem_Изменить_Пароль.Text = "Изменить пароль";
+			this.ToolStripMenuItem_Изменить_Пароль.Click += new System.EventHandler(this.ToolStripMenuItem_Изменить_Пароль_Click);
+			// 
 			// ToolStripMenuItem_Справка
 			// 
 			this.ToolStripMenuItem_Справка.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
@@ -268,7 +286,7 @@
 			// 
 			this.ToolStripMenuItem_О_Программе.Image = global::Секреты.Properties.Resources.Помощь_16;
 			this.ToolStripMenuItem_О_Программе.Name = "ToolStripMenuItem_О_Программе";
-			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(180, 22);
+			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(149, 22);
 			this.ToolStripMenuItem_О_Программе.Text = "О программе";
 			this.ToolStripMenuItem_О_Программе.Click += new System.EventHandler(this.ToolStripMenuItem_О_Программе_Click);
 			// 
@@ -330,5 +348,7 @@
 		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Закрыть;
 		private System.Windows.Forms.ToolStripSeparator toolStripMenuItem2;
 		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Свойства;
+		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Пароль;
+		private System.Windows.Forms.ToolStripMenuItem ToolStripMenuItem_Изменить_Пароль;
 	}
 }

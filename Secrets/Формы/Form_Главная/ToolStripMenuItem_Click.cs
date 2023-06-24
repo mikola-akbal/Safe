@@ -100,5 +100,22 @@ namespace Секреты.Формы
 
 			Form_Свойства.ShowDialog();
 		}
+
+
+
+
+		private
+		void
+		ToolStripMenuItem_Изменить_Пароль_Click(object sender, EventArgs e)
+		{
+			var
+			Form_Изменение_Пароля =
+			new Form_Изменение_Пароля();
+
+
+
+
+			Form_Изменение_Пароля.ShowDialog();
+		}
 	}
 }
