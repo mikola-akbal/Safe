@@ -47,16 +47,16 @@
 			// TextBox_Пароль
 			// 
 			this.TextBox_Пароль.ForeColor = System.Drawing.Color.Navy;
-			this.TextBox_Пароль.Location = new System.Drawing.Point(13, 29);
+			this.TextBox_Пароль.Location = new System.Drawing.Point(12, 29);
 			this.TextBox_Пароль.Name = "TextBox_Пароль";
 			this.TextBox_Пароль.PasswordChar = '●';
-			this.TextBox_Пароль.Size = new System.Drawing.Size(356, 24);
+			this.TextBox_Пароль.Size = new System.Drawing.Size(354, 24);
 			this.TextBox_Пароль.TabIndex = 1;
 			this.TextBox_Пароль.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
 			// 
 			// Button_Войти
 			// 
-			this.Button_Войти.Location = new System.Drawing.Point(12, 65);
+			this.Button_Войти.Location = new System.Drawing.Point(11, 64);
 			this.Button_Войти.Name = "Button_Войти";
 			this.Button_Войти.Size = new System.Drawing.Size(150, 36);
 			this.Button_Войти.TabIndex = 2;
@@ -67,7 +67,7 @@
 			// Button_Отмена
 			// 
 			this.Button_Отмена.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-			this.Button_Отмена.Location = new System.Drawing.Point(173, 65);
+			this.Button_Отмена.Location = new System.Drawing.Point(171, 64);
 			this.Button_Отмена.Name = "Button_Отмена";
 			this.Button_Отмена.Size = new System.Drawing.Size(150, 36);
 			this.Button_Отмена.TabIndex = 3;
@@ -78,7 +78,7 @@
 			// Button_О_Программе
 			// 
 			this.Button_О_Программе.Image = global::Секреты.Properties.Resources.Помощь_16;
-			this.Button_О_Программе.Location = new System.Drawing.Point(334, 65);
+			this.Button_О_Программе.Location = new System.Drawing.Point(331, 64);
 			this.Button_О_Программе.Name = "Button_О_Программе";
 			this.Button_О_Программе.Size = new System.Drawing.Size(36, 36);
 			this.Button_О_Программе.TabIndex = 4;
@@ -91,7 +91,7 @@
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.CancelButton = this.Button_Отмена;
-			this.ClientSize = new System.Drawing.Size(382, 113);
+			this.ClientSize = new System.Drawing.Size(378, 111);
 			this.Controls.Add(this.Button_О_Программе);
 			this.Controls.Add(this.Button_Войти);
 			this.Controls.Add(this.TextBox_Пароль);
