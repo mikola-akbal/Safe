@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Drawing;
 using System.Globalization;
 using System.Windows.Forms;
 using Утилиты;
@@ -17,21 +18,137 @@ namespace Секреты.Формы
 		void
 		Отобразить()
 		{
-			TextBox_Время_Сохранения.Text = Секреты.Данные.Неизменённые.Время_Сохранения.ToLocalTime().В_Строку();
+			DataGridView_Свойства.SuspendLayout();
 
-			TextBox_Размер_Хранилища.Text = Представление_Размера(Хранилище.Размер());
 
-			TextBox_Версия_Хранилища.Text = Хранилище.Версия_Major().ToString();
 
-			TextBox_Количество_Папок.Text = Секреты.Данные.Неизменённые.Количество_Папок().ToString();
 
-			TextBox_Количество_Записей.Text = Секреты.Данные.Неизменённые.Количество_Записей().ToString();
+			DataGridView_Свойства.Rows.Clear();
 
-			TextBox_Количество_Строковых_Секретов.Text = Секреты.Данные.Неизменённые.Количество_Строковых_Секретов().ToString();
 
-			TextBox_Количество_Файловых_Секретов.Text = Секреты.Данные.Неизменённые.Количество_Файловых_Секретов().ToString();
 
-			TextBox_Количество_Символов.Text = Секреты.Данные.Неизменённые.Количество_Символов().ToString();
+
+			const
+			int
+			Высота_Строки = 32;
+
+
+
+
+			var
+			Строка =
+			DataGridView_Свойства.Rows[DataGridView_Свойства.Rows.Add()];
+
+			Строка.Height = Высота_Строки;
+
+			Строка.DefaultCellStyle.ForeColor = Color.Navy;
+
+			Строка.Cells[0].Value = "Время сохранения";
+
+			Строка.Cells[1].Value = Секреты.Данные.Неизменённые.Время_Сохранения.ToLocalTime().В_Строку();
+
+
+
+
+			Строка =
+			DataGridView_Свойства.Rows[DataGridView_Свойства.Rows.Add()];
+
+			Строка.Height = Высота_Строки;
+
+			Строка.DefaultCellStyle.ForeColor = Color.DarkGreen;
+
+			Строка.Cells[0].Value = "Размер хранилища";
+
+			Строка.Cells[1].Value = Представление_Размера(Хранилище.Размер());
+
+
+
+
+			Строка =
+			DataGridView_Свойства.Rows[DataGridView_Свойства.Rows.Add()];
+
+			Строка.Height = Высота_Строки;
+
+			Строка.DefaultCellStyle.ForeColor = Color.Black;
+
+			Строка.Cells[0].Value = "Версия хранилища";
+
+			Строка.Cells[1].Value = Хранилище.Версия_Major().ToString();
+
+
+
+
+			Строка =
+			DataGridView_Свойства.Rows[DataGridView_Свойства.Rows.Add()];
+
+			Строка.Height = Высота_Строки;
+
+			Строка.DefaultCellStyle.ForeColor = Color.Goldenrod;
+
+			Строка.Cells[0].Value = "Количество папок";
+
+			Строка.Cells[1].Value = Секреты.Данные.Неизменённые.Количество_Папок().ToString();
+
+
+
+
+			Строка =
+			DataGridView_Свойства.Rows[DataGridView_Свойства.Rows.Add()];
+
+			Строка.Height = Высота_Строки;
+
+			Строка.DefaultCellStyle.ForeColor = Color.CornflowerBlue;
+
+			Строка.Cells[0].Value = "Количество записей";
+
+			Строка.Cells[1].Value = Секреты.Данные.Неизменённые.Количество_Записей().ToString();
+
+
+
+
+			Строка =
+			DataGridView_Свойства.Rows[DataGridView_Свойства.Rows.Add()];
+
+			Строка.Height = Высота_Строки;
+
+			Строка.DefaultCellStyle.ForeColor = Color.Green;
+
+			Строка.Cells[0].Value = "Количество строковых секретов";
+
+			Строка.Cells[1].Value = Секреты.Данные.Неизменённые.Количество_Строковых_Секретов().ToString();
+
+
+
+
+			Строка =
+			DataGridView_Свойства.Rows[DataGridView_Свойства.Rows.Add()];
+
+			Строка.Height = Высота_Строки;
+
+			Строка.DefaultCellStyle.ForeColor = Color.MediumSlateBlue;
+
+			Строка.Cells[0].Value = "Количество файловых секретов";
+
+			Строка.Cells[1].Value = Секреты.Данные.Неизменённые.Количество_Файловых_Секретов().ToString();
+
+
+
+
+			Строка =
+			DataGridView_Свойства.Rows[DataGridView_Свойства.Rows.Add()];
+
+			Строка.Height = Высота_Строки;
+
+			Строка.DefaultCellStyle.ForeColor = Color.DarkMagenta;
+
+			Строка.Cells[0].Value = "Количество символов UTF-16";
+
+			Строка.Cells[1].Value = Секреты.Данные.Неизменённые.Количество_Символов().ToString();
+
+
+
+
+			DataGridView_Свойства.ResumeLayout();
 		}
 
 
