@@ -27,6 +27,11 @@ namespace Секреты.Формы
 				void
 				Panel_SizeChanged(object sender, EventArgs e)
 				{
+					SuspendLayout();
+
+
+
+
 					Button_Имя_Выбор.Left = Width - Button_Имя_Выбор.Width - 4;
 
 					TextBox_Имя.Width = Button_Имя_Выбор.Left - TextBox_Имя.Left - 4;
@@ -38,6 +43,11 @@ namespace Секреты.Формы
 					Button_Генерирование_Пароля.Left = Button_Значение_Выбор.Left;
 
 					TextBox_Комментарий.Width = Width - TextBox_Комментарий.Left - 5;
+
+
+
+
+					ResumeLayout();
 				}
 			}
 		}

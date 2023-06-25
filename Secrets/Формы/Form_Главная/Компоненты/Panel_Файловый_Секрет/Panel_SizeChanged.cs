@@ -27,6 +27,11 @@ namespace Секреты.Формы
 				void
 				Panel_SizeChanged(object sender, EventArgs e)
 				{
+					SuspendLayout();
+
+
+
+
 					Button_Выбор.Left = Width - Button_Выбор.Width - 4;
 
 					TextBox_Имя.Width = Button_Выбор.Left - TextBox_Имя.Left - 4;
@@ -38,6 +43,11 @@ namespace Секреты.Формы
 					TextBox_Имя_Файла.Width = Button_Загрузить.Left - TextBox_Имя_Файла.Left - 4;
 
 					TextBox_Комментарий.Width = Width - TextBox_Комментарий.Left - 5;
+
+
+
+
+					ResumeLayout();
 				}
 			}
 		}
