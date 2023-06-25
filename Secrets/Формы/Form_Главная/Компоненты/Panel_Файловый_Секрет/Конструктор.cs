@@ -39,11 +39,11 @@ namespace Секреты.Формы
 
 					Label_Имя_Файла = new Label();
 
-					Button_Сохранить = new Button();
+					Button_Сохранить_На_Диск = new Button();
 
 					TextBox_Имя_Файла = new TextBox();
 
-					Button_Загрузить = new Button();
+					Button_Загрузить_С_Диска = new Button();
 
 					Button_Удалить = new Button();
 
@@ -151,27 +151,27 @@ namespace Секреты.Формы
 
 
 
-					Button_Сохранить.Text = String.Empty;
+					Button_Сохранить_На_Диск.Text = String.Empty;
 
-					Button_Сохранить.Location =
+					Button_Сохранить_На_Диск.Location =
 					new Point
 					(
 						x: 4,
 						y: Label_Имя_Файла.Bottom - 4
 					);
 
-					Button_Сохранить.Size =
+					Button_Сохранить_На_Диск.Size =
 					new Size
 					(
 						width: 26,
 						height: 26
 					);
 
-					//Button_Сохранить.Image = Properties.Resources.Копировать_16;
+					//Button_Сохранить_На_Диск.Image = Properties.Resources.Копировать_16;
 
-					Button_Сохранить.Click += new EventHandler(Button_Сохранить_Click);
+					Button_Сохранить_На_Диск.Click += new EventHandler(Button_Сохранить_На_Диск_Click);
 
-					Button_Сохранить.TabIndex = TabIndex++;
+					Button_Сохранить_На_Диск.TabIndex = TabIndex++;
 
 
 
@@ -179,8 +179,8 @@ namespace Секреты.Формы
 					TextBox_Имя_Файла.Location =
 					new Point
 					(
-						x: Button_Сохранить.Right + 4,
-						y: Button_Сохранить.Top + 1
+						x: Button_Сохранить_На_Диск.Right + 4,
+						y: Button_Сохранить_На_Диск.Top + 1
 					);
 
 					TextBox_Имя_Файла.Height = 24;
@@ -192,29 +192,29 @@ namespace Секреты.Формы
 
 
 
-					Button_Загрузить.Text = String.Empty;
+					Button_Загрузить_С_Диска.Text = String.Empty;
 
-					Button_Загрузить.Size =
+					Button_Загрузить_С_Диска.Size =
 					new Size
 					(
 						width: 26,
 						height: 26
 					);
 
-					Button_Загрузить.Top = Button_Сохранить.Top;
+					Button_Загрузить_С_Диска.Top = Button_Сохранить_На_Диск.Top;
 
-					//Button_Загрузить.Image = Properties.Resources.Глаз_16;
+					//Button_Загрузить_С_Диска.Image = Properties.Resources.Глаз_16;
 
-					Button_Загрузить.Click += new EventHandler(Button_Загрузить_Click);
+					Button_Загрузить_С_Диска.Click += new EventHandler(Button_Загрузить_С_Диска_Click);
 
-					Button_Загрузить.TabIndex = TabIndex++;
+					Button_Загрузить_С_Диска.TabIndex = TabIndex++;
 
 
 
 
 					Button_Удалить.Text = String.Empty;
 
-					Button_Удалить.Top = Button_Сохранить.Top;
+					Button_Удалить.Top = Button_Сохранить_На_Диск.Top;
 
 					Button_Удалить.Size =
 					new Size
@@ -232,12 +232,7 @@ namespace Секреты.Формы
 
 					Label_Длина_Тела.Text = "Длина тела:";
 
-					Label_Длина_Тела.Location =
-					new Point
-					(
-						x: Label_Имя_Файла.Left,
-						y: TextBox_Имя_Файла.Bottom + 8
-					);
+					Label_Длина_Тела.Top = TextBox_Имя_Файла.Bottom + 12;
 
 					Label_Длина_Тела.AutoSize = true;
 
@@ -246,17 +241,12 @@ namespace Секреты.Формы
 
 
 
-					TextBox_Длина_Тела.Location =
-					new Point
-					(
-						x: Label_Длина_Тела.Right + 8,
-						y: Label_Длина_Тела.Top - 3
-					);
+					TextBox_Длина_Тела.Top = Label_Длина_Тела.Top - 3;
 
 					TextBox_Длина_Тела.Size =
 					new Size
 					(
-						width: 100,
+						width: 120,
 						height: 24
 					);
 
@@ -313,11 +303,11 @@ namespace Секреты.Формы
 
 					Controls.Add(Label_Имя_Файла);
 
-					Controls.Add(Button_Сохранить);
+					Controls.Add(Button_Сохранить_На_Диск);
 
 					Controls.Add(TextBox_Имя_Файла);
 
-					Controls.Add(Button_Загрузить);
+					Controls.Add(Button_Загрузить_С_Диска);
 
 					Controls.Add(Button_Удалить);
 

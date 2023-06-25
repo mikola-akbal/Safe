@@ -77,11 +77,11 @@ namespace Секреты.Формы
 
 
 				/// <summary>
-				/// Button "Сохранить"
+				/// Button "Сохранить на диск"
 				/// </summary>
 				private
 				Button
-				Button_Сохранить;
+				Button_Сохранить_На_Диск;
 
 
 
@@ -97,11 +97,11 @@ namespace Секреты.Формы
 
 
 				/// <summary>
-				/// Button "Загрузить"
+				/// Button "Загрузить с диска"
 				/// </summary>
 				private
 				Button
-				Button_Загрузить;
+				Button_Загрузить_С_Диска;
 
 
 

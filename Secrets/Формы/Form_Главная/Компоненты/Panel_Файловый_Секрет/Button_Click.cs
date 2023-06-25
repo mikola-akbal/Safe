@@ -26,7 +26,7 @@ namespace Секреты.Формы
 			{
 				private
 				void
-				Button_Сохранить_Click(object sender, EventArgs e)
+				Button_Сохранить_На_Диск_Click(object sender, EventArgs e)
 				{
 
 				}
@@ -36,7 +36,7 @@ namespace Секреты.Формы
 
 				private
 				void
-				Button_Загрузить_Click(object sender, EventArgs e)
+				Button_Загрузить_С_Диска_Click(object sender, EventArgs e)
 				{
 
 				}
