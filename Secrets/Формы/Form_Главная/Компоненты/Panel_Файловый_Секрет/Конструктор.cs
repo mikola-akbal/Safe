@@ -332,7 +332,7 @@ namespace Секреты.Формы
 
 
 
-					ResumeLayout(false);
+					ResumeLayout();
 				}
 			}
 		}
