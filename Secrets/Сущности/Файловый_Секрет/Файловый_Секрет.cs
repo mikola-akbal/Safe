@@ -41,7 +41,23 @@ namespace Секреты.Сущности
 
 
 		/// <summary>
-		/// Значение Файлового Секрета
+		/// Имя Файла
+		/// </summary>
+		/// 
+		/// <remarks>
+		/// Всегда не равно null
+		/// </remarks>
+		public
+		string
+		Имя_Файла
+		{ get; set; } =
+		String.Empty;
+
+
+
+
+		/// <summary>
+		/// Тело Файла
 		/// </summary>
 		/// 
 		/// <remarks>
@@ -49,7 +65,7 @@ namespace Секреты.Сущности
 		/// </remarks>
 		public
 		byte[]
-		Значение
+		Тело_Файла
 		{ get; set; } =
 		new byte[0];
 
