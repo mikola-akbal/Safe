@@ -128,7 +128,72 @@ namespace Секреты.Формы
 
 
 
+					var
+					Файловый_Секрет =
+					Секреты.Данные.Изменяемые.Найти_Файловый_Секрет(Id_Файлового_Секрета);
 
+
+
+
+					if (Файловый_Секрет == null)
+					{
+						throw
+						new
+						Exception($"Файловый_Секрет == null - так быть не должно. Id_Файлового_Секрета = {Id_Файлового_Секрета}.");
+					}
+
+
+
+
+					Файловый_Секрет.Имя_Файла = Типы.Строка.Полная_Копия(Path.GetFileName(OpenFileDialog.FileName));
+
+
+
+
+					using
+					(
+						var
+						Файловый_Поток =
+						new FileStream
+						(
+							path:			OpenFileDialog.FileName,
+							mode:			FileMode.Open,
+							access:			FileAccess.Read,
+							share:			FileShare.Read,
+							bufferSize:		4096
+						)
+					)
+					{
+						if (Файловый_Поток.Length > Int32.MaxValue)
+						{
+							throw
+							new
+							Exception($"Файл слишком большой ({Файл.Представление_Размера(Файловый_Поток.Length)})");
+						}
+
+
+
+
+						Int32
+						Длина_Файла =
+						(Int32)Файловый_Поток.Length;
+
+
+
+
+						Файловый_Секрет.Тело_Файла =
+						new byte[Длина_Файла];
+
+
+
+
+						Файловый_Поток.Прочитать(Файловый_Секрет.Тело_Файла);
+					}
+
+
+
+
+					Отобразить();
 				}
 
 
@@ -138,7 +203,52 @@ namespace Секреты.Формы
 				void
 				Button_Удалить_Click(object sender, EventArgs e)
 				{
+					var
+					Ответ =
+					MessageBox.Show
+					(
+						text:		"Удалить файл?",
+						caption:	"Подтверждение",
+						buttons:	MessageBoxButtons.OKCancel,
+						icon:		MessageBoxIcon.Question
+					);
 
+
+
+
+					if (Ответ != DialogResult.OK)
+					{
+						return;
+					}
+
+
+
+
+					var
+					Файловый_Секрет =
+					Секреты.Данные.Изменяемые.Найти_Файловый_Секрет(Id_Файлового_Секрета);
+
+
+
+
+					if (Файловый_Секрет == null)
+					{
+						throw
+						new
+						Exception($"Файловый_Секрет == null - так быть не должно. Id_Файлового_Секрета = {Id_Файлового_Секрета}.");
+					}
+
+
+
+
+					Файловый_Секрет.Имя_Файла = String.Empty;
+
+					Файловый_Секрет.Тело_Файла = new byte[0];
+
+
+
+
+					Отобразить();
 				}
 
 

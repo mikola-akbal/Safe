@@ -52,7 +52,9 @@ namespace Секреты
 			{
 				if (Файловый_Поток.Length > Int32.MaxValue)
 				{
-					throw new Exception($"Файл Хранилища слишком большой ({Файловый_Поток.Length} байт)");
+					throw
+					new
+					Exception($"Файл Хранилища слишком большой ({Файловый_Поток.Length} байт)");
 				}
 
 

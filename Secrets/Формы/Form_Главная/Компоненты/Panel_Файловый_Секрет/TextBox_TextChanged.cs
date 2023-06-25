@@ -25,6 +25,14 @@ namespace Секреты.Формы
 				void
 				TextBox_Имя_TextChanged(object sender, EventArgs e)
 				{
+					if (Отображение)
+					{
+						return;
+					}
+
+
+
+
 					var
 					Файловый_Секрет =
 					Секреты.Данные.Изменяемые.Найти_Файловый_Секрет(Id_Файлового_Секрета);
@@ -57,6 +65,14 @@ namespace Секреты.Формы
 				void
 				TextBox_Имя_Файла_TextChanged(object sender, EventArgs e)
 				{
+					if (Отображение)
+					{
+						return;
+					}
+
+
+
+
 					var
 					Файловый_Секрет =
 					Секреты.Данные.Изменяемые.Найти_Файловый_Секрет(Id_Файлового_Секрета);
@@ -84,6 +100,14 @@ namespace Секреты.Формы
 				void
 				TextBox_Комментарий_TextChanged(object sender, EventArgs e)
 				{
+					if (Отображение)
+					{
+						return;
+					}
+
+
+
+
 					var
 					Файловый_Секрет =
 					Секреты.Данные.Изменяемые.Найти_Файловый_Секрет(Id_Файлового_Секрета);

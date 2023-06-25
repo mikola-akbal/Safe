@@ -185,6 +185,8 @@ namespace Секреты.Формы
 
 					TextBox_Имя_Файла.Height = 24;
 
+					TextBox_Имя_Файла.TextAlign = HorizontalAlignment.Center;
+
 					TextBox_Имя_Файла.TextChanged += new EventHandler(TextBox_Имя_Файла_TextChanged);
 
 					TextBox_Имя_Файла.TabIndex = TabIndex++;
@@ -222,6 +224,8 @@ namespace Секреты.Формы
 						width: 26,
 						height: 26
 					);
+
+					Button_Удалить.Image = Properties.Resources.Удалить_16;
 
 					Button_Удалить.Click += new EventHandler(Button_Удалить_Click);
 
