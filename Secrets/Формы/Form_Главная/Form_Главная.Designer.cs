@@ -270,7 +270,7 @@
 			// ToolStripMenuItem_Изменить_Пароль
 			// 
 			this.ToolStripMenuItem_Изменить_Пароль.Name = "ToolStripMenuItem_Изменить_Пароль";
-			this.ToolStripMenuItem_Изменить_Пароль.Size = new System.Drawing.Size(180, 22);
+			this.ToolStripMenuItem_Изменить_Пароль.Size = new System.Drawing.Size(171, 22);
 			this.ToolStripMenuItem_Изменить_Пароль.Text = "Изменить пароль";
 			this.ToolStripMenuItem_Изменить_Пароль.Click += new System.EventHandler(this.ToolStripMenuItem_Изменить_Пароль_Click);
 			// 

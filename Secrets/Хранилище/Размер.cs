@@ -17,7 +17,7 @@ namespace Секреты
 		/// </summary>
 		public
 		static
-		Int32
+		Int64
 		Размер()
 		{
 			using
@@ -34,18 +34,8 @@ namespace Секреты
 				)
 			)
 			{
-				if (Файловый_Поток.Length > Int32.MaxValue)
-				{
-					throw
-					new
-					Exception($"Файл Хранилища слишком большой ({Файловый_Поток.Length} байт)");
-				}
-
-
-
-
 				return
-				(Int32)Файловый_Поток.Length;
+				Файловый_Поток.Length;
 			}
 		}
 	}
