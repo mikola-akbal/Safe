@@ -73,6 +73,16 @@ namespace Секреты.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Загрузить_С_Диска_16 {
+            get {
+                object obj = ResourceManager.GetObject("Загрузить_С_Диска_16", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Запись_16 {
             get {
                 object obj = ResourceManager.GetObject("Запись_16", resourceCulture);
@@ -196,6 +206,16 @@ namespace Секреты.Properties {
         internal static System.Drawing.Bitmap Сохранить_16 {
             get {
                 object obj = ResourceManager.GetObject("Сохранить_16", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Сохранить_На_Диск_16 {
+            get {
+                object obj = ResourceManager.GetObject("Сохранить_На_Диск_16", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

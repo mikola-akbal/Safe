@@ -167,7 +167,7 @@ namespace Секреты.Формы
 						height: 26
 					);
 
-					//Button_Сохранить_На_Диск.Image = Properties.Resources.Копировать_16;
+					Button_Сохранить_На_Диск.Image = Properties.Resources.Сохранить_На_Диск_16;
 
 					Button_Сохранить_На_Диск.Click += new EventHandler(Button_Сохранить_На_Диск_Click);
 
@@ -205,7 +205,7 @@ namespace Секреты.Формы
 
 					Button_Загрузить_С_Диска.Top = Button_Сохранить_На_Диск.Top;
 
-					//Button_Загрузить_С_Диска.Image = Properties.Resources.Глаз_16;
+					Button_Загрузить_С_Диска.Image = Properties.Resources.Загрузить_С_Диска_16;
 
 					Button_Загрузить_С_Диска.Click += new EventHandler(Button_Загрузить_С_Диска_Click);
 
