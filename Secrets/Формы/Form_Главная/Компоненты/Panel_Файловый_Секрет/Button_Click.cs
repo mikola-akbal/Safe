@@ -28,25 +28,7 @@ namespace Секреты.Формы
 				void
 				Button_Сохранить_Click(object sender, EventArgs e)
 				{
-					string
-					Значение =
-					TextBox_Имя_Файла.Text;
 
-
-
-
-					if (Значение == null ||
-						Значение == String.Empty)
-					{
-						Clipboard.Clear();
-
-						return;
-					}
-
-
-
-
-					Clipboard.SetText(Значение);
 				}
 
 
@@ -56,14 +38,7 @@ namespace Секреты.Формы
 				void
 				Button_Загрузить_Click(object sender, EventArgs e)
 				{
-					if (TextBox_Имя_Файла.PasswordChar == 0)
-					{
-						TextBox_Имя_Файла.PasswordChar = Char_Скрытый_Символ;
-					}
-					else
-					{
-						TextBox_Имя_Файла.PasswordChar = (Char)0;
-					}
+
 				}
 
 
@@ -73,14 +48,7 @@ namespace Секреты.Формы
 				void
 				Button_Удалить_Click(object sender, EventArgs e)
 				{
-					var
-					Form_Генерирование_Пароля =
-					new Form_Генерирование_Пароля(Id_Файлового_Секрета);
 
-
-
-
-					Form_Генерирование_Пароля.ShowDialog();
 				}
 
 
@@ -154,129 +122,6 @@ namespace Секреты.Формы
 										(
 											x: (-1) * Контекстное_Меню.Width + Button_Выбор.Width - 1,
 											y: Button_Выбор.Height
-										)
-					);
-				}
-
-
-
-
-				private
-				void
-				Button_Значение_Выбор_Click(object sender, EventArgs e)
-				{
-					var
-					Файловый_Секрет =
-					Секреты.Данные.Изменяемые.Найти_Файловый_Секрет(Id_Файлового_Секрета);
-
-
-
-
-					if (Файловый_Секрет == null)
-					{
-						throw
-						new
-						Exception($"Файловый_Секрет == null - так быть не должно. Id_Файлового_Секрета = {Id_Файлового_Секрета}.");
-					}
-
-
-
-
-					bool
-					Встречается_Пароль =
-					Файловый_Секрет.Имя.IndexOf
-					(
-						value: "Пароль",
-						comparisonType: StringComparison.InvariantCultureIgnoreCase
-					) >= 0;
-
-
-
-
-					bool
-					Встречается_Password =
-					Файловый_Секрет.Имя.IndexOf
-					(
-						value: "Password",
-						comparisonType: StringComparison.InvariantCultureIgnoreCase
-					) >= 0;
-
-
-
-
-					if (Встречается_Пароль ||
-						Встречается_Password)
-					{
-						return;
-					}
-
-
-
-
-					var
-					Значения_Файловых_Секретов =
-					Секреты.Данные.Изменяемые.Получить_Значения_Файловых_Секретов(Файловый_Секрет.Имя);
-
-
-
-
-					if (Значения_Файловых_Секретов.Count == 0)
-					{
-						return;
-					}
-
-
-
-
-					var
-					Список =
-					new List<string>(Значения_Файловых_Секретов);
-
-
-
-
-					Список.Sort();
-
-
-
-
-					var
-					Контекстное_Меню =
-					new ContextMenuStrip();
-
-
-
-
-					foreach (string Значение in Список)
-					{
-						var
-						Пункт_Меню =
-						new ToolStripMenuItem();
-
-						Пункт_Меню.Text = Значение;
-
-						Пункт_Меню.Click += delegate (object sender_2, EventArgs e_2) { TextBox_Имя_Файла.Text = Значение; };
-
-						Контекстное_Меню.Items.Add(Пункт_Меню);
-					}
-
-
-
-
-					Контекстное_Меню.Font = Font;
-
-					Контекстное_Меню.ShowImageMargin = false;
-
-
-
-
-					Контекстное_Меню.Show
-					(
-						control:	Button_Значение_Выбор,
-						position:	new Point
-										(
-											x: (-1) * Контекстное_Меню.Width + Button_Значение_Выбор.Width - 1,
-											y: Button_Значение_Выбор.Height
 										)
 					);
 				}

@@ -31,11 +31,11 @@ namespace Секреты.Формы
 
 					TextBox_Имя.Width = Button_Выбор.Left - TextBox_Имя.Left - 4;
 
-					Button_Значение_Выбор.Left = Width - Button_Значение_Выбор.Width - 4;
+					Button_Удалить.Left = Width - Button_Удалить.Width - 4;
 
-					TextBox_Имя_Файла.Width = Button_Значение_Выбор.Left - TextBox_Имя_Файла.Left - 4;
+					Button_Загрузить.Left = Button_Удалить.Left - Button_Загрузить.Width - 4;
 
-					Button_Удалить.Left = Button_Значение_Выбор.Left;
+					TextBox_Имя_Файла.Width = Button_Загрузить.Left - TextBox_Имя_Файла.Left - 4;
 
 					TextBox_Комментарий.Width = Width - TextBox_Комментарий.Left - 5;
 				}
