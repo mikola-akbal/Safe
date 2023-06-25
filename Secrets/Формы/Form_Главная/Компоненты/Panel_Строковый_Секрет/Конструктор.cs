@@ -197,7 +197,7 @@ namespace Секреты.Формы
 					TextBox_Значение.Location =
 					new Point
 					(
-						x: Button_Копировать.Right + 5 - 1,
+						x: Button_Копировать.Right + 4,
 						y: Button_Копировать.Top + 1
 					);
 

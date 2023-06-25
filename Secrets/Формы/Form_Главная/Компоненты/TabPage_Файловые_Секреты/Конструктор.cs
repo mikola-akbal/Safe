@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Drawing;
+using System.Windows.Forms;
 
 
 
@@ -30,6 +31,13 @@ namespace Секреты.Формы
 
 
 
+					SplitContainer_Файловые_Секреты = new SplitContainer();
+
+					TreeView_Файловые_Секреты = new TreeView_Файловые_Секреты(Id_Записи);
+
+
+
+
 					SuspendLayout();
 
 
@@ -38,6 +46,28 @@ namespace Секреты.Формы
 					Text = "Файловые секреты";
 
 					BackColor = SystemColors.Control;
+
+
+
+
+					SplitContainer_Файловые_Секреты.Dock = DockStyle.Fill;
+
+					SplitContainer_Файловые_Секреты.Orientation = Orientation.Vertical;
+
+					SplitContainer_Файловые_Секреты.TabIndex = 0;
+
+
+
+
+					SplitContainer_Файловые_Секреты.Panel1.Padding =
+					new Padding(all: 5);
+
+
+
+
+					SplitContainer_Файловые_Секреты.Panel1.Controls.Add(TreeView_Файловые_Секреты);
+
+					Controls.Add(SplitContainer_Файловые_Секреты);
 
 
 

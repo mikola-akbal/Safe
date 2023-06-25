@@ -37,7 +37,7 @@ namespace Секреты.Формы
 
 
 				/// <summary>
-				/// Label "Имя строкового секрета"
+				/// Label "Имя Строкового Секрета"
 				/// </summary>
 				private
 				Label

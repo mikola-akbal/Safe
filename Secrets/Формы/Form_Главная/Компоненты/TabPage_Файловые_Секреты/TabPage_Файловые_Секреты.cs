@@ -32,6 +32,26 @@ namespace Секреты.Формы
 				readonly
 				Guid
 				Id_Записи;
+
+
+
+
+				/// <summary>
+				/// SplitContainer "Файловые Секреты"
+				/// </summary>
+				public
+				SplitContainer
+				SplitContainer_Файловые_Секреты;
+
+
+
+
+				/// <summary>
+				/// TreeView "Файловые Секреты"
+				/// </summary>
+				public
+				TreeView_Файловые_Секреты
+				TreeView_Файловые_Секреты;
 			}
 		}
 	}
