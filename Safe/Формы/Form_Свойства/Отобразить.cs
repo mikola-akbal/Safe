@@ -173,13 +173,13 @@ namespace Сейф.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.Olive;
 
-			Строка.Cells[0].Value = "Количество байт:";
+			Строка.Cells[0].Value = "Размер файлов:";
 
-			Строка.Cells[0].ToolTipText = "Количество байт в телах всех файлов";
+			Строка.Cells[0].ToolTipText = "Суммарный размер всех файлов";
 
-			Строка.Cells[1].Value = Сейф.Данные.Неизменённые.Количество_Байт().ToString();
+			Строка.Cells[1].Value = Файл.Представление_Размера(Сейф.Данные.Неизменённые.Размер_Файлов());
 
-			Строка.Cells[1].Style.Alignment = DataGridViewContentAlignment.MiddleRight;
+			Строка.Cells[1].Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 
 
 
