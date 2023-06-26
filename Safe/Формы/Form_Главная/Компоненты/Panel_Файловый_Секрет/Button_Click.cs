@@ -56,7 +56,7 @@ namespace Сейф.Формы
 
 					SaveFileDialog.Title = "Сохранение на диск";
 
-					SaveFileDialog.FileName = Типы.Строка.Полная_Копия(Файловый_Секрет.Имя_Файла);
+					SaveFileDialog.FileName = Файловый_Секрет.Имя_Файла.Полная_Копия();
 
 
 
@@ -145,7 +145,7 @@ namespace Сейф.Формы
 
 
 
-					Файловый_Секрет.Имя_Файла = Типы.Строка.Полная_Копия(Path.GetFileName(OpenFileDialog.FileName));
+					Файловый_Секрет.Имя_Файла = Path.GetFileName(OpenFileDialog.FileName).Полная_Копия();
 
 
 

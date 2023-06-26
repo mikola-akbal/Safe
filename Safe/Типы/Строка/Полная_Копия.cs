@@ -3,37 +3,36 @@
 
 
 
-namespace Сейф.Типы
+namespace Сейф
 {
 	public
 	static
-	partial
 	class
-	Строка
+	Расширение_String
 	{
 		/// <summary>
 		/// Создаёт и возвращает полную копию строки
 		/// </summary>
 		/// 
-		/// <param name="Строка">Копируемая строка, не равная null</param>
+		/// <param name="String">Строка, не равная null</param>
 		public
 		static
 		string
-		Полная_Копия(string Строка)
+		Полная_Копия(this String String)
 		{
-			if (Строка == null)
+			if (String == null)
 			{
 				throw
 				new
-				ArgumentNullException($"Строка == null");
+				ArgumentNullException("String == null");
 			}
 
 
 
 
 			Int32
-			Длина_Строки =
-			Строка.Length;
+			Длина_String =
+			String.Length;
 
 
 
@@ -43,14 +42,14 @@ namespace Сейф.Типы
 
 			unsafe
 			{
-				fixed (Char * Указатель_На_Строку = Строка)
+				fixed (Char * Указатель_На_String = String)
 				{
 					Полная_Копия =
 					new String
 					(
-						value: Указатель_На_Строку,
-						startIndex: 0,
-						length: Длина_Строки
+						value:			Указатель_На_String,
+						startIndex:		0,
+						length:			Длина_String
 					);
 				}
 			}
@@ -58,7 +57,8 @@ namespace Сейф.Типы
 
 
 
-			return Полная_Копия;
+			return
+			Полная_Копия;
 		}
 	}
 }
