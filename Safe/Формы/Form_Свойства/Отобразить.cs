@@ -91,7 +91,7 @@ namespace Сейф.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.Goldenrod;
 
-			Строка.Cells[0].Value = "Количество папок:";
+			Строка.Cells[0].Value = "Количество Папок:";
 
 			Строка.Cells[1].Value = Сейф.Данные.Неизменённые.Количество_Папок().ToString();
 
@@ -107,7 +107,7 @@ namespace Сейф.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.CornflowerBlue;
 
-			Строка.Cells[0].Value = "Количество записей:";
+			Строка.Cells[0].Value = "Количество Записей:";
 
 			Строка.Cells[1].Value = Сейф.Данные.Неизменённые.Количество_Записей().ToString();
 
@@ -123,7 +123,7 @@ namespace Сейф.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.Green;
 
-			Строка.Cells[0].Value = "Количество строковых секретов:";
+			Строка.Cells[0].Value = "Количество Строковых Секретов:";
 
 			Строка.Cells[1].Value = Сейф.Данные.Неизменённые.Количество_Строковых_Секретов().ToString();
 
@@ -139,7 +139,7 @@ namespace Сейф.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.MediumSlateBlue;
 
-			Строка.Cells[0].Value = "Количество файловых секретов:";
+			Строка.Cells[0].Value = "Количество Файловых Секретов:";
 
 			Строка.Cells[1].Value = Сейф.Данные.Неизменённые.Количество_Файловых_Секретов().ToString();
 
@@ -155,13 +155,13 @@ namespace Сейф.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.DarkMagenta;
 
-			Строка.Cells[0].Value = "Количество символов:";
+			Строка.Cells[0].Value = "Размер строк:";
 
-			Строка.Cells[0].ToolTipText = "Количество символов UTF-16 во всех строках";
+			Строка.Cells[0].ToolTipText = "Суммарный размер всех строк";
 
-			Строка.Cells[1].Value = Сейф.Данные.Неизменённые.Количество_Символов().ToString();
+			Строка.Cells[1].Value = Файл.Представление_Размера(Сейф.Данные.Неизменённые.Размер_Строк());
 
-			Строка.Cells[1].Style.Alignment = DataGridViewContentAlignment.MiddleRight;
+			Строка.Cells[1].Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 
 
 
