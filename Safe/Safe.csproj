@@ -115,6 +115,31 @@
     <Compile Include="Библиотеки\Утилиты\Расширение_String\Содержит.cs" />
     <Compile Include="Библиотеки\Утилиты\Расширение_String\Только_Шестнадцатеричные.cs" />
     <Compile Include="Данные\Изменены.cs" />
+    <Compile Include="Миграция_4_В_5\Form_Пароль.cs" />
+    <Compile Include="Миграция_4_В_5\Form_Пароль.Designer.cs">
+      <DependentUpon>Form_Пароль.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Миграция_4_В_5\Миграция_4_В_5.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Булево\Булево.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Булево\Прочитать.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Время_UTC\Время_UTC.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Время_UTC\Прочитать.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Генерирование_Пароля\Генерирование_Пароля.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Генерирование_Пароля\Прочитать.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Данные\Данные.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Данные\Прочитать.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Запись\Запись.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Запись\Прочитать.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Неотрицательный_Int32\Неотрицательный_Int32.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Неотрицательный_Int32\Прочитать.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Папка\Папка.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Папка\Прочитать.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Строка\Прочитать.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Данные\Строка\Строка.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Файл\Прочитать.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Файл\Путь.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Файл\Существует.cs" />
+    <Compile Include="Миграция_4_В_5\Версия_4\Файл\Файл.cs" />
     <Compile Include="Пароль\Изменён.cs" />
     <Compile Include="Сущности\Генерирование_Пароля\Одинаковое.cs" />
     <Compile Include="Пароль\Пароль.cs" />
@@ -771,6 +796,10 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="Миграция_4_В_5\Form_Пароль.resx">
+      <DependentUpon>Form_Пароль.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
     <EmbeddedResource Include="Формы\Form_Открыть\Form_Открыть.resx">
       <DependentUpon>Form_Открыть.cs</DependentUpon>
       <SubType>Designer</SubType>

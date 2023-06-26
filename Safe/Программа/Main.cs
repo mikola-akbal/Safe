@@ -17,10 +17,17 @@ namespace Сейф
 		/// Главная точка входа для приложения
 		/// </summary>
 		[STAThread]
-		static void Main()
+		static
+		void
+		Main()
 		{
 			Application.EnableVisualStyles();
 			Application.SetCompatibleTextRenderingDefault(false);
+
+
+
+
+			Миграция_4_В_5.Выполнить();
 
 
 
