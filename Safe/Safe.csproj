@@ -184,6 +184,18 @@
     <Compile Include="Сущности\Строковый_Секрет\Одинаковый.cs" />
     <Compile Include="Сущности\Файловый_Секрет\Размер_Строк.cs" />
     <Compile Include="Сущности\Файловый_Секрет\Одинаковый.cs" />
+    <Compile Include="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\Выбор.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\Удалить_Файл.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\Загрузить_С_Диска.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\Сохранить_На_Диск.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Формы\Form_Открыть\Button_Click.cs">
       <SubType>Form</SubType>
     </Compile>
