@@ -59,9 +59,9 @@ namespace Сейф.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.DarkGreen;
 
-			Строка.Cells[0].Value = "Размер хранилища:";
+			Строка.Cells[0].Value = "Размер Файла Сейфа:";
 
-			Строка.Cells[1].Value = Файл.Представление_Размера(Хранилище.Размер());
+			Строка.Cells[1].Value = Файл.Представление_Размера(Файл.Размер());
 
 			Строка.Cells[1].Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 
@@ -75,9 +75,9 @@ namespace Сейф.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.Black;
 
-			Строка.Cells[0].Value = "Версия хранилища:";
+			Строка.Cells[0].Value = "Версия Файла Сейфа:";
 
-			Строка.Cells[1].Value = Хранилище.Версия_Major().ToString();
+			Строка.Cells[1].Value = Файл.Версия_Major().ToString();
 
 			Строка.Cells[1].Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 

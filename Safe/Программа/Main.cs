@@ -25,16 +25,16 @@ namespace Сейф
 
 
 
-			if (Хранилище.Существует == false)
+			if (Файл.Существует == false)
 			{
 				var
 				Ответ =
 				MessageBox.Show
 				(
-					text: "Файл хранилища не обнаружен. Создать пустое хранилище с пустым паролем?",
-					caption: "Вопрос",
-					buttons: MessageBoxButtons.OKCancel,
-					icon: MessageBoxIcon.Question
+					text:		"Файл сейфа не обнаружен. Создать пустой файл сейфа с пустым паролем?",
+					caption:	"Вопрос",
+					buttons:	MessageBoxButtons.OKCancel,
+					icon:		MessageBoxIcon.Question
 				);
 
 
@@ -48,7 +48,7 @@ namespace Сейф
 
 
 
-				Хранилище.Создать();
+				Файл.Создать();
 			}
 
 

@@ -1,13 +1,13 @@
 ﻿namespace Сейф
 {
 	/// <summary>
-	/// Хранилище
+	/// Файл Сейфа
 	/// </summary>
 	public
 	static
 	partial
 	class
-	Хранилище
+	Файл
 	{
 
 	}

@@ -6,11 +6,9 @@ using System.Globalization;
 
 namespace Сейф
 {
-	/// <summary>
-	/// Файл
-	/// </summary>
 	public
 	static
+	partial
 	class
 	Файл
 	{

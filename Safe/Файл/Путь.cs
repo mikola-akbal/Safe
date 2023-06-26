@@ -4,10 +4,10 @@
 	static
 	partial
 	class
-	Хранилище
+	Файл
 	{
 		/// <summary>
-		/// Путь к файлу Хранилища
+		/// Путь
 		/// </summary>
 		private
 		static

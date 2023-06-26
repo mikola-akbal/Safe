@@ -185,7 +185,6 @@
     <Compile Include="Сущности\Файловый_Секрет\Количество_Байт.cs" />
     <Compile Include="Сущности\Файловый_Секрет\Количество_Символов.cs" />
     <Compile Include="Сущности\Файловый_Секрет\Одинаковый.cs" />
-    <Compile Include="Файл\Представление_Размера.cs" />
     <Compile Include="Формы\Form_Вход\Button_Click.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -633,8 +632,9 @@
     <Compile Include="Формы\Form_Свойства\Form_Свойства.Designer.cs">
       <DependentUpon>Form_Свойства.cs</DependentUpon>
     </Compile>
-    <Compile Include="Хранилище\Размер.cs" />
-    <Compile Include="Хранилище\Версия_Major.cs" />
+    <Compile Include="Файл\Представление_Размера.cs" />
+    <Compile Include="Файл\Размер.cs" />
+    <Compile Include="Файл\Версия_Major.cs" />
     <Compile Include="Цвета\Цвета.cs" />
     <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Папки_И_Записи\Найти_TreeNode_Папки.cs">
       <SubType>Form</SubType>
@@ -738,12 +738,12 @@
     <Compile Include="Формы\Form_Главная\Form_Главная.Designer.cs">
       <DependentUpon>Form_Главная.cs</DependentUpon>
     </Compile>
-    <Compile Include="Хранилище\Прочитать.cs" />
-    <Compile Include="Хранилище\Путь.cs" />
-    <Compile Include="Хранилище\Создать.cs" />
-    <Compile Include="Хранилище\Сохранить.cs" />
-    <Compile Include="Хранилище\Существует.cs" />
-    <Compile Include="Хранилище\Хранилище.cs" />
+    <Compile Include="Файл\Прочитать.cs" />
+    <Compile Include="Файл\Путь.cs" />
+    <Compile Include="Файл\Создать.cs" />
+    <Compile Include="Файл\Сохранить.cs" />
+    <Compile Include="Файл\Существует.cs" />
+    <Compile Include="Файл\Файл.cs" />
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>

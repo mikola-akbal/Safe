@@ -9,10 +9,10 @@ namespace Сейф
 	static
 	partial
 	class
-	Хранилище
+	Файл
 	{
 		/// <summary>
-		/// Возвращает bool - существует ли Хранилище?
+		/// Возвращает bool - существует ли Файл Сейфа?
 		/// </summary>
 		public
 		static
