@@ -3,13 +3,12 @@
 
 
 
-namespace Сейф.Типы
+namespace Сейф
 {
 	public
 	static
-	partial
 	class
-	Массив_Байтов
+	Расширение_ByteArray
 	{
 		/// <summary>
 		/// Создаёт и возвращает полную копию массива байтов
@@ -19,13 +18,13 @@ namespace Сейф.Типы
 		public
 		static
 		byte[]
-		Полная_Копия(byte[] Массив)
+		Полная_Копия(this byte[] Массив)
 		{
 			if (Массив == null)
 			{
 				throw
 				new
-				ArgumentNullException($"Массив_Байтов == null");
+				ArgumentNullException("Массив_Байтов == null");
 			}
 
 
