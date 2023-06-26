@@ -762,6 +762,7 @@
     </Compile>
     <EmbeddedResource Include="Формы\Form_Открыть\Form_Открыть.resx">
       <DependentUpon>Form_Открыть.cs</DependentUpon>
+      <SubType>Designer</SubType>
     </EmbeddedResource>
     <EmbeddedResource Include="Формы\Form_Выбор_Папки\Form_Выбор_Папки.resx">
       <DependentUpon>Form_Выбор_Папки.cs</DependentUpon>
@@ -799,6 +800,7 @@
   <ItemGroup />
   <ItemGroup>
     <Content Include="Библиотеки\Криптография\Зашифрованный_Пакет\Зашифрованный_Пакет.txt" />
+    <None Include="Ресурсы\Картинка_Приложения_87.png" />
     <None Include="Ресурсы\Сохранить_На_Диск_16.png" />
     <None Include="Ресурсы\Файловый_Секрет_16.png" />
     <None Include="Ресурсы\Свойства_16.png" />

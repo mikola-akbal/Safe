@@ -123,6 +123,16 @@ namespace Сейф.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Картинка_Приложения_87 {
+            get {
+                object obj = ResourceManager.GetObject("Картинка_Приложения_87", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Копировать_16 {
             get {
                 object obj = ResourceManager.GetObject("Копировать_16", resourceCulture);
