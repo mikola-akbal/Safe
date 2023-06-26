@@ -10,21 +10,11 @@ namespace Сейф.Формы
 	public
 	partial
 	class
-	Form_Вход
+	Form_Открыть
 	{
 		private
 		void
-		Button_Отмена_Click(object sender, EventArgs e)
-		{
-			Close();
-		}
-
-
-
-
-		private
-		void
-		Button_Войти_Click(object sender, EventArgs e)
+		Button_Открыть_Click(object sender, EventArgs e)
 		{
 			string
 			Пароль =
@@ -93,11 +83,21 @@ namespace Сейф.Формы
 
 		private
 		void
+		Button_Отмена_Click(object sender, EventArgs e)
+		{
+			Close();
+		}
+
+
+
+
+		private
+		void
 		Button_О_Программе_Click(object sender, EventArgs e)
 		{
 			var
 			Form_О_Программе =
-			new Сейф.Формы.Form_О_Программе();
+			new Формы.Form_О_Программе();
 
 
 

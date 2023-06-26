@@ -55,13 +55,13 @@ namespace Сейф
 
 
 			var
-			Form_Вход =
-			new Form_Вход();
+			Form_Открыть =
+			new Form_Открыть();
 
 
 
 
-			Form_Вход.Show();
+			Form_Открыть.Show();
 
 
 

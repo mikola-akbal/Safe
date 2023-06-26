@@ -185,7 +185,7 @@
     <Compile Include="Сущности\Файловый_Секрет\Количество_Байт.cs" />
     <Compile Include="Сущности\Файловый_Секрет\Количество_Символов.cs" />
     <Compile Include="Сущности\Файловый_Секрет\Одинаковый.cs" />
-    <Compile Include="Формы\Form_Вход\Button_Click.cs">
+    <Compile Include="Формы\Form_Открыть\Button_Click.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Формы\Form_Выбор_Папки\TextBox_TextChanged.cs">
@@ -617,6 +617,12 @@
     <Compile Include="Формы\Form_О_Программе\Form_О_Программе.Designer.cs">
       <DependentUpon>Form_О_Программе.cs</DependentUpon>
     </Compile>
+    <Compile Include="Формы\Form_Открыть\Form_FormClosed.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Открыть\Конструктор.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Формы\Form_Свойства\Отобразить.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -726,11 +732,11 @@
     <Compile Include="Типы\Строка\Прочитать.cs" />
     <Compile Include="Типы\Строка\Строка.cs" />
     <Compile Include="Фильтр\Строка_Соответствует.cs" />
-    <Compile Include="Формы\Form_Вход\Form_Вход.cs">
+    <Compile Include="Формы\Form_Открыть\Form_Открыть.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Формы\Form_Вход\Form_Вход.Designer.cs">
-      <DependentUpon>Form_Вход.cs</DependentUpon>
+    <Compile Include="Формы\Form_Открыть\Form_Открыть.Designer.cs">
+      <DependentUpon>Form_Открыть.cs</DependentUpon>
     </Compile>
     <Compile Include="Формы\Form_Главная\Form_Главная.cs">
       <SubType>Form</SubType>
@@ -754,8 +760,8 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
-    <EmbeddedResource Include="Формы\Form_Вход\Form_Вход.resx">
-      <DependentUpon>Form_Вход.cs</DependentUpon>
+    <EmbeddedResource Include="Формы\Form_Открыть\Form_Открыть.resx">
+      <DependentUpon>Form_Открыть.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Формы\Form_Выбор_Папки\Form_Выбор_Папки.resx">
       <DependentUpon>Form_Выбор_Папки.cs</DependentUpon>

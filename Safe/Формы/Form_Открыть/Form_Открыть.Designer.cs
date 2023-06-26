@@ -1,6 +1,6 @@
 ﻿namespace Сейф.Формы
 {
-	partial class Form_Вход
+	partial class Form_Открыть
 	{
 		/// <summary>
 		/// Required designer variable.
@@ -30,7 +30,7 @@
 		{
 			this.Label_Введите_Пароль = new System.Windows.Forms.Label();
 			this.TextBox_Пароль = new System.Windows.Forms.TextBox();
-			this.Button_Войти = new System.Windows.Forms.Button();
+			this.Button_Открыть = new System.Windows.Forms.Button();
 			this.Button_Отмена = new System.Windows.Forms.Button();
 			this.Button_О_Программе = new System.Windows.Forms.Button();
 			this.SuspendLayout();
@@ -54,15 +54,15 @@
 			this.TextBox_Пароль.TabIndex = 1;
 			this.TextBox_Пароль.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
 			// 
-			// Button_Войти
+			// Button_Открыть
 			// 
-			this.Button_Войти.Location = new System.Drawing.Point(11, 64);
-			this.Button_Войти.Name = "Button_Войти";
-			this.Button_Войти.Size = new System.Drawing.Size(150, 36);
-			this.Button_Войти.TabIndex = 2;
-			this.Button_Войти.Text = "Войти";
-			this.Button_Войти.UseVisualStyleBackColor = true;
-			this.Button_Войти.Click += new System.EventHandler(this.Button_Войти_Click);
+			this.Button_Открыть.Location = new System.Drawing.Point(11, 64);
+			this.Button_Открыть.Name = "Button_Открыть";
+			this.Button_Открыть.Size = new System.Drawing.Size(150, 36);
+			this.Button_Открыть.TabIndex = 2;
+			this.Button_Открыть.Text = "Открыть";
+			this.Button_Открыть.UseVisualStyleBackColor = true;
+			this.Button_Открыть.Click += new System.EventHandler(this.Button_Открыть_Click);
 			// 
 			// Button_Отмена
 			// 
@@ -85,25 +85,25 @@
 			this.Button_О_Программе.UseVisualStyleBackColor = true;
 			this.Button_О_Программе.Click += new System.EventHandler(this.Button_О_Программе_Click);
 			// 
-			// Form_Вход
+			// Form_Открыть
 			// 
-			this.AcceptButton = this.Button_Войти;
+			this.AcceptButton = this.Button_Открыть;
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.CancelButton = this.Button_Отмена;
 			this.ClientSize = new System.Drawing.Size(378, 111);
 			this.Controls.Add(this.Button_О_Программе);
-			this.Controls.Add(this.Button_Войти);
+			this.Controls.Add(this.Button_Открыть);
 			this.Controls.Add(this.TextBox_Пароль);
 			this.Controls.Add(this.Label_Введите_Пароль);
 			this.Controls.Add(this.Button_Отмена);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
 			this.MaximizeBox = false;
-			this.Name = "Form_Вход";
+			this.Name = "Form_Открыть";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Вход в Сейф";
-			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Form_Вход_FormClosed);
+			this.Text = "Открыть Сейф";
+			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Form_FormClosed);
 			this.ResumeLayout(false);
 			this.PerformLayout();
 
@@ -113,7 +113,7 @@
 
 		private System.Windows.Forms.Label Label_Введите_Пароль;
 		private System.Windows.Forms.TextBox TextBox_Пароль;
-		private System.Windows.Forms.Button Button_Войти;
+		private System.Windows.Forms.Button Button_Открыть;
 		private System.Windows.Forms.Button Button_Отмена;
 		private System.Windows.Forms.Button Button_О_Программе;
 	}
