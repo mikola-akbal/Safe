@@ -1,0 +1,75 @@
+﻿using System;
+using System.Windows.Forms;
+
+
+
+
+namespace Сейф.Формы
+{
+	public
+	partial
+	class
+	Form_Главная
+	{
+		public
+		static
+		partial
+		class
+		Компоненты
+		{
+			public
+			partial
+			class
+			Panel_Папка : Panel
+			{
+				/// <summary>
+				/// Id Папки
+				/// </summary>
+				private
+				readonly
+				Guid
+				Id_Папки;
+
+
+
+
+				/// <summary>
+				/// Label "Имя папки"
+				/// </summary>
+				private
+				Label
+				Label_Имя;
+
+
+
+
+				/// <summary>
+				/// TextBox с именем Папки
+				/// </summary>
+				private
+				TextBox
+				TextBox_Имя;
+
+
+
+
+				/// <summary>
+				/// Label "Комментарий"
+				/// </summary>
+				private
+				Label
+				Label_Комментарий;
+
+
+
+
+				/// <summary>
+				/// TextBox с комментарием Папки
+				/// </summary>
+				private
+				TextBox
+				TextBox_Комментарий;
+			}
+		}
+	}
+}
