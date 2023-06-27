@@ -44,6 +44,13 @@ namespace Сейф.Формы
 
 
 
+				TextBox_Пароль.Text = String.Empty;
+
+				TextBox_Пароль.Focus();
+
+
+
+
 				return;
 			}
 
