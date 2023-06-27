@@ -73,11 +73,6 @@ namespace Сейф.Формы
 
 
 
-					TreeNode_Вложенной_Записи.Отобразить();
-
-
-
-
 					TreeView_Папки_И_Записи.SuspendLayout();
 
 

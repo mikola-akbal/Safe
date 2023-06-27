@@ -55,11 +55,6 @@ namespace Сейф.Формы
 
 
 
-					TreeNode_Корневой_Записи.Отобразить();
-
-
-
-
 					SuspendLayout();
 
 
