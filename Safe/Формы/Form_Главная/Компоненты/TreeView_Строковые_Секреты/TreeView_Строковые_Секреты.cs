@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Windows.Forms;
 
 
 
@@ -23,7 +22,7 @@ namespace Сейф.Формы
 			public
 			partial
 			class
-			TreeView_Строковые_Секреты : TreeView
+			TreeView_Строковые_Секреты : Сейф.Компоненты.TreeView
 			{
 				/// <summary>
 				/// Id Записи

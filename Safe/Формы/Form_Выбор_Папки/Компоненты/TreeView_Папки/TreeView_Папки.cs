@@ -1,9 +1,4 @@
-﻿using System.Windows.Forms;
-
-
-
-
-namespace Сейф.Формы
+﻿namespace Сейф.Формы
 {
 	public
 	partial
@@ -22,7 +17,7 @@ namespace Сейф.Формы
 			public
 			partial
 			class
-			TreeView_Папки : TreeView
+			TreeView_Папки : Сейф.Компоненты.TreeView
 			{
 
 			}

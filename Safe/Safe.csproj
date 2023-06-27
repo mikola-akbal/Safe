@@ -115,6 +115,9 @@
     <Compile Include="Библиотеки\Утилиты\Расширение_String\Содержит.cs" />
     <Compile Include="Библиотеки\Утилиты\Расширение_String\Только_Шестнадцатеричные.cs" />
     <Compile Include="Данные\Изменены.cs" />
+    <Compile Include="Компоненты\TreeView.cs">
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="Пароль\Изменён.cs" />
     <Compile Include="Сущности\Генерирование_Пароля\Одинаковое.cs" />
     <Compile Include="Пароль\Пароль.cs" />
