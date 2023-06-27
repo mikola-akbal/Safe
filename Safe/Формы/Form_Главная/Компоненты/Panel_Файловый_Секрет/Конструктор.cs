@@ -81,7 +81,7 @@ namespace Сейф.Формы
 
 
 
-					Label_Имя.Text = "Имя файлового секрета:";
+					Label_Имя.Text = "Имя Файлового Секрета:";
 
 					Label_Имя.Location =
 					new Point
@@ -135,7 +135,7 @@ namespace Сейф.Формы
 
 
 
-					Label_Имя_Файла.Text = "Имя файла:";
+					Label_Имя_Файла.Text = "Имя Файла:";
 
 					Label_Имя_Файла.Location =
 					new Point
@@ -234,7 +234,7 @@ namespace Сейф.Формы
 
 
 
-					Label_Длина_Тела.Text = "Длина тела:";
+					Label_Длина_Тела.Text = "Длина Тела:";
 
 					Label_Длина_Тела.Top = TextBox_Имя_Файла.Bottom + 12;
 
@@ -263,7 +263,7 @@ namespace Сейф.Формы
 
 
 
-					Label_Комментарий.Text = "Комментарий файлового секрета:";
+					Label_Комментарий.Text = "Комментарий Файлового Секрета:";
 
 					Label_Комментарий.Location =
 					new Point

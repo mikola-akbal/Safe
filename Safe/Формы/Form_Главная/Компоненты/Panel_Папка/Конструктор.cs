@@ -65,7 +65,7 @@ namespace Сейф.Формы
 
 
 
-					Label_Имя.Text = "Имя папки:";
+					Label_Имя.Text = "Имя Папки:";
 
 					Label_Имя.Location =
 					new Point
@@ -104,7 +104,7 @@ namespace Сейф.Формы
 
 
 
-					Label_Комментарий.Text = "Комментарий папки:";
+					Label_Комментарий.Text = "Комментарий Папки:";
 
 					Label_Комментарий.Location =
 					new Point

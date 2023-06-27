@@ -43,7 +43,7 @@ namespace Сейф.Формы
 
 
 
-					Text = "Файловые секреты";
+					Text = "Файловые Секреты";
 
 					BackColor = SystemColors.Control;
 
