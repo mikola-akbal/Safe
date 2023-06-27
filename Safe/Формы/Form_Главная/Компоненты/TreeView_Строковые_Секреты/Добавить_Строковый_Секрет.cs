@@ -63,7 +63,26 @@ namespace Сейф.Формы
 
 
 
-					Отобразить();
+					var
+					TreeNode_Строкового_Секрета =
+					new TreeNode_Строковый_Секрет(Строковый_Секрет.Id);
+
+
+
+
+					SuspendLayout();
+
+
+
+
+					Nodes.Add(TreeNode_Строкового_Секрета);
+
+					SelectedNode = TreeNode_Строкового_Секрета;
+
+
+
+
+					ResumeLayout();
 				}
 			}
 		}
