@@ -29,7 +29,7 @@ namespace Сейф.Формы
 					Ответ =
 					MessageBox.Show
 					(
-						text:		$"Удалить запись \"{Text}\"?",
+						text:		$"Удалить Запись \"{Text}\"?",
 						caption:	"Подтверждение",
 						buttons:	MessageBoxButtons.OKCancel,
 						icon:		MessageBoxIcon.Question
