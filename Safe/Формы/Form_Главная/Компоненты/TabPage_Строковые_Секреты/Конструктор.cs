@@ -54,6 +54,11 @@ namespace Сейф.Формы
 
 					SplitContainer_Строковые_Секреты.Orientation = Orientation.Vertical;
 
+					SplitContainer_Строковые_Секреты.SplitterDistance =
+					(int)Math.Round((double)SplitContainer_Splitter * SplitContainer_Строковые_Секреты.Width);
+
+					SplitContainer_Строковые_Секреты.SplitterMoved += new SplitterEventHandler(SplitContainer_SplitterMoved);
+
 					SplitContainer_Строковые_Секреты.TabIndex = 0;
 
 

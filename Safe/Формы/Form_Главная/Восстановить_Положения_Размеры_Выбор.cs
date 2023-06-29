@@ -67,6 +67,36 @@ namespace Сейф.Формы
 
 
 
+			Int32?
+			TabControl_Главный_Выбранная_Закладка =
+			Настройки.Прочитать_Int32
+			(
+				Относительный_Путь: "TabControl_Main\\SelectedIndex"
+			);
+
+
+
+
+			double?
+			TabPage_Строковые_Секреты_SplitContainer_Splitter =
+			Настройки.Прочитать_Double
+			(
+				Относительный_Путь: "TabPage_String_Secrets\\Splitter"
+			);
+
+
+
+
+			double?
+			TabPage_Файловые_Секреты_SplitContainer_Splitter =
+			Настройки.Прочитать_Double
+			(
+				Относительный_Путь: "TabPage_File_Secrets\\Splitter"
+			);
+
+
+
+
 			var
 			Экран =
 			Screen.FromControl(this);
@@ -185,6 +215,33 @@ namespace Сейф.Формы
 
 
 			ResumeLayout();
+
+
+
+
+			if (TabControl_Главный_Выбранная_Закладка != null)
+			{
+				Компоненты.TabControl_Главный.Выбранная_Закладка =
+				(int)TabControl_Главный_Выбранная_Закладка;
+			}
+
+
+
+
+			if (TabPage_Строковые_Секреты_SplitContainer_Splitter != null)
+			{
+				Компоненты.TabPage_Строковые_Секреты.SplitContainer_Splitter =
+				(double)TabPage_Строковые_Секреты_SplitContainer_Splitter;
+			}
+
+
+
+
+			if (TabPage_Файловые_Секреты_SplitContainer_Splitter != null)
+			{
+				Компоненты.TabPage_Файловые_Секреты.SplitContainer_Splitter =
+				(double)TabPage_Файловые_Секреты_SplitContainer_Splitter;
+			}
 		}
 	}
 }

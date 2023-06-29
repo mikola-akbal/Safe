@@ -31,7 +31,7 @@ namespace Сейф.Формы
 
 
 
-				private
+				public
 				static
 				int
 				Выбранная_Закладка = 1;

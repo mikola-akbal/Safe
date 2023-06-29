@@ -58,6 +58,33 @@ namespace Сейф.Формы
 					Значение:				(double)SplitContainer_Главный.SplitterDistance / (double)SplitContainer_Главный.Width
 				);
 			}
+
+
+
+
+			Настройки.Сохранить_Int32
+			(
+				Относительный_Путь:		"TabControl_Main\\SelectedIndex",
+				Значение:				Компоненты.TabControl_Главный.Выбранная_Закладка
+			);
+
+
+
+
+			Настройки.Сохранить_Double
+			(
+				Относительный_Путь:		"TabPage_String_Secrets\\Splitter",
+				Значение:				Компоненты.TabPage_Строковые_Секреты.SplitContainer_Splitter
+			);
+
+
+
+
+			Настройки.Сохранить_Double
+			(
+				Относительный_Путь:		"TabPage_File_Secrets\\Splitter",
+				Значение:				Компоненты.TabPage_Файловые_Секреты.SplitContainer_Splitter
+			);
 		}
 	}
 }
