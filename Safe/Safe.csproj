@@ -281,9 +281,6 @@
     <Compile Include="Формы\Form_Выбор_Папки\Компоненты\TreeView_Папки\Конструктор.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Формы\Form_Выбор_Папки\Компоненты\TreeView_Папки\Корневые_TreeNode.cs">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Include="Формы\Form_Выбор_Папки\Компоненты\TreeView_Папки\TreeView_AfterSelect.cs">
       <SubType>Form</SubType>
     </Compile>

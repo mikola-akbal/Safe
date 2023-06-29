@@ -29,7 +29,7 @@ namespace Сейф.Формы
 				TreeNode_Папка
 				Найти_TreeNode_Корневой_Папки(Guid Id_Корневой_Папки)
 				{
-					foreach (var Корневой_TreeNode in Корневые_TreeNode)
+					foreach (var Корневой_TreeNode in TreeNode_Корень.Nodes)
 					{
 						if (Корневой_TreeNode is TreeNode_Папка)
 						{

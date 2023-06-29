@@ -52,7 +52,7 @@ namespace Сейф.Формы
 					{
 						// Дошли до конца
 
-						if (Индекс_Корневого_TreeNode >= Корневые_TreeNode.Count)
+						if (Индекс_Корневого_TreeNode >= TreeNode_Корень.Nodes.Count)
 						{
 							break;
 						}
@@ -62,7 +62,7 @@ namespace Сейф.Формы
 
 						var
 						Корневой_TreeNode =
-						Корневые_TreeNode[Индекс_Корневого_TreeNode];
+						TreeNode_Корень.Nodes[Индекс_Корневого_TreeNode];
 
 
 
@@ -85,7 +85,7 @@ namespace Сейф.Формы
 
 							if (Корневая_Папка == null)
 							{
-								Корневые_TreeNode.RemoveAt(Индекс_Корневого_TreeNode);
+								TreeNode_Корень.Nodes.RemoveAt(Индекс_Корневого_TreeNode);
 
 								continue;
 							}
@@ -138,7 +138,7 @@ namespace Сейф.Формы
 
 
 
-							Корневые_TreeNode.Add(TreeNode_Корневой_Папки);
+							TreeNode_Корень.Nodes.Add(TreeNode_Корневой_Папки);
 						}
 					}
 
