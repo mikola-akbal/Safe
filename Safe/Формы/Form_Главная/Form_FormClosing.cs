@@ -29,10 +29,10 @@ namespace Сейф.Формы
 			Ответ =
 			MessageBox.Show
 			(
-				text: $"Сохранить перед закрытием?",
-				caption: "Вопрос",
-				buttons: MessageBoxButtons.YesNoCancel,
-				icon: MessageBoxIcon.Question
+				text:		"Сохранить перед закрытием?",
+				caption:	"Вопрос",
+				buttons:	MessageBoxButtons.YesNoCancel,
+				icon:		MessageBoxIcon.Question
 			);
 
 

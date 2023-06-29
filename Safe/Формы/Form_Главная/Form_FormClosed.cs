@@ -14,6 +14,8 @@ namespace Сейф.Формы
 		void
 		Form_FormClosed(object sender, FormClosedEventArgs e)
 		{
+			Сохранить_Положения_Размеры_Выбор();
+
 			Application.Exit();
 		}
 	}

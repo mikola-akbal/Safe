@@ -304,7 +304,6 @@
 			this.Text = "Сейф";
 			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Form_FormClosing);
 			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Form_FormClosed);
-			this.Load += new System.EventHandler(this.Form_Load);
 			this.SplitContainer_Главный.Panel1.ResumeLayout(false);
 			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Главный)).EndInit();
 			this.SplitContainer_Главный.ResumeLayout(false);

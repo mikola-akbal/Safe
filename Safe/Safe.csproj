@@ -209,6 +209,15 @@
     <Compile Include="Сущности\Строковый_Секрет\Одинаковый.cs" />
     <Compile Include="Сущности\Файловый_Секрет\Размер_Строк.cs" />
     <Compile Include="Сущности\Файловый_Секрет\Одинаковый.cs" />
+    <Compile Include="Формы\Form_Главная\Конструктор.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Главная\Восстановить_Положения_Размеры_Выбор.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Главная\Сохранить_Положения_Размеры_Выбор.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\Выбор.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -684,7 +693,7 @@
     <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Папки_И_Записи\TreeView_AfterSelect.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Формы\Form_Главная\Сохранить.cs">
+    <Compile Include="Формы\Form_Главная\Файл_Сохранить.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Папки_И_Записи\TreeView_Папки_И_Записи.cs">

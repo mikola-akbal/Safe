@@ -54,7 +54,7 @@ namespace Сейф.Формы
 		void
 		ToolStripMenuItem_Сохранить_Click(object sender, EventArgs e)
 		{
-			Сохранить();
+			Файл_Сохранить();
 		}
 
 
