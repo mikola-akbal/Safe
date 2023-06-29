@@ -60,7 +60,7 @@ namespace Сейф.Формы
 
 
 
-					Корневые_TreeNode.Add(TreeNode_Корневой_Записи);
+					Nodes.Add(TreeNode_Корневой_Записи);
 
 					SelectedNode = TreeNode_Корневой_Записи;
 

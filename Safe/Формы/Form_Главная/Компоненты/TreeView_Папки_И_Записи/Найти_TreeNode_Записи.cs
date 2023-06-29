@@ -30,20 +30,20 @@ namespace Сейф.Формы
 				TreeNode_Запись
 				Найти_TreeNode_Записи(Guid Id_Записи)
 				{
-					foreach (var Корневой_TreeNode in Корневые_TreeNode)
+					foreach (var TreeNode in Nodes)
 					{
-						if (Корневой_TreeNode is TreeNode_Папка)
+						if (TreeNode is TreeNode_Папка)
 						{
 							var
-							TreeNode_Корневой_Папки =
-							Корневой_TreeNode as TreeNode_Папка;
+							TreeNode_Папки =
+							TreeNode as TreeNode_Папка;
 
 
 
 
 							var
 							TreeNode_Записи =
-							TreeNode_Корневой_Папки.Найти_TreeNode_Записи(Id_Записи);
+							TreeNode_Папки.Найти_TreeNode_Записи(Id_Записи);
 
 
 
@@ -54,26 +54,26 @@ namespace Сейф.Формы
 								TreeNode_Записи;
 							}
 						}
-						else if (Корневой_TreeNode is TreeNode_Запись)
+						else if (TreeNode is TreeNode_Запись)
 						{
 							var
-							TreeNode_Корневой_Записи =
-							Корневой_TreeNode as TreeNode_Запись;
+							TreeNode_Записи =
+							TreeNode as TreeNode_Запись;
 
 
 
 
-							if (TreeNode_Корневой_Записи.Id_Записи == Id_Записи)
+							if (TreeNode_Записи.Id_Записи == Id_Записи)
 							{
 								return
-								TreeNode_Корневой_Записи;
+								TreeNode_Записи;
 							}
 						}
 						else
 						{
 							throw
 							new
-							Exception($"Корневой_TreeNode может быть объектом класса TreeNode_Папка или TreeNode_Запись, ничем иным. Тип объекта = {Корневой_TreeNode.GetType().FullName}.");
+							Exception($"TreeNode может быть объектом класса TreeNode_Папка или TreeNode_Запись, ничем иным. Тип объекта = {TreeNode.GetType().FullName}.");
 						}
 					}
 

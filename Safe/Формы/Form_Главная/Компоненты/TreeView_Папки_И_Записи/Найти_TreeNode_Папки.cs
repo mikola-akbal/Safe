@@ -30,37 +30,37 @@ namespace Сейф.Формы
 				TreeNode_Папка
 				Найти_TreeNode_Папки(Guid Id_Папки)
 				{
-					foreach (var Корневой_TreeNode in Корневые_TreeNode)
+					foreach (var TreeNode in Nodes)
 					{
-						if (Корневой_TreeNode is TreeNode_Папка)
+						if (TreeNode is TreeNode_Папка)
 						{
 							var
-							TreeNode_Корневой_Папки =
-							Корневой_TreeNode as TreeNode_Папка;
+							TreeNode_Папки =
+							TreeNode as TreeNode_Папка;
 
 
 
 
-							if (TreeNode_Корневой_Папки.Id_Папки == Id_Папки)
+							if (TreeNode_Папки.Id_Папки == Id_Папки)
 							{
 								return
-								TreeNode_Корневой_Папки;
+								TreeNode_Папки;
 							}
 
 
 
 
 							var
-							TreeNode_Папки =
-							TreeNode_Корневой_Папки.Найти_TreeNode_Папки(Id_Папки);
+							TreeNode_Вложенной_Папки =
+							TreeNode_Папки.Найти_TreeNode_Папки(Id_Папки);
 
 
 
 
-							if (TreeNode_Папки != null)
+							if (TreeNode_Вложенной_Папки != null)
 							{
 								return
-								TreeNode_Папки;
+								TreeNode_Вложенной_Папки;
 							}
 						}
 					}

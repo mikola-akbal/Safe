@@ -34,7 +34,7 @@ namespace Сейф.Формы
 
 
 
-					foreach (var Корневой_TreeNode in Корневые_TreeNode)
+					foreach (var Корневой_TreeNode in Nodes)
 					{
 						if (Корневой_TreeNode is TreeNode_Папка)
 						{

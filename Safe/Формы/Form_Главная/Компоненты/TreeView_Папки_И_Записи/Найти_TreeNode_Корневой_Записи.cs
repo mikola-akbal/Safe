@@ -29,7 +29,7 @@ namespace Сейф.Формы
 				TreeNode_Запись
 				Найти_TreeNode_Корневой_Записи(Guid Id_Корневой_Записи)
 				{
-					foreach (var Корневой_TreeNode in Корневые_TreeNode)
+					foreach (var Корневой_TreeNode in Nodes)
 					{
 						if (Корневой_TreeNode is TreeNode_Запись)
 						{
