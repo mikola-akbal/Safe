@@ -52,10 +52,10 @@ namespace Сейф.Формы
 
 			if (SplitContainer_Главный.Width > 0)
 			{
-				Настройки.Сохранить_Float
+				Настройки.Сохранить_Double
 				(
 					Относительный_Путь:		"SplitContainer_Main\\Splitter",
-					Значение:				(float)SplitContainer_Главный.SplitterDistance / (float)SplitContainer_Главный.Width
+					Значение:				(double)SplitContainer_Главный.SplitterDistance / (double)SplitContainer_Главный.Width
 				);
 			}
 		}

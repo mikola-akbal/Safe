@@ -301,6 +301,7 @@
 			this.MainMenuStrip = this.MenuStrip_Главное;
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "Form_Главная";
+			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "Сейф";
 			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Form_FormClosing);
 			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Form_FormClosed);

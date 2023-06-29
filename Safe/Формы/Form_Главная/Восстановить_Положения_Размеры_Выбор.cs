@@ -1,7 +1,5 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.Drawing;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 using Утилиты;
 
@@ -59,9 +57,9 @@ namespace Сейф.Формы
 
 
 
-			float?
+			double?
 			SplitContainer_Главный_Splitter =
-			Настройки.Прочитать_Int32
+			Настройки.Прочитать_Double
 			(
 				Относительный_Путь: "SplitContainer_Main\\Splitter"
 			);
@@ -85,16 +83,101 @@ namespace Сейф.Формы
 				Form_Главная_Height != null)
 			{
 				if (Form_Главная_Width  > 0 &&
-					Form_Главная_Height > 0 &&
-					Form_Главная_Width  <= Экран.WorkingArea.Width &&
-					Form_Главная_Height <= Экран.WorkingArea.Height)
+					Form_Главная_Height > 0)
 				{
+					if (Form_Главная_Width > Экран.WorkingArea.Width)
+					{
+						Form_Главная_Width = Экран.WorkingArea.Width;
+					}
+
+					if (Form_Главная_Height > Экран.WorkingArea.Height)
+					{
+						Form_Главная_Height = Экран.WorkingArea.Height;
+					}
+
+
+
+
 					Size =
 					new Size
 					(
 						width:		(Int32)Form_Главная_Width,
 						height:		(Int32)Form_Главная_Height
 					);
+				}
+			}
+
+
+
+
+			if (Form_Главная_Left != null &&
+				Form_Главная_Top  != null)
+			{
+				if (Form_Главная_Left < 0)
+				{
+					Form_Главная_Left = 0;
+				}
+
+				if (Form_Главная_Top < 0)
+				{
+					Form_Главная_Top = 0;
+				}
+
+
+
+
+				if (Form_Главная_Left + Width > Экран.WorkingArea.Right)
+				{
+					Form_Главная_Left =
+					Экран.WorkingArea.Right - Width;
+
+
+
+
+					if (Form_Главная_Left < 0)
+					{
+						Form_Главная_Left = 0;
+					}
+				}
+
+
+
+
+				if (Form_Главная_Top + Height > Экран.WorkingArea.Bottom)
+				{
+					Form_Главная_Top =
+					Экран.WorkingArea.Bottom - Height;
+
+
+
+
+					if (Form_Главная_Top < 0)
+					{
+						Form_Главная_Top = 0;
+					}
+				}
+
+
+
+
+				Location =
+				new Point
+				(
+					x:	(Int32)Form_Главная_Left,
+					y:	(Int32)Form_Главная_Top
+				);
+			}
+
+
+
+
+			if (SplitContainer_Главный_Splitter != null)
+			{
+				if (SplitContainer_Главный_Splitter > 0 &&
+					SplitContainer_Главный_Splitter < 1)
+				{
+					SplitContainer_Главный.SplitterDistance =
+					(int)Math.Round((double)SplitContainer_Главный_Splitter * SplitContainer_Главный.Width);
 				}
 			}
 
