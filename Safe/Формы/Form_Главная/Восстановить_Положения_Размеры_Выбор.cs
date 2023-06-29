@@ -18,36 +18,6 @@ namespace Сейф.Формы
 		Восстановить_Положения_Размеры_Выбор()
 		{
 			Int32?
-			Form_Главная_WindowState =
-			Настройки.Прочитать_Int32
-			(
-				Относительный_Путь: "Form_Main\\WindowState"
-			);
-
-
-
-
-			Int32?
-			Form_Главная_Left =
-			Настройки.Прочитать_Int32
-			(
-				Относительный_Путь: "Form_Main\\Left"
-			);
-
-
-
-
-			Int32?
-			Form_Главная_Top =
-			Настройки.Прочитать_Int32
-			(
-				Относительный_Путь: "Form_Main\\Top"
-			);
-
-
-
-
-			Int32?
 			Form_Главная_Width =
 			Настройки.Прочитать_Int32
 			(
@@ -122,6 +92,29 @@ namespace Сейф.Формы
 			if (Form_Главная_Width  != null &&
 				Form_Главная_Height != null)
 			{
+				if (Form_Главная_Width < 0)
+				{
+					Form_Главная_Width = 0;
+				}
+
+				if (Form_Главная_Height < 0)
+				{
+					Form_Главная_Height = 0;
+				}
+
+				if (Form_Главная_Width > Экран.WorkingArea.Width)
+				{
+					Form_Главная_Width = Экран.WorkingArea.Width;
+				}
+
+				if (Form_Главная_Height > Экран.WorkingArea.Height)
+				{
+					Form_Главная_Height = Экран.WorkingArea.Height;
+				}
+
+
+
+
 				Size =
 				new Size
 				(
@@ -133,65 +126,16 @@ namespace Сейф.Формы
 
 
 
-			if (Form_Главная_Left != null &&
-				Form_Главная_Top  != null)
-			{
-				if (Form_Главная_Left < 0)
-				{
-					Form_Главная_Left = 0;
-				}
-
-				if (Form_Главная_Top < 0)
-				{
-					Form_Главная_Top = 0;
-				}
-
-
-
-
-				if (Form_Главная_Left > Экран.WorkingArea.Right)
-				{
-					Form_Главная_Left =
-					Экран.WorkingArea.Right;
-				}
-
-
-
-
-				if (Form_Главная_Top > Экран.WorkingArea.Bottom)
-				{
-					Form_Главная_Top =
-					Экран.WorkingArea.Bottom;
-				}
-
-
-
-
-				Location =
-				new Point
-				(
-					x:	(Int32)Form_Главная_Left,
-					y:	(Int32)Form_Главная_Top
-				);
-			}
-
-
-
-
-			if (Form_Главная_WindowState != null)
-			{
-				WindowState =
-				(FormWindowState)Form_Главная_WindowState;
-			}
-
-
-
-
 			if (SplitContainer_Главный_Splitter != null)
 			{
 				SplitContainer_Главный.SplitterDistance =
 				(int)Math.Round((double)SplitContainer_Главный_Splitter * SplitContainer_Главный.Width);
 			}
+
+
+
+
+			CenterToScreen();
 
 
 
