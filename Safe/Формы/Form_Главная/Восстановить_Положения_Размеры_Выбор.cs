@@ -112,29 +112,12 @@ namespace Сейф.Формы
 			if (Form_Главная_Width  != null &&
 				Form_Главная_Height != null)
 			{
-				if (Form_Главная_Width  > 0 &&
-					Form_Главная_Height > 0)
-				{
-					if (Form_Главная_Width > Экран.WorkingArea.Width)
-					{
-						Form_Главная_Width = Экран.WorkingArea.Width;
-					}
-
-					if (Form_Главная_Height > Экран.WorkingArea.Height)
-					{
-						Form_Главная_Height = Экран.WorkingArea.Height;
-					}
-
-
-
-
-					Size =
-					new Size
-					(
-						width:		(Int32)Form_Главная_Width,
-						height:		(Int32)Form_Главная_Height
-					);
-				}
+				Size =
+				new Size
+				(
+					width:		(Int32)Form_Главная_Width,
+					height:		(Int32)Form_Главная_Height
+				);
 			}
 
 
@@ -156,35 +139,19 @@ namespace Сейф.Формы
 
 
 
-				if (Form_Главная_Left + Width > Экран.WorkingArea.Right)
+				if (Form_Главная_Left > Экран.WorkingArea.Right)
 				{
 					Form_Главная_Left =
-					Экран.WorkingArea.Right - Width;
-
-
-
-
-					if (Form_Главная_Left < 0)
-					{
-						Form_Главная_Left = 0;
-					}
+					Экран.WorkingArea.Right;
 				}
 
 
 
 
-				if (Form_Главная_Top + Height > Экран.WorkingArea.Bottom)
+				if (Form_Главная_Top > Экран.WorkingArea.Bottom)
 				{
 					Form_Главная_Top =
-					Экран.WorkingArea.Bottom - Height;
-
-
-
-
-					if (Form_Главная_Top < 0)
-					{
-						Form_Главная_Top = 0;
-					}
+					Экран.WorkingArea.Bottom;
 				}
 
 
@@ -203,12 +170,8 @@ namespace Сейф.Формы
 
 			if (SplitContainer_Главный_Splitter != null)
 			{
-				if (SplitContainer_Главный_Splitter > 0 &&
-					SplitContainer_Главный_Splitter < 1)
-				{
-					SplitContainer_Главный.SplitterDistance =
-					(int)Math.Round((double)SplitContainer_Главный_Splitter * SplitContainer_Главный.Width);
-				}
+				SplitContainer_Главный.SplitterDistance =
+				(int)Math.Round((double)SplitContainer_Главный_Splitter * SplitContainer_Главный.Width);
 			}
 
 

@@ -29,6 +29,7 @@
 		private void InitializeComponent()
 		{
 			this.components = new System.ComponentModel.Container();
+			Сейф.Формы.Form_Выбор_Папки.Компоненты.TreeNode_Корень treeNode_Корень1 = new System.Windows.Forms.TreeNode("Корень");
 			this.SplitContainer_Главный = new System.Windows.Forms.SplitContainer();
 			this.SplitContainer_Фильтр_И_Папки = new System.Windows.Forms.SplitContainer();
 			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения = new System.Windows.Forms.SplitContainer();
@@ -139,6 +140,13 @@
 			this.TreeView_Папки.ImageIndex = 0;
 			this.TreeView_Папки.Location = new System.Drawing.Point(0, 0);
 			this.TreeView_Папки.Name = "TreeView_Папки";
+			treeNode_Корень1.ImageKey = "Корень";
+			treeNode_Корень1.Name = "";
+			treeNode_Корень1.SelectedImageKey = "Корень";
+			treeNode_Корень1.StateImageKey = "Корень";
+			treeNode_Корень1.Text = "Корень";
+			this.TreeView_Папки.Nodes.AddRange(new System.Windows.Forms.TreeNode[] {
+            treeNode_Корень1});
 			this.TreeView_Папки.SelectedImageIndex = 0;
 			this.TreeView_Папки.Size = new System.Drawing.Size(364, 306);
 			this.TreeView_Папки.Sorted = true;
@@ -174,7 +182,7 @@
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.MinimumSize = new System.Drawing.Size(341, 200);
 			this.Name = "Form_Выбор_Папки";
-			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.Text = "Выберите папку";
 			this.Load += new System.EventHandler(this.Form_Выбор_Папки_Load);
 			this.SplitContainer_Главный.Panel1.ResumeLayout(false);
