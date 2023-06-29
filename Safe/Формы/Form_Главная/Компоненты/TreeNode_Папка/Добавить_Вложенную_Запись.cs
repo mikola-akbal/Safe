@@ -78,7 +78,7 @@ namespace Сейф.Формы
 
 
 
-					Вложенные_TreeNode.Add(TreeNode_Вложенной_Записи);
+					Nodes.Add(TreeNode_Вложенной_Записи);
 
 					TreeView.SelectedNode = TreeNode_Вложенной_Записи;
 

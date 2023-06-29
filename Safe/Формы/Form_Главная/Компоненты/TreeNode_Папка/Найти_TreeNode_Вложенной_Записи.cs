@@ -30,7 +30,7 @@ namespace Сейф.Формы
 				TreeNode_Запись
 				Найти_TreeNode_Вложенной_Записи(Guid Id_Вложенной_Записи)
 				{
-					foreach (var Вложенный_TreeNode in Вложенные_TreeNode)
+					foreach (var Вложенный_TreeNode in Nodes)
 					{
 						if (Вложенный_TreeNode is TreeNode_Запись)
 						{

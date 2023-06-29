@@ -57,7 +57,7 @@ namespace Сейф.Формы
 
 
 
-					foreach (var Вложенный_TreeNode in Вложенные_TreeNode)
+					foreach (var Вложенный_TreeNode in Nodes)
 					{
 						if (Вложенный_TreeNode is TreeNode_Папка)
 						{
