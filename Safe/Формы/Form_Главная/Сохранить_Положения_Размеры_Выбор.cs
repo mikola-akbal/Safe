@@ -1,4 +1,6 @@
-﻿using Утилиты;
+﻿using System;
+using System.Windows.Forms;
+using Утилиты;
 
 
 
@@ -16,36 +18,48 @@ namespace Сейф.Формы
 		{
 			Настройки.Сохранить_Int32
 			(
-				Относительный_Путь:		"Form_Main\\Left",
-				Значение:				Left
+				Относительный_Путь:		"Form_Main\\WindowState",
+				Значение:				(Int32)WindowState
 			);
 
 
 
 
-			Настройки.Сохранить_Int32
-			(
-				Относительный_Путь:		"Form_Main\\Top",
-				Значение:				Top
-			);
+			if (WindowState == FormWindowState.Normal)
+			{
+				Настройки.Сохранить_Int32
+				(
+					Относительный_Путь:		"Form_Main\\Left",
+					Значение:				Left
+				);
 
 
 
 
-			Настройки.Сохранить_Int32
-			(
-				Относительный_Путь:		"Form_Main\\Width",
-				Значение:				Width
-			);
+				Настройки.Сохранить_Int32
+				(
+					Относительный_Путь:		"Form_Main\\Top",
+					Значение:				Top
+				);
 
 
 
 
-			Настройки.Сохранить_Int32
-			(
-				Относительный_Путь:		"Form_Main\\Height",
-				Значение:				Height
-			);
+				Настройки.Сохранить_Int32
+				(
+					Относительный_Путь:		"Form_Main\\Width",
+					Значение:				Width
+				);
+
+
+
+
+				Настройки.Сохранить_Int32
+				(
+					Относительный_Путь:		"Form_Main\\Height",
+					Значение:				Height
+				);
+			}
 
 
 

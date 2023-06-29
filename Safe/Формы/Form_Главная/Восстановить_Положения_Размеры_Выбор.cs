@@ -18,6 +18,16 @@ namespace Сейф.Формы
 		Восстановить_Положения_Размеры_Выбор()
 		{
 			Int32?
+			Form_Главная_WindowState =
+			Настройки.Прочитать_Int32
+			(
+				Относительный_Путь: "Form_Main\\WindowState"
+			);
+
+
+
+
+			Int32?
 			Form_Главная_Left =
 			Настройки.Прочитать_Int32
 			(
@@ -163,6 +173,15 @@ namespace Сейф.Формы
 					x:	(Int32)Form_Главная_Left,
 					y:	(Int32)Form_Главная_Top
 				);
+			}
+
+
+
+
+			if (Form_Главная_WindowState != null)
+			{
+				WindowState =
+				(FormWindowState)Form_Главная_WindowState;
 			}
 
 
