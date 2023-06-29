@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // Общие сведения об этой сборке предоставляются следующим набором
 // набора атрибутов. Измените значения этих атрибутов для изменения сведений,
 // связанных со сборкой.
-[assembly: AssemblyTitle("Secrets")]
+[assembly: AssemblyTitle("Safe")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("Secrets")]
+[assembly: AssemblyProduct("Safe")]
 [assembly: AssemblyCopyright("Copyright © Mikola Akbal̆ 2023")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
