@@ -1,6 +1,4 @@
-﻿using System.Collections.Generic;
-using System.Threading.Tasks;
-using Утилиты;
+﻿using Утилиты;
 
 
 
@@ -16,56 +14,37 @@ namespace Сейф.Формы
 		void
 		Сохранить_Положения_Размеры_Выбор()
 		{
-			var
-			Список =
-			new List<Task>();
-
-
-
-
-			Список.Add
+			Настройки.Сохранить_Int32
 			(
-				Настройки.Сохранить_Int32_Async
-				(
-					Относительный_Путь:		"Form_Main\\Left",
-					Значение:				Left
-				)
+				Относительный_Путь:		"Form_Main\\Left",
+				Значение:				Left
 			);
 
 
 
 
-			Список.Add
+			Настройки.Сохранить_Int32
 			(
-				Настройки.Сохранить_Int32_Async
-				(
-					Относительный_Путь:		"Form_Main\\Top",
-					Значение:				Top
-				)
+				Относительный_Путь:		"Form_Main\\Top",
+				Значение:				Top
 			);
 
 
 
 
-			Список.Add
+			Настройки.Сохранить_Int32
 			(
-				Настройки.Сохранить_Int32_Async
-				(
-					Относительный_Путь:		"Form_Main\\Width",
-					Значение:				Width
-				)
+				Относительный_Путь:		"Form_Main\\Width",
+				Значение:				Width
 			);
 
 
 
 
-			Список.Add
+			Настройки.Сохранить_Int32
 			(
-				Настройки.Сохранить_Int32_Async
-				(
-					Относительный_Путь:		"Form_Main\\Height",
-					Значение:				Height
-				)
+				Относительный_Путь:		"Form_Main\\Height",
+				Значение:				Height
 			);
 
 
@@ -73,20 +52,12 @@ namespace Сейф.Формы
 
 			if (SplitContainer_Главный.Width > 0)
 			{
-				Список.Add
+				Настройки.Сохранить_Float
 				(
-					Настройки.Сохранить_Float_Async
-					(
-						Относительный_Путь:		"SplitContainer_Main\\Splitter",
-						Значение:				(float)SplitContainer_Главный.SplitterDistance / (float)SplitContainer_Главный.Width
-					)
+					Относительный_Путь:		"SplitContainer_Main\\Splitter",
+					Значение:				(float)SplitContainer_Главный.SplitterDistance / (float)SplitContainer_Главный.Width
 				);
 			}
-
-
-
-
-			Task.WaitAll(Список.ToArray());
 		}
 	}
 }

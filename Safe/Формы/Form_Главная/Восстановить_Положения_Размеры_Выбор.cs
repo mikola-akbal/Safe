@@ -19,142 +19,52 @@ namespace Сейф.Формы
 		void
 		Восстановить_Положения_Размеры_Выбор()
 		{
-			var
-			Список =
-			new List<Task>();
+			Int32?
+			Form_Главная_Left =
+			Настройки.Прочитать_Int32
+			(
+				Относительный_Путь: "Form_Main\\Left"
+			);
 
 
 
 
 			Int32?
-			Form_Главная_Left = null;
+			Form_Главная_Top =
+			Настройки.Прочитать_Int32
+			(
+				Относительный_Путь: "Form_Main\\Top"
+			);
+
+
+
 
 			Int32?
-			Form_Главная_Top = null;
+			Form_Главная_Width =
+			Настройки.Прочитать_Int32
+			(
+				Относительный_Путь: "Form_Main\\Width"
+			);
+
+
+
 
 			Int32?
-			Form_Главная_Width = null;
+			Form_Главная_Height =
+			Настройки.Прочитать_Int32
+			(
+				Относительный_Путь: "Form_Main\\Height"
+			);
 
-			Int32?
-			Form_Главная_Height = null;
+
+
 
 			float?
-			SplitContainer_Главный_Splitter = null;
-
-
-
-
-			Список.Add
+			SplitContainer_Главный_Splitter =
+			Настройки.Прочитать_Int32
 			(
-				Task.Run
-				(
-					new Action
-					(
-						async () =>
-						{
-							Form_Главная_Left =
-							await
-							Настройки.Прочитать_Int32_Async
-							(
-								Относительный_Путь: "Form_Main\\Left"
-							);
-						}
-					)
-				)
+				Относительный_Путь: "SplitContainer_Main\\Splitter"
 			);
-
-
-
-
-			Список.Add
-			(
-				Task.Run
-				(
-					new Action
-					(
-						async () =>
-						{
-							Form_Главная_Top =
-							await
-							Настройки.Прочитать_Int32_Async
-							(
-								Относительный_Путь: "Form_Main\\Top"
-							);
-						}
-					)
-				)
-			);
-
-
-
-
-			Список.Add
-			(
-				Task.Run
-				(
-					new Action
-					(
-						async () =>
-						{
-							Form_Главная_Width =
-							await
-							Настройки.Прочитать_Int32_Async
-							(
-								Относительный_Путь: "Form_Main\\Width"
-							);
-						}
-					)
-				)
-			);
-
-
-
-
-			Список.Add
-			(
-				Task.Run
-				(
-					new Action
-					(
-						async () =>
-						{
-							Form_Главная_Height =
-							await
-							Настройки.Прочитать_Int32_Async
-							(
-								Относительный_Путь: "Form_Main\\Height"
-							);
-						}
-					)
-				)
-			);
-
-
-
-
-			Список.Add
-			(
-				Task.Run
-				(
-					new Action
-					(
-						async () =>
-						{
-							SplitContainer_Главный_Splitter =
-							await
-							Настройки.Прочитать_Int32_Async
-							(
-								Относительный_Путь: "SplitContainer_Main\\Splitter"
-							);
-						}
-					)
-				)
-			);
-
-
-
-
-			Task.WaitAll(Список.ToArray());
 
 
 
