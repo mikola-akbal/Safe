@@ -26,7 +26,7 @@ namespace Сейф.Сущности
 			{
 				throw
 				new
-				ArgumentNullException($"Фильтр == null");
+				ArgumentNullException("Фильтр == null");
 			}
 
 
