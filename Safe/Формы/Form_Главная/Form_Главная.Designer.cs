@@ -218,6 +218,7 @@
 			// 
 			// ToolStripMenuItem_Отменить_Изменения
 			// 
+			this.ToolStripMenuItem_Отменить_Изменения.Image = global::Сейф.Properties.Resources.Отменить_Изменения_16;
 			this.ToolStripMenuItem_Отменить_Изменения.Name = "ToolStripMenuItem_Отменить_Изменения";
 			this.ToolStripMenuItem_Отменить_Изменения.Size = new System.Drawing.Size(191, 22);
 			this.ToolStripMenuItem_Отменить_Изменения.Text = "Отменить изменения";
