@@ -12,7 +12,47 @@ namespace Сейф.Формы
 	{
 		private
 		void
+		ToolStripMenuItem_Сохранить_Click(object sender, EventArgs e)
+		{
+			Сохранить();
+		}
+
+
+
+
+		private
+		void
+		ToolStripMenuItem_Отменить_Изменения_Click(object sender, EventArgs e)
+		{
+			Отменить_Изменения();
+		}
+
+
+
+
+		private
+		void
+		ToolStripMenuItem_Закрыть_Click(object sender, EventArgs e)
+		{
+			Close();
+		}
+
+
+
+
+		private
+		void
 		ToolStripMenuItem_Добавить_Корневую_Папку_Click(object sender, EventArgs e)
+		{
+			TreeView_Папки_И_Записи.Добавить_Корневую_Папку();
+		}
+
+
+
+
+		private
+		void
+		ToolStripMenuItem_Добавить_Корневую_Папку_2_Click(object sender, EventArgs e)
 		{
 			TreeView_Папки_И_Записи.Добавить_Корневую_Папку();
 		}
@@ -32,56 +72,9 @@ namespace Сейф.Формы
 
 		private
 		void
-		ToolStripMenuItem_Добавить_Корневую_Папку_2_Click(object sender, EventArgs e)
-		{
-			TreeView_Папки_И_Записи.Добавить_Корневую_Папку();
-		}
-
-
-
-
-		private
-		void
 		ToolStripMenuItem_Добавить_Корневую_Запись_2_Click(object sender, EventArgs e)
 		{
 			TreeView_Папки_И_Записи.Добавить_Корневую_Запись();
-		}
-
-
-
-
-		private
-		void
-		ToolStripMenuItem_Сохранить_Click(object sender, EventArgs e)
-		{
-			Файл_Сохранить();
-		}
-
-
-
-
-		private
-		void
-		ToolStripMenuItem_Закрыть_Click(object sender, EventArgs e)
-		{
-			Close();
-		}
-
-
-
-
-		private
-		void
-		ToolStripMenuItem_О_Программе_Click(object sender, EventArgs e)
-		{
-			var
-			Form_О_Программе =
-			new Сейф.Формы.Form_О_Программе();
-
-
-
-
-			Form_О_Программе.ShowDialog();
 		}
 
 
@@ -116,6 +109,23 @@ namespace Сейф.Формы
 
 
 			Form_Изменение_Пароля.ShowDialog();
+		}
+
+
+
+
+		private
+		void
+		ToolStripMenuItem_О_Программе_Click(object sender, EventArgs e)
+		{
+			var
+			Form_О_Программе =
+			new Сейф.Формы.Form_О_Программе();
+
+
+
+
+			Form_О_Программе.ShowDialog();
 		}
 	}
 }

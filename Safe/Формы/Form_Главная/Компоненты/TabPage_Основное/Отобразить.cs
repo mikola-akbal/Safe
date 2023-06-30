@@ -21,7 +21,7 @@ namespace Сейф.Формы
 			class
 			TabPage_Основное
 			{
-				private
+				public
 				void
 				Отобразить()
 				{

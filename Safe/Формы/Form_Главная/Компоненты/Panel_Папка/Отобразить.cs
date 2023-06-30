@@ -21,7 +21,7 @@ namespace Сейф.Формы
 			class
 			Panel_Папка
 			{
-				private
+				public
 				void
 				Отобразить()
 				{
@@ -36,7 +36,7 @@ namespace Сейф.Формы
 					{
 						throw
 						new
-						Exception($"Папка == null - так быть не должно");
+						Exception($"Папка == null - так быть не должно. Id_Папки = {Id_Папки}.");
 					}
 
 
