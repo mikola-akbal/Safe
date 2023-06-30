@@ -48,13 +48,13 @@ namespace Сейф.Формы
 
 
 					var
-					TreeView_Папки_И_Записи =
-					Form_Главная.Компоненты.TreeView_Папки_И_Записи.Найти();
+					TreeNode_Записи =
+					Form_Главная.Компоненты.TreeView_Папки_И_Записи.Найти()?.Найти_TreeNode_Записи(Id_Записи);
 
 
 
 
-					if (TreeView_Папки_И_Записи == null)
+					if (TreeNode_Записи == null)
 					{
 						return;
 					}
@@ -62,7 +62,7 @@ namespace Сейф.Формы
 
 
 
-					TreeView_Папки_И_Записи.Отобразить();
+					TreeNode_Записи.Text = TextBox_Имя.Text;
 				}
 
 
