@@ -30,14 +30,14 @@ namespace Сейф
 			{
 				throw
 				new
-				ArgumentNullException($"Строка == null");
+				ArgumentNullException("Строка == null");
 			}
 
 			if (Фильтр == null)
 			{
 				throw
 				new
-				ArgumentNullException($"Фильтр == null");
+				ArgumentNullException("Фильтр == null");
 			}
 
 

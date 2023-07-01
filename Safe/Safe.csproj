@@ -234,6 +234,9 @@
     <Compile Include="Формы\Form_Главная\Восстановить_Положения_Размеры_Выбор.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Формы\Form_Главная\Отобразить.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Формы\Form_Главная\Фильтр.cs">
       <SubType>Form</SubType>
     </Compile>

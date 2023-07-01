@@ -6,13 +6,16 @@ using System.Windows.Forms;
 
 namespace Сейф.Формы
 {
+	/// <summary>
+	/// Form "Выбор Папки"
+	/// </summary>
 	public
 	partial
 	class
 	Form_Выбор_Папки : Form
 	{
 		/// <summary>
-		/// Данные, которые отображает Form_Выбор_Папки
+		/// Данные, которые отображает Form "Выбор Папки"
 		/// </summary>
 		/// 
 		/// <remarks>
