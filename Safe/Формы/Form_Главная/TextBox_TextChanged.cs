@@ -14,6 +14,28 @@ namespace Сейф.Формы
 		void
 		TextBox_Фильтр_TextChanged(object sender, EventArgs e)
 		{
+			string
+			Фильтр =
+			TextBox_Фильтр.Text;
+
+
+
+
+			if (Фильтр == null)
+			{
+				Фильтр =
+				String.Empty;
+			}
+
+
+
+
+			Form_Главная.Фильтр =
+			Фильтр;
+
+
+
+
 			Form_Главная.Компоненты.TreeView_Папки_И_Записи.Найти()?.Отобразить();
 
 			Form_Главная.Компоненты.Panel_Папка.Найти()?.Отобразить();
