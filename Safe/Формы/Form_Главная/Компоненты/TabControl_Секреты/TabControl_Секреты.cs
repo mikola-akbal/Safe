@@ -18,12 +18,12 @@ namespace Сейф.Формы
 		Компоненты
 		{
 			/// <summary>
-			/// TabControl "Главный"
+			/// TabControl "Секреты"
 			/// </summary>
 			public
 			partial
 			class
-			TabControl_Главный : TabControl
+			TabControl_Секреты : TabControl
 			{
 				/// <summary>
 				/// Id Записи
@@ -37,17 +37,7 @@ namespace Сейф.Формы
 
 
 				/// <summary>
-				/// TabPage "Основное"
-				/// </summary>
-				public
-				TabPage_Основное
-				TabPage_Основное;
-
-
-
-
-				/// <summary>
-				/// TabPage "Строковые секреты"
+				/// TabPage "Строковые Секреты"
 				/// </summary>
 				public
 				TabPage_Строковые_Секреты
@@ -57,7 +47,7 @@ namespace Сейф.Формы
 
 
 				/// <summary>
-				/// TabPage "Файловые секреты"
+				/// TabPage "Файловые Секреты"
 				/// </summary>
 				public
 				TabPage_Файловые_Секреты

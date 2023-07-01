@@ -19,7 +19,7 @@ namespace Сейф.Формы
 			public
 			partial
 			class
-			TabControl_Главный
+			TabControl_Секреты
 			{
 				private
 				void
@@ -34,7 +34,7 @@ namespace Сейф.Формы
 				public
 				static
 				int
-				Выбранная_Закладка = 1;
+				Выбранная_Закладка = 0;
 			}
 		}
 	}

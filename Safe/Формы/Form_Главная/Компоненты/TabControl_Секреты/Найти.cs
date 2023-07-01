@@ -14,15 +14,15 @@
 			public
 			partial
 			class
-			TabControl_Главный
+			TabControl_Секреты
 			{
 				/// <summary>
-				/// Возвращает TabControl_Главный.
-				/// Если TabControl_Главный не существует, возвращает null.
+				/// Возвращает TabControl_Секреты.
+				/// Если TabControl_Секреты не существует, возвращает null.
 				/// </summary>
 				public
 				static
-				TabControl_Главный
+				TabControl_Секреты
 				Найти()
 				{
 					var
@@ -42,7 +42,7 @@
 
 
 					return
-					Panel_Запись.TabControl_Главный;
+					Panel_Запись.TabControl_Секреты;
 				}
 			}
 		}

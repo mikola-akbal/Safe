@@ -20,17 +20,15 @@ namespace Сейф.Формы
 			public
 			partial
 			class
-			TabControl_Главный
+			TabControl_Секреты
 			{
 				public
-				TabControl_Главный(Guid Id_Записи)
+				TabControl_Секреты(Guid Id_Записи)
 				{
 					this.Id_Записи = Id_Записи;
 
 
 
-
-					TabPage_Основное = new TabPage_Основное(Id_Записи);
 
 					TabPage_Строковые_Секреты = new TabPage_Строковые_Секреты(Id_Записи);
 
@@ -43,8 +41,6 @@ namespace Сейф.Формы
 
 
 
-
-					Dock = DockStyle.Fill;
 
 					SelectedIndex = Выбранная_Закладка;
 
@@ -59,16 +55,12 @@ namespace Сейф.Формы
 
 
 
-					TabPage_Основное.TabIndex = TabIndex++;
-
 					TabPage_Строковые_Секреты.TabIndex = TabIndex++;
 
 					TabPage_Файловые_Секреты.TabIndex = TabIndex++;
 
 
 
-
-					Controls.Add(TabPage_Основное);
 
 					Controls.Add(TabPage_Строковые_Секреты);
 

@@ -26,13 +26,13 @@
 				Найти()
 				{
 					var
-					TabControl_Главный =
-					Сейф.Формы.Form_Главная.Компоненты.TabControl_Главный.Найти();
+					TabControl_Секреты =
+					Сейф.Формы.Form_Главная.Компоненты.TabControl_Секреты.Найти();
 
 
 
 
-					if (TabControl_Главный == null)
+					if (TabControl_Секреты == null)
 					{
 						return
 						null;
@@ -42,7 +42,7 @@
 
 
 					return
-					TabControl_Главный.TabPage_Файловые_Секреты;
+					TabControl_Секреты.TabPage_Файловые_Секреты;
 				}
 			}
 		}

@@ -23,9 +23,6 @@ namespace Сейф.Формы
 			class
 			Panel_Папка
 			{
-				/// <summary>
-				/// Обработчик события "SizeChanged"
-				/// </summary>
 				private
 				void
 				Panel_SizeChanged(object sender, EventArgs e)

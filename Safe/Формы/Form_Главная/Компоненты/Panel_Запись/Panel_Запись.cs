@@ -37,11 +37,51 @@ namespace Сейф.Формы
 
 
 				/// <summary>
-				/// TabControl "Главный"
+				/// Label "Имя записи"
+				/// </summary>
+				private
+				Label
+				Label_Имя;
+
+
+
+
+				/// <summary>
+				/// TextBox с именем Записи
+				/// </summary>
+				private
+				TextBox
+				TextBox_Имя;
+
+
+
+
+				/// <summary>
+				/// Label "Комментарий записи"
+				/// </summary>
+				private
+				Label
+				Label_Комментарий;
+
+
+
+
+				/// <summary>
+				/// TextBox с комментарием Записи
+				/// </summary>
+				private
+				TextBox
+				TextBox_Комментарий;
+
+
+
+
+				/// <summary>
+				/// TabControl "Секреты"
 				/// </summary>
 				public
-				TabControl_Главный
-				TabControl_Главный;
+				TabControl_Секреты
+				TabControl_Секреты;
 			}
 		}
 	}

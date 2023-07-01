@@ -19,7 +19,7 @@ namespace Сейф.Формы
 			public
 			partial
 			class
-			TabPage_Основное
+			Panel_Запись
 			{
 				private
 				void
