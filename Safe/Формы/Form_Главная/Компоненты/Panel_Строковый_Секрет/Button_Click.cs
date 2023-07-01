@@ -186,8 +186,8 @@ namespace Сейф.Формы
 					Встречается_Пароль =
 					Строковый_Секрет.Имя.IndexOf
 					(
-						value: "Пароль",
-						comparisonType: StringComparison.InvariantCultureIgnoreCase
+						value:				"Пароль",
+						comparisonType:		StringComparison.InvariantCultureIgnoreCase
 					) >= 0;
 
 
@@ -197,15 +197,30 @@ namespace Сейф.Формы
 					Встречается_Password =
 					Строковый_Секрет.Имя.IndexOf
 					(
-						value: "Password",
-						comparisonType: StringComparison.InvariantCultureIgnoreCase
+						value:				"Password",
+						comparisonType:		StringComparison.InvariantCultureIgnoreCase
 					) >= 0;
 
 
 
 
-					if (Встречается_Пароль ||
-						Встречается_Password)
+					bool
+					Встречается_CVC =
+					Строковый_Секрет.Имя.IndexOf
+					(
+						value:				"CVC",
+						comparisonType:		StringComparison.InvariantCulture
+					) >= 0;
+
+
+
+
+					if
+					(
+						Встречается_Пароль ||
+						Встречается_Password ||
+						Встречается_CVC
+					)
 					{
 						return;
 					}
@@ -214,28 +229,28 @@ namespace Сейф.Формы
 
 
 					var
-					Значения_Строковых_Секретов =
+					Словарь =
 					Сейф.Данные.Изменяемые.Получить_Значения_Строковых_Секретов(Строковый_Секрет.Имя);
 
 
 
 
-					if (Значения_Строковых_Секретов.Count == 0)
-					{
-						return;
-					}
+					Словарь.Удалить(TextBox_Значение.Text);
 
 
 
 
 					var
 					Список =
-					new List<string>(Значения_Строковых_Секретов);
+					Словарь.Список_Наиболее_Частых(20);
 
 
 
 
-					Список.Sort();
+					if (Список.Count == 0)
+					{
+						return;
+					}
 
 
 
