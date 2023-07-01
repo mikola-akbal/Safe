@@ -20,7 +20,7 @@ namespace Сейф.Формы
 			{
 				Настройки.Сохранить_Int32
 				(
-					Относительный_Путь:		"Form_Main\\Width",
+					Относительный_Путь:		"MainForm.Width",
 					Значение:				Width
 				);
 
@@ -29,7 +29,7 @@ namespace Сейф.Формы
 
 				Настройки.Сохранить_Int32
 				(
-					Относительный_Путь:		"Form_Main\\Height",
+					Относительный_Путь:		"MainForm.Height",
 					Значение:				Height
 				);
 			}
@@ -41,7 +41,7 @@ namespace Сейф.Формы
 			{
 				Настройки.Сохранить_Double
 				(
-					Относительный_Путь:		"SplitContainer_Main\\Splitter",
+					Относительный_Путь:		"MainSplitter",
 					Значение:				(double)SplitContainer_Главный.SplitterDistance / (double)SplitContainer_Главный.Width
 				);
 			}
@@ -51,7 +51,7 @@ namespace Сейф.Формы
 
 			Настройки.Сохранить_Int32
 			(
-				Относительный_Путь:		"TabControl_Main\\SelectedIndex",
+				Относительный_Путь:		"SelectedPage",
 				Значение:				Компоненты.TabControl_Главный.Выбранная_Закладка
 			);
 
@@ -60,7 +60,7 @@ namespace Сейф.Формы
 
 			Настройки.Сохранить_Double
 			(
-				Относительный_Путь:		"TabPage_String_Secrets\\Splitter",
+				Относительный_Путь:		"String.Secrets.Splitter",
 				Значение:				Компоненты.TabPage_Строковые_Секреты.SplitContainer_Splitter
 			);
 
@@ -69,7 +69,7 @@ namespace Сейф.Формы
 
 			Настройки.Сохранить_Double
 			(
-				Относительный_Путь:		"TabPage_File_Secrets\\Splitter",
+				Относительный_Путь:		"File.Secrets.Splitter",
 				Значение:				Компоненты.TabPage_Файловые_Секреты.SplitContainer_Splitter
 			);
 		}
