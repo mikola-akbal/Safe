@@ -57,11 +57,11 @@ namespace Сейф.Формы
 
 
 				/// <summary>
-				/// Button "Выбор"
+				/// Button "Имя->Выбор"
 				/// </summary>
 				private
 				Button
-				Button_Выбор;
+				Button_Имя_Выбор;
 
 
 

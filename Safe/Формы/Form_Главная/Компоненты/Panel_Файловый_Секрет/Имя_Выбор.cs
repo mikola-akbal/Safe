@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.Drawing;
 using System.Windows.Forms;
 
@@ -26,31 +25,26 @@ namespace Сейф.Формы
 			{
 				private
 				void
-				Выбор()
+				Имя_Выбор()
 				{
 					var
-					Имена_Файловых_Секретов =
+					Словарь =
 					Сейф.Данные.Изменяемые.Получить_Имена_Файловых_Секретов();
-
-
-
-
-					if (Имена_Файловых_Секретов.Count == 0)
-					{
-						return;
-					}
 
 
 
 
 					var
 					Список =
-					new List<string>(Имена_Файловых_Секретов);
+					Словарь.Список_Наиболее_Частых(20);
 
 
 
 
-					Список.Sort();
+					if (Список.Count == 0)
+					{
+						return;
+					}
 
 
 
@@ -87,11 +81,11 @@ namespace Сейф.Формы
 
 					Контекстное_Меню.Show
 					(
-						control:	Button_Выбор,
+						control:	Button_Имя_Выбор,
 						position:	new Point
 										(
-											x: (-1) * Контекстное_Меню.Width + Button_Выбор.Width - 1,
-											y: Button_Выбор.Height
+											x: (-1) * Контекстное_Меню.Width + Button_Имя_Выбор.Width - 1,
+											y: Button_Имя_Выбор.Height
 										)
 					);
 				}

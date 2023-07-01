@@ -32,9 +32,9 @@ namespace Сейф.Формы
 
 
 
-					Button_Выбор.Left = Width - Button_Выбор.Width - 4;
+					Button_Имя_Выбор.Left = Width - Button_Имя_Выбор.Width - 4;
 
-					TextBox_Имя.Width = Button_Выбор.Left - TextBox_Имя.Left - 4;
+					TextBox_Имя.Width = Button_Имя_Выбор.Left - TextBox_Имя.Left - 4;
 
 					Button_Удалить.Left = Width - Button_Удалить.Width - 4;
 

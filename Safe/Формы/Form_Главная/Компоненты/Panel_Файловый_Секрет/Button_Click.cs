@@ -53,9 +53,9 @@ namespace Сейф.Формы
 
 				private
 				void
-				Button_Выбор_Click(object sender, EventArgs e)
+				Button_Имя_Выбор_Click(object sender, EventArgs e)
 				{
-					Выбор();
+					Имя_Выбор();
 				}
 			}
 		}

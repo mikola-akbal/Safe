@@ -35,7 +35,7 @@ namespace Сейф.Формы
 
 					TextBox_Имя = new TextBox();
 
-					Button_Выбор = new Button();
+					Button_Имя_Выбор = new Button();
 
 					Label_Имя_Файла = new Label();
 
@@ -115,22 +115,22 @@ namespace Сейф.Формы
 
 
 
-					Button_Выбор.Text = String.Empty;
+					Button_Имя_Выбор.Text = String.Empty;
 
-					Button_Выбор.Top = TextBox_Имя.Top - 1;
+					Button_Имя_Выбор.Top = TextBox_Имя.Top - 1;
 
-					Button_Выбор.Size =
+					Button_Имя_Выбор.Size =
 					new Size
 					(
 						width: 26,
 						height: 26
 					);
 
-					Button_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
+					Button_Имя_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
 
-					Button_Выбор.Click += new EventHandler(Button_Выбор_Click);
+					Button_Имя_Выбор.Click += new EventHandler(Button_Имя_Выбор_Click);
 
-					Button_Выбор.TabIndex = TabIndex++;
+					Button_Имя_Выбор.TabIndex = TabIndex++;
 
 
 
@@ -303,7 +303,7 @@ namespace Сейф.Формы
 
 					Controls.Add(TextBox_Имя);
 
-					Controls.Add(Button_Выбор);
+					Controls.Add(Button_Имя_Выбор);
 
 					Controls.Add(Label_Имя_Файла);
 
