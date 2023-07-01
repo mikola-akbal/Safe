@@ -141,6 +141,10 @@
       <SubType>Component</SubType>
     </Compile>
     <Compile Include="Пароль\Изменён.cs" />
+    <Compile Include="Словарь\Список_Наиболее_Частых.cs" />
+    <Compile Include="Словарь\Удалить.cs" />
+    <Compile Include="Словарь\Добавить.cs" />
+    <Compile Include="Словарь\Словарь.cs" />
     <Compile Include="Сущности\Генерирование_Пароля\Одинаковое.cs" />
     <Compile Include="Пароль\Пароль.cs" />
     <Compile Include="Данные\Данные.cs" />
