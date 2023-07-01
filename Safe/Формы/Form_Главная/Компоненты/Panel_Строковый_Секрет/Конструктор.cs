@@ -39,13 +39,13 @@ namespace Сейф.Формы
 
 					Label_Значение = new Label();
 
-					Button_Копировать = new Button();
+					Button_Значение_Копировать = new Button();
 
 					Button_Значение_Выбор = new Button();
 
 					TextBox_Значение = new TextBox();
 
-					Button_Видимость = new Button();
+					Button_Значение_Видимость = new Button();
 
 					Button_Генерирование_Пароля = new Button();
 
@@ -149,34 +149,34 @@ namespace Сейф.Формы
 
 
 
-					Button_Копировать.Text = String.Empty;
+					Button_Значение_Копировать.Text = String.Empty;
 
-					Button_Копировать.Location =
+					Button_Значение_Копировать.Location =
 					new Point
 					(
 						x: 4,
 						y: Label_Значение.Bottom - 4
 					);
 
-					Button_Копировать.Size =
+					Button_Значение_Копировать.Size =
 					new Size
 					(
 						width: 26,
 						height: 26
 					);
 
-					Button_Копировать.Image = Properties.Resources.Копировать_16;
+					Button_Значение_Копировать.Image = Properties.Resources.Копировать_16;
 
-					Button_Копировать.Click += new EventHandler(Button_Копировать_Click);
+					Button_Значение_Копировать.Click += new EventHandler(Button_Значение_Копировать_Click);
 
-					Button_Копировать.TabIndex = TabIndex++;
+					Button_Значение_Копировать.TabIndex = TabIndex++;
 
 
 
 
 					Button_Значение_Выбор.Text = String.Empty;
 
-					Button_Значение_Выбор.Top = Button_Копировать.Top;
+					Button_Значение_Выбор.Top = Button_Значение_Копировать.Top;
 
 					Button_Значение_Выбор.Size =
 					new Size
@@ -197,8 +197,8 @@ namespace Сейф.Формы
 					TextBox_Значение.Location =
 					new Point
 					(
-						x: Button_Копировать.Right + 4,
-						y: Button_Копировать.Top + 1
+						x: Button_Значение_Копировать.Right + 4,
+						y: Button_Значение_Копировать.Top + 1
 					);
 
 					TextBox_Значение.Multiline = true;
@@ -216,34 +216,34 @@ namespace Сейф.Формы
 
 
 
-					Button_Видимость.Text = String.Empty;
+					Button_Значение_Видимость.Text = String.Empty;
 
-					Button_Видимость.Size =
+					Button_Значение_Видимость.Size =
 					new Size
 					(
 						width: 26,
 						height: 26
 					);
 
-					Button_Видимость.Location =
+					Button_Значение_Видимость.Location =
 					new Point
 					(
-						x: Button_Копировать.Left,
-						y: TextBox_Значение.Bottom - Button_Видимость.Height + 1
+						x: Button_Значение_Копировать.Left,
+						y: TextBox_Значение.Bottom - Button_Значение_Видимость.Height + 1
 					);
 
-					Button_Видимость.Image = Properties.Resources.Глаз_16;
+					Button_Значение_Видимость.Image = Properties.Resources.Глаз_16;
 
-					Button_Видимость.Click += new EventHandler(Button_Видимость_Click);
+					Button_Значение_Видимость.Click += new EventHandler(Button_Значение_Видимость_Click);
 
-					Button_Видимость.TabIndex = TabIndex++;
+					Button_Значение_Видимость.TabIndex = TabIndex++;
 
 
 
 
 					Button_Генерирование_Пароля.Text = String.Empty;
 
-					Button_Генерирование_Пароля.Top = Button_Видимость.Top;
+					Button_Генерирование_Пароля.Top = Button_Значение_Видимость.Top;
 
 					Button_Генерирование_Пароля.Size =
 					new Size
@@ -303,13 +303,13 @@ namespace Сейф.Формы
 
 					Controls.Add(Label_Значение);
 
-					Controls.Add(Button_Копировать);
+					Controls.Add(Button_Значение_Копировать);
 
 					Controls.Add(Button_Значение_Выбор);
 
 					Controls.Add(TextBox_Значение);
 
-					Controls.Add(Button_Видимость);
+					Controls.Add(Button_Значение_Видимость);
 
 					Controls.Add(Button_Генерирование_Пароля);
 

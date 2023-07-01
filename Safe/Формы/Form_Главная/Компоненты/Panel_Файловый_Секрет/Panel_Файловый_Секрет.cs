@@ -57,7 +57,7 @@ namespace Сейф.Формы
 
 
 				/// <summary>
-				/// Button "Имя->Выбор"
+				/// Button "Имя.Выбор"
 				/// </summary>
 				private
 				Button

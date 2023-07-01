@@ -222,6 +222,12 @@
     <Compile Include="Формы\Form_Главная\Компоненты\Panel_Папка\Найти.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\Panel_Строковый_Секрет\Значение_Выбор.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\Panel_Строковый_Секрет\Имя_Выбор.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Формы\Form_Главная\Компоненты\TabPage_Основное\Найти.cs">
       <SubType>Form</SubType>
     </Compile>

@@ -57,7 +57,7 @@ namespace Сейф.Формы
 
 
 				/// <summary>
-				/// Button "Имя->Выбор"
+				/// Button "Имя.Выбор"
 				/// </summary>
 				private
 				Button
@@ -67,7 +67,7 @@ namespace Сейф.Формы
 
 
 				/// <summary>
-				/// Label "Значение строкового секрета"
+				/// Label "Значение Строкового Секрета"
 				/// </summary>
 				private
 				Label
@@ -77,17 +77,17 @@ namespace Сейф.Формы
 
 
 				/// <summary>
-				/// Button "Копировать"
+				/// Button "Значение.Копировать"
 				/// </summary>
 				private
 				Button
-				Button_Копировать;
+				Button_Значение_Копировать;
 
 
 
 
 				/// <summary>
-				/// Button "Значение->Выбор"
+				/// Button "Значение.Выбор"
 				/// </summary>
 				private
 				Button
@@ -107,17 +107,17 @@ namespace Сейф.Формы
 
 
 				/// <summary>
-				/// Button "Видимость"
+				/// Button "Значение.Видимость"
 				/// </summary>
 				private
 				Button
-				Button_Видимость;
+				Button_Значение_Видимость;
 
 
 
 
 				/// <summary>
-				/// Button "Генерирование пароля"
+				/// Button "Генерирование Пароля"
 				/// </summary>
 				private
 				Button
