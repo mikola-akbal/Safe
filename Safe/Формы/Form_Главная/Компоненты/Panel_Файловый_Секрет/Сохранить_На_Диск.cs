@@ -52,7 +52,7 @@ namespace Сейф.Формы
 
 
 
-					SaveFileDialog.Title = "Сохранение на диск";
+					SaveFileDialog.Title = "Сохранить на диск";
 
 					SaveFileDialog.FileName = Файловый_Секрет.Имя_Файла.Полная_Копия();
 

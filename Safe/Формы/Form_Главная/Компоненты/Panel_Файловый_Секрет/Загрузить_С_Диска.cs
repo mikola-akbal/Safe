@@ -35,7 +35,7 @@ namespace Сейф.Формы
 
 
 
-					OpenFileDialog.Title = "Загрузка с диска";
+					OpenFileDialog.Title = "Загрузить с диска";
 
 
 
