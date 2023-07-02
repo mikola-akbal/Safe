@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Windows.Forms;
 
 
 
@@ -37,6 +38,47 @@ namespace Сейф.Формы
 						throw
 						new
 						Exception($"Папка == null - так быть не должно. Id_Папки = {Id_Папки}.");
+					}
+
+
+
+
+					bool
+					Папка_Соответствует_Фильтру =
+					Папка.Соответствует_Фильтру(Form_Главная.Фильтр);
+
+
+
+
+					if (Папка_Соответствует_Фильтру == false)
+					{
+						if ((Parent is SplitterPanel) == false)
+						{
+							throw
+							new
+							Exception($"Родителем Panel_Папка должна быть SplitterPanel. Тип = {Parent.GetType().FullName}.");
+						}
+
+
+
+
+						var
+						SplitterPanel =
+						Parent as SplitterPanel;
+
+
+
+
+						SplitterPanel.SuspendLayout();
+
+						SplitterPanel.Controls.Clear();
+
+						SplitterPanel.ResumeLayout();
+
+
+
+
+						return;
 					}
 
 
