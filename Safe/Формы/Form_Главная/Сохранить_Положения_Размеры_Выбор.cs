@@ -16,21 +16,50 @@ namespace Сейф.Формы
 		void
 		Сохранить_Положения_Размеры_Выбор()
 		{
+			Int32?
+			Ширина = null;
+
+			Int32?
+			Высота = null;
+
+
+
+
 			if (WindowState == FormWindowState.Normal)
+			{
+				Ширина = Width;
+
+				Высота = Height;
+			}
+			else if (WindowState == FormWindowState.Minimized ||
+					 WindowState == FormWindowState.Maximized)
+			{
+				Ширина = RestoreBounds.Width;
+
+				Высота = RestoreBounds.Height;
+			}
+
+
+
+
+			if (Ширина != null)
 			{
 				Настройки.Сохранить_Int32
 				(
 					Относительный_Путь:		"Main.Width",
-					Значение:				Width
+					Значение:				(Int32)Ширина
 				);
+			}
 
 
 
 
+			if (Высота != null)
+			{
 				Настройки.Сохранить_Int32
 				(
 					Относительный_Путь:		"Main.Height",
-					Значение:				Height
+					Значение:				(Int32)Высота
 				);
 			}
 

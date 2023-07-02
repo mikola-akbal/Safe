@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Drawing;
 using System.Windows.Forms;
 using Утилиты;
 
@@ -18,7 +17,7 @@ namespace Сейф.Формы
 		Восстановить_Положения_Размеры_Выбор()
 		{
 			Int32?
-			Form_Главная_Width =
+			Ширина =
 			Настройки.Прочитать_Int32
 			(
 				Относительный_Путь: "Main.Width"
@@ -28,7 +27,7 @@ namespace Сейф.Формы
 
 
 			Int32?
-			Form_Главная_Height =
+			Высота =
 			Настройки.Прочитать_Int32
 			(
 				Относительный_Путь: "Main.Height"
@@ -89,38 +88,43 @@ namespace Сейф.Формы
 
 
 
-			if (Form_Главная_Width  != null &&
-				Form_Главная_Height != null)
+			if (Ширина  != null)
 			{
-				if (Form_Главная_Width < 0)
+				if (Ширина < 0)
 				{
-					Form_Главная_Width = 0;
+					Ширина = 0;
 				}
 
-				if (Form_Главная_Height < 0)
+				if (Ширина > Экран.WorkingArea.Width)
 				{
-					Form_Главная_Height = 0;
-				}
-
-				if (Form_Главная_Width > Экран.WorkingArea.Width)
-				{
-					Form_Главная_Width = Экран.WorkingArea.Width;
-				}
-
-				if (Form_Главная_Height > Экран.WorkingArea.Height)
-				{
-					Form_Главная_Height = Экран.WorkingArea.Height;
+					Ширина = Экран.WorkingArea.Width;
 				}
 
 
 
 
-				Size =
-				new Size
-				(
-					width:		(Int32)Form_Главная_Width,
-					height:		(Int32)Form_Главная_Height
-				);
+				Width = (Int32)Ширина;
+			}
+
+
+
+
+			if (Высота != null)
+			{
+				if (Высота < 0)
+				{
+					Высота = 0;
+				}
+
+				if (Высота > Экран.WorkingArea.Height)
+				{
+					Высота = Экран.WorkingArea.Height;
+				}
+
+
+
+
+				Height = (Int32)Высота;
 			}
 
 
@@ -131,16 +135,6 @@ namespace Сейф.Формы
 				SplitContainer_Главный.SplitterDistance =
 				(int)Math.Round((double)SplitContainer_Главный_Splitter * SplitContainer_Главный.Width);
 			}
-
-
-
-
-			CenterToScreen();
-
-
-
-
-			ResumeLayout();
 
 
 
@@ -168,6 +162,16 @@ namespace Сейф.Формы
 				Компоненты.TabPage_Файловые_Секреты.SplitContainer_Splitter =
 				(double)TabPage_Файловые_Секреты_SplitContainer_Splitter;
 			}
+
+
+
+
+			CenterToScreen();
+
+
+
+
+			ResumeLayout();
 		}
 	}
 }
