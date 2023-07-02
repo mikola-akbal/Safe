@@ -252,6 +252,15 @@
     <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Строковые_Секреты\TreeView_KeyUp.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Файловые_Секреты\TreeView_KeyUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Файловые_Секреты\TreeView_NodeMouseClick.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Файловые_Секреты\Имя_Последнего_Явно_Выбранного_Файлового_Секрета.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Формы\Form_Главная\Конструктор.cs">
       <SubType>Form</SubType>
     </Compile>
