@@ -99,7 +99,7 @@ namespace Сейф.Формы
 						{
 							throw
 							new
-							Exception($"Корневой_TreeNode может быть объектом класса TreeNode_Папка, ничем иным. Тип узла = {Корневой_TreeNode.GetType().FullName}.");
+							Exception($"Корневой_TreeNode может быть объектом класса TreeNode_Папка, ничем иным. Тип = {Корневой_TreeNode.GetType().FullName}.");
 						}
 
 

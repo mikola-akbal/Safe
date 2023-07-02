@@ -44,7 +44,7 @@ namespace Сейф.Формы
 					{
 						throw
 						new
-						Exception($"TreeNodeMouseClickEventArgs.Node может быть объектом класса TreeNode_Строковый_Секрет, ничем иным. Тип узла = {TreeNodeMouseClickEventArgs.Node.GetType().FullName}.");
+						Exception($"TreeNodeMouseClickEventArgs.Node может быть объектом класса TreeNode_Строковый_Секрет, ничем иным. Тип = {TreeNodeMouseClickEventArgs.Node.GetType().FullName}.");
 					}
 
 

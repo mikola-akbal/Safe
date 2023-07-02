@@ -38,14 +38,14 @@ namespace Сейф.Формы
 						{
 							throw
 							new
-							Exception($"Первый object может быть объектом класса TreeNode_Папка, ничем иным. Тип узла = {Первый.GetType().FullName}.");
+							Exception($"Первый object может быть объектом класса TreeNode_Папка, ничем иным. Тип = {Первый.GetType().FullName}.");
 						}
 
 						if ((Второй is TreeNode_Папка) == false)
 						{
 							throw
 							new
-							Exception($"Второй object может быть объектом класса TreeNode_Папка, ничем иным. Тип узла = {Второй.GetType().FullName}.");
+							Exception($"Второй object может быть объектом класса TreeNode_Папка, ничем иным. Тип = {Второй.GetType().FullName}.");
 						}
 
 

@@ -154,7 +154,7 @@ namespace Сейф.Формы
 						{
 							throw
 							new
-							Exception($"Вложенный_TreeNode может быть объектом класса TreeNode_Папка или TreeNode_Запись, ничем иным. Тип узла = {Вложенный_TreeNode.GetType().FullName}.");
+							Exception($"Вложенный_TreeNode может быть объектом класса TreeNode_Папка или TreeNode_Запись, ничем иным. Тип = {Вложенный_TreeNode.GetType().FullName}.");
 						}
 
 

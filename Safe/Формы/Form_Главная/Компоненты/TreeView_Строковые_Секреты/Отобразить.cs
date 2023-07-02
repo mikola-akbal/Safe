@@ -118,7 +118,7 @@ namespace Сейф.Формы
 						{
 							throw
 							new
-							Exception($"TreeNode может быть объектом класса TreeNode_Строковый_Секрет, ничем иным. Тип узла = {TreeNode.GetType().FullName}.");
+							Exception($"TreeNode может быть объектом класса TreeNode_Строковый_Секрет, ничем иным. Тип = {TreeNode.GetType().FullName}.");
 						}
 
 
@@ -195,7 +195,7 @@ namespace Сейф.Формы
 						{
 							throw
 							new
-							Exception($"TreeNode может быть объектом класса TreeNode_Строковый_Секрет, ничем иным. Тип узла = {TreeNode.GetType().FullName}.");
+							Exception($"TreeNode может быть объектом класса TreeNode_Строковый_Секрет, ничем иным. Тип = {TreeNode.GetType().FullName}.");
 						}
 					}
 				}
