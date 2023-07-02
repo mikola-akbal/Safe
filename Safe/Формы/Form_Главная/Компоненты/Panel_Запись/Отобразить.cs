@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Windows.Forms;
 
 
 
@@ -37,6 +38,47 @@ namespace Сейф.Формы
 						throw
 						new
 						Exception($"Запись == null - так быть не должно. Id_Записи = {Id_Записи}.");
+					}
+
+
+
+
+					var
+					Фильтрованная_Запись =
+					Запись.Фильтр(Form_Главная.Фильтр);
+
+
+
+
+					if (Фильтрованная_Запись == null)
+					{
+						if ((Parent is SplitterPanel) == false)
+						{
+							throw
+							new
+							Exception($"Родителем Panel_Запись должна быть SplitterPanel. Тип = {Parent.GetType().FullName}.");
+						}
+
+
+
+
+						var
+						SplitterPanel =
+						Parent as SplitterPanel;
+
+
+
+
+						SplitterPanel.SuspendLayout();
+
+						SplitterPanel.Controls.Clear();
+
+						SplitterPanel.ResumeLayout();
+
+
+
+
+						return;
 					}
 
 
