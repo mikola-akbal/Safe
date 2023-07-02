@@ -70,6 +70,15 @@ namespace Сейф.Формы
 
 					Dock = DockStyle.Fill;
 
+					AutoScroll = true;
+
+					AutoScrollMargin =
+					new Size
+					(
+						width: 0,
+						height: 5
+					);
+
 					SizeChanged += new EventHandler(Panel_SizeChanged);
 
 
