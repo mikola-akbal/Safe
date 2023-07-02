@@ -71,7 +71,7 @@ namespace Сейф.Формы
 					Строковый_Секрет.Имя.IndexOf
 					(
 						value:				"CVC",
-						comparisonType:		StringComparison.InvariantCulture
+						comparisonType:		StringComparison.InvariantCultureIgnoreCase
 					) >= 0;
 
 
