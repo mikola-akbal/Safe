@@ -52,6 +52,10 @@ namespace Сейф.Формы
 
 					AfterSelect += new TreeViewEventHandler(TreeView_AfterSelect);
 
+					NodeMouseClick += new TreeNodeMouseClickEventHandler(TreeView_NodeMouseClick);
+
+					KeyUp += new KeyEventHandler(TreeView_KeyUp);
+
 					TabIndex = 0;
 
 

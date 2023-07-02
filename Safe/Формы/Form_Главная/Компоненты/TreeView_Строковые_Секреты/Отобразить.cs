@@ -159,46 +159,43 @@ namespace Сейф.Формы
 
 
 
-					// Если выбранного TreeNode нет, выбираем TreeNode с именем как у последнего выбранного
+					// Выбираем TreeNode с именем как у последнего явно выбранного
 
-					if (SelectedNode == null)
+					foreach (var TreeNode in Nodes)
 					{
-						foreach (var TreeNode in Nodes)
+						if (TreeNode is TreeNode_Строковый_Секрет)
 						{
-							if (TreeNode is TreeNode_Строковый_Секрет)
+							var
+							TreeNode_Строкового_Секрета =
+							TreeNode as TreeNode_Строковый_Секрет;
+
+
+
+
+							int
+							Результат_Сравнения =
+							string.Compare
+							(
+								strA:			TreeNode_Строкового_Секрета.Text,
+								strB:			Имя_Последнего_Явно_Выбранного_Строкового_Секрета,
+								ignoreCase:		true
+							);
+
+
+
+
+							if (Результат_Сравнения == 0)
 							{
-								var
-								TreeNode_Строкового_Секрета =
-								TreeNode as TreeNode_Строковый_Секрет;
+								SelectedNode = TreeNode_Строкового_Секрета;
 
-
-
-
-								int
-								Результат_Сравнения =
-								string.Compare
-								(
-									strA:			TreeNode_Строкового_Секрета.Text,
-									strB:			Имя_Последнего_Выбранного_Строкового_Секрета,
-									ignoreCase:		true
-								);
-
-
-
-
-								if (Результат_Сравнения == 0)
-								{
-									SelectedNode = TreeNode_Строкового_Секрета;
-
-									break;
-								}
+								break;
 							}
-							else
-							{
-								throw
-								new
-								Exception($"TreeNode может быть объектом класса TreeNode_Строковый_Секрет, ничем иным. Тип узла = {TreeNode.GetType().FullName}.");
-							}
+						}
+						else
+						{
+							throw
+							new
+							Exception($"TreeNode может быть объектом класса TreeNode_Строковый_Секрет, ничем иным. Тип узла = {TreeNode.GetType().FullName}.");
 						}
 					}
 				}
