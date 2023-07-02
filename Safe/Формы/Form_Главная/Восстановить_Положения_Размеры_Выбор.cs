@@ -21,7 +21,7 @@ namespace Сейф.Формы
 			Form_Главная_Width =
 			Настройки.Прочитать_Int32
 			(
-				Относительный_Путь: "MainForm.Width"
+				Относительный_Путь: "Main.Width"
 			);
 
 
@@ -31,7 +31,7 @@ namespace Сейф.Формы
 			Form_Главная_Height =
 			Настройки.Прочитать_Int32
 			(
-				Относительный_Путь: "MainForm.Height"
+				Относительный_Путь: "Main.Height"
 			);
 
 
@@ -41,7 +41,7 @@ namespace Сейф.Формы
 			SplitContainer_Главный_Splitter =
 			Настройки.Прочитать_Double
 			(
-				Относительный_Путь: "MainSplitter"
+				Относительный_Путь: "Main.Splitter"
 			);
 
 
@@ -61,7 +61,7 @@ namespace Сейф.Формы
 			TabPage_Строковые_Секреты_SplitContainer_Splitter =
 			Настройки.Прочитать_Double
 			(
-				Относительный_Путь: "String.Secrets.Splitter"
+				Относительный_Путь: "StringSecrets.Splitter"
 			);
 
 
@@ -71,7 +71,7 @@ namespace Сейф.Формы
 			TabPage_Файловые_Секреты_SplitContainer_Splitter =
 			Настройки.Прочитать_Double
 			(
-				Относительный_Путь: "File.Secrets.Splitter"
+				Относительный_Путь: "FileSecrets.Splitter"
 			);
 
 
