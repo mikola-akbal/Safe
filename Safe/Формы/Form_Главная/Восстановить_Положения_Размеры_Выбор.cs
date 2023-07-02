@@ -133,7 +133,12 @@ namespace Сейф.Формы
 			if (SplitContainer_Главный_Splitter != null)
 			{
 				SplitContainer_Главный.SplitterDistance =
-				(int)Math.Round((double)SplitContainer_Главный_Splitter * SplitContainer_Главный.Width);
+				(int)
+				Math.Round
+				(
+					(double)SplitContainer_Главный_Splitter *
+					(double)SplitContainer_Главный.Width
+				);
 			}
 
 
@@ -150,7 +155,7 @@ namespace Сейф.Формы
 
 			if (TabPage_Строковые_Секреты_SplitContainer_Splitter != null)
 			{
-				Компоненты.TabPage_Строковые_Секреты.SplitContainer_Splitter =
+				Компоненты.TabPage_Строковые_Секреты.Splitter =
 				(double)TabPage_Строковые_Секреты_SplitContainer_Splitter;
 			}
 
@@ -159,7 +164,7 @@ namespace Сейф.Формы
 
 			if (TabPage_Файловые_Секреты_SplitContainer_Splitter != null)
 			{
-				Компоненты.TabPage_Файловые_Секреты.SplitContainer_Splitter =
+				Компоненты.TabPage_Файловые_Секреты.Splitter =
 				(double)TabPage_Файловые_Секреты_SplitContainer_Splitter;
 			}
 

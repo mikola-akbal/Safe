@@ -27,18 +27,24 @@ namespace Сейф.Формы
 				{
 					if (SplitContainer_Файловые_Секреты.Width > 0)
 					{
-						SplitContainer_Splitter =
-						(double)SplitContainer_Файловые_Секреты.SplitterDistance / (double)SplitContainer_Файловые_Секреты.Width;
+						Splitter =
+						(double)SplitContainer_Файловые_Секреты.SplitterDistance /
+						(double)SplitContainer_Файловые_Секреты.Width;
 					}
 				}
 
 
 
 
+				/// <summary>
+				/// Splitter в TabPage "Файловые секреты"
+				/// </summary>
 				public
 				static
 				double
-				SplitContainer_Splitter = 0.33;
+				Splitter
+				{ get; set; } =
+				0.33;
 			}
 		}
 	}

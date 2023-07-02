@@ -71,7 +71,8 @@ namespace Сейф.Формы
 				Настройки.Сохранить_Double
 				(
 					Относительный_Путь:		"Main.Splitter",
-					Значение:				(double)SplitContainer_Главный.SplitterDistance / (double)SplitContainer_Главный.Width
+					Значение:				(double)SplitContainer_Главный.SplitterDistance /
+											(double)SplitContainer_Главный.Width
 				);
 			}
 
@@ -90,7 +91,7 @@ namespace Сейф.Формы
 			Настройки.Сохранить_Double
 			(
 				Относительный_Путь:		"StringSecrets.Splitter",
-				Значение:				Компоненты.TabPage_Строковые_Секреты.SplitContainer_Splitter
+				Значение:				Компоненты.TabPage_Строковые_Секреты.Splitter
 			);
 
 
@@ -99,7 +100,7 @@ namespace Сейф.Формы
 			Настройки.Сохранить_Double
 			(
 				Относительный_Путь:		"FileSecrets.Splitter",
-				Значение:				Компоненты.TabPage_Файловые_Секреты.SplitContainer_Splitter
+				Значение:				Компоненты.TabPage_Файловые_Секреты.Splitter
 			);
 		}
 	}

@@ -25,16 +25,22 @@ namespace Сейф.Формы
 				void
 				TabControl_SelectedIndexChanged(object sender, EventArgs e)
 				{
-					Выбранная_Закладка = SelectedIndex;
+					Выбранная_Закладка =
+					SelectedIndex;
 				}
 
 
 
 
+				/// <summary>
+				/// Закладка, выбранная в TabControl "Секреты"
+				/// </summary>
 				public
 				static
 				int
-				Выбранная_Закладка = 0;
+				Выбранная_Закладка
+				{ get; set; } =
+				0;
 			}
 		}
 	}
