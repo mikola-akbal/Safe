@@ -34,7 +34,7 @@ namespace Сейф.Формы
 					{
 						throw
 						new
-						ArgumentNullException($"TreeViewEventArgs == null");
+						ArgumentNullException("TreeViewEventArgs == null");
 					}
 
 
@@ -51,8 +51,13 @@ namespace Сейф.Формы
 					{
 						throw
 						new
-						ArgumentNullException($"Выбранный_TreeNode == null");
+						ArgumentNullException("Выбранный_TreeNode == null");
 					}
+
+
+
+
+					Имя_Выбранного_Строкового_Секрета = Выбранный_TreeNode.Text;
 
 
 
@@ -109,6 +114,18 @@ namespace Сейф.Формы
 						Exception($"Выбранный_TreeNode может быть объектом класса TreeNode_Строковый_Секрет, ничем иным. Тип объекта = {Выбранный_TreeNode.GetType().FullName}.");
 					}
 				}
+
+
+
+
+				/// <summary>
+				/// Имя выбранного Строкового Секрета
+				/// </summary>
+				private
+				static
+				string
+				Имя_Выбранного_Строкового_Секрета =
+				String.Empty;
 			}
 		}
 	}
