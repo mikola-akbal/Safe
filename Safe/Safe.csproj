@@ -258,6 +258,9 @@
     <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Папки_И_Записи\TreeView_NodeMouseClick.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Строковые_Секреты\Выбрать_TreeNode_Если_Имя_Равно.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Строковые_Секреты\Имя_Последнего_Явно_Выбранного_Строкового_Секрета.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -271,6 +274,9 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Файловые_Секреты\TreeView_NodeMouseClick.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Файловые_Секреты\Выбрать_TreeNode_Если_Имя_Равно.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Файловые_Секреты\Имя_Последнего_Явно_Выбранного_Файлового_Секрета.cs">

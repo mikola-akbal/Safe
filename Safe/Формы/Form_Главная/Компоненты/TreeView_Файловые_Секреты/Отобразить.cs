@@ -171,45 +171,7 @@ namespace Сейф.Формы
 
 
 
-					// Выбираем TreeNode с именем как у последнего явно выбранного
-
-					foreach (var TreeNode in Nodes)
-					{
-						if (TreeNode is TreeNode_Файловый_Секрет)
-						{
-							var
-							TreeNode_Файлового_Секрета =
-							TreeNode as TreeNode_Файловый_Секрет;
-
-
-
-
-							int
-							Результат_Сравнения =
-							string.Compare
-							(
-								strA:			TreeNode_Файлового_Секрета.Text,
-								strB:			Имя_Последнего_Явно_Выбранного_Файлового_Секрета,
-								ignoreCase:		true
-							);
-
-
-
-
-							if (Результат_Сравнения == 0)
-							{
-								SelectedNode = TreeNode_Файлового_Секрета;
-
-								break;
-							}
-						}
-						else
-						{
-							throw
-							new
-							Exception($"TreeNode может быть объектом класса TreeNode_Файловый_Секрет, ничем иным. Тип = {TreeNode.GetType().FullName}.");
-						}
-					}
+					Выбрать_TreeNode_Если_Имя_Равно(Имя_Последнего_Явно_Выбранного_Файлового_Секрета);
 
 
 
