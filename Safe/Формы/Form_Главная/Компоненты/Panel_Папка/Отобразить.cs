@@ -84,9 +84,13 @@ namespace Сейф.Формы
 
 
 
+					SuspendLayout();
+
 					TextBox_Имя.Text = Папка.Имя.Полная_Копия();
 
 					TextBox_Комментарий.Text = Папка.Комментарий.Полная_Копия();
+
+					ResumeLayout();
 				}
 			}
 		}

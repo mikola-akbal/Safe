@@ -48,6 +48,11 @@ namespace Сейф.Формы
 
 
 
+					SuspendLayout();
+
+
+
+
 					TextBox_Имя.Text = Строковый_Секрет.Имя.Полная_Копия();
 
 					TextBox_Значение.Text = Строковый_Секрет.Значение.Полная_Копия();
@@ -93,6 +98,11 @@ namespace Сейф.Формы
 					{
 						Button_Генерирование_Пароля.Image = Properties.Resources.Серые_Нули_И_Единицы_16;
 					}
+
+
+
+
+					ResumeLayout();
 
 
 

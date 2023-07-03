@@ -51,10 +51,22 @@ namespace Сейф.Формы
 
 					if (Фильтрованная_Запись == null)
 					{
+						SuspendLayout();
+
 						Nodes.Clear();
+
+						ResumeLayout();
+
+
+
 
 						return;
 					}
+
+
+
+
+					SuspendLayout();
 
 
 
@@ -198,6 +210,11 @@ namespace Сейф.Формы
 							Exception($"TreeNode может быть объектом класса TreeNode_Строковый_Секрет, ничем иным. Тип = {TreeNode.GetType().FullName}.");
 						}
 					}
+
+
+
+
+					ResumeLayout();
 				}
 			}
 		}

@@ -29,7 +29,7 @@ namespace Сейф.Формы
 					{
 						throw
 						new
-						ArgumentNullException($"Фильтрованные_Данные == null");
+						ArgumentNullException("Фильтрованные_Данные == null");
 					}
 
 
