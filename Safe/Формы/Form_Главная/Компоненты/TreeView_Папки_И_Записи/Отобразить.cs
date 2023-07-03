@@ -189,6 +189,11 @@ namespace Сейф.Формы
 
 
 
+					Выбрать_TreeNode_Если_Id_Равен(Id_Последнего_Явно_Выбранного_TreeNode);
+
+
+
+
 					ResumeLayout();
 				}
 			}

@@ -243,6 +243,21 @@
     <Compile Include="Формы\Form_Главная\Компоненты\TabPage_Файловые_Секреты\SplitContainer_SplitterMoved.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\TreeNode_Папка\Выбрать_TreeNode_Если_Id_Равен.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Папки_И_Записи\Выбрать_TreeNode_Если_Id_Равен.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Папки_И_Записи\Id_Последнего_Явно_Выбранного_TreeNode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Папки_И_Записи\TreeView_KeyUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Папки_И_Записи\TreeView_NodeMouseClick.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Формы\Form_Главная\Компоненты\TreeView_Строковые_Секреты\Имя_Последнего_Явно_Выбранного_Строкового_Секрета.cs">
       <SubType>Form</SubType>
     </Compile>
