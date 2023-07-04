@@ -17,8 +17,6 @@ namespace Утилиты
 		/// <summary>
 		/// Записывает Сообщение в Журнал
 		/// </summary>
-		/// 
-		/// <param name="Сообщение">Сообщение</param>
 		public
 		static
 		void
