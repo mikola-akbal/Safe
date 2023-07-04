@@ -115,6 +115,9 @@ namespace Утилиты
 
 
 
+		/// <summary>
+		/// Максимальная длина Файла Журнала
+		/// </summary>
 		private
 		const
 		Int64
