@@ -6,17 +6,14 @@ using System.Windows.Forms;
 
 namespace Сейф.Формы
 {
+	/// <summary>
+	/// Form "Сообщение"
+	/// </summary>
 	public
 	partial
 	class
 	Form_Сообщение : Form
 	{
-		public
-		Form_Сообщение()
-		{
-			InitializeComponent();
 
-			Icon = Properties.Resources.Иконка_Приложения;
-		}
 	}
 }
