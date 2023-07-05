@@ -52,6 +52,17 @@ namespace Сейф.Формы
 
 					if (Папка_Соответствует_Фильтру == false)
 					{
+						// Panel_Папка ещё не добавлена в форму
+						// Этот вызов Отобразить() производится конструктором
+
+						if (Parent == null)
+						{
+							return;
+						}
+
+
+
+
 						if ((Parent is SplitterPanel) == false)
 						{
 							throw

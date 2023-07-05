@@ -52,6 +52,17 @@ namespace Сейф.Формы
 
 					if (Запись_Соответствует_Фильтру == false)
 					{
+						// Panel_Запись ещё не добавлена в форму
+						// Этот вызов Отобразить() производится конструктором
+
+						if (Parent == null)
+						{
+							return;
+						}
+
+
+
+
 						if ((Parent is SplitterPanel) == false)
 						{
 							throw
