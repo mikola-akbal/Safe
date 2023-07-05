@@ -748,6 +748,9 @@
     <Compile Include="Файл\Размер.cs" />
     <Compile Include="Файл\Версия_Major.cs" />
     <Compile Include="Формы\Form_Сообщение\Кнопки.cs" />
+    <Compile Include="Формы\Form_Сообщение\Установить_Положения_И_Размеры.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Формы\Form_Сообщение\Показать.cs">
       <SubType>Form</SubType>
     </Compile>

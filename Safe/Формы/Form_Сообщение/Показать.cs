@@ -47,19 +47,6 @@ namespace Сейф.Формы
 				String.Empty;
 			}
 
-			if
-			(
-				Кнопки != MessageBoxButtons.OK &&
-				Кнопки != MessageBoxButtons.OKCancel &&
-				Кнопки != MessageBoxButtons.YesNoCancel &&
-				Кнопки != MessageBoxButtons.YesNo
-			)
-			{
-				throw
-				new
-				ArgumentException($"Значение указанного параметра Кнопки не реализовано. Кнопки = {Кнопки}.");
-			}
-
 
 
 
@@ -75,17 +62,77 @@ namespace Сейф.Формы
 
 
 
+			Form_Сообщение.TextBox_Текст.Text = Текст;
+
+
+
+
 			Form_Сообщение.Text = Заголовок;
 
 
 
 
-			Form_Сообщение.Label_Текст.Text = Текст;
+			switch (Кнопки)
+			{
+				case Кнопки.OK:
+					{
+						Form_Сообщение.Button_OK.Visible = true;
+
+						break;
+					}
+
+				case Кнопки.OK_Отмена:
+					{
+						Form_Сообщение.Button_OK.Visible = true;
+
+						Form_Сообщение.Button_Отмена.Visible = true;
+
+						break;
+					}
+
+				case Кнопки.Да_Нет_Отмена:
+					{
+						Form_Сообщение.Button_Да.Visible = true;
+
+						Form_Сообщение.Button_Нет.Visible = true;
+
+						Form_Сообщение.Button_Отмена.Visible = true;
+
+						break;
+					}
+
+				default:
+					{
+						throw
+						new
+						ArgumentException($"Неизвестное значение параметра Кнопки. Кнопки = {Кнопки}.");
+					}
+			}
 
 
 
 
-			Form_Сообщение.PictureBox_Первый.Image = Properties.Resources.Загрузить_С_Диска_16;
+			if (Первая_Иконка != null)
+			{
+				Form_Сообщение.PictureBox_Первый.Visible = true;
+
+				Form_Сообщение.PictureBox_Первый.Image = Первая_Иконка;
+			}
+
+
+
+
+			if (Вторая_Иконка != null)
+			{
+				Form_Сообщение.PictureBox_Второй.Visible = true;
+
+				Form_Сообщение.PictureBox_Второй.Image = Вторая_Иконка;
+			}
+
+
+
+
+			Form_Сообщение.Установить_Положения_И_Размеры();
 
 
 
