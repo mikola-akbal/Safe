@@ -33,27 +33,6 @@ namespace Сейф
 
 				if (Файл.Существует == false)
 				{
-					var
-					Ответ =
-					MessageBox.Show
-					(
-						text:		"Файл Сейфа не обнаружен. Создать пустой Файл Сейфа с пустым паролем?",
-						caption:	"Вопрос",
-						buttons:	MessageBoxButtons.OKCancel,
-						icon:		MessageBoxIcon.Question
-					);
-
-
-
-
-					if (Ответ != DialogResult.OK)
-					{
-						return;
-					}
-
-
-
-
 					Файл.Создать();
 				}
 
