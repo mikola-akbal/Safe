@@ -33,8 +33,6 @@ namespace Сейф.Формы
 		{
 			InitializeComponent();
 
-			Icon = Properties.Resources.Иконка_Приложения;
-
 
 
 
@@ -48,22 +46,6 @@ namespace Сейф.Формы
 			{
 				Заголовок =
 				String.Empty;
-			}
-
-
-
-
-			if (Parent != null)
-			{
-				ShowInTaskbar = false;
-
-				StartPosition = FormStartPosition.CenterParent;
-			}
-			else
-			{
-				ShowInTaskbar = true;
-
-				StartPosition = FormStartPosition.CenterScreen;
 			}
 
 
@@ -122,6 +104,27 @@ namespace Сейф.Формы
 
 
 			SuspendLayout();
+
+
+
+
+			Icon = Properties.Resources.Иконка_Приложения;
+
+
+
+
+			if (Parent != null)
+			{
+				ShowInTaskbar = false;
+
+				StartPosition = FormStartPosition.CenterParent;
+			}
+			else
+			{
+				ShowInTaskbar = true;
+
+				StartPosition = FormStartPosition.CenterScreen;
+			}
 
 
 
@@ -267,6 +270,20 @@ namespace Сейф.Формы
 			if (Button_Отмена != null)
 			{
 				Controls.Add(Button_Отмена);
+			}
+
+
+
+
+			if (Button_Отмена != null)
+			{
+				ActiveControl =
+				Button_Отмена;
+			}
+			else if (Button_OK != null)
+			{
+				ActiveControl =
+				Button_OK;
 			}
 
 

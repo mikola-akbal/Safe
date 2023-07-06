@@ -41,7 +41,6 @@
 			this.MaximizeBox = false;
 			this.MinimizeBox = false;
 			this.Name = "Form_Сообщение";
-			this.ShowIcon = false;
 			this.ResumeLayout(false);
 
 		}

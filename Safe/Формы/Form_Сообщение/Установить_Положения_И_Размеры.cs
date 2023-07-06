@@ -113,7 +113,7 @@ namespace Сейф.Формы
 				TextBox_Текст.Width = Размер_Однострочного_Текста.Width;
 			}
 
-			TextBox_Текст.Width += SystemInformation.VerticalScrollBarWidth + 5;
+			TextBox_Текст.Width += SystemInformation.VerticalScrollBarWidth + 4;
 
 
 
@@ -252,7 +252,7 @@ namespace Сейф.Формы
 
 				int
 				Свободное_Пространство =
-				Width - Button_OK.Width;
+				ClientSize.Width - Button_OK.Width;
 
 
 
@@ -293,7 +293,7 @@ namespace Сейф.Формы
 
 				int
 				Свободное_Пространство =
-				Width - Button_OK.Width - Button_Отмена.Width;
+				ClientSize.Width - Button_OK.Width - Button_Отмена.Width;
 
 
 
@@ -347,7 +347,7 @@ namespace Сейф.Формы
 
 				int
 				Свободное_Пространство =
-				Width - Button_Да.Width - Button_Нет.Width - Button_Отмена.Width;
+				ClientSize.Width - Button_Да.Width - Button_Нет.Width - Button_Отмена.Width;
 
 
 
