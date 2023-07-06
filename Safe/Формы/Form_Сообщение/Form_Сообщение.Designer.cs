@@ -42,8 +42,6 @@
 			this.MinimizeBox = false;
 			this.Name = "Form_Сообщение";
 			this.ShowIcon = false;
-			this.ShowInTaskbar = false;
-			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
 			this.ResumeLayout(false);
 
 		}

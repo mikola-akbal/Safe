@@ -53,6 +53,22 @@ namespace Сейф.Формы
 
 
 
+			if (Parent != null)
+			{
+				ShowInTaskbar = false;
+
+				StartPosition = FormStartPosition.CenterParent;
+			}
+			else
+			{
+				ShowInTaskbar = true;
+
+				StartPosition = FormStartPosition.CenterScreen;
+			}
+
+
+
+
 			if (Первая_Иконка != null)
 			{
 				PictureBox_Первый = new PictureBox();

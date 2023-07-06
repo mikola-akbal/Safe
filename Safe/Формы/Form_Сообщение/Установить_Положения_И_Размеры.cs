@@ -113,7 +113,7 @@ namespace Сейф.Формы
 				TextBox_Текст.Width = Размер_Однострочного_Текста.Width;
 			}
 
-			TextBox_Текст.Width += 5;
+			TextBox_Текст.Width += SystemInformation.VerticalScrollBarWidth + 5;
 
 
 
@@ -192,8 +192,12 @@ namespace Сейф.Формы
 
 
 
-			Width =
-			TextBox_Текст.Right + 12;
+			ClientSize =
+			new Size
+			(
+				width:		TextBox_Текст.Right + 12,
+				height:		ClientSize.Height
+			);
 
 
 
@@ -201,25 +205,25 @@ namespace Сейф.Формы
 			if (Button_OK != null)
 			{
 				Button_OK.Top =
-				TextBox_Текст.Bottom + 12;
+				TextBox_Текст.Bottom + 11;
 			}
 
 			if (Button_Да != null)
 			{
 				Button_Да.Top =
-				TextBox_Текст.Bottom + 12;
+				TextBox_Текст.Bottom + 11;
 			}
 
 			if (Button_Нет != null)
 			{
 				Button_Нет.Top =
-				TextBox_Текст.Bottom + 12;
+				TextBox_Текст.Bottom + 11;
 			}
 
 			if (Button_Отмена != null)
 			{
 				Button_Отмена.Top =
-				TextBox_Текст.Bottom + 12;
+				TextBox_Текст.Bottom + 11;
 			}
 
 
@@ -233,9 +237,14 @@ namespace Сейф.Формы
 				Button_Отмена == null
 			)
 			{
-				if (Width < 12 + Button_OK.Width + 12)
+				if (ClientSize.Width < 12 + Button_OK.Width + 12)
 				{
-					Width = 12 + Button_OK.Width + 12;
+					ClientSize =
+					new Size
+					(
+						width:		12 + Button_OK.Width + 12,
+						height:		ClientSize.Height
+					);
 				}
 
 
@@ -254,8 +263,12 @@ namespace Сейф.Формы
 
 
 
-				Height =
-				Button_OK.Bottom + 12;
+				ClientSize =
+				new Size
+				(
+					width:		ClientSize.Width,
+					height:		Button_OK.Bottom + 11
+				);
 			}
 			else if
 			(
@@ -265,9 +278,14 @@ namespace Сейф.Формы
 				Button_Отмена != null
 			)
 			{
-				if (Width < 12 + Button_OK.Width + 12 + Button_Отмена.Width + 12)
+				if (ClientSize.Width < 12 + Button_OK.Width + 12 + Button_Отмена.Width + 12)
 				{
-					Width = 12 + Button_OK.Width + 12 + Button_Отмена.Width + 12;
+					ClientSize =
+					new Size
+					(
+						width:		12 + Button_OK.Width + 12 + Button_Отмена.Width + 12,
+						height:		ClientSize.Height
+					);
 				}
 
 
@@ -299,8 +317,12 @@ namespace Сейф.Формы
 
 
 
-				Height =
-				Button_OK.Bottom + 12;
+				ClientSize =
+				new Size
+				(
+					width:		ClientSize.Width,
+					height:		Button_OK.Bottom + 11
+				);
 			}
 			else if
 			(
@@ -310,9 +332,14 @@ namespace Сейф.Формы
 				Button_Отмена != null
 			)
 			{
-				if (Width < 12 + Button_Да.Width + 12 + Button_Нет.Width + 12 + Button_Отмена.Width + 12)
+				if (ClientSize.Width < 12 + Button_Да.Width + 12 + Button_Нет.Width + 12 + Button_Отмена.Width + 12)
 				{
-					Width = 12 + Button_Да.Width + 12 + Button_Нет.Width + 12 + Button_Отмена.Width + 12;
+					ClientSize =
+					new Size
+					(
+						width:		12 + Button_Да.Width + 12 + Button_Нет.Width + 12 + Button_Отмена.Width + 12,
+						height:		ClientSize.Height
+					);
 				}
 
 
@@ -350,8 +377,12 @@ namespace Сейф.Формы
 
 
 
-				Height =
-				Button_Да.Bottom + 12;
+				ClientSize =
+				new Size
+				(
+					width:		ClientSize.Width,
+					height:		Button_Да.Bottom + 11
+				);
 			}
 			else
 			{
