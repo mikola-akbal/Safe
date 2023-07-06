@@ -133,6 +133,8 @@ namespace Сейф.Формы
 						height: 26
 					);
 
+					Button_Имя_Выбор.UseVisualStyleBackColor = true;
+
 					Button_Имя_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
 
 					Button_Имя_Выбор.Click += new EventHandler(Button_Имя_Выбор_Click);
@@ -174,6 +176,8 @@ namespace Сейф.Формы
 						height: 26
 					);
 
+					Button_Значение_Копировать.UseVisualStyleBackColor = true;
+
 					Button_Значение_Копировать.Image = Properties.Resources.Копировать_16;
 
 					Button_Значение_Копировать.Click += new EventHandler(Button_Значение_Копировать_Click);
@@ -193,6 +197,8 @@ namespace Сейф.Формы
 						width: 26,
 						height: 26
 					);
+
+					Button_Значение_Выбор.UseVisualStyleBackColor = true;
 
 					Button_Значение_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
 
@@ -241,6 +247,8 @@ namespace Сейф.Формы
 						y: TextBox_Значение.Bottom - Button_Значение_Видимость.Height + 1
 					);
 
+					Button_Значение_Видимость.UseVisualStyleBackColor = true;
+
 					Button_Значение_Видимость.Image = Properties.Resources.Глаз_16;
 
 					Button_Значение_Видимость.Click += new EventHandler(Button_Значение_Видимость_Click);
@@ -260,6 +268,8 @@ namespace Сейф.Формы
 						width: 26,
 						height: 26
 					);
+
+					Button_Генерирование_Пароля.UseVisualStyleBackColor = true;
 
 					Button_Генерирование_Пароля.Click += new EventHandler(Button_Генерирование_Пароля_Click);
 

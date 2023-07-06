@@ -135,6 +135,8 @@ namespace Сейф.Формы
 						height: 26
 					);
 
+					Button_Имя_Выбор.UseVisualStyleBackColor = true;
+
 					Button_Имя_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
 
 					Button_Имя_Выбор.Click += new EventHandler(Button_Имя_Выбор_Click);
@@ -176,6 +178,8 @@ namespace Сейф.Формы
 						height: 26
 					);
 
+					Button_Сохранить_На_Диск.UseVisualStyleBackColor = true;
+
 					Button_Сохранить_На_Диск.Image = Properties.Resources.Сохранить_На_Диск_16;
 
 					Button_Сохранить_На_Диск.Click += new EventHandler(Button_Сохранить_На_Диск_Click);
@@ -214,6 +218,8 @@ namespace Сейф.Формы
 
 					Button_Загрузить_С_Диска.Top = Button_Сохранить_На_Диск.Top;
 
+					Button_Загрузить_С_Диска.UseVisualStyleBackColor = true;
+
 					Button_Загрузить_С_Диска.Image = Properties.Resources.Загрузить_С_Диска_16;
 
 					Button_Загрузить_С_Диска.Click += new EventHandler(Button_Загрузить_С_Диска_Click);
@@ -233,6 +239,8 @@ namespace Сейф.Формы
 						width: 26,
 						height: 26
 					);
+
+					Button_Удалить.UseVisualStyleBackColor = true;
 
 					Button_Удалить.Image = Properties.Resources.Удалить_16;
 
