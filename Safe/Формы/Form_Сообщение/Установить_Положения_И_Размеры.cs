@@ -335,7 +335,7 @@ namespace Сейф.Формы
 				Button_Отмена == null
 			)
 			{
-				if (ClientSize.Width < 11 + Button_OK.Width + 11)
+				if (Ширина < 11 + Button_OK.Width + 11)
 				{
 					Ширина = 11 + Button_OK.Width + 11;
 				}
@@ -348,9 +348,9 @@ namespace Сейф.Формы
 				Button_Отмена != null
 			)
 			{
-				if (ClientSize.Width < 11 + Button_OK.Width + 11 + Button_Отмена.Width + 11)
+				if (Ширина < 11 + Button_OK.Width + 10 + Button_Отмена.Width + 11)
 				{
-					Ширина = 11 + Button_OK.Width + 11 + Button_Отмена.Width + 11;
+					Ширина = 11 + Button_OK.Width + 10 + Button_Отмена.Width + 11;
 				}
 			}
 			else if
@@ -361,9 +361,9 @@ namespace Сейф.Формы
 				Button_Отмена != null
 			)
 			{
-				if (ClientSize.Width < 11 + Button_Да.Width + 11 + Button_Нет.Width + 11 + Button_Отмена.Width + 11)
+				if (Ширина < 11 + Button_Да.Width + 10 + Button_Нет.Width + 10 + Button_Отмена.Width + 11)
 				{
-					Ширина = 11 + Button_Да.Width + 11 + Button_Нет.Width + 11 + Button_Отмена.Width + 11;
+					Ширина = 11 + Button_Да.Width + 10 + Button_Нет.Width + 10 + Button_Отмена.Width + 11;
 				}
 			}
 			else
@@ -459,7 +459,7 @@ namespace Сейф.Формы
 
 
 				Button_OK.Left =
-				Интервал;
+				Интервал + 1;
 
 
 
@@ -490,7 +490,7 @@ namespace Сейф.Формы
 
 
 				Button_Да.Left =
-				Интервал;
+				Интервал + 1;
 
 
 
