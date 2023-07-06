@@ -63,6 +63,16 @@ namespace Сейф.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Вопрос_58 {
+            get {
+                object obj = ResourceManager.GetObject("Вопрос_58", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Глаз_16 {
             get {
                 object obj = ResourceManager.GetObject("Глаз_16", resourceCulture);
@@ -226,6 +236,16 @@ namespace Сейф.Properties {
         internal static System.Drawing.Bitmap Сохранить_16 {
             get {
                 object obj = ResourceManager.GetObject("Сохранить_16", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Сохранить_58 {
+            get {
+                object obj = ResourceManager.GetObject("Сохранить_58", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
