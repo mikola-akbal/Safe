@@ -16,14 +16,20 @@ namespace Сейф.Формы
 		void
 		Установить_Положения_И_Размеры()
 		{
-			PictureBox_Первый.Top =
-			PictureBox_Второй.Top =
-			12;
+			if (PictureBox_Первый != null)
+			{
+				PictureBox_Первый.Top = 12;
+			}
+
+			if (PictureBox_Второй != null)
+			{
+				PictureBox_Второй.Top = 12;
+			}
 
 
 
 
-			if (PictureBox_Первый.Visible == true)
+			if (PictureBox_Первый != null)
 			{
 				PictureBox_Первый.Left = 12;
 
@@ -37,9 +43,9 @@ namespace Сейф.Формы
 
 
 
-			if (PictureBox_Второй.Visible == true)
+			if (PictureBox_Второй != null)
 			{
-				if (PictureBox_Первый.Visible == true)
+				if (PictureBox_Первый != null)
 				{
 					PictureBox_Второй.Left =
 					PictureBox_Первый.Right + 12;
@@ -65,12 +71,12 @@ namespace Сейф.Формы
 
 
 
-			if (PictureBox_Второй.Visible == true)
+			if (PictureBox_Второй != null)
 			{
 				TextBox_Текст.Left =
 				PictureBox_Второй.Right + 12;
 			}
-			else if (PictureBox_Первый.Visible == true)
+			else if (PictureBox_Первый != null)
 			{
 				TextBox_Текст.Left =
 				PictureBox_Первый.Right + 12;
@@ -148,8 +154,8 @@ namespace Сейф.Формы
 
 			if
 			(
-				PictureBox_Первый.Visible == true ||
-				PictureBox_Второй.Visible == true
+				PictureBox_Первый != null ||
+				PictureBox_Второй != null
 			)
 			{
 				int
@@ -158,13 +164,13 @@ namespace Сейф.Формы
 
 
 
-				if (PictureBox_Первый.Visible == true)
+				if (PictureBox_Первый != null)
 				{
 					Bottom =
 					PictureBox_Первый.Bottom;
 				}
 
-				if (PictureBox_Второй.Visible == true)
+				if (PictureBox_Второй != null)
 				{
 					if (PictureBox_Второй.Bottom > Bottom)
 					{
@@ -192,21 +198,39 @@ namespace Сейф.Формы
 
 
 
-			Button_OK.Top =
-			Button_Да.Top =
-			Button_Нет.Top =
-			Button_Отмена.Top =
-			TextBox_Текст.Bottom + 12;
+			if (Button_OK != null)
+			{
+				Button_OK.Top =
+				TextBox_Текст.Bottom + 12;
+			}
+
+			if (Button_Да != null)
+			{
+				Button_Да.Top =
+				TextBox_Текст.Bottom + 12;
+			}
+
+			if (Button_Нет != null)
+			{
+				Button_Нет.Top =
+				TextBox_Текст.Bottom + 12;
+			}
+
+			if (Button_Отмена != null)
+			{
+				Button_Отмена.Top =
+				TextBox_Текст.Bottom + 12;
+			}
 
 
 
 
 			if
 			(
-				Button_OK.Visible     == true &&
-				Button_Да.Visible     == false &&
-				Button_Нет.Visible    == false &&
-				Button_Отмена.Visible == false
+				Button_OK     != null &&
+				Button_Да     == null &&
+				Button_Нет    == null &&
+				Button_Отмена == null
 			)
 			{
 				if (Width < 12 + Button_OK.Width + 12)
@@ -226,13 +250,19 @@ namespace Сейф.Формы
 
 				Button_OK.Left =
 				Свободное_Пространство / 2;
+
+
+
+
+				Height =
+				Button_OK.Bottom + 12;
 			}
 			else if
 			(
-				Button_OK.Visible     == true &&
-				Button_Да.Visible     == false &&
-				Button_Нет.Visible    == false &&
-				Button_Отмена.Visible == true
+				Button_OK     != null &&
+				Button_Да     == null &&
+				Button_Нет    == null &&
+				Button_Отмена != null
 			)
 			{
 				if (Width < 12 + Button_OK.Width + 12 + Button_Отмена.Width + 12)
@@ -265,13 +295,19 @@ namespace Сейф.Формы
 
 				Button_Отмена.Left =
 				Button_OK.Right + Интервал;
+
+
+
+
+				Height =
+				Button_OK.Bottom + 12;
 			}
 			else if
 			(
-				Button_OK.Visible     == false &&
-				Button_Да.Visible     == true &&
-				Button_Нет.Visible    == true &&
-				Button_Отмена.Visible == true
+				Button_OK     == null &&
+				Button_Да     != null &&
+				Button_Нет    != null &&
+				Button_Отмена != null
 			)
 			{
 				if (Width < 12 + Button_Да.Width + 12 + Button_Нет.Width + 12 + Button_Отмена.Width + 12)
@@ -310,16 +346,22 @@ namespace Сейф.Формы
 
 				Button_Отмена.Left =
 				Button_Нет.Right + Интервал;
+
+
+
+
+				Height =
+				Button_Да.Bottom + 12;
 			}
 			else
 			{
 				string
 				Сообщение =
 				"Неизвестная комбинация кнопок:\r\n" +
-				$"Button_OK.Visible = {Button_OK.Visible}\r\n" +
-				$"Button_Да.Visible = {Button_Да.Visible}\r\n" +
-				$"Button_Нет.Visible = {Button_Нет.Visible}\r\n" +
-				$"Button_Отмена.Visible = {Button_Отмена.Visible}\r\n";
+				$"Button_OK = {Button_OK != null}\r\n" +
+				$"Button_Да = {Button_Да != null}\r\n" +
+				$"Button_Нет = {Button_Нет != null}\r\n" +
+				$"Button_Отмена = {Button_Отмена != null}\r\n";
 
 
 
@@ -328,12 +370,6 @@ namespace Сейф.Формы
 				new
 				Exception(Сообщение);
 			}
-
-
-
-
-			Height =
-			Button_OK.Bottom + 12;
 		}
 	}
 }
