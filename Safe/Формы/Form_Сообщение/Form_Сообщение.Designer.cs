@@ -51,7 +51,7 @@
 			// 
 			// Button_Отмена
 			// 
-			this.Button_Отмена.Location = new System.Drawing.Point(158, 132);
+			this.Button_Отмена.Location = new System.Drawing.Point(453, 132);
 			this.Button_Отмена.Name = "Button_Отмена";
 			this.Button_Отмена.Size = new System.Drawing.Size(140, 36);
 			this.Button_Отмена.TabIndex = 1;
@@ -61,7 +61,7 @@
 			// 
 			// Button_Да
 			// 
-			this.Button_Да.Location = new System.Drawing.Point(304, 132);
+			this.Button_Да.Location = new System.Drawing.Point(158, 132);
 			this.Button_Да.Name = "Button_Да";
 			this.Button_Да.Size = new System.Drawing.Size(140, 36);
 			this.Button_Да.TabIndex = 2;
@@ -71,7 +71,7 @@
 			// 
 			// Button_Нет
 			// 
-			this.Button_Нет.Location = new System.Drawing.Point(453, 132);
+			this.Button_Нет.Location = new System.Drawing.Point(307, 132);
 			this.Button_Нет.Name = "Button_Нет";
 			this.Button_Нет.Size = new System.Drawing.Size(140, 36);
 			this.Button_Нет.TabIndex = 3;
@@ -104,7 +104,7 @@
 			this.TextBox_Текст.Name = "TextBox_Текст";
 			this.TextBox_Текст.ReadOnly = true;
 			this.TextBox_Текст.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-			this.TextBox_Текст.Size = new System.Drawing.Size(435, 97);
+			this.TextBox_Текст.Size = new System.Drawing.Size(441, 97);
 			this.TextBox_Текст.TabIndex = 7;
 			this.TextBox_Текст.Text = "Сообщение ывпфыафывафыва прапоапроап уцкецуке апрвапрвапр цукйцук ячсмячсм митмт " +
     "ьтитьить тьбитьбить блоролрп";
