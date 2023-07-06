@@ -169,22 +169,9 @@ namespace Сейф.Формы
 
 
 
-			var
-			Размер_Кнопок =
-			new Size
-			(
-				width:		140,
-				height:		36
-			);
-
-
-
-
 			if (Button_OK != null)
 			{
 				Button_OK.Text = "OK";
-
-				Button_OK.Size = Размер_Кнопок;
 
 				Button_OK.Click += new EventHandler(Button_OK_Click);
 
@@ -197,8 +184,6 @@ namespace Сейф.Формы
 			{
 				Button_Да.Text = "Да";
 
-				Button_Да.Size = Размер_Кнопок;
-
 				Button_Да.Click += new EventHandler(Button_Да_Click);
 
 				Button_Да.UseVisualStyleBackColor = true;
@@ -210,8 +195,6 @@ namespace Сейф.Формы
 			{
 				Button_Нет.Text = "Нет";
 
-				Button_Нет.Size = Размер_Кнопок;
-
 				Button_Нет.Click += new EventHandler(Button_Нет_Click);
 
 				Button_Нет.UseVisualStyleBackColor = true;
@@ -222,8 +205,6 @@ namespace Сейф.Формы
 			if (Button_Отмена != null)
 			{
 				Button_Отмена.Text = "Отмена";
-
-				Button_Отмена.Size = Размер_Кнопок;
 
 				Button_Отмена.Click += new EventHandler(Button_Отмена_Click);
 
