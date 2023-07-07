@@ -33,12 +33,12 @@ namespace Сейф.Формы
 			}
 			catch (CryptographicException Криптографическое_Исключение)
 			{
-				MessageBox.Show
+				Form_Сообщение.Показать
 				(
-					text:		Криптографическое_Исключение.Message + "\r\n\r\nНеправильный пароль?",
-					caption:	"Криптографическое исключение",
-					buttons:	MessageBoxButtons.OK,
-					icon:		MessageBoxIcon.Error
+					Текст:			Криптографическое_Исключение.Message + "\r\n\r\nНеправильный пароль?",
+					Заголовок:		"Криптографическое исключение",
+					Кнопки:			Кнопки.OK,
+					Иконка:			Properties.Resources.Ошибка_58
 				);
 
 
