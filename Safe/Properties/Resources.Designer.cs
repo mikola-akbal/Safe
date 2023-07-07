@@ -333,6 +333,16 @@ namespace Сейф.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Удалить_Папку_58 {
+            get {
+                object obj = ResourceManager.GetObject("Удалить_Папку_58", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Файловый_Секрет_16 {
             get {
                 object obj = ResourceManager.GetObject("Файловый_Секрет_16", resourceCulture);

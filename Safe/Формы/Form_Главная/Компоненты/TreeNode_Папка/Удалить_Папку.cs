@@ -27,12 +27,13 @@ namespace Сейф.Формы
 				{
 					var
 					Ответ =
-					MessageBox.Show
+					Form_Сообщение.Показать
 					(
-						text:		$"Удалить Папку \"{Text}\"?",
-						caption:	"Подтверждение",
-						buttons:	MessageBoxButtons.OKCancel,
-						icon:		MessageBoxIcon.Question
+						Текст:				$"Удалить Папку \"{Text}\"?",
+						Заголовок:			"Подтверждение",
+						Кнопки:				Кнопки.OK_Отмена,
+						Первая_Иконка:		Properties.Resources.Удалить_Папку_58,
+						Вторая_Иконка:		Properties.Resources.Вопрос_58
 					);
 
 
