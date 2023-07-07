@@ -27,12 +27,13 @@ namespace Сейф.Формы
 				{
 					var
 					Ответ =
-					MessageBox.Show
+					Form_Сообщение.Показать
 					(
-						text:		$"Удалить Файловый Секрет \"{Text}\"?",
-						caption:	"Подтверждение",
-						buttons:	MessageBoxButtons.OKCancel,
-						icon:		MessageBoxIcon.Question
+						Текст:				$"Удалить Файловый Секрет \"{Text}\"?",
+						Заголовок:			"Подтверждение",
+						Кнопки:				Кнопки.OK_Отмена,
+						Первая_Иконка:		Properties.Resources.Удалить_Файловый_Секрет_58,
+						Вторая_Иконка:		Properties.Resources.Вопрос_58
 					);
 
 
