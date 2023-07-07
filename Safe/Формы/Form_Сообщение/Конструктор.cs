@@ -164,6 +164,8 @@ namespace Сейф.Формы
 
 			TextBox_Текст.ScrollBars = ScrollBars.Vertical;
 
+			TextBox_Текст.Font = Font; // Для правильного вычисления размера TextBox
+
 			TextBox_Текст.TabIndex = TabIndex++;
 
 

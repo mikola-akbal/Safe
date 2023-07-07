@@ -147,7 +147,7 @@ namespace Сейф.Формы
 
 		private
 		void
-		Установить_Положение_И_Размер_TextBox()
+		Установить_Положение_TextBox()
 		{
 			TextBox_Текст.Top =
 			12;
@@ -169,10 +169,15 @@ namespace Сейф.Формы
 			{
 				TextBox_Текст.Left = 12;
 			}
+		}
 
 
 
 
+		private
+		void
+		Установить_Размер_TextBox()
+		{
 			var
 			Размер_Однострочного_Текста =
 			TextRenderer.MeasureText
@@ -197,7 +202,7 @@ namespace Сейф.Формы
 				TextBox_Текст.Width = Размер_Однострочного_Текста.Width;
 			}
 
-			TextBox_Текст.Width += SystemInformation.VerticalScrollBarWidth + 4;
+			TextBox_Текст.Width += 2 * SystemInformation.VerticalScrollBarWidth;
 
 
 
@@ -212,7 +217,7 @@ namespace Сейф.Формы
 
 
 				TextBox_Текст.Height =
-				Положение_Последнего_Символа.Y + TextBox_Текст.PreferredHeight + 4;
+				Положение_Последнего_Символа.Y + TextBox_Текст.PreferredHeight - 1;
 			}
 			else
 			{
@@ -585,7 +590,9 @@ namespace Сейф.Формы
 		{
 			Установить_Положения_И_Размеры_PictureBox();
 
-			Установить_Положение_И_Размер_TextBox();
+			Установить_Положение_TextBox();
+
+			Установить_Размер_TextBox();
 
 			Установить_Размеры_Button();
 
