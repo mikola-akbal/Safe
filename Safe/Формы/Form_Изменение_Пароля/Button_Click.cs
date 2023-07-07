@@ -17,13 +17,16 @@ namespace Сейф.Формы
 		{
 			if (TextBox_Текущий_Пароль.Text != Сейф.Пароль.Изменяемый)
 			{
-				MessageBox.Show
+				Form_Сообщение.Показать
 				(
-					text:		"Неправильный текущий пароль",
-					caption:	"Ошибка",
-					buttons:	MessageBoxButtons.OK,
-					icon:		MessageBoxIcon.Error
+					Текст:			"Неправильный текущий пароль",
+					Заголовок:		"Ошибка",
+					Кнопки:			Кнопки.OK,
+					Иконка:			Properties.Resources.Ошибка_58
 				);
+
+
+
 
 				return;
 			}
@@ -33,13 +36,16 @@ namespace Сейф.Формы
 
 			if (TextBox_Подтверждение.Text != TextBox_Новый_Пароль.Text)
 			{
-				MessageBox.Show
+				Form_Сообщение.Показать
 				(
-					text:		"Новый пароль и подтверждение не совпадают",
-					caption:	"Ошибка",
-					buttons:	MessageBoxButtons.OK,
-					icon:		MessageBoxIcon.Error
+					Текст:			"Новый пароль и подтверждение не совпадают",
+					Заголовок:		"Ошибка",
+					Кнопки:			Кнопки.OK,
+					Иконка:			Properties.Resources.Ошибка_58
 				);
+
+
+
 
 				return;
 			}
@@ -49,13 +55,16 @@ namespace Сейф.Формы
 
 			if (TextBox_Новый_Пароль.Text == Сейф.Пароль.Изменяемый)
 			{
-				MessageBox.Show
+				Form_Сообщение.Показать
 				(
-					text:		"Новый пароль совпадает с текущим",
-					caption:	"Ошибка",
-					buttons:	MessageBoxButtons.OK,
-					icon:		MessageBoxIcon.Error
+					Текст:			"Новый пароль совпадает с текущим",
+					Заголовок:		"Ошибка",
+					Кнопки:			Кнопки.OK,
+					Иконка:			Properties.Resources.Ошибка_58
 				);
+
+
+
 
 				return;
 			}
@@ -74,12 +83,12 @@ namespace Сейф.Формы
 
 
 
-			MessageBox.Show
+			Form_Сообщение.Показать
 			(
-				text:		"Пароль изменён!",
-				caption:	"Информация",
-				buttons:	MessageBoxButtons.OK,
-				icon:		MessageBoxIcon.Information
+				Текст:			"Пароль изменён!",
+				Заголовок:		"Информация",
+				Кнопки:			Кнопки.OK,
+				Иконка:			Properties.Resources.Информация_58
 			);
 		}
 
