@@ -18,13 +18,16 @@ namespace Сейф.Формы
 		{
 			if (TextBox_Длина.Text.Length == 0)
 			{
-				MessageBox.Show
+				Form_Сообщение.Показать
 				(
-					text:		"Укажите длину пароля",
-					caption:	"Ошибка",
-					buttons:	MessageBoxButtons.OK,
-					icon:		MessageBoxIcon.Error
+					Текст:			"Укажите длину пароля",
+					Заголовок:		"Ошибка",
+					Кнопки:			Кнопки.OK,
+					Иконка:			Properties.Resources.Ошибка_58
 				);
+
+
+
 
 				return;
 			}
@@ -42,13 +45,16 @@ namespace Сейф.Формы
 				CheckBox_Обратный_Слэш.Checked			== false
 				)
 			{
-				MessageBox.Show
+				Form_Сообщение.Показать
 				(
-					text: "Укажите непустой алфавит",
-					caption: "Ошибка",
-					buttons: MessageBoxButtons.OK,
-					icon: MessageBoxIcon.Error
+					Текст:			"Укажите непустой алфавит",
+					Заголовок:		"Ошибка",
+					Кнопки:			Кнопки.OK,
+					Иконка:			Properties.Resources.Ошибка_58
 				);
+
+
+
 
 				return;
 			}

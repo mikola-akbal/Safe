@@ -28,12 +28,13 @@ namespace Сейф.Формы
 				{
 					var
 					Ответ =
-					MessageBox.Show
+					Form_Сообщение.Показать
 					(
-						text:		$"Удалить генерирование пароля?",
-						caption:	"Подтверждение",
-						buttons:	MessageBoxButtons.OKCancel,
-						icon:		MessageBoxIcon.Question
+						Текст:				"Удалить генерирование пароля?",
+						Заголовок:			"Подтверждение",
+						Кнопки:				Кнопки.OK_Отмена,
+						Первая_Иконка:		Properties.Resources.Удалить_Генерирование_Пароля_58,
+						Вторая_Иконка:		Properties.Resources.Вопрос_58
 					);
 
 

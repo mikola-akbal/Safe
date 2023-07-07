@@ -149,6 +149,8 @@ namespace Сейф.Формы
 					else
 					{
 						Button_Генерирование_Пароля.Image = Properties.Resources.Серые_Нули_И_Единицы_16;
+
+						Button_Генерирование_Пароля.ContextMenuStrip = null;
 					}
 
 
