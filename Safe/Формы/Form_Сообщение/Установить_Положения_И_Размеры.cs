@@ -14,21 +14,8 @@ namespace Сейф.Формы
 	{
 		private
 		void
-		Установить_Положения_И_Размеры_PictureBox()
+		Установить_Размеры_PictureBox()
 		{
-			if (PictureBox_Первый != null)
-			{
-				PictureBox_Первый.Top = 12;
-			}
-
-			if (PictureBox_Второй != null)
-			{
-				PictureBox_Второй.Top = 12;
-			}
-
-
-
-
 			const
 			int
 			Максимальный_Размер = 100;
@@ -38,11 +25,6 @@ namespace Сейф.Формы
 
 			if (PictureBox_Первый != null)
 			{
-				PictureBox_Первый.Left = 12;
-
-
-
-
 				int
 				Ширина =
 				PictureBox_Первый.Image.Size.Width;
@@ -88,19 +70,6 @@ namespace Сейф.Формы
 
 			if (PictureBox_Второй != null)
 			{
-				if (PictureBox_Первый != null)
-				{
-					PictureBox_Второй.Left =
-					PictureBox_Первый.Right + 12;
-				}
-				else
-				{
-					PictureBox_Второй.Left = 12;
-				}
-
-
-
-
 				int
 				Ширина =
 				PictureBox_Второй.Image.Size.Width;
@@ -136,9 +105,45 @@ namespace Сейф.Формы
 				PictureBox_Второй.Size =
 				new Size
 				(
-					width: Ширина,
-					height: Высота
+					width:		Ширина,
+					height:		Высота
 				);
+			}
+		}
+
+
+
+
+		private
+		void
+		Установить_Положения_PictureBox()
+		{
+			if (PictureBox_Первый != null)
+			{
+				PictureBox_Первый.Top = 12;
+
+				PictureBox_Первый.Left = 12;
+			}
+
+
+
+
+			if (PictureBox_Второй != null)
+			{
+				PictureBox_Второй.Top = 12;
+
+
+
+
+				if (PictureBox_Первый != null)
+				{
+					PictureBox_Второй.Left =
+					PictureBox_Первый.Right + 12;
+				}
+				else
+				{
+					PictureBox_Второй.Left = 12;
+				}
 			}
 		}
 
@@ -176,7 +181,7 @@ namespace Сейф.Формы
 
 		private
 		void
-		Установить_Размер_TextBox()
+		Установить_Размер_TextBox_На_Основе_Текста()
 		{
 			var
 			Размер_Однострочного_Текста =
@@ -237,10 +242,15 @@ namespace Сейф.Формы
 				TextBox_Текст.Height =
 				Максимальная_Высота;
 			}
+		}
 
 
 
 
+		private
+		void
+		Растянуть_Высоту_TextBox_До_Нижней_Границы_Иконок_Если_Она_Меньше()
+		{
 			if
 			(
 				PictureBox_Первый != null ||
@@ -522,6 +532,69 @@ namespace Сейф.Формы
 
 		private
 		void
+		Растянуть_Ширину_TextBox_До_Границы_Последней_Кнопки_Если_Она_Меньше()
+		{
+			Button
+			Последняя_Кнопка;
+
+
+
+
+			if
+			(
+				Button_OK     != null &&
+				Button_Да     == null &&
+				Button_Нет    == null &&
+				Button_Отмена == null
+			)
+			{
+				Последняя_Кнопка =
+				Button_OK;
+			}
+			else if
+			(
+				Button_OK     != null &&
+				Button_Да     == null &&
+				Button_Нет    == null &&
+				Button_Отмена != null
+			)
+			{
+				Последняя_Кнопка =
+				Button_Отмена;
+			}
+			else if
+			(
+				Button_OK     == null &&
+				Button_Да     != null &&
+				Button_Нет    != null &&
+				Button_Отмена != null
+			)
+			{
+				Последняя_Кнопка =
+				Button_Отмена;
+			}
+			else
+			{
+				throw
+				new
+				Exception("Неизвестная комбинация кнопок");
+			}
+
+
+
+
+			if (TextBox_Текст.Right < Последняя_Кнопка.Right)
+			{
+				TextBox_Текст.Width =
+				Последняя_Кнопка.Right - TextBox_Текст.Left - 1;
+			}
+		}
+
+
+
+
+		private
+		void
 		Установить_Высоту_Form()
 		{
 			int
@@ -588,17 +661,23 @@ namespace Сейф.Формы
 		void
 		Установить_Положения_И_Размеры()
 		{
-			Установить_Положения_И_Размеры_PictureBox();
+			Установить_Размеры_PictureBox();
+
+			Установить_Положения_PictureBox();
 
 			Установить_Положение_TextBox();
 
-			Установить_Размер_TextBox();
+			Установить_Размер_TextBox_На_Основе_Текста();
+
+			Растянуть_Высоту_TextBox_До_Нижней_Границы_Иконок_Если_Она_Меньше();
 
 			Установить_Размеры_Button();
 
 			Установить_Ширину_Form();
 
 			Установить_Положения_Button();
+
+			Растянуть_Ширину_TextBox_До_Границы_Последней_Кнопки_Если_Она_Меньше();
 
 			Установить_Высоту_Form();
 		}
