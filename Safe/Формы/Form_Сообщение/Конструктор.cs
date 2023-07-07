@@ -108,20 +108,21 @@ namespace Сейф.Формы
 
 
 
-			Icon = Properties.Resources.Иконка_Приложения;
-
-
-
-
-			if (Parent != null)
+			if (Application.OpenForms.Count > 0)
 			{
 				ShowInTaskbar = false;
+
+				ShowIcon = false;
 
 				StartPosition = FormStartPosition.CenterParent;
 			}
 			else
 			{
 				ShowInTaskbar = true;
+
+				ShowIcon = true;
+
+				Icon = Properties.Resources.Иконка_Приложения;
 
 				StartPosition = FormStartPosition.CenterScreen;
 			}
