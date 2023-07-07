@@ -25,12 +25,13 @@ namespace Сейф.Формы
 
 			var
 			Ответ =
-			MessageBox.Show
+			Form_Сообщение.Показать
 			(
-				text:		$"Отменить изменения?",
-				caption:	"Подтверждение",
-				buttons:	MessageBoxButtons.OKCancel,
-				icon:		MessageBoxIcon.Question
+				Текст:				"Отменить изменения?",
+				Заголовок:			"Подтверждение",
+				Кнопки:				Кнопки.OK_Отмена,
+				Первая_Иконка:		Properties.Resources.Отменить_Изменения_58,
+				Вторая_Иконка:		Properties.Resources.Вопрос_58
 			);
 
 

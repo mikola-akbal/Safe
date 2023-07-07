@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // Следующий GUID служит для идентификации библиотеки типов, если этот проект будет видимым для COM
-//[assembly: Guid("b979dbe3-6c13-4fc0-8110-d5ac6456669b")]
+//[assembly: Guid("b979dbe3-6c13-4fc0-8110-d5ac6455559b")]
 
 // Сведения о версии сборки состоят из указанных ниже четырех значений:
 //
