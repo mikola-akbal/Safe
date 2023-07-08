@@ -207,8 +207,6 @@ namespace Сейф.Формы
 				TextBox_Текст.Width = Размер_Однострочного_Текста.Width;
 			}
 
-			TextBox_Текст.Width += 2 * SystemInformation.VerticalScrollBarWidth;
-
 
 
 
@@ -241,6 +239,11 @@ namespace Сейф.Формы
 			{
 				TextBox_Текст.Height =
 				Максимальная_Высота;
+
+
+
+
+				TextBox_Текст.ScrollBars = ScrollBars.Vertical;
 			}
 		}
 

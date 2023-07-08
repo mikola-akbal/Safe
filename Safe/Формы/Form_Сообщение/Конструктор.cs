@@ -163,9 +163,9 @@ namespace Сейф.Формы
 
 			TextBox_Текст.ReadOnly = true;
 
-			TextBox_Текст.ScrollBars = ScrollBars.Vertical;
+			TextBox_Текст.BorderStyle = BorderStyle.None;
 
-			TextBox_Текст.Font = Font; // Для правильного вычисления размера TextBox
+			TextBox_Текст.Font = Font; // Для правильного вычисления размера TextBox - вычисления производятся до добавления TextBox в форму
 
 			TextBox_Текст.TabIndex = TabIndex++;
 
