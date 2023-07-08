@@ -233,7 +233,7 @@ namespace Сейф.Формы
 
 			const
 			int
-			Максимальная_Высота = 400;
+			Максимальная_Высота = 300;
 
 			if (TextBox_Текст.Height > Максимальная_Высота)
 			{
@@ -252,7 +252,7 @@ namespace Сейф.Формы
 
 		private
 		void
-		Растянуть_Высоту_TextBox_До_Нижней_Границы_Иконок_Если_Она_Меньше()
+		Сместить_TextBox_До_Середины_Иконок_Если_Высота_Меньше()
 		{
 			if
 			(
@@ -286,8 +286,8 @@ namespace Сейф.Формы
 
 				if (TextBox_Текст.Bottom < Bottom)
 				{
-					TextBox_Текст.Height =
-					Bottom - TextBox_Текст.Top;
+					TextBox_Текст.Top +=
+					(Bottom - TextBox_Текст.Bottom) / 2;
 				}
 			}
 		}
@@ -303,7 +303,7 @@ namespace Сейф.Формы
 			Размер =
 			new Size
 			(
-				width:		140,
+				width:		120,
 				height:		36
 			);
 
@@ -409,28 +409,58 @@ namespace Сейф.Формы
 		void
 		Установить_Положения_Button()
 		{
+			int
+			Bottom = 0;
+
+
+
+
+			if (PictureBox_Первый != null)
+			{
+				Bottom =
+				PictureBox_Первый.Bottom;
+			}
+
+			if (PictureBox_Второй != null)
+			{
+				if (PictureBox_Второй.Bottom > Bottom)
+				{
+					Bottom =
+					PictureBox_Второй.Bottom;
+				}
+			}
+
+			if (TextBox_Текст.Bottom > Bottom)
+			{
+				Bottom =
+				TextBox_Текст.Bottom;
+			}
+
+
+
+
 			if (Button_OK != null)
 			{
 				Button_OK.Top =
-				TextBox_Текст.Bottom + 11;
+				Bottom + 11;
 			}
 
 			if (Button_Да != null)
 			{
 				Button_Да.Top =
-				TextBox_Текст.Bottom + 11;
+				Bottom + 11;
 			}
 
 			if (Button_Нет != null)
 			{
 				Button_Нет.Top =
-				TextBox_Текст.Bottom + 11;
+				Bottom + 11;
 			}
 
 			if (Button_Отмена != null)
 			{
 				Button_Отмена.Top =
-				TextBox_Текст.Bottom + 11;
+				Bottom + 11;
 			}
 
 
@@ -672,7 +702,7 @@ namespace Сейф.Формы
 
 			Установить_Размер_TextBox_На_Основе_Текста();
 
-			Растянуть_Высоту_TextBox_До_Нижней_Границы_Иконок_Если_Она_Меньше();
+			Сместить_TextBox_До_Середины_Иконок_Если_Высота_Меньше();
 
 			Установить_Размеры_Button();
 
