@@ -118,8 +118,8 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="Вопрос_58" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Ресурсы\Вопрос_58.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Вопрос_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Ресурсы\Вопрос_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Глаз_16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Ресурсы\Глаз_16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -136,8 +136,8 @@
   <data name="Иконка_Приложения" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Ресурсы\Иконка_Приложения.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Информация_58" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Ресурсы\Информация_58.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Информация_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Ресурсы\Информация_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Картинка_Приложения_100" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Ресурсы\Картинка_Приложения_100.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -154,14 +154,14 @@
   <data name="Отменить_Изменения_16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Ресурсы\Отменить_Изменения_16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Отменить_Изменения_58" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Ресурсы\Отменить_Изменения_58.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Отменить_Изменения_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Ресурсы\Отменить_Изменения_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Очистить_Фильтр_16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Ресурсы\Очистить_Фильтр_16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Ошибка_58" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Ресурсы\Ошибка_58.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Ошибка_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Ресурсы\Ошибка_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Папка_16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Ресурсы\Папка_16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -181,8 +181,8 @@
   <data name="Сохранить_16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Ресурсы\Сохранить_16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Сохранить_58" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Ресурсы\Сохранить_58.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Сохранить_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Ресурсы\Сохранить_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Сохранить_На_Диск_16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Ресурсы\Сохранить_На_Диск_16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -196,20 +196,20 @@
   <data name="Удалить_16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Ресурсы\Удалить_16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Удалить_Генерирование_Пароля_58" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Ресурсы\Удалить_Генерирование_Пароля_58.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Удалить_Генерирование_Пароля_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Ресурсы\Удалить_Генерирование_Пароля_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Удалить_Запись_58" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Ресурсы\Удалить_Запись_58.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Удалить_Запись_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Ресурсы\Удалить_Запись_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Удалить_Папку_58" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Ресурсы\Удалить_Папку_58.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Удалить_Папку_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Ресурсы\Удалить_Папку_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Удалить_Строковый_Секрет_58" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Ресурсы\Удалить_Строковый_Секрет_58.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Удалить_Строковый_Секрет_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Ресурсы\Удалить_Строковый_Секрет_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Удалить_Файловый_Секрет_58" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Ресурсы\Удалить_Файловый_Секрет_58.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Удалить_Файловый_Секрет_50" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Ресурсы\Удалить_Файловый_Секрет_50.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Файловый_Секрет_16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Ресурсы\Файловый_Секрет_16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>

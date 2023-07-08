@@ -63,9 +63,9 @@ namespace Сейф.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Вопрос_58 {
+        internal static System.Drawing.Bitmap Вопрос_50 {
             get {
-                object obj = ResourceManager.GetObject("Вопрос_58", resourceCulture);
+                object obj = ResourceManager.GetObject("Вопрос_50", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -123,9 +123,9 @@ namespace Сейф.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Информация_58 {
+        internal static System.Drawing.Bitmap Информация_50 {
             get {
-                object obj = ResourceManager.GetObject("Информация_58", resourceCulture);
+                object obj = ResourceManager.GetObject("Информация_50", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -183,9 +183,9 @@ namespace Сейф.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Отменить_Изменения_58 {
+        internal static System.Drawing.Bitmap Отменить_Изменения_50 {
             get {
-                object obj = ResourceManager.GetObject("Отменить_Изменения_58", resourceCulture);
+                object obj = ResourceManager.GetObject("Отменить_Изменения_50", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -203,9 +203,9 @@ namespace Сейф.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Ошибка_58 {
+        internal static System.Drawing.Bitmap Ошибка_50 {
             get {
-                object obj = ResourceManager.GetObject("Ошибка_58", resourceCulture);
+                object obj = ResourceManager.GetObject("Ошибка_50", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -273,9 +273,9 @@ namespace Сейф.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Сохранить_58 {
+        internal static System.Drawing.Bitmap Сохранить_50 {
             get {
-                object obj = ResourceManager.GetObject("Сохранить_58", resourceCulture);
+                object obj = ResourceManager.GetObject("Сохранить_50", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -323,9 +323,9 @@ namespace Сейф.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Удалить_Генерирование_Пароля_58 {
+        internal static System.Drawing.Bitmap Удалить_Генерирование_Пароля_50 {
             get {
-                object obj = ResourceManager.GetObject("Удалить_Генерирование_Пароля_58", resourceCulture);
+                object obj = ResourceManager.GetObject("Удалить_Генерирование_Пароля_50", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -333,9 +333,9 @@ namespace Сейф.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Удалить_Запись_58 {
+        internal static System.Drawing.Bitmap Удалить_Запись_50 {
             get {
-                object obj = ResourceManager.GetObject("Удалить_Запись_58", resourceCulture);
+                object obj = ResourceManager.GetObject("Удалить_Запись_50", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -343,9 +343,9 @@ namespace Сейф.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Удалить_Папку_58 {
+        internal static System.Drawing.Bitmap Удалить_Папку_50 {
             get {
-                object obj = ResourceManager.GetObject("Удалить_Папку_58", resourceCulture);
+                object obj = ResourceManager.GetObject("Удалить_Папку_50", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -353,9 +353,9 @@ namespace Сейф.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Удалить_Строковый_Секрет_58 {
+        internal static System.Drawing.Bitmap Удалить_Строковый_Секрет_50 {
             get {
-                object obj = ResourceManager.GetObject("Удалить_Строковый_Секрет_58", resourceCulture);
+                object obj = ResourceManager.GetObject("Удалить_Строковый_Секрет_50", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -363,9 +363,9 @@ namespace Сейф.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Удалить_Файловый_Секрет_58 {
+        internal static System.Drawing.Bitmap Удалить_Файловый_Секрет_50 {
             get {
-                object obj = ResourceManager.GetObject("Удалить_Файловый_Секрет_58", resourceCulture);
+                object obj = ResourceManager.GetObject("Удалить_Файловый_Секрет_50", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
