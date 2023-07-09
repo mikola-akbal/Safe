@@ -303,7 +303,7 @@ namespace Сейф.Формы
 			Размер =
 			new Size
 			(
-				width:		120,
+				width:		130,
 				height:		36
 			);
 
