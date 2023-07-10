@@ -1,11 +1,4 @@
-﻿using System;
-using System.IO;
-using System.Text;
-
-
-
-
-namespace Утилиты
+﻿namespace Утилиты
 {
 	public
 	static
@@ -149,7 +142,7 @@ namespace Утилиты
 
 					Файловый_Поток.Write
 					(
-						array:		Буфер,
+						buffer:		Буфер,
 						offset:		Смещение_На_Границу_Символа_Uni_8,
 						count:		Буфер.Length - Смещение_На_Границу_Символа_Uni_8
 					);

@@ -1,11 +1,4 @@
-﻿using System;
-using System.IO;
-using System.Threading.Tasks;
-
-
-
-
-namespace Утилиты
+﻿namespace Утилиты
 {
 	public
 	static
@@ -58,7 +51,7 @@ namespace Утилиты
 			/// </summary>
 			string
 			Папка_Содержащая_Файл_Настройки =
-			Path.GetDirectoryName(Полный_Путь);
+			Path.GetDirectoryName(Полный_Путь)!;
 
 
 
@@ -145,7 +138,7 @@ namespace Утилиты
 			/// </summary>
 			string
 			Папка_Содержащая_Файл_Настройки =
-			Path.GetDirectoryName(Полный_Путь);
+			Path.GetDirectoryName(Полный_Путь)!;
 
 
 

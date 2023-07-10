@@ -28,17 +28,7 @@
 				if (папка_исполнимого_файла == null)
 				{
 					папка_исполнимого_файла =
-					Path.GetDirectoryName(Application.ExecutablePath);
-
-
-
-
-					if (папка_исполнимого_файла == null)
-					{
-						throw
-						new
-						Exception("папка_исполнимого_файла == null - так быть не должно");
-					}
+					Path.GetDirectoryName(Application.ExecutablePath)!;
 				}
 
 

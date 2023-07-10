@@ -13,8 +13,9 @@ namespace Утилиты
 	{
 		private
 		static
-		Семафор
-		семафор = null;
+		Семафор?
+		семафор =
+		null;
 
 
 

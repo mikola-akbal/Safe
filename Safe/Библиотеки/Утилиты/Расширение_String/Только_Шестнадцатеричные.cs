@@ -1,6 +1,4 @@
-﻿using System;
-
-namespace Утилиты
+﻿namespace Утилиты
 {
 	public static partial class Расширение_String
 	{
