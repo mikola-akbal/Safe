@@ -1,11 +1,4 @@
-﻿using System;
-using System.IO;
-using System.Windows.Forms;
-
-
-
-
-namespace Сейф
+﻿namespace Сейф
 {
 	public
 	static
@@ -13,6 +6,15 @@ namespace Сейф
 	class
 	Программа
 	{
+		private
+		static
+		string?
+		папка_исполнимого_файла =
+		null;
+
+
+
+
 		/// <summary>
 		/// Возвращает папку исполнимого файла (без слэша на конце)
 		/// </summary>
@@ -23,7 +25,27 @@ namespace Сейф
 		{
 			get
 			{
-				return Path.GetDirectoryName(Application.ExecutablePath);
+				if (папка_исполнимого_файла == null)
+				{
+					папка_исполнимого_файла =
+					Path.GetDirectoryName(Application.ExecutablePath);
+
+
+
+
+					if (папка_исполнимого_файла == null)
+					{
+						throw
+						new
+						Exception("папка_исполнимого_файла == null - так быть не должно");
+					}
+				}
+
+
+
+
+				return
+				папка_исполнимого_файла;
 			}
 		}
 	}

@@ -1,5 +1,4 @@
-﻿using System;
-using System.Reflection;
+﻿using System.Reflection;
 
 
 
@@ -14,8 +13,9 @@ namespace Сейф
 	{
 		private
 		static
-		Version
-		Поле_Версии;
+		Version?
+		версия =
+		null;
 
 
 
@@ -30,12 +30,27 @@ namespace Сейф
 		{
 			get
 			{
-				if (Поле_Версии == null)
+				if (версия == null)
 				{
-					Поле_Версии = Assembly.GetExecutingAssembly().GetName().Version;
+					версия =
+					Assembly.GetExecutingAssembly().GetName().Version;
+
+
+
+
+					if (версия == null)
+					{
+						throw
+						new
+						Exception("версия == null");
+					}
 				}
 
-				return Поле_Версии;
+
+
+
+				return
+				версия;
 			}
 		}
 	}
