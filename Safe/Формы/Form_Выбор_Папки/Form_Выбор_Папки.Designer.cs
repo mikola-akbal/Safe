@@ -1,4 +1,4 @@
-﻿namespace Сейф.Формы
+﻿namespace Safe.Формы
 {
 	partial class Form_Выбор_Папки
 	{
@@ -34,7 +34,7 @@
 			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения = new System.Windows.Forms.SplitContainer();
 			this.TextBox_Фильтр = new System.Windows.Forms.TextBox();
 			this.Button_Очистить_Фильтр = new System.Windows.Forms.Button();
-			this.TreeView_Папки = new Сейф.Формы.Form_Выбор_Папки.Компоненты.TreeView_Папки();
+			this.TreeView_Папки = new Safe.Формы.Form_Выбор_Папки.Компоненты.TreeView_Папки();
 			this.Button_Отмена = new System.Windows.Forms.Button();
 			this.Button_OK = new System.Windows.Forms.Button();
 			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Главный)).BeginInit();
@@ -125,7 +125,7 @@
 			// 
 			// Button_Очистить_Фильтр
 			// 
-			this.Button_Очистить_Фильтр.Image = global::Сейф.Properties.Resources.Очистить_Фильтр_16;
+			this.Button_Очистить_Фильтр.Image = global::Safe.Properties.Resources.Очистить_Фильтр_16;
 			this.Button_Очистить_Фильтр.Location = new System.Drawing.Point(0, -1);
 			this.Button_Очистить_Фильтр.Name = "Button_Очистить_Фильтр";
 			this.Button_Очистить_Фильтр.Size = new System.Drawing.Size(26, 26);

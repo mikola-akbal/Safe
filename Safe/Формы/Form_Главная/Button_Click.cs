@@ -3,7 +3,7 @@
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	public
 	partial

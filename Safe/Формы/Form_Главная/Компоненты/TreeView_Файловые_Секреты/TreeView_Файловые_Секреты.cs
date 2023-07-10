@@ -3,7 +3,7 @@
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	public
 	partial
@@ -22,7 +22,7 @@ namespace Сейф.Формы
 			public
 			partial
 			class
-			TreeView_Файловые_Секреты : Сейф.Компоненты.TreeView
+			TreeView_Файловые_Секреты : Safe.Компоненты.TreeView
 			{
 				/// <summary>
 				/// Id Записи

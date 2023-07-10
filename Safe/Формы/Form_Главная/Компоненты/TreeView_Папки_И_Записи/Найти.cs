@@ -1,4 +1,4 @@
-﻿namespace Сейф.Формы
+﻿namespace Safe.Формы
 {
 	public
 	partial
@@ -27,7 +27,7 @@
 				{
 					var
 					Form_Главная =
-					Сейф.Формы.Form_Главная.Найти();
+					Safe.Формы.Form_Главная.Найти();
 
 
 

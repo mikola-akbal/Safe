@@ -7,7 +7,7 @@ using Утилиты;
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	public
 	partial
@@ -45,7 +45,7 @@ namespace Сейф.Формы
 
 			Строка.Cells[0].Value = "Время сохранения:";
 
-			Строка.Cells[1].Value = Сейф.Данные.Неизменённые.Время_Сохранения.ToLocalTime().В_Строку();
+			Строка.Cells[1].Value = Safe.Данные.Неизменённые.Время_Сохранения.ToLocalTime().В_Строку();
 
 			Строка.Cells[1].Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 
@@ -93,7 +93,7 @@ namespace Сейф.Формы
 
 			Строка.Cells[0].Value = "Количество Папок:";
 
-			Строка.Cells[1].Value = Сейф.Данные.Неизменённые.Количество_Папок().ToString();
+			Строка.Cells[1].Value = Safe.Данные.Неизменённые.Количество_Папок().ToString();
 
 			Строка.Cells[1].Style.Alignment = DataGridViewContentAlignment.MiddleRight;
 
@@ -109,7 +109,7 @@ namespace Сейф.Формы
 
 			Строка.Cells[0].Value = "Количество Записей:";
 
-			Строка.Cells[1].Value = Сейф.Данные.Неизменённые.Количество_Записей().ToString();
+			Строка.Cells[1].Value = Safe.Данные.Неизменённые.Количество_Записей().ToString();
 
 			Строка.Cells[1].Style.Alignment = DataGridViewContentAlignment.MiddleRight;
 
@@ -125,7 +125,7 @@ namespace Сейф.Формы
 
 			Строка.Cells[0].Value = "Количество Строковых Секретов:";
 
-			Строка.Cells[1].Value = Сейф.Данные.Неизменённые.Количество_Строковых_Секретов().ToString();
+			Строка.Cells[1].Value = Safe.Данные.Неизменённые.Количество_Строковых_Секретов().ToString();
 
 			Строка.Cells[1].Style.Alignment = DataGridViewContentAlignment.MiddleRight;
 
@@ -141,7 +141,7 @@ namespace Сейф.Формы
 
 			Строка.Cells[0].Value = "Количество Файловых Секретов:";
 
-			Строка.Cells[1].Value = Сейф.Данные.Неизменённые.Количество_Файловых_Секретов().ToString();
+			Строка.Cells[1].Value = Safe.Данные.Неизменённые.Количество_Файловых_Секретов().ToString();
 
 			Строка.Cells[1].Style.Alignment = DataGridViewContentAlignment.MiddleRight;
 
@@ -159,7 +159,7 @@ namespace Сейф.Формы
 
 			Строка.Cells[0].ToolTipText = "Суммарный размер всех строк";
 
-			Строка.Cells[1].Value = Файл.Представление_Размера(Сейф.Данные.Неизменённые.Размер_Строк());
+			Строка.Cells[1].Value = Файл.Представление_Размера(Safe.Данные.Неизменённые.Размер_Строк());
 
 			Строка.Cells[1].Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 
@@ -177,7 +177,7 @@ namespace Сейф.Формы
 
 			Строка.Cells[0].ToolTipText = "Суммарный размер всех файлов";
 
-			Строка.Cells[1].Value = Файл.Представление_Размера(Сейф.Данные.Неизменённые.Размер_Файлов());
+			Строка.Cells[1].Value = Файл.Представление_Размера(Safe.Данные.Неизменённые.Размер_Файлов());
 
 			Строка.Cells[1].Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 

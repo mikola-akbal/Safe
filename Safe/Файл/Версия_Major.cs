@@ -1,12 +1,12 @@
 ﻿using System;
 using System.IO;
 using Утилиты;
-using Сейф.Типы;
+using Safe.Типы;
 
 
 
 
-namespace Сейф
+namespace Safe
 {
 	public
 	static

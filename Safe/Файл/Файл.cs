@@ -1,4 +1,4 @@
-﻿namespace Сейф
+﻿namespace Safe
 {
 	/// <summary>
 	/// Файл Сейфа

@@ -5,7 +5,7 @@ using Утилиты;
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	public
 	partial

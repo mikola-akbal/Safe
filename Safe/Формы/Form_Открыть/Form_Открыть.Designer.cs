@@ -1,4 +1,4 @@
-﻿namespace Сейф.Формы
+﻿namespace Safe.Формы
 {
 	partial class Form_Открыть
 	{
@@ -79,7 +79,7 @@
 			// 
 			// Button_О_Программе
 			// 
-			this.Button_О_Программе.Image = global::Сейф.Properties.Resources.Помощь_16;
+			this.Button_О_Программе.Image = global::Safe.Properties.Resources.Помощь_16;
 			this.Button_О_Программе.Location = new System.Drawing.Point(430, 64);
 			this.Button_О_Программе.Name = "Button_О_Программе";
 			this.Button_О_Программе.Size = new System.Drawing.Size(36, 36);
@@ -89,7 +89,7 @@
 			// 
 			// PictureBox_Картинка_Приложения
 			// 
-			this.PictureBox_Картинка_Приложения.Image = global::Сейф.Properties.Resources.Картинка_Приложения_87;
+			this.PictureBox_Картинка_Приложения.Image = global::Safe.Properties.Resources.Картинка_Приложения_87;
 			this.PictureBox_Картинка_Приложения.Location = new System.Drawing.Point(12, 12);
 			this.PictureBox_Картинка_Приложения.Name = "PictureBox_Картинка_Приложения";
 			this.PictureBox_Картинка_Приложения.Size = new System.Drawing.Size(87, 87);

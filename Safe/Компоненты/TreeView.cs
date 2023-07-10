@@ -3,7 +3,7 @@
 
 
 
-namespace Сейф.Компоненты
+namespace Safe.Компоненты
 {
 	public
 	class

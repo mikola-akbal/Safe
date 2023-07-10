@@ -1,4 +1,4 @@
-﻿namespace Сейф.Формы
+﻿namespace Safe.Формы
 {
 	public
 	partial
@@ -27,7 +27,7 @@
 				{
 					var
 					TabControl_Секреты =
-					Сейф.Формы.Form_Главная.Компоненты.TabControl_Секреты.Найти();
+					Safe.Формы.Form_Главная.Компоненты.TabControl_Секреты.Найти();
 
 
 

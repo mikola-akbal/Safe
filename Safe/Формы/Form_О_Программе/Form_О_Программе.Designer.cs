@@ -1,4 +1,4 @@
-﻿namespace Сейф.Формы
+﻿namespace Safe.Формы
 {
 	partial class Form_О_Программе
 	{
@@ -46,7 +46,7 @@
 			// 
 			// PictureBox_Иконка_Приложения
 			// 
-			this.PictureBox_Иконка_Приложения.Image = global::Сейф.Properties.Resources.Картинка_Приложения_100;
+			this.PictureBox_Иконка_Приложения.Image = global::Safe.Properties.Resources.Картинка_Приложения_100;
 			this.PictureBox_Иконка_Приложения.Location = new System.Drawing.Point(12, 12);
 			this.PictureBox_Иконка_Приложения.Name = "PictureBox_Иконка_Приложения";
 			this.PictureBox_Иконка_Приложения.Size = new System.Drawing.Size(100, 100);

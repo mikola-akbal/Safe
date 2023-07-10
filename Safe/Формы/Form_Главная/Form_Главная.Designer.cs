@@ -1,4 +1,4 @@
-﻿namespace Сейф.Формы
+﻿namespace Safe.Формы
 {
 	partial class Form_Главная
 	{
@@ -34,7 +34,7 @@
 			this.SplitContainer_Поле_Фильтра_И_Кнопка_Очищения = new System.Windows.Forms.SplitContainer();
 			this.TextBox_Фильтр = new System.Windows.Forms.TextBox();
 			this.Button_Очистить_Фильтр = new System.Windows.Forms.Button();
-			this.TreeView_Папки_И_Записи = new Сейф.Формы.Form_Главная.Компоненты.TreeView_Папки_И_Записи();
+			this.TreeView_Папки_И_Записи = new Safe.Формы.Form_Главная.Компоненты.TreeView_Папки_И_Записи();
 			this.ContextMenuStrip_Папки_И_Записи = new System.Windows.Forms.ContextMenuStrip(this.components);
 			this.ToolStripMenuItem_Добавить_Корневую_Папку_2 = new System.Windows.Forms.ToolStripMenuItem();
 			this.ToolStripMenuItem_Добавить_Корневую_Запись_2 = new System.Windows.Forms.ToolStripMenuItem();
@@ -134,7 +134,7 @@
 			// 
 			// Button_Очистить_Фильтр
 			// 
-			this.Button_Очистить_Фильтр.Image = global::Сейф.Properties.Resources.Очистить_Фильтр_16;
+			this.Button_Очистить_Фильтр.Image = global::Safe.Properties.Resources.Очистить_Фильтр_16;
 			this.Button_Очистить_Фильтр.Location = new System.Drawing.Point(0, -1);
 			this.Button_Очистить_Фильтр.Name = "Button_Очистить_Фильтр";
 			this.Button_Очистить_Фильтр.Size = new System.Drawing.Size(26, 26);
@@ -164,7 +164,7 @@
 			// 
 			// ToolStripMenuItem_Добавить_Корневую_Папку_2
 			// 
-			this.ToolStripMenuItem_Добавить_Корневую_Папку_2.Image = global::Сейф.Properties.Resources.Папка_16;
+			this.ToolStripMenuItem_Добавить_Корневую_Папку_2.Image = global::Safe.Properties.Resources.Папка_16;
 			this.ToolStripMenuItem_Добавить_Корневую_Папку_2.Name = "ToolStripMenuItem_Добавить_Корневую_Папку_2";
 			this.ToolStripMenuItem_Добавить_Корневую_Папку_2.Size = new System.Drawing.Size(226, 22);
 			this.ToolStripMenuItem_Добавить_Корневую_Папку_2.Text = "Добавить корневую Папку";
@@ -172,7 +172,7 @@
 			// 
 			// ToolStripMenuItem_Добавить_Корневую_Запись_2
 			// 
-			this.ToolStripMenuItem_Добавить_Корневую_Запись_2.Image = global::Сейф.Properties.Resources.Запись_16;
+			this.ToolStripMenuItem_Добавить_Корневую_Запись_2.Image = global::Safe.Properties.Resources.Запись_16;
 			this.ToolStripMenuItem_Добавить_Корневую_Запись_2.Name = "ToolStripMenuItem_Добавить_Корневую_Запись_2";
 			this.ToolStripMenuItem_Добавить_Корневую_Запись_2.Size = new System.Drawing.Size(226, 22);
 			this.ToolStripMenuItem_Добавить_Корневую_Запись_2.Text = "Добавить корневую Запись";
@@ -205,7 +205,7 @@
 			// 
 			// ToolStripMenuItem_Сохранить
 			// 
-			this.ToolStripMenuItem_Сохранить.Image = global::Сейф.Properties.Resources.Сохранить_16;
+			this.ToolStripMenuItem_Сохранить.Image = global::Safe.Properties.Resources.Сохранить_16;
 			this.ToolStripMenuItem_Сохранить.Name = "ToolStripMenuItem_Сохранить";
 			this.ToolStripMenuItem_Сохранить.Size = new System.Drawing.Size(191, 22);
 			this.ToolStripMenuItem_Сохранить.Text = "Сохранить";
@@ -218,7 +218,7 @@
 			// 
 			// ToolStripMenuItem_Отменить_Изменения
 			// 
-			this.ToolStripMenuItem_Отменить_Изменения.Image = global::Сейф.Properties.Resources.Отменить_Изменения_16;
+			this.ToolStripMenuItem_Отменить_Изменения.Image = global::Safe.Properties.Resources.Отменить_Изменения_16;
 			this.ToolStripMenuItem_Отменить_Изменения.Name = "ToolStripMenuItem_Отменить_Изменения";
 			this.ToolStripMenuItem_Отменить_Изменения.Size = new System.Drawing.Size(191, 22);
 			this.ToolStripMenuItem_Отменить_Изменения.Text = "Отменить изменения";
@@ -249,7 +249,7 @@
 			// 
 			// ToolStripMenuItem_Добавить_Корневую_Папку
 			// 
-			this.ToolStripMenuItem_Добавить_Корневую_Папку.Image = global::Сейф.Properties.Resources.Папка_16;
+			this.ToolStripMenuItem_Добавить_Корневую_Папку.Image = global::Safe.Properties.Resources.Папка_16;
 			this.ToolStripMenuItem_Добавить_Корневую_Папку.Name = "ToolStripMenuItem_Добавить_Корневую_Папку";
 			this.ToolStripMenuItem_Добавить_Корневую_Папку.Size = new System.Drawing.Size(226, 22);
 			this.ToolStripMenuItem_Добавить_Корневую_Папку.Text = "Добавить корневую Папку";
@@ -257,7 +257,7 @@
 			// 
 			// ToolStripMenuItem_Добавить_Корневую_Запись
 			// 
-			this.ToolStripMenuItem_Добавить_Корневую_Запись.Image = global::Сейф.Properties.Resources.Запись_16;
+			this.ToolStripMenuItem_Добавить_Корневую_Запись.Image = global::Safe.Properties.Resources.Запись_16;
 			this.ToolStripMenuItem_Добавить_Корневую_Запись.Name = "ToolStripMenuItem_Добавить_Корневую_Запись";
 			this.ToolStripMenuItem_Добавить_Корневую_Запись.Size = new System.Drawing.Size(226, 22);
 			this.ToolStripMenuItem_Добавить_Корневую_Запись.Text = "Добавить корневую Запись";
@@ -270,7 +270,7 @@
 			// 
 			// ToolStripMenuItem_Свойства
 			// 
-			this.ToolStripMenuItem_Свойства.Image = global::Сейф.Properties.Resources.Свойства_16;
+			this.ToolStripMenuItem_Свойства.Image = global::Safe.Properties.Resources.Свойства_16;
 			this.ToolStripMenuItem_Свойства.Name = "ToolStripMenuItem_Свойства";
 			this.ToolStripMenuItem_Свойства.Size = new System.Drawing.Size(226, 22);
 			this.ToolStripMenuItem_Свойства.Text = "Свойства";
@@ -301,7 +301,7 @@
 			// 
 			// ToolStripMenuItem_О_Программе
 			// 
-			this.ToolStripMenuItem_О_Программе.Image = global::Сейф.Properties.Resources.Помощь_16;
+			this.ToolStripMenuItem_О_Программе.Image = global::Safe.Properties.Resources.Помощь_16;
 			this.ToolStripMenuItem_О_Программе.Name = "ToolStripMenuItem_О_Программе";
 			this.ToolStripMenuItem_О_Программе.Size = new System.Drawing.Size(149, 22);
 			this.ToolStripMenuItem_О_Программе.Text = "О программе";

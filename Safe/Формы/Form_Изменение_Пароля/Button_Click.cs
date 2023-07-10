@@ -4,7 +4,7 @@ using System.Windows.Forms;
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	public
 	partial
@@ -15,7 +15,7 @@ namespace Сейф.Формы
 		void
 		Button_Изменить_Click(object sender, EventArgs e)
 		{
-			if (TextBox_Текущий_Пароль.Text != Сейф.Пароль.Изменяемый)
+			if (TextBox_Текущий_Пароль.Text != Safe.Пароль.Изменяемый)
 			{
 				Form_Сообщение.Показать
 				(
@@ -53,7 +53,7 @@ namespace Сейф.Формы
 
 
 
-			if (TextBox_Новый_Пароль.Text == Сейф.Пароль.Изменяемый)
+			if (TextBox_Новый_Пароль.Text == Safe.Пароль.Изменяемый)
 			{
 				Form_Сообщение.Показать
 				(
@@ -72,7 +72,7 @@ namespace Сейф.Формы
 
 
 
-			Сейф.Пароль.Изменяемый =
+			Safe.Пароль.Изменяемый =
 			TextBox_Новый_Пароль.Text.Полная_Копия();
 
 

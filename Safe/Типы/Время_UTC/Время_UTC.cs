@@ -1,4 +1,4 @@
-﻿namespace Сейф.Типы
+﻿namespace Safe.Типы
 {
 	/// <summary>
 	/// Время UTC

@@ -4,7 +4,7 @@ using Утилиты;
 
 
 
-namespace Сейф.Типы
+namespace Safe.Типы
 {
 	public
 	static

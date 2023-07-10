@@ -4,7 +4,7 @@ using System.Windows.Forms;
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	/// <summary>
 	/// Form "Выбор Папки"

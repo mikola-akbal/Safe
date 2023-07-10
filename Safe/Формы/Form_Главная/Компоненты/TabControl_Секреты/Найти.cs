@@ -1,4 +1,4 @@
-﻿namespace Сейф.Формы
+﻿namespace Safe.Формы
 {
 	public
 	partial
@@ -27,7 +27,7 @@
 				{
 					var
 					Panel_Запись =
-					Сейф.Формы.Form_Главная.Компоненты.Panel_Запись.Найти();
+					Safe.Формы.Form_Главная.Компоненты.Panel_Запись.Найти();
 
 
 

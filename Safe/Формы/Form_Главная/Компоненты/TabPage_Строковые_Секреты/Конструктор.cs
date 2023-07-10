@@ -5,7 +5,7 @@ using System.Windows.Forms;
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	public
 	partial

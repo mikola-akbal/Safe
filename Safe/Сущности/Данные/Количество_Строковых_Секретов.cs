@@ -1,5 +1,5 @@
 ﻿
-namespace Сейф.Сущности
+namespace Safe.Сущности
 {
 	public
 	partial

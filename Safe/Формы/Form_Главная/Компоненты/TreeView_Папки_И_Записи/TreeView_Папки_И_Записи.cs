@@ -1,4 +1,4 @@
-﻿namespace Сейф.Формы
+﻿namespace Safe.Формы
 {
 	public
 	partial
@@ -17,7 +17,7 @@
 			public
 			partial
 			class
-			TreeView_Папки_И_Записи : Сейф.Компоненты.TreeView
+			TreeView_Папки_И_Записи : Safe.Компоненты.TreeView
 			{
 
 			}

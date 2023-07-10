@@ -3,7 +3,7 @@
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	public
 	partial
@@ -14,8 +14,8 @@ namespace Сейф.Формы
 		void
 		Form_FormClosing(object sender, FormClosingEventArgs FormClosingEventArgs)
 		{
-			if (Сейф.Данные.Изменены == false &&
-				Сейф.Пароль.Изменён  == false)
+			if (Safe.Данные.Изменены == false &&
+				Safe.Пароль.Изменён  == false)
 			{
 				Единственный_Экземпляр = null;
 
@@ -53,8 +53,8 @@ namespace Сейф.Формы
 			{
 				Файл.Сохранить
 				(
-					Данные:		Сейф.Данные.Изменяемые,
-					Пароль:		Сейф.Пароль.Изменяемый
+					Данные:		Safe.Данные.Изменяемые,
+					Пароль:		Safe.Пароль.Изменяемый
 				);
 			}
 

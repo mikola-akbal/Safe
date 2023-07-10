@@ -3,7 +3,7 @@
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	public
 	partial
@@ -120,7 +120,7 @@ namespace Сейф.Формы
 		{
 			var
 			Form_О_Программе =
-			new Сейф.Формы.Form_О_Программе();
+			new Safe.Формы.Form_О_Программе();
 
 
 

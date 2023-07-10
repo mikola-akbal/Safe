@@ -4,7 +4,7 @@ using System.Globalization;
 
 
 
-namespace Сейф
+namespace Safe
 {
 	public
 	static

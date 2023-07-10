@@ -4,7 +4,7 @@ using System.Windows.Forms;
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	public
 	partial
@@ -80,7 +80,7 @@ namespace Сейф.Формы
 
 						var
 						Form_Главная =
-						Сейф.Формы.Form_Главная.Найти();
+						Safe.Формы.Form_Главная.Найти();
 
 
 
@@ -120,7 +120,7 @@ namespace Сейф.Формы
 
 						var
 						Form_Главная =
-						Сейф.Формы.Form_Главная.Найти();
+						Safe.Формы.Form_Главная.Найти();
 
 
 

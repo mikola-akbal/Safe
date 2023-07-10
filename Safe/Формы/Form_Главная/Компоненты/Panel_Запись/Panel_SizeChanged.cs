@@ -4,7 +4,7 @@ using System.Drawing;
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	public
 	partial

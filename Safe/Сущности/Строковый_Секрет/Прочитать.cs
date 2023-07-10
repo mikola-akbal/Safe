@@ -1,9 +1,9 @@
-﻿using Сейф.Типы;
+﻿using Safe.Типы;
 
 
 
 
-namespace Сейф.Сущности
+namespace Safe.Сущности
 {
 	public
 	partial

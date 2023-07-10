@@ -4,7 +4,7 @@ using System.Collections;
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	public
 	partial

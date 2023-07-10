@@ -3,7 +3,7 @@
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	public
 	partial
@@ -31,26 +31,26 @@ namespace Сейф.Формы
 				{
 					if (TreeView_Папки_И_Записи.SelectedNode == this)
 					{
-						if (ForeColor != Сейф.Цвета.TreeNode.Выбранный.Текст)
+						if (ForeColor != Safe.Цвета.TreeNode.Выбранный.Текст)
 						{
-							ForeColor = Сейф.Цвета.TreeNode.Выбранный.Текст;
+							ForeColor = Safe.Цвета.TreeNode.Выбранный.Текст;
 						}
 
-						if (BackColor != Сейф.Цвета.TreeNode.Выбранный.Фон)
+						if (BackColor != Safe.Цвета.TreeNode.Выбранный.Фон)
 						{
-							BackColor = Сейф.Цвета.TreeNode.Выбранный.Фон;
+							BackColor = Safe.Цвета.TreeNode.Выбранный.Фон;
 						}
 					}
 					else
 					{
-						if (ForeColor != Сейф.Цвета.TreeNode.Невыбранный.Текст)
+						if (ForeColor != Safe.Цвета.TreeNode.Невыбранный.Текст)
 						{
-							ForeColor = Сейф.Цвета.TreeNode.Невыбранный.Текст;
+							ForeColor = Safe.Цвета.TreeNode.Невыбранный.Текст;
 						}
 
-						if (BackColor != Сейф.Цвета.TreeNode.Невыбранный.Фон)
+						if (BackColor != Safe.Цвета.TreeNode.Невыбранный.Фон)
 						{
-							BackColor = Сейф.Цвета.TreeNode.Невыбранный.Фон;
+							BackColor = Safe.Цвета.TreeNode.Невыбранный.Фон;
 						}
 					}
 

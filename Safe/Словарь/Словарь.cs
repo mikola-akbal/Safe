@@ -1,4 +1,4 @@
-﻿namespace Сейф
+﻿namespace Safe
 {
 	/// <summary>
 	/// Словарь "Строка -> Количество вхождений"

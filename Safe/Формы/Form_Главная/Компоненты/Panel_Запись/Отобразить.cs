@@ -4,7 +4,7 @@ using System.Windows.Forms;
 
 
 
-namespace Сейф.Формы
+namespace Safe.Формы
 {
 	public
 	partial
@@ -28,7 +28,7 @@ namespace Сейф.Формы
 				{
 					var
 					Запись =
-					Сейф.Данные.Изменяемые.Найти_Запись(Id_Записи);
+					Safe.Данные.Изменяемые.Найти_Запись(Id_Записи);
 
 
 
