@@ -1,12 +1,10 @@
-﻿using System;
-using System.Windows.Forms;
-using Сейф.Формы;
-using Утилиты;
+﻿using Утилиты;
+using Safe.Формы;
 
 
 
 
-namespace Сейф
+namespace Safe
 {
 	public
 	static
@@ -24,9 +22,10 @@ namespace Сейф
 		{
 			try
 			{
-				Application.EnableVisualStyles();
+				// To customize application configuration such as set high DPI settings or default font,
+				// see https://aka.ms/applicationconfiguration.
 
-				Application.SetCompatibleTextRenderingDefault(false);
+				ApplicationConfiguration.Initialize();
 
 
 
