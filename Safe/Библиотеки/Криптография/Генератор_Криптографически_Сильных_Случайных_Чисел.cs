@@ -20,7 +20,7 @@ namespace Криптография
 	{
 		private
 		static
-		Конкурентный_Пул<RandomNumberGenerator>?
+		Конкурентный_Пул<RandomNumberGenerator>
 		пул =
 		null;
 

@@ -8,7 +8,7 @@
 	{
 		private
 		static
-		byte[]?
+		byte[]
 		маркер_кодировки_uni_8 =
 		null;
 

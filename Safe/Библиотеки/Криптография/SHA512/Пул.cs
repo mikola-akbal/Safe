@@ -13,7 +13,7 @@ namespace Криптография
 	{
 		private
 		static
-		Конкурентный_Пул<System.Security.Cryptography.SHA512>?
+		Конкурентный_Пул<System.Security.Cryptography.SHA512>
 		пул =
 		null;
 

@@ -20,7 +20,7 @@ namespace Утилиты
 		{
 			private
 			static
-			string?
+			string
 			путь_исполнимого_файла =
 			null;
 
@@ -40,7 +40,7 @@ namespace Утилиты
 					if (путь_исполнимого_файла == null)
 					{
 						путь_исполнимого_файла =
-						Process.GetCurrentProcess().MainModule!.FileName;
+						Process.GetCurrentProcess().MainModule.FileName;
 					}
 
 
@@ -56,7 +56,7 @@ namespace Утилиты
 
 			private
 			static
-			string?
+			string
 			папка_исполнимого_файла =
 			null;
 
@@ -77,16 +77,6 @@ namespace Утилиты
 					{
 						папка_исполнимого_файла =
 						Path.GetDirectoryName(Путь_Исполнимого_Файла);
-
-
-
-
-						if (папка_исполнимого_файла == null)
-						{
-							throw
-							new
-							Exception("папка_исполнимого_файла == null - так быть не должно");
-						}
 					}
 
 
@@ -102,7 +92,7 @@ namespace Утилиты
 
 			private
 			static
-			string?
+			string
 			имя_исполнимого_файла =
 			null;
 
@@ -123,16 +113,6 @@ namespace Утилиты
 					{
 						имя_исполнимого_файла =
 						Path.GetFileName(Путь_Исполнимого_Файла);
-
-
-
-
-						if (имя_исполнимого_файла == null)
-						{
-							throw
-							new
-							Exception("имя_исполнимого_файла == null - так быть не должно");
-						}
 					}
 
 
@@ -148,7 +128,7 @@ namespace Утилиты
 
 			private
 			static
-			string?
+			string
 			имя_исполнимого_файла_без_расширения =
 			null;
 
@@ -169,16 +149,6 @@ namespace Утилиты
 					{
 						имя_исполнимого_файла_без_расширения =
 						Path.GetFileNameWithoutExtension(Путь_Исполнимого_Файла);
-
-
-
-
-						if (имя_исполнимого_файла_без_расширения == null)
-						{
-							throw
-							new
-							Exception("имя_исполнимого_файла_без_расширения == null - так быть не должно");
-						}
 					}
 
 

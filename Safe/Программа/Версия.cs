@@ -13,7 +13,7 @@ namespace Сейф
 	{
 		private
 		static
-		Version?
+		Version
 		версия =
 		null;
 
@@ -34,16 +34,6 @@ namespace Сейф
 				{
 					версия =
 					Assembly.GetExecutingAssembly().GetName().Version;
-
-
-
-
-					if (версия == null)
-					{
-						throw
-						new
-						Exception("версия == null");
-					}
 				}
 
 

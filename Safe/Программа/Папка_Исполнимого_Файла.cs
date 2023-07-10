@@ -8,7 +8,7 @@
 	{
 		private
 		static
-		string?
+		string
 		папка_исполнимого_файла =
 		null;
 
@@ -28,7 +28,7 @@
 				if (папка_исполнимого_файла == null)
 				{
 					папка_исполнимого_файла =
-					Path.GetDirectoryName(Application.ExecutablePath)!;
+					Path.GetDirectoryName(Application.ExecutablePath);
 				}
 
 

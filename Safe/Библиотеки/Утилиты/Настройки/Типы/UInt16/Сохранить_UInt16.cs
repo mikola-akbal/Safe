@@ -51,7 +51,7 @@
 			/// </summary>
 			string
 			Папка_Содержащая_Файл_Настройки =
-			Path.GetDirectoryName(Полный_Путь)!;
+			Path.GetDirectoryName(Полный_Путь);
 
 
 
@@ -138,7 +138,7 @@
 			/// </summary>
 			string
 			Папка_Содержащая_Файл_Настройки =
-			Path.GetDirectoryName(Полный_Путь)!;
+			Path.GetDirectoryName(Полный_Путь);
 
 
 

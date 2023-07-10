@@ -63,7 +63,7 @@ namespace Утилиты
 
 
 
-					Строитель_Строки.Append($"SocketException.SocketErrorCode = {SocketException!.SocketErrorCode}\r\n");
+					Строитель_Строки.Append($"SocketException.SocketErrorCode = {SocketException.SocketErrorCode}\r\n");
 
 					Строитель_Строки.Append($"SocketException.ErrorCode = {SocketException.ErrorCode}\r\n");
 
