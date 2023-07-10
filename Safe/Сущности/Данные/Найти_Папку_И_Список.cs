@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-
-
-
-
-namespace Сейф.Сущности
+﻿namespace Сейф.Сущности
 {
 	public
 	partial
@@ -68,8 +62,8 @@ namespace Сейф.Сущности
 
 			return
 			(
-				Папка: null,
-				Список: null
+				Папка:		null,
+				Список:		null
 			);
 		}
 	}

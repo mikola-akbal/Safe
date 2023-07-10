@@ -1,9 +1,4 @@
-﻿using System;
-
-
-
-
-namespace Сейф.Сущности
+﻿namespace Сейф.Сущности
 {
 	public
 	partial

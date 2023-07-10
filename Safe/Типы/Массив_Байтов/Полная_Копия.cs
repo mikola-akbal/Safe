@@ -1,9 +1,4 @@
-﻿using System;
-
-
-
-
-namespace Сейф
+﻿namespace Сейф
 {
 	public
 	static

@@ -1,9 +1,4 @@
-﻿using System;
-
-
-
-
-namespace Сейф.Типы
+﻿namespace Сейф.Типы
 {
 	public
 	static

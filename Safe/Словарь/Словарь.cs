@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-
-
-
-
-namespace Сейф
+﻿namespace Сейф
 {
 	/// <summary>
 	/// Словарь "Строка -> Количество вхождений"

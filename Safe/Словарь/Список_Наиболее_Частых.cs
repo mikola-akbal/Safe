@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-
-
-
-
-namespace Сейф
+﻿namespace Сейф
 {
 	public
 	partial
@@ -39,10 +33,12 @@ namespace Сейф
 
 
 				Int64
-				Наибольшее_Количество_Вхождений = Int64.MinValue;
+				Наибольшее_Количество_Вхождений =
+				Int64.MinValue;
 
 				string
-				Строка_Наибольшего_Количества_Вхождений = null;
+				Строка_Наибольшего_Количества_Вхождений =
+				null;
 
 
 
