@@ -1,9 +1,4 @@
-﻿using System.Text;
-
-
-
-
-namespace Криптография
+﻿namespace Криптография
 {
 	/// <summary>
 	/// Зашифрованный Пакет
@@ -34,7 +29,7 @@ namespace Криптография
 
 
 		/// <summary>
-		/// Используемый Хэш - "SHA256" или "SHA512"
+		/// Хэш, используемый для проверки целостности пакета, - "SHA256" или "SHA512"
 		/// </summary>
 		private
 		readonly
