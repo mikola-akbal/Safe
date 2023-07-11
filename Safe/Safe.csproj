@@ -10,7 +10,12 @@
     <Version>5.9</Version>
     <Copyright>Copyright © Mikola Akbal̆ 2023</Copyright>
     <Authors>Mikola Akbal̆</Authors>
+    <ApplicationIcon>Ресурсы\Иконка_Приложения.ico</ApplicationIcon>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Ресурсы\Иконка_Приложения.ico" />
+  </ItemGroup>
 
 
   <ItemGroup>
