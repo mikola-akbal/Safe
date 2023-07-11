@@ -59,7 +59,7 @@ namespace Safe.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.DarkGreen;
 
-			Строка.Cells[0].Value = "Размер Файла Сейфа:";
+			Строка.Cells[0].Value = "Размер Файла:";
 
 			Строка.Cells[1].Value = Файл.Представление_Размера(Файл.Размер());
 
@@ -75,7 +75,7 @@ namespace Safe.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.Black;
 
-			Строка.Cells[0].Value = "Версия Файла Сейфа:";
+			Строка.Cells[0].Value = "Версия Файла:";
 
 			Строка.Cells[1].Value = Файл.Версия_Major().ToString();
 

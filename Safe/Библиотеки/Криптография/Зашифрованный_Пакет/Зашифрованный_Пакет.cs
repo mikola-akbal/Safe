@@ -1,4 +1,9 @@
-﻿namespace Криптография
+﻿using Утилиты;
+
+
+
+
+namespace Криптография
 {
 	/// <summary>
 	/// Зашифрованный Пакет
@@ -59,8 +64,8 @@
 				ArgumentNullException("Хэш == null");
 			}
 
-			if (Хэш != "SHA256" &&
-				Хэш != "SHA512")
+			if (Хэш.Равна_Игнорируя_Регистр("SHA256") == false &&
+				Хэш.Равна_Игнорируя_Регистр("SHA512") == false)
 			{
 				throw
 				new
@@ -71,15 +76,20 @@
 			{
 				throw
 				new
-				ArgumentNullException("Ключ не может быть равен null");
+				ArgumentNullException("Ключ == null");
 			}
 
 
 
 
-			this.Хэш = Хэш;
+			this.Хэш =
+			Хэш.ToUpper();
 
-			AES256_Random_Delta = new AES256_Random_Delta(Ключ);
+
+
+
+			AES256_Random_Delta =
+			new AES256_Random_Delta(Ключ);
 		}
 
 
@@ -105,8 +115,8 @@
 				ArgumentNullException("Хэш == null");
 			}
 
-			if (Хэш != "SHA256" &&
-				Хэш != "SHA512")
+			if (Хэш.Равна_Игнорируя_Регистр("SHA256") == false &&
+				Хэш.Равна_Игнорируя_Регистр("SHA512") == false)
 			{
 				throw
 				new
@@ -123,11 +133,21 @@
 
 
 
-			this.Хэш = Хэш;
+			this.Хэш =
+			Хэш.ToUpper();
 
-			byte[] Ключ = Пароль_В_Ключ(Пароль);
 
-			AES256_Random_Delta = new AES256_Random_Delta(Ключ);
+
+
+			byte[]
+			Ключ =
+			Пароль_В_Ключ(Пароль);
+
+
+
+
+			AES256_Random_Delta =
+			new AES256_Random_Delta(Ключ);
 		}
 
 

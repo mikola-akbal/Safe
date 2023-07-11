@@ -29,7 +29,7 @@ namespace Криптография
 			{
 				throw
 				new
-				ArgumentNullException("Пароль не может быть равен null");
+				ArgumentNullException("Пароль == null");
 			}
 
 
