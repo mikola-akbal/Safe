@@ -61,11 +61,7 @@ namespace Safe
 
 
 			return
-			Строка.Содержит
-			(
-				Фильтр,
-				StringComparison.InvariantCultureIgnoreCase
-			);
+			Строка.Содержит_Игнорируя_Регистр(Фильтр);
 		}
 	}
 }

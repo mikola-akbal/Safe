@@ -23,7 +23,7 @@
 			{
 				throw
 				new
-				ArgumentNullException("Подстрока не может быть равна null");
+				ArgumentNullException("Подстрока == null");
 			}
 
 
