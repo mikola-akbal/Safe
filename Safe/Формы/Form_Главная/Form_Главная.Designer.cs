@@ -319,7 +319,7 @@
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "Form_Главная";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Сейф";
+			this.Text = "Safe";
 			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Form_FormClosing);
 			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Form_FormClosed);
 			this.SplitContainer_Главный.Panel1.ResumeLayout(false);

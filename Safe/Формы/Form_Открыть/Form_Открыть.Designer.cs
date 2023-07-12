@@ -114,7 +114,7 @@
 			this.MaximizeBox = false;
 			this.Name = "Form_Открыть";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Открыть Сейф";
+			this.Text = "Открыть Safe";
 			this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Form_FormClosed);
 			((System.ComponentModel.ISupportInitialize)(this.PictureBox_Картинка_Приложения)).EndInit();
 			this.ResumeLayout(false);

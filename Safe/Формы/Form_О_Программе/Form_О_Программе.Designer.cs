@@ -79,7 +79,7 @@
 			this.Name = "Form_О_Программе";
 			this.ShowInTaskbar = false;
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-			this.Text = "О программе Сейф";
+			this.Text = "О программе Safe";
 			((System.ComponentModel.ISupportInitialize)(this.PictureBox_Иконка_Приложения)).EndInit();
 			this.ResumeLayout(false);
 			this.PerformLayout();
