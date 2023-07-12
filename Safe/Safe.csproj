@@ -29,6 +29,12 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Settings.settings</DependentUpon>
     </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\TabPage_Строковые_Секреты\Отобразить.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\TabPage_Файловые_Секреты\Отобразить.cs">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
 
 

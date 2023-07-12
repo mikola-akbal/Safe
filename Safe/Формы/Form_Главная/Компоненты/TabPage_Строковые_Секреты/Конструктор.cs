@@ -43,7 +43,10 @@ namespace Safe.Формы
 
 
 
-					Text = "Строковые Секреты";
+					Отобразить();
+
+
+
 
 					BackColor = SystemColors.Control;
 

@@ -18,7 +18,7 @@ namespace Safe.Формы
 		Компоненты
 		{
 			/// <summary>
-			/// TabPage "Строковые секреты"
+			/// TabPage "Строковые Секреты"
 			/// </summary>
 			public
 			partial
@@ -52,6 +52,18 @@ namespace Safe.Формы
 				public
 				TreeView_Строковые_Секреты
 				TreeView_Строковые_Секреты;
+
+
+
+
+				/// <summary>
+				/// Заголовок TabPage "Строковые Секреты"
+				/// </summary>
+				private
+				const
+				string
+				Заголовок =
+				"Строковые Секреты";
 			}
 		}
 	}

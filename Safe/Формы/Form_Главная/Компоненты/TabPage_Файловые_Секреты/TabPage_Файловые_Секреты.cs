@@ -18,7 +18,7 @@ namespace Safe.Формы
 		Компоненты
 		{
 			/// <summary>
-			/// TabPage "Файловые секреты"
+			/// TabPage "Файловые Секреты"
 			/// </summary>
 			public
 			partial
@@ -52,6 +52,18 @@ namespace Safe.Формы
 				public
 				TreeView_Файловые_Секреты
 				TreeView_Файловые_Секреты;
+
+
+
+
+				/// <summary>
+				/// Заголовок TabPage "Файловые Секреты"
+				/// </summary>
+				private
+				const
+				string
+				Заголовок =
+				"Файловые Секреты";
 			}
 		}
 	}
