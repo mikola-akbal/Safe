@@ -1,9 +1,4 @@
-﻿using System.Drawing;
-
-
-
-
-namespace Safe
+﻿namespace Safe
 {
 	/// <summary>
 	/// Цвета

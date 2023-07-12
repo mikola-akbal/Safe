@@ -1,10 +1,4 @@
-﻿using System.Drawing;
-using System.Windows.Forms;
-
-
-
-
-namespace Safe.Формы
+﻿namespace Safe.Формы
 {
 	public
 	partial

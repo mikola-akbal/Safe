@@ -1,6 +1,4 @@
-﻿using System;
-using System.IO;
-using Утилиты;
+﻿using Утилиты;
 using Safe.Типы;
 
 
@@ -47,7 +45,7 @@ namespace Safe
 				{
 					throw
 					new
-					Exception($"Файл Сейфа слишком мал ({Представление_Размера(Файловый_Поток.Length)})");
+					Exception($"Файл слишком мал ({Представление_Размера(Файловый_Поток.Length)})");
 				}
 
 

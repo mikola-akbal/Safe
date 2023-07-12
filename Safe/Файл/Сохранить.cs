@@ -1,6 +1,4 @@
-﻿using System;
-using System.IO;
-using Криптография;
+﻿using Криптография;
 using Утилиты;
 using Safe.Типы;
 

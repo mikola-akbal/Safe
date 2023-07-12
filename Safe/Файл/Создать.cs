@@ -1,9 +1,4 @@
-﻿using System;
-
-
-
-
-namespace Safe
+﻿namespace Safe
 {
 	public
 	static

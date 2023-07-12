@@ -1,10 +1,4 @@
-﻿using System;
-using System.Drawing;
-
-
-
-
-namespace Safe.Формы
+﻿namespace Safe.Формы
 {
 	public
 	partial

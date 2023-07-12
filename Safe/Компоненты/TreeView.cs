@@ -1,9 +1,4 @@
-﻿using System.Windows.Forms;
-
-
-
-
-namespace Safe.Компоненты
+﻿namespace Safe.Компоненты
 {
 	public
 	class

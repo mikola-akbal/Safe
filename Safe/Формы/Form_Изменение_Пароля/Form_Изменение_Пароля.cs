@@ -1,10 +1,4 @@
-﻿using System;
-using System.Windows.Forms;
-
-
-
-
-namespace Safe.Формы
+﻿namespace Safe.Формы
 {
 	/// <summary>
 	/// Form "Изменение пароля"

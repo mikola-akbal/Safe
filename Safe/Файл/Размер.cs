@@ -1,10 +1,4 @@
-﻿using System;
-using System.IO;
-
-
-
-
-namespace Safe
+﻿namespace Safe
 {
 	public
 	static
