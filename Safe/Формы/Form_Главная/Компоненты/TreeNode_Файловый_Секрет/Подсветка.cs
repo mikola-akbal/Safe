@@ -22,26 +22,26 @@
 				{
 					if (TreeView.SelectedNode == this)
 					{
-						if (ForeColor != Safe.Цвета.TreeNode.Выбранный.Текст)
+						if (ForeColor != Safe.Цвета.Текст.Неизменённый.Выделенный.Шрифт)
 						{
-							ForeColor = Safe.Цвета.TreeNode.Выбранный.Текст;
+							ForeColor = Safe.Цвета.Текст.Неизменённый.Выделенный.Шрифт;
 						}
 
-						if (BackColor != Safe.Цвета.TreeNode.Выбранный.Фон)
+						if (BackColor != Safe.Цвета.Текст.Неизменённый.Выделенный.Фон)
 						{
-							BackColor = Safe.Цвета.TreeNode.Выбранный.Фон;
+							BackColor = Safe.Цвета.Текст.Неизменённый.Выделенный.Фон;
 						}
 					}
 					else
 					{
-						if (ForeColor != Safe.Цвета.TreeNode.Невыбранный.Текст)
+						if (ForeColor != Safe.Цвета.Текст.Неизменённый.Невыделенный.Шрифт)
 						{
-							ForeColor = Safe.Цвета.TreeNode.Невыбранный.Текст;
+							ForeColor = Safe.Цвета.Текст.Неизменённый.Невыделенный.Шрифт;
 						}
 
-						if (BackColor != Safe.Цвета.TreeNode.Невыбранный.Фон)
+						if (BackColor != Safe.Цвета.Текст.Неизменённый.Невыделенный.Фон)
 						{
-							BackColor = Safe.Цвета.TreeNode.Невыбранный.Фон;
+							BackColor = Safe.Цвета.Текст.Неизменённый.Невыделенный.Фон;
 						}
 					}
 				}

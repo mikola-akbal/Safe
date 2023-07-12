@@ -9,78 +9,87 @@
 	Цвета
 	{
 		/// <summary>
-		/// Цвета TreeNode
+		/// Цвета текста
 		/// </summary>
 		public
 		static
 		class
-		TreeNode
+		Текст
 		{
 			/// <summary>
-			/// Цвета выбранного TreeNode
+			/// Цвета неизменённого текста
 			/// </summary>
 			public
 			static
 			class
-			Выбранный
+			Неизменённый
 			{
 				/// <summary>
-				/// Цвет текста выбранного TreeNode
+				/// Цвета неизменённого невыделенного текста
 				/// </summary>
 				public
 				static
-				readonly
-				Color
-				Текст =
-				SystemColors.HighlightText;
+				class
+				Невыделенный
+				{
+					/// <summary>
+					/// Цвет шрифта неизменённого невыделенного текста
+					/// </summary>
+					public
+					static
+					readonly
+					Color
+					Шрифт =
+					SystemColors.WindowText;
+
+
+
+
+					/// <summary>
+					/// Цвет фона неизменённого невыделенного текста
+					/// </summary>
+					public
+					static
+					readonly
+					Color
+					Фон =
+					SystemColors.Window;
+				}
 
 
 
 
 				/// <summary>
-				/// Цвет фона выбранного TreeNode
+				/// Цвета неизменённого выделенного текста
 				/// </summary>
 				public
 				static
-				readonly
-				Color
-				Фон =
-				SystemColors.Highlight;
-			}
+				class
+				Выделенный
+				{
+					/// <summary>
+					/// Цвет шрифта неизменённого выделенного текста
+					/// </summary>
+					public
+					static
+					readonly
+					Color
+					Шрифт =
+					SystemColors.HighlightText;
 
 
 
 
-			/// <summary>
-			/// Цвета невыбранного TreeNode
-			/// </summary>
-			public
-			static
-			class
-			Невыбранный
-			{
-				/// <summary>
-				/// Цвет текста невыбранного TreeNode
-				/// </summary>
-				public
-				static
-				readonly
-				Color
-				Текст =
-				SystemColors.WindowText;
-
-
-
-
-				/// <summary>
-				/// Цвет фона невыбранного TreeNode
-				/// </summary>
-				public
-				static
-				readonly
-				Color
-				Фон =
-				SystemColors.Window;
+					/// <summary>
+					/// Цвет фона неизменённого выделенного текста
+					/// </summary>
+					public
+					static
+					readonly
+					Color
+					Фон =
+					SystemColors.Highlight;
+				}
 			}
 		}
 	}
