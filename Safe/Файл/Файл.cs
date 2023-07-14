@@ -1,7 +1,7 @@
 ﻿namespace Safe
 {
 	/// <summary>
-	/// Файл Сейфа
+	/// Файл
 	/// </summary>
 	public
 	static
