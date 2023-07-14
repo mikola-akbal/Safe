@@ -11,6 +11,8 @@
 			InitializeComponent();
 
 			Icon = Properties.Resources.Иконка_Приложения;
+
+			Button_OK.Focus();
 		}
 
 
