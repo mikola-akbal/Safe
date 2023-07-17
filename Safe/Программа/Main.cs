@@ -1,5 +1,4 @@
-﻿using Утилиты;
-using Safe.Формы;
+﻿using Safe.Формы;
 
 
 
@@ -20,53 +19,35 @@ namespace Safe
 		void
 		Main()
 		{
-			try
+			// To customize application configuration such as set high DPI settings or default font,
+			// see https://aka.ms/applicationconfiguration.
+
+			ApplicationConfiguration.Initialize();
+
+
+
+
+			if (Файл.Существует == false)
 			{
-				// To customize application configuration such as set high DPI settings or default font,
-				// see https://aka.ms/applicationconfiguration.
-
-				ApplicationConfiguration.Initialize();
-
-
-
-
-				if (Файл.Существует == false)
-				{
-					Файл.Создать();
-				}
-
-
-
-
-				var
-				Form_Открыть =
-				new Form_Открыть();
-
-
-
-
-				Form_Открыть.Show();
-
-
-
-
-				Application.Run();
+				Файл.Создать();
 			}
-			catch (Exception Исключение)
-			{
-				Журнал.Исключение(Исключение);
 
 
 
 
-				Form_Сообщение.Показать
-				(
-					Текст:			Исключение.Message,
-					Заголовок:		"Исключение",
-					Кнопки:			Кнопки.OK,
-					Иконка:			Properties.Resources.Ошибка_50
-				);
-			}
+			var
+			Form_Открыть =
+			new Form_Открыть();
+
+
+
+
+			Form_Открыть.Show();
+
+
+
+
+			Application.Run();
 		}
 	}
 }
