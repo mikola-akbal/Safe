@@ -6,14 +6,37 @@
 	class
 	Файл
 	{
+		private
+		static
+		string
+		путь =
+		null;
+
+
+
+
 		/// <summary>
 		/// Путь
 		/// </summary>
 		private
 		static
-		readonly
 		string
-		Путь =
-		Программа.Папка_Исполнимого_Файла + "\\Safe.encrypted";
+		Путь
+		{
+			get
+			{
+				if (путь == null)
+				{
+					путь =
+					$"{Утилиты.Процесс.Текущий.Папка_Исполнимого_Файла}\\Safe.encrypted";
+				}
+
+
+
+
+				return
+				путь;
+			}
+		}
 	}
 }
