@@ -40,6 +40,8 @@
 
 					ImageList = Изображения;
 
+					TreeViewNodeSorter = new Упорядочить();
+
 					ShowRootLines = false;
 
 					ShowLines = false;
