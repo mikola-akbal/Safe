@@ -54,10 +54,10 @@
 					Padding =
 					new Padding
 					(
-						left: 5,
-						top: 5,
-						right: 3,
-						bottom: 4
+						left:		5,
+						top:		5,
+						right:		3,
+						bottom:		4
 					);
 
 
@@ -74,8 +74,8 @@
 					Label_Имя.Location =
 					new Point
 					(
-						x: 5,
-						y: 8
+						x:		5,
+						y:		8
 					);
 
 					Label_Имя.AutoSize = true;
@@ -88,15 +88,15 @@
 					TextBox_Имя.Location =
 					new Point
 					(
-						x: 5,
-						y: Label_Имя.Bottom - 3
+						x:		5,
+						y:		Label_Имя.Bottom - 3
 					);
 
 					TextBox_Имя.Size =
 					new Size
 					(
-						width: 100,
-						height: 24
+						width:		100,
+						height:		24
 					);
 
 					TextBox_Имя.TextAlign = HorizontalAlignment.Center;
@@ -113,8 +113,8 @@
 					Label_Комментарий.Location =
 					new Point
 					(
-						x: 5,
-						y: TextBox_Имя.Bottom + 32
+						x:		5,
+						y:		TextBox_Имя.Bottom + 11
 					);
 
 					Label_Комментарий.AutoSize = true;
@@ -127,8 +127,8 @@
 					TextBox_Комментарий.Location =
 					new Point
 					(
-						x: 5,
-						y: Label_Комментарий.Bottom - 3
+						x:		5,
+						y:		Label_Комментарий.Bottom - 3
 					);
 
 					TextBox_Комментарий.Multiline = true;
@@ -136,8 +136,8 @@
 					TextBox_Комментарий.Size =
 					new Size
 					(
-						width: 100,
-						height: 92
+						width:		100,
+						height:		92
 					);
 
 					TextBox_Комментарий.ScrollBars = ScrollBars.Both;
@@ -152,8 +152,8 @@
 					TabControl_Секреты.Location =
 					new Point
 					(
-						x: 5,
-						y: TextBox_Комментарий.Bottom + 32
+						x:		5,
+						y:		TextBox_Комментарий.Bottom + 14
 					);
 
 					TabControl_Секреты.TabIndex = TabIndex++;
