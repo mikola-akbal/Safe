@@ -86,8 +86,8 @@
 					Label_Имя.Location =
 					new Point
 					(
-						x: 5,
-						y: 8
+						x:		5,
+						y:		8
 					);
 
 					Label_Имя.AutoSize = true;
@@ -100,8 +100,8 @@
 					TextBox_Имя.Location =
 					new Point
 					(
-						x: 5,
-						y: Label_Имя.Bottom - 3
+						x:		5,
+						y:		Label_Имя.Bottom - 3
 					);
 
 					TextBox_Имя.Height = 24;
@@ -122,8 +122,8 @@
 					Button_Имя_Выбор.Size =
 					new Size
 					(
-						width: 26,
-						height: 26
+						width:		26,
+						height:		26
 					);
 
 					Button_Имя_Выбор.UseVisualStyleBackColor = true;
@@ -142,8 +142,8 @@
 					Label_Значение.Location =
 					new Point
 					(
-						x: 5,
-						y: TextBox_Имя.Bottom + 32
+						x:		5,
+						y:		TextBox_Имя.Bottom + 11
 					);
 
 					Label_Значение.AutoSize = true;
@@ -158,15 +158,15 @@
 					Button_Значение_Копировать.Location =
 					new Point
 					(
-						x: 4,
-						y: Label_Значение.Bottom - 4
+						x:		4,
+						y:		Label_Значение.Bottom - 4
 					);
 
 					Button_Значение_Копировать.Size =
 					new Size
 					(
-						width: 26,
-						height: 26
+						width:		26,
+						height:		26
 					);
 
 					Button_Значение_Копировать.UseVisualStyleBackColor = true;
@@ -187,8 +187,8 @@
 					Button_Значение_Выбор.Size =
 					new Size
 					(
-						width: 26,
-						height: 26
+						width:		26,
+						height:		26
 					);
 
 					Button_Значение_Выбор.UseVisualStyleBackColor = true;
@@ -205,8 +205,8 @@
 					TextBox_Значение.Location =
 					new Point
 					(
-						x: Button_Значение_Копировать.Right + 4,
-						y: Button_Значение_Копировать.Top + 1
+						x:		Button_Значение_Копировать.Right + 4,
+						y:		Button_Значение_Копировать.Top + 1
 					);
 
 					TextBox_Значение.Multiline = true;
@@ -229,8 +229,8 @@
 					Button_Значение_Видимость.Size =
 					new Size
 					(
-						width: 26,
-						height: 26
+						width:		26,
+						height:		26
 					);
 
 					Button_Значение_Видимость.Location =
@@ -258,8 +258,8 @@
 					Button_Генерирование_Пароля.Size =
 					new Size
 					(
-						width: 26,
-						height: 26
+						width:		26,
+						height:		26
 					);
 
 					Button_Генерирование_Пароля.UseVisualStyleBackColor = true;
@@ -276,8 +276,8 @@
 					Label_Комментарий.Location =
 					new Point
 					(
-						x: 5,
-						y: TextBox_Значение.Bottom + 32
+						x:		5,
+						y:		TextBox_Значение.Bottom + 11
 					);
 
 					Label_Комментарий.AutoSize = true;
@@ -290,8 +290,8 @@
 					TextBox_Комментарий.Location =
 					new Point
 					(
-						x: 5,
-						y: Label_Комментарий.Bottom - 3
+						x:		5,
+						y:		Label_Комментарий.Bottom - 3
 					);
 
 					TextBox_Комментарий.Multiline = true;

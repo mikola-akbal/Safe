@@ -68,8 +68,8 @@
 					AutoScrollMargin =
 					new Size
 					(
-						width: 0,
-						height: 5
+						width:		0,
+						height:		5
 					);
 
 					SizeChanged += new EventHandler(Panel_SizeChanged);
@@ -88,8 +88,8 @@
 					Label_Имя.Location =
 					new Point
 					(
-						x: 5,
-						y: 8
+						x:		5,
+						y:		8
 					);
 
 					Label_Имя.AutoSize = true;
@@ -102,8 +102,8 @@
 					TextBox_Имя.Location =
 					new Point
 					(
-						x: 5,
-						y: Label_Имя.Bottom - 3
+						x:		5,
+						y:		Label_Имя.Bottom - 3
 					);
 
 					TextBox_Имя.Height = 24;
@@ -124,8 +124,8 @@
 					Button_Имя_Выбор.Size =
 					new Size
 					(
-						width: 26,
-						height: 26
+						width:		26,
+						height:		26
 					);
 
 					Button_Имя_Выбор.UseVisualStyleBackColor = true;
@@ -144,8 +144,8 @@
 					Label_Имя_Файла.Location =
 					new Point
 					(
-						x: 5,
-						y: TextBox_Имя.Bottom + 32
+						x:		5,
+						y:		TextBox_Имя.Bottom + 11
 					);
 
 					Label_Имя_Файла.AutoSize = true;
@@ -160,15 +160,15 @@
 					Button_Сохранить_На_Диск.Location =
 					new Point
 					(
-						x: 4,
-						y: Label_Имя_Файла.Bottom - 4
+						x:		4,
+						y:		Label_Имя_Файла.Bottom - 4
 					);
 
 					Button_Сохранить_На_Диск.Size =
 					new Size
 					(
-						width: 26,
-						height: 26
+						width:		26,
+						height:		26
 					);
 
 					Button_Сохранить_На_Диск.UseVisualStyleBackColor = true;
@@ -185,8 +185,8 @@
 					TextBox_Имя_Файла.Location =
 					new Point
 					(
-						x: Button_Сохранить_На_Диск.Right + 4,
-						y: Button_Сохранить_На_Диск.Top + 1
+						x:		Button_Сохранить_На_Диск.Right + 4,
+						y:		Button_Сохранить_На_Диск.Top + 1
 					);
 
 					TextBox_Имя_Файла.Height = 24;
@@ -205,8 +205,8 @@
 					Button_Загрузить_С_Диска.Size =
 					new Size
 					(
-						width: 26,
-						height: 26
+						width:		26,
+						height:		26
 					);
 
 					Button_Загрузить_С_Диска.Top = Button_Сохранить_На_Диск.Top;
@@ -229,8 +229,8 @@
 					Button_Удалить.Size =
 					new Size
 					(
-						width: 26,
-						height: 26
+						width:		26,
+						height:		26
 					);
 
 					Button_Удалить.UseVisualStyleBackColor = true;
@@ -260,8 +260,8 @@
 					TextBox_Длина_Тела.Size =
 					new Size
 					(
-						width: 120,
-						height: 24
+						width:		120,
+						height:		24
 					);
 
 					TextBox_Длина_Тела.ReadOnly = true;
@@ -278,8 +278,8 @@
 					Label_Комментарий.Location =
 					new Point
 					(
-						x: 5,
-						y: TextBox_Длина_Тела.Bottom + 32
+						x:		5,
+						y:		TextBox_Длина_Тела.Bottom + 11
 					);
 
 					Label_Комментарий.AutoSize = true;
@@ -292,8 +292,8 @@
 					TextBox_Комментарий.Location =
 					new Point
 					(
-						x: 5,
-						y: Label_Комментарий.Bottom - 3
+						x:		5,
+						y:		Label_Комментарий.Bottom - 3
 					);
 
 					TextBox_Комментарий.Multiline = true;
