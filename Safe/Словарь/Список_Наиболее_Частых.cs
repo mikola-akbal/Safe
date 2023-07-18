@@ -69,8 +69,9 @@
 							Результат_Сравнения =
 							string.Compare
 							(
-								strA:	Пара.Key,
-								strB:	Строка_Наибольшего_Количества_Вхождений
+								strA:				Пара.Key,
+								strB:				Строка_Наибольшего_Количества_Вхождений,
+								comparisonType:		StringComparison.InvariantCulture
 							);
 
 

@@ -32,9 +32,9 @@
 			return
 			string.Compare
 			(
-				strA:			Первая.Имя,
-				strB:			Вторая.Имя,
-				ignoreCase:		true
+				strA:				Первая.Имя,
+				strB:				Вторая.Имя,
+				comparisonType:		StringComparison.InvariantCultureIgnoreCase
 			);
 		}
 
@@ -53,9 +53,9 @@
 			return
 			string.Compare
 			(
-				strA:			Первая.Имя,
-				strB:			Вторая.Имя,
-				ignoreCase:		true
+				strA:				Первая.Имя,
+				strB:				Вторая.Имя,
+				comparisonType:		StringComparison.InvariantCultureIgnoreCase
 			);
 		}
 	}

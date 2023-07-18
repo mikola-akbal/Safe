@@ -64,9 +64,9 @@ namespace Safe.Формы
 						return
 						string.Compare
 						(
-							strA: Первый_TreeNode_Папки.Text,
-							strB: Второй_TreeNode_Папки.Text,
-							ignoreCase: true
+							strA:				Первый_TreeNode_Папки.Text,
+							strB:				Второй_TreeNode_Папки.Text,
+							comparisonType:		StringComparison.InvariantCultureIgnoreCase
 						);
 					}
 				}

@@ -38,9 +38,9 @@
 							Результат_Сравнения =
 							string.Compare
 							(
-								strA:			TreeNode_Строкового_Секрета.Text,
-								strB:			Имя,
-								ignoreCase:		true
+								strA:				TreeNode_Строкового_Секрета.Text,
+								strB:				Имя,
+								comparisonType:		StringComparison.InvariantCultureIgnoreCase
 							);
 
 
