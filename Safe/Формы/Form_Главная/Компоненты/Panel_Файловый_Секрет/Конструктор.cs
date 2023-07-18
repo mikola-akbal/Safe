@@ -17,7 +17,11 @@
 			Panel_Файловый_Секрет
 			{
 				public
-				Panel_Файловый_Секрет(Guid Id_Файлового_Секрета)
+				Panel_Файловый_Секрет
+				(
+					Guid Id_Файлового_Секрета,
+					Size Размер
+				)
 				{
 					this.Id_Файлового_Секрета = Id_Файлового_Секрета;
 
@@ -60,6 +64,8 @@
 
 
 
+
+					Size = Размер;
 
 					Dock = DockStyle.Fill;
 
@@ -305,6 +311,11 @@
 					TextBox_Комментарий.TextChanged += new EventHandler(TextBox_Комментарий_TextChanged);
 
 					TextBox_Комментарий.TabIndex = TabIndex++;
+
+
+
+
+					Установить_Положения_И_Размеры_Элементов();
 
 
 
