@@ -17,7 +17,11 @@
 			Panel_Папка
 			{
 				public
-				Panel_Папка(Guid Id_Папки)
+				Panel_Папка
+				(
+					Guid Id_Папки,
+					Size Размер
+				)
 				{
 					this.Id_Папки = Id_Папки;
 
@@ -44,6 +48,8 @@
 
 
 
+
+					Size = Размер;
 
 					SizeChanged += new EventHandler(Panel_SizeChanged);
 
@@ -81,12 +87,7 @@
 						y:		Label_Имя.Bottom - 3
 					);
 
-					TextBox_Имя.Size =
-					new Size
-					(
-						width:		100,
-						height:		24
-					);
+					TextBox_Имя.Height = 24;
 
 					TextBox_Имя.TextAlign = HorizontalAlignment.Center;
 
@@ -122,18 +123,18 @@
 
 					TextBox_Комментарий.Multiline = true;
 
-					TextBox_Комментарий.Size =
-					new Size
-					(
-						width:		100,
-						height:		92
-					);
+					TextBox_Комментарий.Height = 92;
 
 					TextBox_Комментарий.ScrollBars = ScrollBars.Both;
 
 					TextBox_Комментарий.TextChanged += new EventHandler(TextBox_Комментарий_TextChanged);
 
 					TextBox_Комментарий.TabIndex = TabIndex++;
+
+
+
+
+					Установить_Размеры_Элементов();
 
 
 

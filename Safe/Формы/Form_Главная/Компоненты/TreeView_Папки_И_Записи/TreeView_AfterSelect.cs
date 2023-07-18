@@ -28,7 +28,7 @@
 					{
 						throw
 						new
-						ArgumentNullException($"TreeViewEventArgs == null");
+						ArgumentNullException("TreeViewEventArgs == null");
 					}
 
 
@@ -45,7 +45,7 @@
 					{
 						throw
 						new
-						ArgumentNullException($"Выбранный_TreeNode == null");
+						ArgumentNullException("Выбранный_TreeNode == null");
 					}
 
 
@@ -66,13 +66,6 @@
 
 
 						var
-						Panel_Папка =
-						new Panel_Папка(Выбранный_TreeNode_Папки.Id_Папки);
-
-
-
-
-						var
 						Form_Главная =
 						Safe.Формы.Form_Главная.Найти();
 
@@ -81,6 +74,17 @@
 
 						if (Form_Главная != null)
 						{
+							var
+							Panel_Папка =
+							new Panel_Папка
+							(
+								Id_Папки:		Выбранный_TreeNode_Папки.Id_Папки,
+								Размер:			Form_Главная.SplitContainer_Главный.Panel2.ClientSize
+							);
+
+
+
+
 							Form_Главная.SplitContainer_Главный.Panel2.SuspendLayout();
 
 
