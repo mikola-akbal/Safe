@@ -106,13 +106,6 @@
 
 
 						var
-						Panel_Запись =
-						new Panel_Запись(Выбранный_TreeNode_Записи.Id_Записи);
-
-
-
-
-						var
 						Form_Главная =
 						Safe.Формы.Form_Главная.Найти();
 
@@ -121,6 +114,17 @@
 
 						if (Form_Главная != null)
 						{
+							var
+							Panel_Запись =
+							new Panel_Запись
+							(
+								Id_Записи:		Выбранный_TreeNode_Записи.Id_Записи,
+								Размер:			Form_Главная.SplitContainer_Главный.Panel2.ClientSize
+							);
+
+
+
+
 							Form_Главная.SplitContainer_Главный.Panel2.SuspendLayout();
 
 

@@ -25,16 +25,7 @@
 
 
 
-					TextBox_Имя.Width = Width - TextBox_Имя.Left - 5;
-
-					TextBox_Комментарий.Width = Width - TextBox_Комментарий.Left - 5;
-
-					TabControl_Секреты.Size =
-					new Size
-					(
-						width:		Width - TabControl_Секреты.Left - 3,
-						height:		Height - TabControl_Секреты.Top - 4
-					);
+					Установить_Размеры_Элементов();
 
 
 

@@ -17,7 +17,11 @@
 			Panel_Запись
 			{
 				public
-				Panel_Запись(Guid Id_Записи)
+				Panel_Запись
+				(
+					Guid Id_Записи,
+					Size Размер
+				)
 				{
 					this.Id_Записи = Id_Записи;
 
@@ -46,6 +50,8 @@
 
 
 
+
+					Size = Размер;
 
 					Dock = DockStyle.Fill;
 
@@ -92,12 +98,7 @@
 						y:		Label_Имя.Bottom - 3
 					);
 
-					TextBox_Имя.Size =
-					new Size
-					(
-						width:		100,
-						height:		24
-					);
+					TextBox_Имя.Height = 24;
 
 					TextBox_Имя.TextAlign = HorizontalAlignment.Center;
 
@@ -133,12 +134,7 @@
 
 					TextBox_Комментарий.Multiline = true;
 
-					TextBox_Комментарий.Size =
-					new Size
-					(
-						width:		100,
-						height:		92
-					);
+					TextBox_Комментарий.Height = 92;
 
 					TextBox_Комментарий.ScrollBars = ScrollBars.Both;
 
@@ -157,6 +153,11 @@
 					);
 
 					TabControl_Секреты.TabIndex = TabIndex++;
+
+
+
+
+					Установить_Размеры_Элементов();
 
 
 
