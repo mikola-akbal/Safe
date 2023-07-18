@@ -32,8 +32,8 @@
 					TabControl_Секреты.Size =
 					new Size
 					(
-						width:		Width - TabControl_Секреты.Left - 5,
-						height:		Height - TabControl_Секреты.Top - 5
+						width:		Width - TabControl_Секреты.Left - 3,
+						height:		Height - TabControl_Секреты.Top - 4
 					);
 
 
