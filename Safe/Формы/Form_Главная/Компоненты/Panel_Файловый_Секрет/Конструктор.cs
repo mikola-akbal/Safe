@@ -1,4 +1,9 @@
-﻿namespace Safe.Формы
+﻿using Формы;
+
+
+
+
+namespace Safe.Формы
 {
 	public
 	partial
@@ -254,7 +259,11 @@
 
 					Label_Длина_Тела.Top = TextBox_Имя_Файла.Bottom + 12;
 
-					Label_Длина_Тела.AutoSize = true;
+					Label_Длина_Тела.AutoSize = false;
+
+					Label_Длина_Тела.Font = Шрифт.Стандартный;
+
+					Label_Длина_Тела.Установить_Размер_На_Основе_Текста_И_Шрифта();
 
 					Label_Длина_Тела.TabIndex = TabIndex++;
 
