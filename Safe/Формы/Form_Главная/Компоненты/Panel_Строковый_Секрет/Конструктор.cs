@@ -17,7 +17,11 @@
 			Panel_Строковый_Секрет
 			{
 				public
-				Panel_Строковый_Секрет(Guid Id_Строкового_Секрета)
+				Panel_Строковый_Секрет
+				(
+					Guid Id_Строкового_Секрета,
+					Size Размер
+				)
 				{
 					this.Id_Строкового_Секрета = Id_Строкового_Секрета;
 
@@ -58,6 +62,8 @@
 
 
 
+
+					Size = Размер;
 
 					Dock = DockStyle.Fill;
 
@@ -303,6 +309,11 @@
 					TextBox_Комментарий.TextChanged += new EventHandler(TextBox_Комментарий_TextChanged);
 
 					TextBox_Комментарий.TabIndex = TabIndex++;
+
+
+
+
+					Установить_Положения_И_Размеры_Элементов();
 
 
 
