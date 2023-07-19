@@ -111,6 +111,23 @@
 
 		private
 		void
+		ToolStripMenuItem_Лицензия_Click(object sender, EventArgs e)
+		{
+			var
+			Form_Лицензия =
+			new Safe.Формы.Form_Лицензия();
+
+
+
+
+			Form_Лицензия.ShowDialog();
+		}
+
+
+
+
+		private
+		void
 		ToolStripMenuItem_О_Программе_Click(object sender, EventArgs e)
 		{
 			var
