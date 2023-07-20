@@ -7,9 +7,9 @@
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
     <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
-    <Version>8.4</Version>
-    <Copyright>Copyright © Mikola Akbal̆ 2023</Copyright>
-    <Authors>Mikola Akbal̆</Authors>
+    <Version>8.5</Version>
+    <Copyright>Copyright © Mikola Akbal 2023</Copyright>
+    <Authors>Mikola Akbal</Authors>
     <ApplicationIcon>Ресурсы\Иконка_Приложения.ico</ApplicationIcon>
   </PropertyGroup>
 
@@ -49,6 +49,12 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\TabPage_Файловые_Секреты\Отобразить.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Напоминание\Количество_Элементов.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Напоминание\Напомнить.cs">
       <SubType>Form</SubType>
     </Compile>
   </ItemGroup>
