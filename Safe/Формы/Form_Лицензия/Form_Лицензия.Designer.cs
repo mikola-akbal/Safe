@@ -28,35 +28,36 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			Label_Id_Компьютера = new Label();
-			TextBox_Id_Компьютера = new TextBox();
+			Label_Хэш_Компьютера = new Label();
+			TextBox_Хэш_Компьютера = new TextBox();
 			SuspendLayout();
 			// 
-			// Label_Id_Компьютера
+			// Label_Хэш_Компьютера
 			// 
-			Label_Id_Компьютера.AutoSize = true;
-			Label_Id_Компьютера.Location = new Point(12, 9);
-			Label_Id_Компьютера.Name = "Label_Id_Компьютера";
-			Label_Id_Компьютера.Size = new Size(134, 17);
-			Label_Id_Компьютера.TabIndex = 0;
-			Label_Id_Компьютера.Text = "Id компьютера:";
+			Label_Хэш_Компьютера.AutoSize = true;
+			Label_Хэш_Компьютера.Location = new Point(12, 9);
+			Label_Хэш_Компьютера.Name = "Label_Хэш_Компьютера";
+			Label_Хэш_Компьютера.Size = new Size(143, 17);
+			Label_Хэш_Компьютера.TabIndex = 0;
+			Label_Хэш_Компьютера.Text = "Хэш компьютера:";
 			// 
-			// TextBox_Id_Компьютера
+			// TextBox_Хэш_Компьютера
 			// 
-			TextBox_Id_Компьютера.Location = new Point(12, 29);
-			TextBox_Id_Компьютера.Multiline = true;
-			TextBox_Id_Компьютера.Name = "TextBox_Id_Компьютера";
-			TextBox_Id_Компьютера.ReadOnly = true;
-			TextBox_Id_Компьютера.Size = new Size(442, 95);
-			TextBox_Id_Компьютера.TabIndex = 1;
+			TextBox_Хэш_Компьютера.Location = new Point(12, 29);
+			TextBox_Хэш_Компьютера.Multiline = true;
+			TextBox_Хэш_Компьютера.Name = "TextBox_Хэш_Компьютера";
+			TextBox_Хэш_Компьютера.ReadOnly = true;
+			TextBox_Хэш_Компьютера.ScrollBars = ScrollBars.Both;
+			TextBox_Хэш_Компьютера.Size = new Size(442, 95);
+			TextBox_Хэш_Компьютера.TabIndex = 1;
 			// 
 			// Form_Лицензия
 			// 
 			AutoScaleDimensions = new SizeF(9F, 17F);
 			AutoScaleMode = AutoScaleMode.Font;
 			ClientSize = new Size(466, 399);
-			Controls.Add(TextBox_Id_Компьютера);
-			Controls.Add(Label_Id_Компьютера);
+			Controls.Add(TextBox_Хэш_Компьютера);
+			Controls.Add(Label_Хэш_Компьютера);
 			Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
 			FormBorderStyle = FormBorderStyle.FixedSingle;
 			Margin = new Padding(4, 3, 4, 3);
@@ -72,7 +73,7 @@
 
 		#endregion
 
-		private Label Label_Id_Компьютера;
-		private TextBox TextBox_Id_Компьютера;
+		private Label Label_Хэш_Компьютера;
+		private TextBox TextBox_Хэш_Компьютера;
 	}
 }
