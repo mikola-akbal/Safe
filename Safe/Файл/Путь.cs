@@ -16,7 +16,7 @@
 
 
 		/// <summary>
-		/// Путь
+		/// Путь к файлу сейфа
 		/// </summary>
 		private
 		static
