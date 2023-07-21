@@ -44,7 +44,7 @@
 			Int32
 			Получить()
 			{
-				if ((DateTime.UtcNow - Время_Последнего_Вычисления).TotalMinutes > 1)
+				if ((DateTime.UtcNow - Время_Последнего_Вычисления).TotalMinutes > 2)
 				{
 					Вычислить();
 				}

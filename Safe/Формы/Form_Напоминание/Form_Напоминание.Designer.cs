@@ -67,6 +67,7 @@
 			ShowIcon = false;
 			ShowInTaskbar = false;
 			StartPosition = FormStartPosition.CenterParent;
+			FormClosing += Form_Напоминание_FormClosing;
 			ResumeLayout(false);
 			PerformLayout();
 		}
