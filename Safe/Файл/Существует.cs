@@ -16,8 +16,26 @@
 		{
 			get
 			{
+				if (File.Exists(Путь) == true)
+				{
+					return
+					true;
+				}
+
+
+
+
+				if (Утилиты.Файл.Открыть_И_Закрыть_Существующий_Для_Чтения(Путь) == true)
+				{
+					return
+					true;
+				}
+
+
+
+
 				return
-				File.Exists(Путь);
+				false;
 			}
 		}
 	}
