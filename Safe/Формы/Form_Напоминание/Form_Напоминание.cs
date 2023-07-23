@@ -8,6 +8,9 @@
 	class
 	Form_Напоминание : Form
 	{
-
+		private
+		Int32
+		Время
+		{ get; set; }
 	}
 }

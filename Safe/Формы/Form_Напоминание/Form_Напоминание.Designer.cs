@@ -30,7 +30,6 @@
 		{
 			Label_Напоминание = new Label();
 			Button_OK = new Button();
-			Label_Время = new Label();
 			Button_Лицензия = new Button();
 			SuspendLayout();
 			// 
@@ -46,26 +45,16 @@
 			// Button_OK
 			// 
 			Button_OK.Enabled = false;
-			Button_OK.Location = new Point(67, 191);
+			Button_OK.Location = new Point(69, 124);
 			Button_OK.Name = "Button_OK";
 			Button_OK.Size = new Size(150, 36);
 			Button_OK.TabIndex = 1;
-			Button_OK.Text = "OK";
 			Button_OK.UseVisualStyleBackColor = true;
 			Button_OK.Click += Button_OK_Click;
 			// 
-			// Label_Время
-			// 
-			Label_Время.AutoSize = true;
-			Label_Время.Location = new Point(128, 153);
-			Label_Время.Name = "Label_Время";
-			Label_Время.Size = new Size(35, 17);
-			Label_Время.TabIndex = 2;
-			Label_Время.Text = "000";
-			// 
 			// Button_Лицензия
 			// 
-			Button_Лицензия.Location = new Point(67, 51);
+			Button_Лицензия.Location = new Point(69, 61);
 			Button_Лицензия.Name = "Button_Лицензия";
 			Button_Лицензия.Size = new Size(150, 36);
 			Button_Лицензия.TabIndex = 3;
@@ -77,10 +66,9 @@
 			// 
 			AutoScaleDimensions = new SizeF(9F, 17F);
 			AutoScaleMode = AutoScaleMode.Font;
-			ClientSize = new Size(302, 253);
+			ClientSize = new Size(297, 193);
 			ControlBox = false;
 			Controls.Add(Button_Лицензия);
-			Controls.Add(Label_Время);
 			Controls.Add(Button_OK);
 			Controls.Add(Label_Напоминание);
 			Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
@@ -101,7 +89,6 @@
 
 		private Label Label_Напоминание;
 		private Button Button_OK;
-		private Label Label_Время;
 		private Button Button_Лицензия;
 	}
 }

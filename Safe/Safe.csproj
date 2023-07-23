@@ -54,13 +54,16 @@
     <Compile Update="Формы\Form_Напоминание\Button_Click.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Напоминание\Показ.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Напоминание\Количество_Элементов.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Напоминание\Form_FormClosing.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Формы\Form_Напоминание\Вероятность_Появления.cs">
+    <Compile Update="Формы\Form_Напоминание\Появление.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Напоминание\Напоминание.cs">
