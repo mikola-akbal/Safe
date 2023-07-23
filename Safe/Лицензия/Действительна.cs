@@ -6,6 +6,15 @@
 	class
 	Лицензия
 	{
+		private
+		static
+		bool?
+		действительна =
+		null;
+
+
+
+
 		/// <summary>
 		/// Возвращает bool - действительна ли Лицензия
 		/// </summary>
@@ -16,36 +25,69 @@
 		{
 			get
 			{
-				if (File.Exists(Путь) == false)
+				if (действительна == null)
 				{
-					return
-					false;
+					действительна =
+					Определить_Действительность();
 				}
 
 
 
 
-				byte[]
+				return
+				(bool)действительна;
+			}
+		}
+
+
+
+
+		/// <summary>
+		/// Определяет действительность Лицензии
+		/// </summary>
+		private
+		static
+		bool
+		Определить_Действительность()
+		{
+			byte[]
+			Подпись;
+
+
+
+
+			try
+			{
 				Подпись =
 				File.ReadAllBytes(Путь);
+			}
+			catch (DirectoryNotFoundException)
+			{
+				return
+				false;
+			}
+			catch (FileNotFoundException)
+			{
+				return
+				false;
+			}
 
 
 
 
-				using
+			using
+			(
+				var
+				RSA =
+				new Криптография.RSA(Открытые_Ключи)
+			)
+			{
+				return
+				RSA.Проверить_Подпись_Хэша
 				(
-					var
-					RSA =
-					new Криптография.RSA(Открытые_Ключи)
-				)
-				{
-					return
-					RSA.Проверить_Подпись_Хэша
-					(
-						Хэш:		Хэш_Компьютера,
-						Подпись:	Подпись
-					);
-				}
+					Хэш:		Хэш_Компьютера,
+					Подпись:	Подпись
+				);
 			}
 		}
 	}
