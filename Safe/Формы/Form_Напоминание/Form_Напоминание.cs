@@ -26,5 +26,16 @@
 		readonly
 		DateTime
 		Начало;
+
+
+
+
+		/// <summary>
+		/// Время UTC конца показа Form "Напоминание"
+		/// </summary>
+		private
+		readonly
+		DateTime
+		Конец;
 	}
 }
