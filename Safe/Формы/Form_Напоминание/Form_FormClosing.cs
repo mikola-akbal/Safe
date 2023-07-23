@@ -7,7 +7,11 @@
 	{
 		private
 		void
-		Form_Напоминание_FormClosing(object sender, FormClosingEventArgs e)
+		Form_Напоминание_FormClosing
+		(
+			object sender,
+			FormClosingEventArgs FormClosingEventArgs
+		)
 		{
 
 		}

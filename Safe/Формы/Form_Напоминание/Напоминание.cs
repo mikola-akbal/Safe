@@ -56,7 +56,14 @@ namespace Safe.Формы
 
 
 
+			var
+			Form_Напоминание =
+			new Form_Напоминание(Время_Показа);
 
+
+
+
+			Form_Напоминание.ShowDialog();
 		}
 	}
 }

@@ -8,9 +8,23 @@
 	class
 	Form_Напоминание : Form
 	{
+		/// <summary>
+		/// Время показа Form "Напоминание" в миллисекундах
+		/// </summary>
 		private
+		readonly
 		Int32
-		Время
-		{ get; set; }
+		Время_Показа;
+
+
+
+
+		/// <summary>
+		/// Время UTC начала показа Form "Напоминание"
+		/// </summary>
+		private
+		readonly
+		DateTime
+		Начало;
 	}
 }
