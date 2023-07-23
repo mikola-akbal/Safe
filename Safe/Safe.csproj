@@ -51,13 +51,16 @@
     <Compile Update="Формы\Form_Главная\Компоненты\TabPage_Файловые_Секреты\Отобразить.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Напоминание\Button_Click.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Напоминание\Количество_Элементов.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Напоминание\Form_FormClosing.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Формы\Form_Напоминание\Напомнить.cs">
+    <Compile Update="Формы\Form_Напоминание\Напоминание.cs">
       <SubType>Form</SubType>
     </Compile>
   </ItemGroup>
