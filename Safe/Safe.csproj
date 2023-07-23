@@ -60,6 +60,9 @@
     <Compile Update="Формы\Form_Напоминание\Form_FormClosing.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Напоминание\Вероятность_Появления.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Напоминание\Напоминание.cs">
       <SubType>Form</SubType>
     </Compile>
