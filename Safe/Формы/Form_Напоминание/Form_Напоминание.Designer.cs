@@ -29,10 +29,10 @@
 		private void InitializeComponent()
 		{
 			Panel_Напоминание = new Panel();
-			Button_Лицензия = new Button();
 			Button_OK = new Button();
+			Button_Лицензия = new Button();
 			Label_Напоминание = new Label();
-			Label_Время = new Label();
+			ProgressBar_Показ = new ProgressBar();
 			Panel_Напоминание.SuspendLayout();
 			SuspendLayout();
 			// 
@@ -40,8 +40,8 @@
 			// 
 			Panel_Напоминание.BackColor = Color.FromArgb(192, 255, 192);
 			Panel_Напоминание.BorderStyle = BorderStyle.FixedSingle;
+			Panel_Напоминание.Controls.Add(ProgressBar_Показ);
 			Panel_Напоминание.Controls.Add(Button_OK);
-			Panel_Напоминание.Controls.Add(Label_Время);
 			Panel_Напоминание.Controls.Add(Button_Лицензия);
 			Panel_Напоминание.Controls.Add(Label_Напоминание);
 			Panel_Напоминание.Dock = DockStyle.Fill;
@@ -49,16 +49,6 @@
 			Panel_Напоминание.Name = "Panel_Напоминание";
 			Panel_Напоминание.Size = new Size(326, 177);
 			Panel_Напоминание.TabIndex = 4;
-			// 
-			// Button_Лицензия
-			// 
-			Button_Лицензия.Location = new Point(87, 57);
-			Button_Лицензия.Name = "Button_Лицензия";
-			Button_Лицензия.Size = new Size(150, 36);
-			Button_Лицензия.TabIndex = 6;
-			Button_Лицензия.Text = "Лицензия";
-			Button_Лицензия.UseVisualStyleBackColor = true;
-			Button_Лицензия.Click += Button_Лицензия_Click;
 			// 
 			// Button_OK
 			// 
@@ -71,6 +61,16 @@
 			Button_OK.Visible = false;
 			Button_OK.Click += Button_OK_Click;
 			// 
+			// Button_Лицензия
+			// 
+			Button_Лицензия.Location = new Point(87, 57);
+			Button_Лицензия.Name = "Button_Лицензия";
+			Button_Лицензия.Size = new Size(150, 36);
+			Button_Лицензия.TabIndex = 6;
+			Button_Лицензия.Text = "Лицензия";
+			Button_Лицензия.UseVisualStyleBackColor = true;
+			Button_Лицензия.Click += Button_Лицензия_Click;
+			// 
 			// Label_Напоминание
 			// 
 			Label_Напоминание.Location = new Point(12, 20);
@@ -80,14 +80,12 @@
 			Label_Напоминание.Text = "Пожалуйста, купите лицензию :)";
 			Label_Напоминание.TextAlign = ContentAlignment.MiddleCenter;
 			// 
-			// Label_Время
+			// ProgressBar_Показ
 			// 
-			Label_Время.Font = new Font("Courier New", 21.75F, FontStyle.Bold, GraphicsUnit.Point);
-			Label_Время.Location = new Point(12, 117);
-			Label_Время.Name = "Label_Время";
-			Label_Время.Size = new Size(301, 36);
-			Label_Время.TabIndex = 7;
-			Label_Время.TextAlign = ContentAlignment.MiddleCenter;
+			ProgressBar_Показ.Location = new Point(87, 117);
+			ProgressBar_Показ.Name = "ProgressBar_Показ";
+			ProgressBar_Показ.Size = new Size(150, 36);
+			ProgressBar_Показ.TabIndex = 8;
 			// 
 			// Form_Напоминание
 			// 
@@ -116,6 +114,6 @@
 		private Button Button_Лицензия;
 		private Button Button_OK;
 		private Label Label_Напоминание;
-		private Label Label_Время;
+		private ProgressBar ProgressBar_Показ;
 	}
 }
