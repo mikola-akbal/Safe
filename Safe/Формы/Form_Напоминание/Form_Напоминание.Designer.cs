@@ -29,10 +29,10 @@
 		private void InitializeComponent()
 		{
 			Panel_Напоминание = new Panel();
+			ProgressBar_Показ = new ProgressBar();
 			Button_OK = new Button();
 			Button_Лицензия = new Button();
 			Label_Напоминание = new Label();
-			ProgressBar_Показ = new ProgressBar();
 			Panel_Напоминание.SuspendLayout();
 			SuspendLayout();
 			// 
@@ -49,6 +49,13 @@
 			Panel_Напоминание.Name = "Panel_Напоминание";
 			Panel_Напоминание.Size = new Size(326, 177);
 			Panel_Напоминание.TabIndex = 4;
+			// 
+			// ProgressBar_Показ
+			// 
+			ProgressBar_Показ.Location = new Point(87, 117);
+			ProgressBar_Показ.Name = "ProgressBar_Показ";
+			ProgressBar_Показ.Size = new Size(150, 36);
+			ProgressBar_Показ.TabIndex = 8;
 			// 
 			// Button_OK
 			// 
@@ -79,13 +86,6 @@
 			Label_Напоминание.TabIndex = 4;
 			Label_Напоминание.Text = "Пожалуйста, купите лицензию :)";
 			Label_Напоминание.TextAlign = ContentAlignment.MiddleCenter;
-			// 
-			// ProgressBar_Показ
-			// 
-			ProgressBar_Показ.Location = new Point(87, 117);
-			ProgressBar_Показ.Name = "ProgressBar_Показ";
-			ProgressBar_Показ.Size = new Size(150, 36);
-			ProgressBar_Показ.TabIndex = 8;
 			// 
 			// Form_Напоминание
 			// 
