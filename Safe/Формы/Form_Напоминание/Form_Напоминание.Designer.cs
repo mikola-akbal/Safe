@@ -32,6 +32,7 @@
 			Button_Лицензия = new Button();
 			Button_OK = new Button();
 			Label_Напоминание = new Label();
+			Label_Время = new Label();
 			Panel_Напоминание.SuspendLayout();
 			SuspendLayout();
 			// 
@@ -39,8 +40,9 @@
 			// 
 			Panel_Напоминание.BackColor = Color.FromArgb(192, 255, 192);
 			Panel_Напоминание.BorderStyle = BorderStyle.FixedSingle;
-			Panel_Напоминание.Controls.Add(Button_Лицензия);
 			Panel_Напоминание.Controls.Add(Button_OK);
+			Panel_Напоминание.Controls.Add(Label_Время);
+			Panel_Напоминание.Controls.Add(Button_Лицензия);
 			Panel_Напоминание.Controls.Add(Label_Напоминание);
 			Panel_Напоминание.Dock = DockStyle.Fill;
 			Panel_Напоминание.Location = new Point(0, 0);
@@ -50,7 +52,7 @@
 			// 
 			// Button_Лицензия
 			// 
-			Button_Лицензия.Location = new Point(88, 57);
+			Button_Лицензия.Location = new Point(87, 57);
 			Button_Лицензия.Name = "Button_Лицензия";
 			Button_Лицензия.Size = new Size(150, 36);
 			Button_Лицензия.TabIndex = 6;
@@ -60,13 +62,13 @@
 			// 
 			// Button_OK
 			// 
-			Button_OK.Enabled = false;
-			Button_OK.Location = new Point(88, 117);
+			Button_OK.Location = new Point(87, 117);
 			Button_OK.Name = "Button_OK";
 			Button_OK.Size = new Size(150, 36);
 			Button_OK.TabIndex = 5;
 			Button_OK.Text = "OK";
 			Button_OK.UseVisualStyleBackColor = true;
+			Button_OK.Visible = false;
 			Button_OK.Click += Button_OK_Click;
 			// 
 			// Label_Напоминание
@@ -77,6 +79,15 @@
 			Label_Напоминание.TabIndex = 4;
 			Label_Напоминание.Text = "Пожалуйста, купите лицензию :)";
 			Label_Напоминание.TextAlign = ContentAlignment.MiddleCenter;
+			// 
+			// Label_Время
+			// 
+			Label_Время.Font = new Font("Courier New", 21.75F, FontStyle.Bold, GraphicsUnit.Point);
+			Label_Время.Location = new Point(12, 117);
+			Label_Время.Name = "Label_Время";
+			Label_Время.Size = new Size(301, 36);
+			Label_Время.TabIndex = 7;
+			Label_Время.TextAlign = ContentAlignment.MiddleCenter;
 			// 
 			// Form_Напоминание
 			// 
@@ -105,5 +116,6 @@
 		private Button Button_Лицензия;
 		private Button Button_OK;
 		private Label Label_Напоминание;
+		private Label Label_Время;
 	}
 }
