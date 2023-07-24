@@ -9,7 +9,13 @@
 		void
 		Button_Очистить_Фильтр_Click(object sender, EventArgs e)
 		{
-			TextBox_Фильтр.Text = String.Empty;
+			Form_Напоминание.Напоминание();
+
+
+
+
+			TextBox_Фильтр.Text =
+			String.Empty;
 		}
 	}
 }

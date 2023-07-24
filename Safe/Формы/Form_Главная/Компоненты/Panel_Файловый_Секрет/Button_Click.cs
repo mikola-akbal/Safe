@@ -18,8 +18,28 @@
 			{
 				private
 				void
+				Button_Имя_Выбор_Click(object sender, EventArgs e)
+				{
+					Form_Напоминание.Напоминание();
+
+
+
+
+					Имя_Выбор();
+				}
+
+
+
+
+				private
+				void
 				Button_Сохранить_На_Диск_Click(object sender, EventArgs e)
 				{
+					Form_Напоминание.Напоминание();
+
+
+
+
 					Сохранить_На_Диск();
 				}
 
@@ -30,6 +50,11 @@
 				void
 				Button_Загрузить_С_Диска_Click(object sender, EventArgs e)
 				{
+					Form_Напоминание.Напоминание();
+
+
+
+
 					Загрузить_С_Диска();
 				}
 
@@ -40,17 +65,12 @@
 				void
 				Button_Удалить_Click(object sender, EventArgs e)
 				{
+					Form_Напоминание.Напоминание();
+
+
+
+
 					Удалить_Файл();
-				}
-
-
-
-
-				private
-				void
-				Button_Имя_Выбор_Click(object sender, EventArgs e)
-				{
-					Имя_Выбор();
 				}
 			}
 		}

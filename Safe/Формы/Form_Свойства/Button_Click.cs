@@ -9,7 +9,13 @@
 		void
 		Button_OK_Click(object sender, EventArgs e)
 		{
-			DialogResult = DialogResult.OK;
+			Form_Напоминание.Напоминание();
+
+
+
+
+			DialogResult =
+			DialogResult.OK;
 		}
 	}
 }

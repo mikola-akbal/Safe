@@ -20,6 +20,11 @@
 				void
 				TextBox_Имя_TextChanged(object sender, EventArgs e)
 				{
+					Form_Напоминание.Напоминание();
+
+
+
+
 					var
 					Папка =
 					Safe.Данные.Изменяемые.Найти_Папку(Id_Папки);
@@ -67,6 +72,11 @@
 				void
 				TextBox_Комментарий_TextChanged(object sender, EventArgs e)
 				{
+					Form_Напоминание.Напоминание();
+
+
+
+
 					var
 					Папка =
 					Safe.Данные.Изменяемые.Найти_Папку(Id_Папки);

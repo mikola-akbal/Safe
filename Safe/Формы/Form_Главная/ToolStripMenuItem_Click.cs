@@ -9,6 +9,11 @@
 		void
 		ToolStripMenuItem_Сохранить_Click(object sender, EventArgs e)
 		{
+			Form_Напоминание.Напоминание();
+
+
+
+
 			Сохранить();
 		}
 
@@ -19,6 +24,11 @@
 		void
 		ToolStripMenuItem_Отменить_Изменения_Click(object sender, EventArgs e)
 		{
+			Form_Напоминание.Напоминание();
+
+
+
+
 			Отменить_Изменения();
 		}
 
@@ -29,6 +39,11 @@
 		void
 		ToolStripMenuItem_Закрыть_Click(object sender, EventArgs e)
 		{
+			Form_Напоминание.Напоминание();
+
+
+
+
 			Close();
 		}
 
@@ -39,6 +54,11 @@
 		void
 		ToolStripMenuItem_Добавить_Корневую_Папку_Click(object sender, EventArgs e)
 		{
+			Form_Напоминание.Напоминание();
+
+
+
+
 			TreeView_Папки_И_Записи.Добавить_Корневую_Папку();
 		}
 
@@ -49,6 +69,11 @@
 		void
 		ToolStripMenuItem_Добавить_Корневую_Папку_2_Click(object sender, EventArgs e)
 		{
+			Form_Напоминание.Напоминание();
+
+
+
+
 			TreeView_Папки_И_Записи.Добавить_Корневую_Папку();
 		}
 
@@ -59,6 +84,11 @@
 		void
 		ToolStripMenuItem_Добавить_Корневую_Запись_Click(object sender, EventArgs e)
 		{
+			Form_Напоминание.Напоминание();
+
+
+
+
 			TreeView_Папки_И_Записи.Добавить_Корневую_Запись();
 		}
 
@@ -69,6 +99,11 @@
 		void
 		ToolStripMenuItem_Добавить_Корневую_Запись_2_Click(object sender, EventArgs e)
 		{
+			Form_Напоминание.Напоминание();
+
+
+
+
 			TreeView_Папки_И_Записи.Добавить_Корневую_Запись();
 		}
 
@@ -79,6 +114,11 @@
 		void
 		ToolStripMenuItem_Свойства_Click(object sender, EventArgs e)
 		{
+			Form_Напоминание.Напоминание();
+
+
+
+
 			var
 			Form_Свойства =
 			new Form_Свойства();
@@ -96,6 +136,11 @@
 		void
 		ToolStripMenuItem_Изменить_Пароль_Click(object sender, EventArgs e)
 		{
+			Form_Напоминание.Напоминание();
+
+
+
+
 			var
 			Form_Изменение_Пароля =
 			new Form_Изменение_Пароля();
@@ -113,6 +158,11 @@
 		void
 		ToolStripMenuItem_Лицензия_Click(object sender, EventArgs e)
 		{
+			// Здесь отображать Form "Напоминание" не надо
+
+
+
+
 			var
 			Form_Лицензия =
 			new Safe.Формы.Form_Лицензия();
@@ -130,6 +180,11 @@
 		void
 		ToolStripMenuItem_О_Программе_Click(object sender, EventArgs e)
 		{
+			Form_Напоминание.Напоминание();
+
+
+
+
 			var
 			Form_О_Программе =
 			new Safe.Формы.Form_О_Программе();

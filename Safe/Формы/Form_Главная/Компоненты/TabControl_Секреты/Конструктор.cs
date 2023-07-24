@@ -40,6 +40,8 @@
 
 					SelectedIndexChanged += new EventHandler(TabControl_SelectedIndexChanged);
 
+					Selecting += new TabControlCancelEventHandler(TabControl_Selecting);
+
 
 
 
