@@ -25,7 +25,7 @@
 				TreeNode_Папка
 				Найти_TreeNode_Вложенной_Папки(Guid Id_Вложенной_Папки)
 				{
-					foreach (var Вложенный_TreeNode in Вложенные_TreeNode)
+					foreach (var Вложенный_TreeNode in Nodes)
 					{
 						if (Вложенный_TreeNode is TreeNode_Папка)
 						{

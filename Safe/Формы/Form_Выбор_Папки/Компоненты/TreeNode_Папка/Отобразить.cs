@@ -47,7 +47,7 @@
 					{
 						// Дошли до конца
 
-						if (Индекс_Вложенного_TreeNode >= Вложенные_TreeNode.Count)
+						if (Индекс_Вложенного_TreeNode >= Nodes.Count)
 						{
 							break;
 						}
@@ -57,7 +57,7 @@
 
 						var
 						Вложенный_TreeNode =
-						Вложенные_TreeNode[Индекс_Вложенного_TreeNode];
+						Nodes[Индекс_Вложенного_TreeNode];
 
 
 
@@ -80,7 +80,7 @@
 
 							if (Вложенная_Папка == null)
 							{
-								Вложенные_TreeNode.RemoveAt(Индекс_Вложенного_TreeNode);
+								Nodes.RemoveAt(Индекс_Вложенного_TreeNode);
 
 								continue;
 							}
@@ -133,7 +133,7 @@
 
 
 
-							Вложенные_TreeNode.Add(TreeNode_Вложенной_Папки);
+							Nodes.Add(TreeNode_Вложенной_Папки);
 						}
 					}
 				}
