@@ -35,26 +35,27 @@
 			// 
 			// Label_Напоминание
 			// 
-			Label_Напоминание.AutoSize = true;
-			Label_Напоминание.Location = new Point(23, 19);
+			Label_Напоминание.Location = new Point(12, 19);
 			Label_Напоминание.Name = "Label_Напоминание";
-			Label_Напоминание.Size = new Size(251, 17);
+			Label_Напоминание.Size = new Size(302, 17);
 			Label_Напоминание.TabIndex = 0;
-			Label_Напоминание.Text = "Пожалуйста, купите лицензию";
+			Label_Напоминание.Text = "Пожалуйста, купите лицензию :)";
+			Label_Напоминание.TextAlign = ContentAlignment.MiddleCenter;
 			// 
 			// Button_OK
 			// 
 			Button_OK.Enabled = false;
-			Button_OK.Location = new Point(69, 124);
+			Button_OK.Location = new Point(88, 116);
 			Button_OK.Name = "Button_OK";
 			Button_OK.Size = new Size(150, 36);
 			Button_OK.TabIndex = 1;
+			Button_OK.Text = "OK";
 			Button_OK.UseVisualStyleBackColor = true;
 			Button_OK.Click += Button_OK_Click;
 			// 
 			// Button_Лицензия
 			// 
-			Button_Лицензия.Location = new Point(69, 61);
+			Button_Лицензия.Location = new Point(88, 56);
 			Button_Лицензия.Name = "Button_Лицензия";
 			Button_Лицензия.Size = new Size(150, 36);
 			Button_Лицензия.TabIndex = 3;
@@ -66,7 +67,7 @@
 			// 
 			AutoScaleDimensions = new SizeF(9F, 17F);
 			AutoScaleMode = AutoScaleMode.Font;
-			ClientSize = new Size(297, 193);
+			ClientSize = new Size(326, 177);
 			ControlBox = false;
 			Controls.Add(Button_Лицензия);
 			Controls.Add(Button_OK);
@@ -82,7 +83,6 @@
 			StartPosition = FormStartPosition.CenterParent;
 			FormClosing += Form_Напоминание_FormClosing;
 			ResumeLayout(false);
-			PerformLayout();
 		}
 
 		#endregion

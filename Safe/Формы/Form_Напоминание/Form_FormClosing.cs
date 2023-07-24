@@ -13,7 +13,17 @@
 			FormClosingEventArgs FormClosingEventArgs
 		)
 		{
+			double
+			Осталось_Миллисекунд =
+			(Конец - DateTime.UtcNow).TotalMilliseconds;
 
+
+
+
+			if (Осталось_Миллисекунд > 0)
+			{
+				FormClosingEventArgs.Cancel = true;
+			}
 		}
 	}
 }
