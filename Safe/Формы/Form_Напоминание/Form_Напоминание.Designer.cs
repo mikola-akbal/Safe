@@ -28,40 +28,55 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			Label_Напоминание = new Label();
-			Button_OK = new Button();
+			Panel_Напоминание = new Panel();
 			Button_Лицензия = new Button();
+			Button_OK = new Button();
+			Label_Напоминание = new Label();
+			Panel_Напоминание.SuspendLayout();
 			SuspendLayout();
 			// 
-			// Label_Напоминание
+			// Panel_Напоминание
 			// 
-			Label_Напоминание.Location = new Point(12, 19);
-			Label_Напоминание.Name = "Label_Напоминание";
-			Label_Напоминание.Size = new Size(302, 17);
-			Label_Напоминание.TabIndex = 0;
-			Label_Напоминание.Text = "Пожалуйста, купите лицензию :)";
-			Label_Напоминание.TextAlign = ContentAlignment.MiddleCenter;
+			Panel_Напоминание.BackColor = Color.FromArgb(192, 255, 192);
+			Panel_Напоминание.BorderStyle = BorderStyle.FixedSingle;
+			Panel_Напоминание.Controls.Add(Button_Лицензия);
+			Panel_Напоминание.Controls.Add(Button_OK);
+			Panel_Напоминание.Controls.Add(Label_Напоминание);
+			Panel_Напоминание.Dock = DockStyle.Fill;
+			Panel_Напоминание.Location = new Point(0, 0);
+			Panel_Напоминание.Name = "Panel_Напоминание";
+			Panel_Напоминание.Size = new Size(326, 177);
+			Panel_Напоминание.TabIndex = 4;
+			// 
+			// Button_Лицензия
+			// 
+			Button_Лицензия.Location = new Point(88, 57);
+			Button_Лицензия.Name = "Button_Лицензия";
+			Button_Лицензия.Size = new Size(150, 36);
+			Button_Лицензия.TabIndex = 6;
+			Button_Лицензия.Text = "Лицензия";
+			Button_Лицензия.UseVisualStyleBackColor = true;
+			Button_Лицензия.Click += Button_Лицензия_Click;
 			// 
 			// Button_OK
 			// 
 			Button_OK.Enabled = false;
-			Button_OK.Location = new Point(88, 116);
+			Button_OK.Location = new Point(88, 117);
 			Button_OK.Name = "Button_OK";
 			Button_OK.Size = new Size(150, 36);
-			Button_OK.TabIndex = 1;
+			Button_OK.TabIndex = 5;
 			Button_OK.Text = "OK";
 			Button_OK.UseVisualStyleBackColor = true;
 			Button_OK.Click += Button_OK_Click;
 			// 
-			// Button_Лицензия
+			// Label_Напоминание
 			// 
-			Button_Лицензия.Location = new Point(88, 56);
-			Button_Лицензия.Name = "Button_Лицензия";
-			Button_Лицензия.Size = new Size(150, 36);
-			Button_Лицензия.TabIndex = 3;
-			Button_Лицензия.Text = "Лицензия";
-			Button_Лицензия.UseVisualStyleBackColor = true;
-			Button_Лицензия.Click += Button_Лицензия_Click;
+			Label_Напоминание.Location = new Point(12, 20);
+			Label_Напоминание.Name = "Label_Напоминание";
+			Label_Напоминание.Size = new Size(302, 17);
+			Label_Напоминание.TabIndex = 4;
+			Label_Напоминание.Text = "Пожалуйста, купите лицензию :)";
+			Label_Напоминание.TextAlign = ContentAlignment.MiddleCenter;
 			// 
 			// Form_Напоминание
 			// 
@@ -69,9 +84,7 @@
 			AutoScaleMode = AutoScaleMode.Font;
 			ClientSize = new Size(326, 177);
 			ControlBox = false;
-			Controls.Add(Button_Лицензия);
-			Controls.Add(Button_OK);
-			Controls.Add(Label_Напоминание);
+			Controls.Add(Panel_Напоминание);
 			Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
 			FormBorderStyle = FormBorderStyle.None;
 			Margin = new Padding(4, 3, 4, 3);
@@ -82,13 +95,15 @@
 			ShowInTaskbar = false;
 			StartPosition = FormStartPosition.CenterParent;
 			FormClosing += Form_Напоминание_FormClosing;
+			Panel_Напоминание.ResumeLayout(false);
 			ResumeLayout(false);
 		}
 
 		#endregion
 
-		private Label Label_Напоминание;
-		private Button Button_OK;
+		private Panel Panel_Напоминание;
 		private Button Button_Лицензия;
+		private Button Button_OK;
+		private Label Label_Напоминание;
 	}
 }
