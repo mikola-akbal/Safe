@@ -87,6 +87,11 @@ namespace Safe.Формы
 
 
 					ResumeLayout();
+
+
+
+
+					TabPage_Файловые_Секреты.Найти()?.Отобразить();
 				}
 			}
 		}
