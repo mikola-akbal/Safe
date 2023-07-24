@@ -9,7 +9,13 @@
 		void
 		Button_Очистить_Фильтр_Click(object sender, EventArgs e)
 		{
-			TextBox_Фильтр.Text = String.Empty;
+			Form_Напоминание.Напоминание();
+
+
+
+
+			TextBox_Фильтр.Text =
+			String.Empty;
 		}
 
 
@@ -19,6 +25,11 @@
 		void
 		Button_OK_Click(object sender, EventArgs e)
 		{
+			Form_Напоминание.Напоминание();
+
+
+
+
 			if (TreeView_Папки.SelectedNode == null)
 			{
 				return;
@@ -27,7 +38,8 @@
 
 
 
-			DialogResult = DialogResult.OK;
+			DialogResult =
+			DialogResult.OK;
 		}
 
 
@@ -37,7 +49,13 @@
 		void
 		Button_Отмена_Click(object sender, EventArgs e)
 		{
-			DialogResult = DialogResult.Cancel;
+			Form_Напоминание.Напоминание();
+
+
+
+
+			DialogResult =
+			DialogResult.Cancel;
 		}
 	}
 }
