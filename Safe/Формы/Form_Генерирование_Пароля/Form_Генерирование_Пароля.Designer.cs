@@ -28,198 +28,205 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			this.Button_OK = new System.Windows.Forms.Button();
-			this.Button_Отмена = new System.Windows.Forms.Button();
-			this.TextBox_Длина = new System.Windows.Forms.TextBox();
-			this.Label_Длина = new System.Windows.Forms.Label();
-			this.CheckBox_Большие_Латинские = new System.Windows.Forms.CheckBox();
-			this.GroupBox_Алфавит = new System.Windows.Forms.GroupBox();
-			this.CheckBox_Обратный_Слэш = new System.Windows.Forms.CheckBox();
-			this.CheckBox_Одинарная_Кавычка = new System.Windows.Forms.CheckBox();
-			this.CheckBox_Двойная_Кавычка = new System.Windows.Forms.CheckBox();
-			this.CheckBox_Числа = new System.Windows.Forms.CheckBox();
-			this.CheckBox_Специальные = new System.Windows.Forms.CheckBox();
-			this.CheckBox_Маленькие_Латинские = new System.Windows.Forms.CheckBox();
-			this.CheckBox_Подчёркивание = new System.Windows.Forms.CheckBox();
-			this.GroupBox_Алфавит.SuspendLayout();
-			this.SuspendLayout();
+			Button_OK = new Button();
+			Button_Отмена = new Button();
+			TextBox_Длина = new TextBox();
+			Label_Длина = new Label();
+			CheckBox_Большие_Латинские = new CheckBox();
+			GroupBox_Алфавит = new GroupBox();
+			CheckBox_Обратный_Слэш = new CheckBox();
+			CheckBox_Одинарная_Кавычка = new CheckBox();
+			CheckBox_Двойная_Кавычка = new CheckBox();
+			CheckBox_Числа = new CheckBox();
+			CheckBox_Специальные = new CheckBox();
+			CheckBox_Маленькие_Латинские = new CheckBox();
+			CheckBox_Подчёркивание = new CheckBox();
+			GroupBox_Алфавит.SuspendLayout();
+			SuspendLayout();
 			// 
 			// Button_OK
 			// 
-			this.Button_OK.Location = new System.Drawing.Point(11, 186);
-			this.Button_OK.Name = "Button_OK";
-			this.Button_OK.Size = new System.Drawing.Size(117, 36);
-			this.Button_OK.TabIndex = 0;
-			this.Button_OK.Text = "OK";
-			this.Button_OK.UseVisualStyleBackColor = true;
-			this.Button_OK.Click += new System.EventHandler(this.Button_OK_Click);
+			Button_OK.Location = new Point(11, 186);
+			Button_OK.Name = "Button_OK";
+			Button_OK.Size = new Size(117, 36);
+			Button_OK.TabIndex = 0;
+			Button_OK.Text = "OK";
+			Button_OK.UseVisualStyleBackColor = true;
+			Button_OK.Click += Button_OK_Click;
 			// 
 			// Button_Отмена
 			// 
-			this.Button_Отмена.Location = new System.Drawing.Point(138, 186);
-			this.Button_Отмена.Name = "Button_Отмена";
-			this.Button_Отмена.Size = new System.Drawing.Size(117, 36);
-			this.Button_Отмена.TabIndex = 1;
-			this.Button_Отмена.Text = "Отмена";
-			this.Button_Отмена.UseVisualStyleBackColor = true;
-			this.Button_Отмена.Click += new System.EventHandler(this.Button_Отмена_Click);
+			Button_Отмена.Location = new Point(138, 186);
+			Button_Отмена.Name = "Button_Отмена";
+			Button_Отмена.Size = new Size(117, 36);
+			Button_Отмена.TabIndex = 1;
+			Button_Отмена.Text = "Отмена";
+			Button_Отмена.UseVisualStyleBackColor = true;
+			Button_Отмена.Click += Button_Отмена_Click;
 			// 
 			// TextBox_Длина
 			// 
-			this.TextBox_Длина.ForeColor = System.Drawing.Color.Green;
-			this.TextBox_Длина.Location = new System.Drawing.Point(144, 12);
-			this.TextBox_Длина.Name = "TextBox_Длина";
-			this.TextBox_Длина.Size = new System.Drawing.Size(110, 24);
-			this.TextBox_Длина.TabIndex = 2;
-			this.TextBox_Длина.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-			this.TextBox_Длина.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.TextBox_Длина_KeyPress);
+			TextBox_Длина.ForeColor = Color.Green;
+			TextBox_Длина.Location = new Point(144, 12);
+			TextBox_Длина.Name = "TextBox_Длина";
+			TextBox_Длина.Size = new Size(110, 24);
+			TextBox_Длина.TabIndex = 2;
+			TextBox_Длина.TextAlign = HorizontalAlignment.Center;
+			TextBox_Длина.KeyPress += TextBox_Длина_KeyPress;
 			// 
 			// Label_Длина
 			// 
-			this.Label_Длина.AutoSize = true;
-			this.Label_Длина.Location = new System.Drawing.Point(13, 15);
-			this.Label_Длина.Name = "Label_Длина";
-			this.Label_Длина.Size = new System.Drawing.Size(125, 17);
-			this.Label_Длина.TabIndex = 3;
-			this.Label_Длина.Text = "Длина пароля:";
+			Label_Длина.AutoSize = true;
+			Label_Длина.Location = new Point(13, 15);
+			Label_Длина.Name = "Label_Длина";
+			Label_Длина.Size = new Size(125, 17);
+			Label_Длина.TabIndex = 3;
+			Label_Длина.Text = "Длина пароля:";
 			// 
 			// CheckBox_Большие_Латинские
 			// 
-			this.CheckBox_Большие_Латинские.AutoSize = true;
-			this.CheckBox_Большие_Латинские.Location = new System.Drawing.Point(13, 23);
-			this.CheckBox_Большие_Латинские.Name = "CheckBox_Большие_Латинские";
-			this.CheckBox_Большие_Латинские.Size = new System.Drawing.Size(72, 21);
-			this.CheckBox_Большие_Латинские.TabIndex = 5;
-			this.CheckBox_Большие_Латинские.Text = "A...Z";
-			this.CheckBox_Большие_Латинские.UseVisualStyleBackColor = true;
+			CheckBox_Большие_Латинские.AutoSize = true;
+			CheckBox_Большие_Латинские.Location = new Point(13, 23);
+			CheckBox_Большие_Латинские.Name = "CheckBox_Большие_Латинские";
+			CheckBox_Большие_Латинские.Size = new Size(72, 21);
+			CheckBox_Большие_Латинские.TabIndex = 5;
+			CheckBox_Большие_Латинские.Text = "A...Z";
+			CheckBox_Большие_Латинские.UseVisualStyleBackColor = true;
+			CheckBox_Большие_Латинские.Click += CheckBox_Большие_Латинские_Click;
 			// 
 			// GroupBox_Алфавит
 			// 
-			this.GroupBox_Алфавит.Controls.Add(this.CheckBox_Обратный_Слэш);
-			this.GroupBox_Алфавит.Controls.Add(this.CheckBox_Одинарная_Кавычка);
-			this.GroupBox_Алфавит.Controls.Add(this.CheckBox_Двойная_Кавычка);
-			this.GroupBox_Алфавит.Controls.Add(this.CheckBox_Числа);
-			this.GroupBox_Алфавит.Controls.Add(this.CheckBox_Специальные);
-			this.GroupBox_Алфавит.Controls.Add(this.CheckBox_Маленькие_Латинские);
-			this.GroupBox_Алфавит.Controls.Add(this.CheckBox_Подчёркивание);
-			this.GroupBox_Алфавит.Controls.Add(this.CheckBox_Большие_Латинские);
-			this.GroupBox_Алфавит.Location = new System.Drawing.Point(12, 40);
-			this.GroupBox_Алфавит.Name = "GroupBox_Алфавит";
-			this.GroupBox_Алфавит.Size = new System.Drawing.Size(242, 136);
-			this.GroupBox_Алфавит.TabIndex = 6;
-			this.GroupBox_Алфавит.TabStop = false;
-			this.GroupBox_Алфавит.Text = "Алфавит";
+			GroupBox_Алфавит.Controls.Add(CheckBox_Обратный_Слэш);
+			GroupBox_Алфавит.Controls.Add(CheckBox_Одинарная_Кавычка);
+			GroupBox_Алфавит.Controls.Add(CheckBox_Двойная_Кавычка);
+			GroupBox_Алфавит.Controls.Add(CheckBox_Числа);
+			GroupBox_Алфавит.Controls.Add(CheckBox_Специальные);
+			GroupBox_Алфавит.Controls.Add(CheckBox_Маленькие_Латинские);
+			GroupBox_Алфавит.Controls.Add(CheckBox_Подчёркивание);
+			GroupBox_Алфавит.Controls.Add(CheckBox_Большие_Латинские);
+			GroupBox_Алфавит.Location = new Point(12, 40);
+			GroupBox_Алфавит.Name = "GroupBox_Алфавит";
+			GroupBox_Алфавит.Size = new Size(242, 136);
+			GroupBox_Алфавит.TabIndex = 6;
+			GroupBox_Алфавит.TabStop = false;
+			GroupBox_Алфавит.Text = "Алфавит";
 			// 
 			// CheckBox_Обратный_Слэш
 			// 
-			this.CheckBox_Обратный_Слэш.AutoSize = true;
-			this.CheckBox_Обратный_Слэш.Location = new System.Drawing.Point(103, 104);
-			this.CheckBox_Обратный_Слэш.Name = "CheckBox_Обратный_Слэш";
-			this.CheckBox_Обратный_Слэш.Size = new System.Drawing.Size(36, 21);
-			this.CheckBox_Обратный_Слэш.TabIndex = 13;
-			this.CheckBox_Обратный_Слэш.Text = "\\";
-			this.CheckBox_Обратный_Слэш.UseVisualStyleBackColor = true;
+			CheckBox_Обратный_Слэш.AutoSize = true;
+			CheckBox_Обратный_Слэш.Location = new Point(103, 104);
+			CheckBox_Обратный_Слэш.Name = "CheckBox_Обратный_Слэш";
+			CheckBox_Обратный_Слэш.Size = new Size(36, 21);
+			CheckBox_Обратный_Слэш.TabIndex = 13;
+			CheckBox_Обратный_Слэш.Text = "\\";
+			CheckBox_Обратный_Слэш.UseVisualStyleBackColor = true;
+			CheckBox_Обратный_Слэш.Click += CheckBox_Обратный_Слэш_Click;
 			// 
 			// CheckBox_Одинарная_Кавычка
 			// 
-			this.CheckBox_Одинарная_Кавычка.AutoSize = true;
-			this.CheckBox_Одинарная_Кавычка.Location = new System.Drawing.Point(103, 77);
-			this.CheckBox_Одинарная_Кавычка.Name = "CheckBox_Одинарная_Кавычка";
-			this.CheckBox_Одинарная_Кавычка.Size = new System.Drawing.Size(36, 21);
-			this.CheckBox_Одинарная_Кавычка.TabIndex = 12;
-			this.CheckBox_Одинарная_Кавычка.Text = "\'";
-			this.CheckBox_Одинарная_Кавычка.UseVisualStyleBackColor = true;
+			CheckBox_Одинарная_Кавычка.AutoSize = true;
+			CheckBox_Одинарная_Кавычка.Location = new Point(103, 77);
+			CheckBox_Одинарная_Кавычка.Name = "CheckBox_Одинарная_Кавычка";
+			CheckBox_Одинарная_Кавычка.Size = new Size(36, 21);
+			CheckBox_Одинарная_Кавычка.TabIndex = 12;
+			CheckBox_Одинарная_Кавычка.Text = "'";
+			CheckBox_Одинарная_Кавычка.UseVisualStyleBackColor = true;
+			CheckBox_Одинарная_Кавычка.Click += CheckBox_Одинарная_Кавычка_Click;
 			// 
 			// CheckBox_Двойная_Кавычка
 			// 
-			this.CheckBox_Двойная_Кавычка.AutoSize = true;
-			this.CheckBox_Двойная_Кавычка.Location = new System.Drawing.Point(103, 50);
-			this.CheckBox_Двойная_Кавычка.Name = "CheckBox_Двойная_Кавычка";
-			this.CheckBox_Двойная_Кавычка.Size = new System.Drawing.Size(36, 21);
-			this.CheckBox_Двойная_Кавычка.TabIndex = 11;
-			this.CheckBox_Двойная_Кавычка.Text = "\"";
-			this.CheckBox_Двойная_Кавычка.UseVisualStyleBackColor = true;
+			CheckBox_Двойная_Кавычка.AutoSize = true;
+			CheckBox_Двойная_Кавычка.Location = new Point(103, 50);
+			CheckBox_Двойная_Кавычка.Name = "CheckBox_Двойная_Кавычка";
+			CheckBox_Двойная_Кавычка.Size = new Size(36, 21);
+			CheckBox_Двойная_Кавычка.TabIndex = 11;
+			CheckBox_Двойная_Кавычка.Text = "\"";
+			CheckBox_Двойная_Кавычка.UseVisualStyleBackColor = true;
+			CheckBox_Двойная_Кавычка.Click += CheckBox_Двойная_Кавычка_Click;
 			// 
 			// CheckBox_Числа
 			// 
-			this.CheckBox_Числа.AutoSize = true;
-			this.CheckBox_Числа.Location = new System.Drawing.Point(13, 77);
-			this.CheckBox_Числа.Name = "CheckBox_Числа";
-			this.CheckBox_Числа.Size = new System.Drawing.Size(72, 21);
-			this.CheckBox_Числа.TabIndex = 9;
-			this.CheckBox_Числа.Text = "0...9";
-			this.CheckBox_Числа.UseVisualStyleBackColor = true;
+			CheckBox_Числа.AutoSize = true;
+			CheckBox_Числа.Location = new Point(13, 77);
+			CheckBox_Числа.Name = "CheckBox_Числа";
+			CheckBox_Числа.Size = new Size(72, 21);
+			CheckBox_Числа.TabIndex = 9;
+			CheckBox_Числа.Text = "0...9";
+			CheckBox_Числа.UseVisualStyleBackColor = true;
+			CheckBox_Числа.Click += CheckBox_Числа_Click;
 			// 
 			// CheckBox_Специальные
 			// 
-			this.CheckBox_Специальные.AutoSize = true;
-			this.CheckBox_Специальные.Location = new System.Drawing.Point(103, 23);
-			this.CheckBox_Специальные.Name = "CheckBox_Специальные";
-			this.CheckBox_Специальные.Size = new System.Drawing.Size(135, 21);
-			this.CheckBox_Специальные.TabIndex = 8;
-			this.CheckBox_Специальные.Text = "!@#$...&&*()+";
-			this.CheckBox_Специальные.UseVisualStyleBackColor = true;
+			CheckBox_Специальные.AutoSize = true;
+			CheckBox_Специальные.Location = new Point(103, 23);
+			CheckBox_Специальные.Name = "CheckBox_Специальные";
+			CheckBox_Специальные.Size = new Size(135, 21);
+			CheckBox_Специальные.TabIndex = 8;
+			CheckBox_Специальные.Text = "!@#$...&&*()+";
+			CheckBox_Специальные.UseVisualStyleBackColor = true;
+			CheckBox_Специальные.Click += CheckBox_Специальные_Click;
 			// 
 			// CheckBox_Маленькие_Латинские
 			// 
-			this.CheckBox_Маленькие_Латинские.AutoSize = true;
-			this.CheckBox_Маленькие_Латинские.Location = new System.Drawing.Point(13, 50);
-			this.CheckBox_Маленькие_Латинские.Name = "CheckBox_Маленькие_Латинские";
-			this.CheckBox_Маленькие_Латинские.Size = new System.Drawing.Size(72, 21);
-			this.CheckBox_Маленькие_Латинские.TabIndex = 7;
-			this.CheckBox_Маленькие_Латинские.Text = "a...z";
-			this.CheckBox_Маленькие_Латинские.UseVisualStyleBackColor = true;
+			CheckBox_Маленькие_Латинские.AutoSize = true;
+			CheckBox_Маленькие_Латинские.Location = new Point(13, 50);
+			CheckBox_Маленькие_Латинские.Name = "CheckBox_Маленькие_Латинские";
+			CheckBox_Маленькие_Латинские.Size = new Size(72, 21);
+			CheckBox_Маленькие_Латинские.TabIndex = 7;
+			CheckBox_Маленькие_Латинские.Text = "a...z";
+			CheckBox_Маленькие_Латинские.UseVisualStyleBackColor = true;
+			CheckBox_Маленькие_Латинские.Click += CheckBox_Маленькие_Латинские_Click;
 			// 
 			// CheckBox_Подчёркивание
 			// 
-			this.CheckBox_Подчёркивание.AutoSize = true;
-			this.CheckBox_Подчёркивание.Location = new System.Drawing.Point(13, 104);
-			this.CheckBox_Подчёркивание.Name = "CheckBox_Подчёркивание";
-			this.CheckBox_Подчёркивание.Size = new System.Drawing.Size(36, 21);
-			this.CheckBox_Подчёркивание.TabIndex = 6;
-			this.CheckBox_Подчёркивание.Text = "_";
-			this.CheckBox_Подчёркивание.UseVisualStyleBackColor = true;
+			CheckBox_Подчёркивание.AutoSize = true;
+			CheckBox_Подчёркивание.Location = new Point(13, 104);
+			CheckBox_Подчёркивание.Name = "CheckBox_Подчёркивание";
+			CheckBox_Подчёркивание.Size = new Size(36, 21);
+			CheckBox_Подчёркивание.TabIndex = 6;
+			CheckBox_Подчёркивание.Text = "_";
+			CheckBox_Подчёркивание.UseVisualStyleBackColor = true;
+			CheckBox_Подчёркивание.Click += CheckBox_Подчёркивание_Click;
 			// 
 			// Form_Генерирование_Пароля
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
-			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(266, 233);
-			this.Controls.Add(this.GroupBox_Алфавит);
-			this.Controls.Add(this.Label_Длина);
-			this.Controls.Add(this.TextBox_Длина);
-			this.Controls.Add(this.Button_Отмена);
-			this.Controls.Add(this.Button_OK);
-			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-			this.Margin = new System.Windows.Forms.Padding(4);
-			this.MaximizeBox = false;
-			this.MinimizeBox = false;
-			this.Name = "Form_Генерирование_Пароля";
-			this.ShowInTaskbar = false;
-			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-			this.Text = "Генерирование пароля";
-			this.GroupBox_Алфавит.ResumeLayout(false);
-			this.GroupBox_Алфавит.PerformLayout();
-			this.ResumeLayout(false);
-			this.PerformLayout();
-
+			AutoScaleDimensions = new SizeF(9F, 17F);
+			AutoScaleMode = AutoScaleMode.Font;
+			ClientSize = new Size(266, 233);
+			Controls.Add(GroupBox_Алфавит);
+			Controls.Add(Label_Длина);
+			Controls.Add(TextBox_Длина);
+			Controls.Add(Button_Отмена);
+			Controls.Add(Button_OK);
+			Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
+			FormBorderStyle = FormBorderStyle.FixedSingle;
+			Margin = new Padding(4);
+			MaximizeBox = false;
+			MinimizeBox = false;
+			Name = "Form_Генерирование_Пароля";
+			ShowInTaskbar = false;
+			StartPosition = FormStartPosition.CenterParent;
+			Text = "Генерирование пароля";
+			GroupBox_Алфавит.ResumeLayout(false);
+			GroupBox_Алфавит.PerformLayout();
+			ResumeLayout(false);
+			PerformLayout();
 		}
 
 		#endregion
 
-		private System.Windows.Forms.Button Button_OK;
-		private System.Windows.Forms.Button Button_Отмена;
-		private System.Windows.Forms.TextBox TextBox_Длина;
-		private System.Windows.Forms.Label Label_Длина;
-		private System.Windows.Forms.CheckBox CheckBox_Большие_Латинские;
-		private System.Windows.Forms.GroupBox GroupBox_Алфавит;
-		private System.Windows.Forms.CheckBox CheckBox_Числа;
-		private System.Windows.Forms.CheckBox CheckBox_Специальные;
-		private System.Windows.Forms.CheckBox CheckBox_Маленькие_Латинские;
-		private System.Windows.Forms.CheckBox CheckBox_Подчёркивание;
-		private System.Windows.Forms.CheckBox CheckBox_Обратный_Слэш;
-		private System.Windows.Forms.CheckBox CheckBox_Одинарная_Кавычка;
-		private System.Windows.Forms.CheckBox CheckBox_Двойная_Кавычка;
+		private Button Button_OK;
+		private Button Button_Отмена;
+		private TextBox TextBox_Длина;
+		private Label Label_Длина;
+		private CheckBox CheckBox_Большие_Латинские;
+		private GroupBox GroupBox_Алфавит;
+		private CheckBox CheckBox_Числа;
+		private CheckBox CheckBox_Специальные;
+		private CheckBox CheckBox_Маленькие_Латинские;
+		private CheckBox CheckBox_Подчёркивание;
+		private CheckBox CheckBox_Обратный_Слэш;
+		private CheckBox CheckBox_Одинарная_Кавычка;
+		private CheckBox CheckBox_Двойная_Кавычка;
 	}
 }

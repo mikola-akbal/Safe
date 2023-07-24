@@ -116,6 +116,8 @@
 
 					TextBox_Имя.TextChanged += new EventHandler(TextBox_Имя_TextChanged);
 
+					TextBox_Имя.KeyPress += new KeyPressEventHandler(TextBox_Имя_KeyPress);
+
 					TextBox_Имя.TabIndex = TabIndex++;
 
 
@@ -223,6 +225,8 @@
 
 					TextBox_Значение.TextChanged += new EventHandler(TextBox_Значение_TextChanged);
 
+					TextBox_Значение.KeyPress += new KeyPressEventHandler(TextBox_Значение_KeyPress);
+
 					TextBox_Значение.PasswordChar = Char_Скрытый_Символ;
 
 					TextBox_Значение.TabIndex = TabIndex++;
@@ -307,6 +311,8 @@
 					TextBox_Комментарий.ScrollBars = ScrollBars.Both;
 
 					TextBox_Комментарий.TextChanged += new EventHandler(TextBox_Комментарий_TextChanged);
+
+					TextBox_Комментарий.KeyPress += new KeyPressEventHandler(TextBox_Комментарий_KeyPress);
 
 					TextBox_Комментарий.TabIndex = TabIndex++;
 

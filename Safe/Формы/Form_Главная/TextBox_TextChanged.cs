@@ -9,11 +9,6 @@
 		void
 		TextBox_Фильтр_TextChanged(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
-
-
-
-
 			string
 			Фильтр =
 			TextBox_Фильтр.Text;

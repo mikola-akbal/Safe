@@ -53,9 +53,9 @@
 			ToolStripMenuItem_Пароль = new ToolStripMenuItem();
 			ToolStripMenuItem_Изменить_Пароль = new ToolStripMenuItem();
 			ToolStripMenuItem_Справка = new ToolStripMenuItem();
-			ToolStripMenuItem_О_Программе = new ToolStripMenuItem();
-			toolStripMenuItem4 = new ToolStripSeparator();
 			ToolStripMenuItem_Лицензия = new ToolStripMenuItem();
+			toolStripMenuItem4 = new ToolStripSeparator();
+			ToolStripMenuItem_О_Программе = new ToolStripMenuItem();
 			((System.ComponentModel.ISupportInitialize)SplitContainer_Главный).BeginInit();
 			SplitContainer_Главный.Panel1.SuspendLayout();
 			SplitContainer_Главный.SuspendLayout();
@@ -133,6 +133,7 @@
 			TextBox_Фильтр.TabIndex = 0;
 			TextBox_Фильтр.TextAlign = HorizontalAlignment.Center;
 			TextBox_Фильтр.TextChanged += TextBox_Фильтр_TextChanged;
+			TextBox_Фильтр.KeyPress += TextBox_Фильтр_KeyPress;
 			// 
 			// Button_Очистить_Фильтр
 			// 
@@ -284,25 +285,25 @@
 			ToolStripMenuItem_Справка.Size = new Size(65, 20);
 			ToolStripMenuItem_Справка.Text = "Справка";
 			// 
-			// ToolStripMenuItem_О_Программе
+			// ToolStripMenuItem_Лицензия
 			// 
-			ToolStripMenuItem_О_Программе.Image = Properties.Resources.Помощь_16;
-			ToolStripMenuItem_О_Программе.Name = "ToolStripMenuItem_О_Программе";
-			ToolStripMenuItem_О_Программе.Size = new Size(180, 22);
-			ToolStripMenuItem_О_Программе.Text = "О программе";
-			ToolStripMenuItem_О_Программе.Click += ToolStripMenuItem_О_Программе_Click;
+			ToolStripMenuItem_Лицензия.Name = "ToolStripMenuItem_Лицензия";
+			ToolStripMenuItem_Лицензия.Size = new Size(149, 22);
+			ToolStripMenuItem_Лицензия.Text = "Лицензия";
+			ToolStripMenuItem_Лицензия.Click += ToolStripMenuItem_Лицензия_Click;
 			// 
 			// toolStripMenuItem4
 			// 
 			toolStripMenuItem4.Name = "toolStripMenuItem4";
-			toolStripMenuItem4.Size = new Size(177, 6);
+			toolStripMenuItem4.Size = new Size(146, 6);
 			// 
-			// ToolStripMenuItem_Лицензия
+			// ToolStripMenuItem_О_Программе
 			// 
-			ToolStripMenuItem_Лицензия.Name = "ToolStripMenuItem_Лицензия";
-			ToolStripMenuItem_Лицензия.Size = new Size(180, 22);
-			ToolStripMenuItem_Лицензия.Text = "Лицензия";
-			ToolStripMenuItem_Лицензия.Click += ToolStripMenuItem_Лицензия_Click;
+			ToolStripMenuItem_О_Программе.Image = Properties.Resources.Помощь_16;
+			ToolStripMenuItem_О_Программе.Name = "ToolStripMenuItem_О_Программе";
+			ToolStripMenuItem_О_Программе.Size = new Size(149, 22);
+			ToolStripMenuItem_О_Программе.Text = "О программе";
+			ToolStripMenuItem_О_Программе.Click += ToolStripMenuItem_О_Программе_Click;
 			// 
 			// Form_Главная
 			// 

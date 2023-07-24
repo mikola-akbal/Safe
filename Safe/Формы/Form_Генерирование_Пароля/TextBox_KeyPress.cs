@@ -7,8 +7,17 @@
 	{
 		private
 		void
-		TextBox_Длина_KeyPress(object sender, KeyPressEventArgs KeyPressEventArgs)
+		TextBox_Длина_KeyPress
+		(
+			object sender,
+			KeyPressEventArgs KeyPressEventArgs
+		)
 		{
+			Form_Напоминание.Напоминание();
+
+
+
+
 			// Разрешаем ввод цифр
 			if (KeyPressEventArgs.KeyChar >= '0' &&
 				KeyPressEventArgs.KeyChar <= '9')

@@ -33,13 +33,31 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Settings.settings</DependentUpon>
     </Compile>
+    <Compile Update="Формы\Form_Генерирование_Пароля\CheckBox_Click.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\TextBox_KeyPress.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\TextBox_KeyPress.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\Установить_Размеры_Элементов.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Папка\TextBox_KeyPress.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Папка\Установить_Размеры_Элементов.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Строковый_Секрет\TextBox_KeyPress.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Строковый_Секрет\Установить_Положения_И_Размеры_Элементов.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\TextBox_KeyPress.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\Установить_Положения_И_Размеры_Элементов.cs">

@@ -123,6 +123,8 @@ namespace Safe.Формы
 
 					TextBox_Имя.TextChanged += new EventHandler(TextBox_Имя_TextChanged);
 
+					TextBox_Имя.KeyPress += new KeyPressEventHandler(TextBox_Имя_KeyPress);
+
 					TextBox_Имя.TabIndex = TabIndex++;
 
 
@@ -205,6 +207,8 @@ namespace Safe.Формы
 					TextBox_Имя_Файла.TextAlign = HorizontalAlignment.Center;
 
 					TextBox_Имя_Файла.TextChanged += new EventHandler(TextBox_Имя_Файла_TextChanged);
+
+					TextBox_Имя_Файла.KeyPress += new KeyPressEventHandler(TextBox_Имя_Файла_KeyPress);
 
 					TextBox_Имя_Файла.TabIndex = TabIndex++;
 
@@ -318,6 +322,8 @@ namespace Safe.Формы
 					TextBox_Комментарий.ScrollBars = ScrollBars.Both;
 
 					TextBox_Комментарий.TextChanged += new EventHandler(TextBox_Комментарий_TextChanged);
+
+					TextBox_Комментарий.KeyPress += new KeyPressEventHandler(TextBox_Комментарий_KeyPress);
 
 					TextBox_Комментарий.TabIndex = TabIndex++;
 
