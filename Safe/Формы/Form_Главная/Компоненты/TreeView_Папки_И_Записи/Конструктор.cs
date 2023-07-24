@@ -28,6 +28,8 @@
 					NodeMouseClick += new TreeNodeMouseClickEventHandler(TreeView_NodeMouseClick);
 
 					KeyUp += new KeyEventHandler(TreeView_KeyUp);
+
+					BeforeSelect += new TreeViewCancelEventHandler(TreeView_BeforeSelect);
 				}
 			}
 		}

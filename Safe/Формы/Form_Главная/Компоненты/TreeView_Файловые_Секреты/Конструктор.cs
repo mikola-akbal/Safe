@@ -52,6 +52,8 @@
 
 					KeyUp += new KeyEventHandler(TreeView_KeyUp);
 
+					BeforeSelect += new TreeViewCancelEventHandler(TreeView_BeforeSelect);
+
 					TabIndex = 0;
 
 
