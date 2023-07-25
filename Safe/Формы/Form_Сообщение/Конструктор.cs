@@ -169,7 +169,7 @@
 			{
 				Button_OK.Text = "OK";
 
-				Button_OK.Click += new EventHandler(Button_OK_Click);
+				Button_OK.Click += Button_OK_Click;
 
 				Button_OK.UseVisualStyleBackColor = true;
 
@@ -180,7 +180,7 @@
 			{
 				Button_Да.Text = "Да";
 
-				Button_Да.Click += new EventHandler(Button_Да_Click);
+				Button_Да.Click += Button_Да_Click;
 
 				Button_Да.UseVisualStyleBackColor = true;
 
@@ -191,7 +191,7 @@
 			{
 				Button_Нет.Text = "Нет";
 
-				Button_Нет.Click += new EventHandler(Button_Нет_Click);
+				Button_Нет.Click += Button_Нет_Click;
 
 				Button_Нет.UseVisualStyleBackColor = true;
 
@@ -202,7 +202,7 @@
 			{
 				Button_Отмена.Text = "Отмена";
 
-				Button_Отмена.Click += new EventHandler(Button_Отмена_Click);
+				Button_Отмена.Click += Button_Отмена_Click;
 
 				Button_Отмена.UseVisualStyleBackColor = true;
 

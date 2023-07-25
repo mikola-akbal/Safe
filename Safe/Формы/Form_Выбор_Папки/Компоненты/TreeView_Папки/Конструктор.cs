@@ -25,7 +25,7 @@
 
 					TreeViewNodeSorter = new Упорядочить();
 
-					AfterSelect += new TreeViewEventHandler(TreeView_AfterSelect);
+					AfterSelect += TreeView_AfterSelect;
 				}
 			}
 		}

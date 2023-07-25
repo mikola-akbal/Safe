@@ -58,7 +58,7 @@
 						(double)SplitContainer_Строковые_Секреты.Width
 					);
 
-					SplitContainer_Строковые_Секреты.SplitterMoved += new SplitterEventHandler(SplitContainer_SplitterMoved);
+					SplitContainer_Строковые_Секреты.SplitterMoved += SplitContainer_SplitterMoved;
 
 					SplitContainer_Строковые_Секреты.TabIndex = 0;
 

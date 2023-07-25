@@ -7,7 +7,7 @@
 		public
 		TreeView() : base()
 		{
-			NodeMouseClick += new TreeNodeMouseClickEventHandler(TreeView_NodeMouseClick);
+			NodeMouseClick += TreeView_NodeMouseClick;
 		}
 
 

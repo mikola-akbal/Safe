@@ -38,9 +38,9 @@
 
 					SelectedIndex = Выбранная_Закладка;
 
-					SelectedIndexChanged += new EventHandler(TabControl_SelectedIndexChanged);
+					SelectedIndexChanged += TabControl_SelectedIndexChanged;
 
-					Selecting += new TabControlCancelEventHandler(TabControl_Selecting);
+					Selecting += TabControl_Selecting;
 
 
 

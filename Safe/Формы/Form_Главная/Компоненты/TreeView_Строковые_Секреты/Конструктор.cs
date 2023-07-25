@@ -46,13 +46,13 @@
 
 					ShowLines = false;
 
-					AfterSelect += new TreeViewEventHandler(TreeView_AfterSelect);
+					AfterSelect += TreeView_AfterSelect;
 
-					NodeMouseClick += new TreeNodeMouseClickEventHandler(TreeView_NodeMouseClick);
+					NodeMouseClick += TreeView_NodeMouseClick;
 
-					KeyUp += new KeyEventHandler(TreeView_KeyUp);
+					KeyUp += TreeView_KeyUp;
 
-					BeforeSelect += new TreeViewCancelEventHandler(TreeView_BeforeSelect);
+					BeforeSelect += TreeView_BeforeSelect;
 
 					TabIndex = 0;
 

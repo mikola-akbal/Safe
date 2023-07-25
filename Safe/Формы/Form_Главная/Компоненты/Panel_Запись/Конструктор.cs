@@ -55,7 +55,7 @@
 
 					Dock = DockStyle.Fill;
 
-					SizeChanged += new EventHandler(Panel_SizeChanged);
+					SizeChanged += Panel_SizeChanged;
 
 					Padding =
 					new Padding
@@ -102,9 +102,9 @@
 
 					TextBox_Имя.TextAlign = HorizontalAlignment.Center;
 
-					TextBox_Имя.TextChanged += new EventHandler(TextBox_Имя_TextChanged);
+					TextBox_Имя.TextChanged += TextBox_Имя_TextChanged;
 
-					TextBox_Имя.KeyPress += new KeyPressEventHandler(TextBox_Имя_KeyPress);
+					TextBox_Имя.KeyPress += TextBox_Имя_KeyPress;
 
 					TextBox_Имя.TabIndex = TabIndex++;
 
@@ -140,9 +140,9 @@
 
 					TextBox_Комментарий.ScrollBars = ScrollBars.Both;
 
-					TextBox_Комментарий.TextChanged += new EventHandler(TextBox_Комментарий_TextChanged);
+					TextBox_Комментарий.TextChanged += TextBox_Комментарий_TextChanged;
 
-					TextBox_Комментарий.KeyPress += new KeyPressEventHandler(TextBox_Комментарий_KeyPress);
+					TextBox_Комментарий.KeyPress += TextBox_Комментарий_KeyPress;
 
 					TextBox_Комментарий.TabIndex = TabIndex++;
 

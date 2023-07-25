@@ -83,7 +83,7 @@ namespace Safe.Формы
 						height:		5
 					);
 
-					SizeChanged += new EventHandler(Panel_SizeChanged);
+					SizeChanged += Panel_SizeChanged;
 
 
 
@@ -121,9 +121,9 @@ namespace Safe.Формы
 
 					TextBox_Имя.TextAlign = HorizontalAlignment.Center;
 
-					TextBox_Имя.TextChanged += new EventHandler(TextBox_Имя_TextChanged);
+					TextBox_Имя.TextChanged += TextBox_Имя_TextChanged;
 
-					TextBox_Имя.KeyPress += new KeyPressEventHandler(TextBox_Имя_KeyPress);
+					TextBox_Имя.KeyPress += TextBox_Имя_KeyPress;
 
 					TextBox_Имя.TabIndex = TabIndex++;
 
@@ -145,7 +145,7 @@ namespace Safe.Формы
 
 					Button_Имя_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
 
-					Button_Имя_Выбор.Click += new EventHandler(Button_Имя_Выбор_Click);
+					Button_Имя_Выбор.Click += Button_Имя_Выбор_Click;
 
 					Button_Имя_Выбор.TabIndex = TabIndex++;
 
@@ -188,7 +188,7 @@ namespace Safe.Формы
 
 					Button_Сохранить_На_Диск.Image = Properties.Resources.Сохранить_На_Диск_16;
 
-					Button_Сохранить_На_Диск.Click += new EventHandler(Button_Сохранить_На_Диск_Click);
+					Button_Сохранить_На_Диск.Click += Button_Сохранить_На_Диск_Click;
 
 					Button_Сохранить_На_Диск.TabIndex = TabIndex++;
 
@@ -206,9 +206,9 @@ namespace Safe.Формы
 
 					TextBox_Имя_Файла.TextAlign = HorizontalAlignment.Center;
 
-					TextBox_Имя_Файла.TextChanged += new EventHandler(TextBox_Имя_Файла_TextChanged);
+					TextBox_Имя_Файла.TextChanged += TextBox_Имя_Файла_TextChanged;
 
-					TextBox_Имя_Файла.KeyPress += new KeyPressEventHandler(TextBox_Имя_Файла_KeyPress);
+					TextBox_Имя_Файла.KeyPress += TextBox_Имя_Файла_KeyPress;
 
 					TextBox_Имя_Файла.TabIndex = TabIndex++;
 
@@ -230,7 +230,7 @@ namespace Safe.Формы
 
 					Button_Загрузить_С_Диска.Image = Properties.Resources.Загрузить_С_Диска_16;
 
-					Button_Загрузить_С_Диска.Click += new EventHandler(Button_Загрузить_С_Диска_Click);
+					Button_Загрузить_С_Диска.Click += Button_Загрузить_С_Диска_Click;
 
 					Button_Загрузить_С_Диска.TabIndex = TabIndex++;
 
@@ -252,7 +252,7 @@ namespace Safe.Формы
 
 					Button_Удалить.Image = Properties.Resources.Удалить_16;
 
-					Button_Удалить.Click += new EventHandler(Button_Удалить_Click);
+					Button_Удалить.Click += Button_Удалить_Click;
 
 					Button_Удалить.TabIndex = TabIndex++;
 
@@ -321,9 +321,9 @@ namespace Safe.Формы
 
 					TextBox_Комментарий.ScrollBars = ScrollBars.Both;
 
-					TextBox_Комментарий.TextChanged += new EventHandler(TextBox_Комментарий_TextChanged);
+					TextBox_Комментарий.TextChanged += TextBox_Комментарий_TextChanged;
 
-					TextBox_Комментарий.KeyPress += new KeyPressEventHandler(TextBox_Комментарий_KeyPress);
+					TextBox_Комментарий.KeyPress += TextBox_Комментарий_KeyPress;
 
 					TextBox_Комментарий.TabIndex = TabIndex++;
 

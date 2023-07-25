@@ -76,7 +76,7 @@
 						height:		5
 					);
 
-					SizeChanged += new EventHandler(Panel_SizeChanged);
+					SizeChanged += Panel_SizeChanged;
 
 
 
@@ -114,9 +114,9 @@
 
 					TextBox_Имя.TextAlign = HorizontalAlignment.Center;
 
-					TextBox_Имя.TextChanged += new EventHandler(TextBox_Имя_TextChanged);
+					TextBox_Имя.TextChanged += TextBox_Имя_TextChanged;
 
-					TextBox_Имя.KeyPress += new KeyPressEventHandler(TextBox_Имя_KeyPress);
+					TextBox_Имя.KeyPress += TextBox_Имя_KeyPress;
 
 					TextBox_Имя.TabIndex = TabIndex++;
 
@@ -138,7 +138,7 @@
 
 					Button_Имя_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
 
-					Button_Имя_Выбор.Click += new EventHandler(Button_Имя_Выбор_Click);
+					Button_Имя_Выбор.Click += Button_Имя_Выбор_Click;
 
 					Button_Имя_Выбор.TabIndex = TabIndex++;
 
@@ -181,7 +181,7 @@
 
 					Button_Значение_Копировать.Image = Properties.Resources.Копировать_16;
 
-					Button_Значение_Копировать.Click += new EventHandler(Button_Значение_Копировать_Click);
+					Button_Значение_Копировать.Click += Button_Значение_Копировать_Click;
 
 					Button_Значение_Копировать.TabIndex = TabIndex++;
 
@@ -203,7 +203,7 @@
 
 					Button_Значение_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
 
-					Button_Значение_Выбор.Click += new EventHandler(Button_Значение_Выбор_Click);
+					Button_Значение_Выбор.Click += Button_Значение_Выбор_Click;
 
 					Button_Значение_Выбор.TabIndex = TabIndex++;
 
@@ -223,9 +223,9 @@
 
 					TextBox_Значение.ScrollBars = ScrollBars.Both;
 
-					TextBox_Значение.TextChanged += new EventHandler(TextBox_Значение_TextChanged);
+					TextBox_Значение.TextChanged += TextBox_Значение_TextChanged;
 
-					TextBox_Значение.KeyPress += new KeyPressEventHandler(TextBox_Значение_KeyPress);
+					TextBox_Значение.KeyPress += TextBox_Значение_KeyPress;
 
 					TextBox_Значение.PasswordChar = Char_Скрытый_Символ;
 
@@ -254,7 +254,7 @@
 
 					Button_Значение_Видимость.Image = Properties.Resources.Глаз_16;
 
-					Button_Значение_Видимость.Click += new EventHandler(Button_Значение_Видимость_Click);
+					Button_Значение_Видимость.Click += Button_Значение_Видимость_Click;
 
 					Button_Значение_Видимость.TabIndex = TabIndex++;
 
@@ -274,7 +274,7 @@
 
 					Button_Генерирование_Пароля.UseVisualStyleBackColor = true;
 
-					Button_Генерирование_Пароля.Click += new EventHandler(Button_Генерирование_Пароля_Click);
+					Button_Генерирование_Пароля.Click += Button_Генерирование_Пароля_Click;
 
 					Button_Генерирование_Пароля.TabIndex = TabIndex++;
 
@@ -310,9 +310,9 @@
 
 					TextBox_Комментарий.ScrollBars = ScrollBars.Both;
 
-					TextBox_Комментарий.TextChanged += new EventHandler(TextBox_Комментарий_TextChanged);
+					TextBox_Комментарий.TextChanged += TextBox_Комментарий_TextChanged;
 
-					TextBox_Комментарий.KeyPress += new KeyPressEventHandler(TextBox_Комментарий_KeyPress);
+					TextBox_Комментарий.KeyPress += TextBox_Комментарий_KeyPress;
 
 					TextBox_Комментарий.TabIndex = TabIndex++;
 
