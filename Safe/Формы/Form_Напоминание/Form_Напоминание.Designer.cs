@@ -52,9 +52,9 @@
 			// 
 			// ProgressBar_Показ
 			// 
-			ProgressBar_Показ.Location = new Point(87, 117);
+			ProgressBar_Показ.Location = new Point(88, 118);
 			ProgressBar_Показ.Name = "ProgressBar_Показ";
-			ProgressBar_Показ.Size = new Size(150, 36);
+			ProgressBar_Показ.Size = new Size(148, 34);
 			ProgressBar_Показ.TabIndex = 8;
 			// 
 			// Button_OK
