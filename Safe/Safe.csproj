@@ -39,6 +39,12 @@
     <Compile Update="Библиотеки\Формы\ProgressLane\OnPaint.cs">
       <SubType>Component</SubType>
     </Compile>
+    <Compile Update="Библиотеки\Формы\ProgressLane\Значение.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Библиотеки\Формы\ProgressLane\Цвета.cs">
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Update="Библиотеки\Формы\ProgressLane\Конструктор.cs">
       <SubType>Component</SubType>
     </Compile>
