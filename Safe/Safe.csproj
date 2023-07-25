@@ -33,6 +33,15 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Settings.settings</DependentUpon>
     </Compile>
+    <Compile Update="Библиотеки\Формы\ProgressLane\OnPaintBackground.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Библиотеки\Формы\ProgressLane\OnPaint.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Библиотеки\Формы\ProgressLane\Конструктор.cs">
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Выбор_Папки\TreeView_BeforeSelect.cs">
       <SubType>Form</SubType>
     </Compile>

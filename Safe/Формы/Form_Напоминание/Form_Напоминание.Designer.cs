@@ -29,7 +29,7 @@
 		private void InitializeComponent()
 		{
 			Panel_Напоминание = new Panel();
-			ProgressBar_Показ = new ProgressBar();
+			ProgressLane_Показ = new global::Формы.ProgressLane();
 			Button_OK = new Button();
 			Button_Лицензия = new Button();
 			Label_Напоминание = new Label();
@@ -40,7 +40,7 @@
 			// 
 			Panel_Напоминание.BackColor = Color.FromArgb(192, 255, 192);
 			Panel_Напоминание.BorderStyle = BorderStyle.FixedSingle;
-			Panel_Напоминание.Controls.Add(ProgressBar_Показ);
+			Panel_Напоминание.Controls.Add(ProgressLane_Показ);
 			Panel_Напоминание.Controls.Add(Button_OK);
 			Panel_Напоминание.Controls.Add(Button_Лицензия);
 			Panel_Напоминание.Controls.Add(Label_Напоминание);
@@ -50,12 +50,18 @@
 			Panel_Напоминание.Size = new Size(326, 177);
 			Panel_Напоминание.TabIndex = 4;
 			// 
-			// ProgressBar_Показ
+			// ProgressLane_Показ
 			// 
-			ProgressBar_Показ.Location = new Point(87, 117);
-			ProgressBar_Показ.Name = "ProgressBar_Показ";
-			ProgressBar_Показ.Size = new Size(150, 36);
-			ProgressBar_Показ.TabIndex = 8;
+			ProgressLane_Показ.Location = new Point(88, 118);
+			ProgressLane_Показ.Name = "ProgressLane_Показ";
+			ProgressLane_Показ.Size = new Size(148, 34);
+			ProgressLane_Показ.TabIndex = 8;
+			ProgressLane_Показ.Значение = 0;
+			ProgressLane_Показ.Максимум = 100;
+			ProgressLane_Показ.Минимум = 0;
+			ProgressLane_Показ.Цвет_Границы = Color.FromArgb(173, 173, 173);
+			ProgressLane_Показ.Цвет_Полосы = Color.LawnGreen;
+			ProgressLane_Показ.Цвет_Фона = Color.FromArgb(225, 225, 225);
 			// 
 			// Button_OK
 			// 
@@ -114,6 +120,6 @@
 		private Button Button_Лицензия;
 		private Button Button_OK;
 		private Label Label_Напоминание;
-		private ProgressBar ProgressBar_Показ;
+		private global::Формы.ProgressLane ProgressLane_Показ;
 	}
 }
