@@ -28,68 +28,67 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			this.Button_OK = new System.Windows.Forms.Button();
-			this.PictureBox_Иконка_Приложения = new System.Windows.Forms.PictureBox();
-			this.TextBox_О_Программе = new System.Windows.Forms.TextBox();
-			((System.ComponentModel.ISupportInitialize)(this.PictureBox_Иконка_Приложения)).BeginInit();
-			this.SuspendLayout();
+			Button_OK = new Button();
+			PictureBox_Иконка_Приложения = new PictureBox();
+			TextBox_О_Программе = new TextBox();
+			((System.ComponentModel.ISupportInitialize)PictureBox_Иконка_Приложения).BeginInit();
+			SuspendLayout();
 			// 
 			// Button_OK
 			// 
-			this.Button_OK.Location = new System.Drawing.Point(11, 123);
-			this.Button_OK.Name = "Button_OK";
-			this.Button_OK.Size = new System.Drawing.Size(102, 102);
-			this.Button_OK.TabIndex = 0;
-			this.Button_OK.Text = "OK";
-			this.Button_OK.UseVisualStyleBackColor = true;
-			this.Button_OK.Click += new System.EventHandler(this.Button_OK_Click);
+			Button_OK.Location = new Point(11, 123);
+			Button_OK.Name = "Button_OK";
+			Button_OK.Size = new Size(102, 102);
+			Button_OK.TabIndex = 0;
+			Button_OK.Text = "OK";
+			Button_OK.UseVisualStyleBackColor = true;
+			Button_OK.Click += Button_OK_Click;
 			// 
 			// PictureBox_Иконка_Приложения
 			// 
-			this.PictureBox_Иконка_Приложения.Image = global::Safe.Properties.Resources.Картинка_Приложения_100;
-			this.PictureBox_Иконка_Приложения.Location = new System.Drawing.Point(12, 12);
-			this.PictureBox_Иконка_Приложения.Name = "PictureBox_Иконка_Приложения";
-			this.PictureBox_Иконка_Приложения.Size = new System.Drawing.Size(100, 100);
-			this.PictureBox_Иконка_Приложения.TabIndex = 1;
-			this.PictureBox_Иконка_Приложения.TabStop = false;
+			PictureBox_Иконка_Приложения.Image = Properties.Resources.Картинка_Приложения_100;
+			PictureBox_Иконка_Приложения.Location = new Point(12, 12);
+			PictureBox_Иконка_Приложения.Name = "PictureBox_Иконка_Приложения";
+			PictureBox_Иконка_Приложения.Size = new Size(100, 100);
+			PictureBox_Иконка_Приложения.TabIndex = 1;
+			PictureBox_Иконка_Приложения.TabStop = false;
 			// 
 			// TextBox_О_Программе
 			// 
-			this.TextBox_О_Программе.Location = new System.Drawing.Point(124, 12);
-			this.TextBox_О_Программе.Multiline = true;
-			this.TextBox_О_Программе.Name = "TextBox_О_Программе";
-			this.TextBox_О_Программе.ReadOnly = true;
-			this.TextBox_О_Программе.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-			this.TextBox_О_Программе.Size = new System.Drawing.Size(408, 212);
-			this.TextBox_О_Программе.TabIndex = 2;
+			TextBox_О_Программе.Location = new Point(124, 12);
+			TextBox_О_Программе.Multiline = true;
+			TextBox_О_Программе.Name = "TextBox_О_Программе";
+			TextBox_О_Программе.ReadOnly = true;
+			TextBox_О_Программе.ScrollBars = ScrollBars.Both;
+			TextBox_О_Программе.Size = new Size(408, 212);
+			TextBox_О_Программе.TabIndex = 2;
 			// 
 			// Form_О_Программе
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
-			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(544, 236);
-			this.Controls.Add(this.TextBox_О_Программе);
-			this.Controls.Add(this.PictureBox_Иконка_Приложения);
-			this.Controls.Add(this.Button_OK);
-			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-			this.Margin = new System.Windows.Forms.Padding(4);
-			this.MaximizeBox = false;
-			this.MinimizeBox = false;
-			this.Name = "Form_О_Программе";
-			this.ShowInTaskbar = false;
-			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-			this.Text = "О программе Safe";
-			((System.ComponentModel.ISupportInitialize)(this.PictureBox_Иконка_Приложения)).EndInit();
-			this.ResumeLayout(false);
-			this.PerformLayout();
-
+			AutoScaleDimensions = new SizeF(9F, 17F);
+			AutoScaleMode = AutoScaleMode.Font;
+			ClientSize = new Size(544, 236);
+			Controls.Add(TextBox_О_Программе);
+			Controls.Add(PictureBox_Иконка_Приложения);
+			Controls.Add(Button_OK);
+			Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
+			FormBorderStyle = FormBorderStyle.FixedSingle;
+			Margin = new Padding(4);
+			MaximizeBox = false;
+			MinimizeBox = false;
+			Name = "Form_О_Программе";
+			ShowInTaskbar = false;
+			StartPosition = FormStartPosition.CenterParent;
+			Text = "О программе Safe";
+			((System.ComponentModel.ISupportInitialize)PictureBox_Иконка_Приложения).EndInit();
+			ResumeLayout(false);
+			PerformLayout();
 		}
 
 		#endregion
 
-		private System.Windows.Forms.Button Button_OK;
-		private System.Windows.Forms.PictureBox PictureBox_Иконка_Приложения;
-		private System.Windows.Forms.TextBox TextBox_О_Программе;
+		private Button Button_OK;
+		private PictureBox PictureBox_Иконка_Приложения;
+		private TextBox TextBox_О_Программе;
 	}
 }

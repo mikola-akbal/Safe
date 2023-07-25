@@ -28,81 +28,78 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			this.Button_OK = new System.Windows.Forms.Button();
-			this.DataGridView_Свойства = new System.Windows.Forms.DataGridView();
-			this.Column_Метрика = new System.Windows.Forms.DataGridViewTextBoxColumn();
-			this.Column_Значение = new System.Windows.Forms.DataGridViewTextBoxColumn();
-			((System.ComponentModel.ISupportInitialize)(this.DataGridView_Свойства)).BeginInit();
-			this.SuspendLayout();
+			Button_OK = new Button();
+			DataGridView_Свойства = new DataGridView();
+			Column_Метрика = new DataGridViewTextBoxColumn();
+			Column_Значение = new DataGridViewTextBoxColumn();
+			((System.ComponentModel.ISupportInitialize)DataGridView_Свойства).BeginInit();
+			SuspendLayout();
 			// 
 			// Button_OK
 			// 
-			this.Button_OK.Location = new System.Drawing.Point(205, 270);
-			this.Button_OK.Name = "Button_OK";
-			this.Button_OK.Size = new System.Drawing.Size(142, 36);
-			this.Button_OK.TabIndex = 0;
-			this.Button_OK.Text = "OK";
-			this.Button_OK.UseVisualStyleBackColor = true;
-			this.Button_OK.Click += new System.EventHandler(this.Button_OK_Click);
+			Button_OK.Location = new Point(205, 270);
+			Button_OK.Name = "Button_OK";
+			Button_OK.Size = new Size(142, 36);
+			Button_OK.TabIndex = 0;
+			Button_OK.Text = "OK";
+			Button_OK.UseVisualStyleBackColor = true;
+			Button_OK.Click += Button_OK_Click;
 			// 
 			// DataGridView_Свойства
 			// 
-			this.DataGridView_Свойства.AllowUserToAddRows = false;
-			this.DataGridView_Свойства.AllowUserToDeleteRows = false;
-			this.DataGridView_Свойства.AllowUserToResizeRows = false;
-			this.DataGridView_Свойства.BackgroundColor = System.Drawing.SystemColors.Window;
-			this.DataGridView_Свойства.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.DataGridView_Свойства.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.Column_Метрика,
-            this.Column_Значение});
-			this.DataGridView_Свойства.GridColor = System.Drawing.Color.LightGreen;
-			this.DataGridView_Свойства.Location = new System.Drawing.Point(12, 12);
-			this.DataGridView_Свойства.Name = "DataGridView_Свойства";
-			this.DataGridView_Свойства.ReadOnly = true;
-			this.DataGridView_Свойства.RowHeadersVisible = false;
-			this.DataGridView_Свойства.Size = new System.Drawing.Size(525, 247);
-			this.DataGridView_Свойства.TabIndex = 3;
+			DataGridView_Свойства.AllowUserToAddRows = false;
+			DataGridView_Свойства.AllowUserToDeleteRows = false;
+			DataGridView_Свойства.AllowUserToResizeRows = false;
+			DataGridView_Свойства.BackgroundColor = SystemColors.Window;
+			DataGridView_Свойства.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+			DataGridView_Свойства.Columns.AddRange(new DataGridViewColumn[] { Column_Метрика, Column_Значение });
+			DataGridView_Свойства.GridColor = Color.LightGreen;
+			DataGridView_Свойства.Location = new Point(12, 12);
+			DataGridView_Свойства.Name = "DataGridView_Свойства";
+			DataGridView_Свойства.ReadOnly = true;
+			DataGridView_Свойства.RowHeadersVisible = false;
+			DataGridView_Свойства.Size = new Size(525, 247);
+			DataGridView_Свойства.TabIndex = 3;
 			// 
 			// Column_Метрика
 			// 
-			this.Column_Метрика.HeaderText = "Метрика";
-			this.Column_Метрика.Name = "Column_Метрика";
-			this.Column_Метрика.ReadOnly = true;
-			this.Column_Метрика.Width = 300;
+			Column_Метрика.HeaderText = "Метрика";
+			Column_Метрика.Name = "Column_Метрика";
+			Column_Метрика.ReadOnly = true;
+			Column_Метрика.Width = 300;
 			// 
 			// Column_Значение
 			// 
-			this.Column_Значение.HeaderText = "Значение";
-			this.Column_Значение.Name = "Column_Значение";
-			this.Column_Значение.ReadOnly = true;
-			this.Column_Значение.Width = 200;
+			Column_Значение.HeaderText = "Значение";
+			Column_Значение.Name = "Column_Значение";
+			Column_Значение.ReadOnly = true;
+			Column_Значение.Width = 200;
 			// 
 			// Form_Свойства
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
-			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(549, 317);
-			this.Controls.Add(this.DataGridView_Свойства);
-			this.Controls.Add(this.Button_OK);
-			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-			this.Margin = new System.Windows.Forms.Padding(4);
-			this.MaximizeBox = false;
-			this.MinimizeBox = false;
-			this.Name = "Form_Свойства";
-			this.ShowInTaskbar = false;
-			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-			this.Text = "Свойства";
-			((System.ComponentModel.ISupportInitialize)(this.DataGridView_Свойства)).EndInit();
-			this.ResumeLayout(false);
-
+			AutoScaleDimensions = new SizeF(9F, 17F);
+			AutoScaleMode = AutoScaleMode.Font;
+			ClientSize = new Size(549, 317);
+			Controls.Add(DataGridView_Свойства);
+			Controls.Add(Button_OK);
+			Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
+			FormBorderStyle = FormBorderStyle.FixedSingle;
+			Margin = new Padding(4);
+			MaximizeBox = false;
+			MinimizeBox = false;
+			Name = "Form_Свойства";
+			ShowInTaskbar = false;
+			StartPosition = FormStartPosition.CenterParent;
+			Text = "Свойства";
+			((System.ComponentModel.ISupportInitialize)DataGridView_Свойства).EndInit();
+			ResumeLayout(false);
 		}
 
 		#endregion
 
-		private System.Windows.Forms.Button Button_OK;
-		private System.Windows.Forms.DataGridView DataGridView_Свойства;
-		private System.Windows.Forms.DataGridViewTextBoxColumn Column_Метрика;
-		private System.Windows.Forms.DataGridViewTextBoxColumn Column_Значение;
+		private Button Button_OK;
+		private DataGridView DataGridView_Свойства;
+		private DataGridViewTextBoxColumn Column_Метрика;
+		private DataGridViewTextBoxColumn Column_Значение;
 	}
 }
