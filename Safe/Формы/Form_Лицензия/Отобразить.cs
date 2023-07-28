@@ -14,8 +14,20 @@ namespace Safe.Формы
 		void
 		Отобразить()
 		{
+			TextBox_Условия.Text =
+			Условия;
+
+
+
+
 			TextBox_Хэш_Компьютера.Text =
 			Лицензия.Хэш_Компьютера.В_Строку();
+
+
+
+
+			TextBox_Mailto.Text =
+			Mailto;
 		}
 	}
 }
