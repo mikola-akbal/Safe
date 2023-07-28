@@ -1,4 +1,5 @@
 ﻿using Safe.Формы;
+using Формы;
 
 
 
@@ -23,6 +24,11 @@ namespace Safe
 			// see https://aka.ms/applicationconfiguration.
 
 			ApplicationConfiguration.Initialize();
+
+
+
+
+			Application.SetDefaultFont(Шрифт.Стандартный);
 
 
 
