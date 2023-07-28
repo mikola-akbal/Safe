@@ -9,7 +9,7 @@
 		void
 		TreeView_Папки_BeforeSelect(object sender, TreeViewCancelEventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 		}
 	}
 }

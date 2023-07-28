@@ -9,7 +9,7 @@
 		void
 		Form_Генерирование_Пароля_FormClosing(object sender, FormClosingEventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 		}
 	}
 }

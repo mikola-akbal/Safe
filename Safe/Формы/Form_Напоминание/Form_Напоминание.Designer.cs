@@ -102,7 +102,6 @@
 			Name = "Form_Напоминание";
 			ShowIcon = false;
 			ShowInTaskbar = false;
-			StartPosition = FormStartPosition.CenterParent;
 			FormClosing += Form_Напоминание_FormClosing;
 			Panel_Напоминание.ResumeLayout(false);
 			ResumeLayout(false);

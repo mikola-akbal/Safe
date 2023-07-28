@@ -9,7 +9,7 @@
 		void
 		Form_Свойства_FormClosing(object sender, FormClosingEventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 		}
 	}
 }

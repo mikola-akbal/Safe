@@ -13,7 +13,7 @@
 			KeyPressEventArgs KeyPressEventArgs
 		)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 
 
 

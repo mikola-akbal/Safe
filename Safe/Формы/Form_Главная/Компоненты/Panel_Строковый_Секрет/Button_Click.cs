@@ -20,7 +20,7 @@
 				void
 				Button_Имя_Выбор_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание();
+					Form_Напоминание.Напоминание(this);
 
 
 
@@ -35,7 +35,7 @@
 				void
 				Button_Значение_Копировать_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание();
+					Form_Напоминание.Напоминание(this);
 
 
 
@@ -68,7 +68,7 @@
 				void
 				Button_Значение_Выбор_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание();
+					Form_Напоминание.Напоминание(this);
 
 
 
@@ -83,7 +83,7 @@
 				void
 				Button_Значение_Видимость_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание();
+					Form_Напоминание.Напоминание(this);
 
 
 
@@ -105,7 +105,7 @@
 				void
 				Button_Генерирование_Пароля_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание();
+					Form_Напоминание.Напоминание(this);
 
 
 

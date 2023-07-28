@@ -24,7 +24,7 @@
 					TreeViewCancelEventArgs e
 				)
 				{
-					Form_Напоминание.Напоминание();
+					Form_Напоминание.Напоминание(this);
 				}
 			}
 		}

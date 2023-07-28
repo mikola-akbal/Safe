@@ -20,7 +20,7 @@
 				void
 				TabControl_Selecting(object sender, TabControlCancelEventArgs e)
 				{
-					Form_Напоминание.Напоминание();
+					Form_Напоминание.Напоминание(this);
 				}
 			}
 		}

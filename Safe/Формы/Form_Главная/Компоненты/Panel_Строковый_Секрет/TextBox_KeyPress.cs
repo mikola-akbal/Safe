@@ -20,7 +20,7 @@
 				void
 				TextBox_Имя_KeyPress(object sender, KeyPressEventArgs e)
 				{
-					Form_Напоминание.Напоминание();
+					Form_Напоминание.Напоминание(this);
 				}
 
 
@@ -40,7 +40,7 @@
 				void
 				TextBox_Комментарий_KeyPress(object sender, KeyPressEventArgs e)
 				{
-					Form_Напоминание.Напоминание();
+					Form_Напоминание.Напоминание(this);
 				}
 			}
 		}

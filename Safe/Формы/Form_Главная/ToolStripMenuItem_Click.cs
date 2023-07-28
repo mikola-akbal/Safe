@@ -9,7 +9,7 @@
 		void
 		ToolStripMenuItem_Сохранить_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 
 
 
@@ -24,7 +24,7 @@
 		void
 		ToolStripMenuItem_Отменить_Изменения_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 
 
 
@@ -39,7 +39,7 @@
 		void
 		ToolStripMenuItem_Закрыть_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 
 
 
@@ -54,7 +54,7 @@
 		void
 		ToolStripMenuItem_Добавить_Корневую_Папку_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 
 
 
@@ -69,7 +69,7 @@
 		void
 		ToolStripMenuItem_Добавить_Корневую_Папку_2_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 
 
 
@@ -84,7 +84,7 @@
 		void
 		ToolStripMenuItem_Добавить_Корневую_Запись_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 
 
 
@@ -99,7 +99,7 @@
 		void
 		ToolStripMenuItem_Добавить_Корневую_Запись_2_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 
 
 
@@ -114,7 +114,7 @@
 		void
 		ToolStripMenuItem_Свойства_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 
 
 
@@ -136,7 +136,7 @@
 		void
 		ToolStripMenuItem_Изменить_Пароль_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 
 
 
@@ -180,7 +180,7 @@
 		void
 		ToolStripMenuItem_О_Программе_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 
 
 

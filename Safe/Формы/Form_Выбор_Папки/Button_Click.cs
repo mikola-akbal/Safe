@@ -9,7 +9,7 @@
 		void
 		Button_Очистить_Фильтр_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 
 
 

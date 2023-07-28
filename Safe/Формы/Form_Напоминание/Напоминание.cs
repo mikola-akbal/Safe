@@ -17,8 +17,18 @@ namespace Safe.Формы
 		public
 		static
 		void
-		Напоминание()
+		Напоминание(object Родительский_Объект)
 		{
+			if (Родительский_Объект == null)
+			{
+				throw
+				new
+				ArgumentNullException("Родительский_Объект == null");
+			}
+
+
+
+
 			if (Лицензия.Действительна == true)
 			{
 				return;
@@ -58,7 +68,11 @@ namespace Safe.Формы
 
 			var
 			Form_Напоминание =
-			new Form_Напоминание(Время_Показа);
+			new Form_Напоминание
+			(
+				Родительский_Объект,
+				Время_Показа
+			);
 
 
 

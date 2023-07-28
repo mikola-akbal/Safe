@@ -9,7 +9,7 @@
 		void
 		TextBox_Фильтр_KeyPress(object sender, KeyPressEventArgs e)
 		{
-			Form_Напоминание.Напоминание();
+			Form_Напоминание.Напоминание(this);
 		}
 	}
 }
