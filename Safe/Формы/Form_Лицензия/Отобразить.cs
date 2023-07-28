@@ -28,6 +28,14 @@ namespace Safe.Формы
 
 			TextBox_Mailto.Text =
 			Mailto;
+
+
+
+
+			LinkLabel_Mailto.Links.Add
+			(
+				new LinkLabel.Link(
+			);
 		}
 	}
 }

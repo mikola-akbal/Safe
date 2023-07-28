@@ -35,10 +35,11 @@
 			TabPage_Хэш_Компьютера = new TabPage();
 			Button_Хэш_Компьютера_Скопировать = new Button();
 			TabPage_Приобретение = new TabPage();
+			Button_Mailto_Отправить_Письмо = new Button();
 			Button_Mailto_Скопировать = new Button();
 			Label_Mailto = new Label();
 			TextBox_Mailto = new TextBox();
-			Button_Mailto_Отправить_Письмо = new Button();
+			LinkLabel_Mailto = new LinkLabel();
 			TabControl_Лицензия.SuspendLayout();
 			TabPage_Условия.SuspendLayout();
 			TabPage_Хэш_Компьютера.SuspendLayout();
@@ -113,6 +114,7 @@
 			// TabPage_Приобретение
 			// 
 			TabPage_Приобретение.BackColor = SystemColors.Control;
+			TabPage_Приобретение.Controls.Add(LinkLabel_Mailto);
 			TabPage_Приобретение.Controls.Add(Button_Mailto_Отправить_Письмо);
 			TabPage_Приобретение.Controls.Add(Button_Mailto_Скопировать);
 			TabPage_Приобретение.Controls.Add(Label_Mailto);
@@ -123,6 +125,16 @@
 			TabPage_Приобретение.Size = new Size(498, 207);
 			TabPage_Приобретение.TabIndex = 2;
 			TabPage_Приобретение.Text = "Приобретение";
+			// 
+			// Button_Mailto_Отправить_Письмо
+			// 
+			Button_Mailto_Отправить_Письмо.Location = new Point(136, 163);
+			Button_Mailto_Отправить_Письмо.Name = "Button_Mailto_Отправить_Письмо";
+			Button_Mailto_Отправить_Письмо.Size = new Size(213, 36);
+			Button_Mailto_Отправить_Письмо.TabIndex = 4;
+			Button_Mailto_Отправить_Письмо.Text = "Отправить письмо";
+			Button_Mailto_Отправить_Письмо.UseVisualStyleBackColor = true;
+			Button_Mailto_Отправить_Письмо.Click += Button_Mailto_Отправить_Письмо_Click;
 			// 
 			// Button_Mailto_Скопировать
 			// 
@@ -153,15 +165,15 @@
 			TextBox_Mailto.Size = new Size(448, 116);
 			TextBox_Mailto.TabIndex = 0;
 			// 
-			// Button_Mailto_Отправить_Письмо
+			// LinkLabel_Mailto
 			// 
-			Button_Mailto_Отправить_Письмо.Location = new Point(136, 163);
-			Button_Mailto_Отправить_Письмо.Name = "Button_Mailto_Отправить_Письмо";
-			Button_Mailto_Отправить_Письмо.Size = new Size(213, 36);
-			Button_Mailto_Отправить_Письмо.TabIndex = 4;
-			Button_Mailto_Отправить_Письмо.Text = "Отправить письмо";
-			Button_Mailto_Отправить_Письмо.UseVisualStyleBackColor = true;
-			Button_Mailto_Отправить_Письмо.Click += Button_Mailto_Отправить_Письмо_Click;
+			LinkLabel_Mailto.AutoSize = true;
+			LinkLabel_Mailto.Location = new Point(15, 163);
+			LinkLabel_Mailto.Name = "LinkLabel_Mailto";
+			LinkLabel_Mailto.Size = new Size(152, 17);
+			LinkLabel_Mailto.TabIndex = 5;
+			LinkLabel_Mailto.TabStop = true;
+			LinkLabel_Mailto.Text = "Отправить письмо";
 			// 
 			// Form_Лицензия
 			// 
@@ -200,5 +212,6 @@
 		private TextBox TextBox_Mailto;
 		private Button Button_Mailto_Скопировать;
 		private Button Button_Mailto_Отправить_Письмо;
+		private LinkLabel LinkLabel_Mailto;
 	}
 }

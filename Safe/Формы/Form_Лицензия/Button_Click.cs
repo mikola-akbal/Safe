@@ -63,7 +63,7 @@ namespace Safe.Формы
 		void
 		Button_Mailto_Отправить_Письмо_Click(object sender, EventArgs e)
 		{
-			Process.Start(Mailto);
+			Process.Start(new ProcessStartInfo(Mailto) { UseShellExecute = true });
 		}
 	}
 }
