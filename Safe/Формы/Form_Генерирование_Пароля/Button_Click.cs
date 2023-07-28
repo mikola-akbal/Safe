@@ -14,11 +14,6 @@ namespace Safe.Формы
 		void
 		Button_OK_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
-
-
-
-
 			if (TextBox_Длина.Text.Length == 0)
 			{
 				Form_Сообщение.Показать
@@ -166,7 +161,8 @@ namespace Safe.Формы
 
 
 
-			DialogResult = DialogResult.OK;
+			DialogResult =
+			DialogResult.OK;
 		}
 
 
@@ -176,11 +172,6 @@ namespace Safe.Формы
 		void
 		Button_Отмена_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
-
-
-
-
 			DialogResult =
 			DialogResult.Cancel;
 		}

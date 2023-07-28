@@ -174,11 +174,12 @@
 			Controls.Add(SplitContainer_Главный);
 			Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
 			Margin = new Padding(4);
-			MinimumSize = new Size(341, 200);
 			MinimizeBox = false;
+			MinimumSize = new Size(341, 200);
 			Name = "Form_Выбор_Папки";
 			StartPosition = FormStartPosition.CenterParent;
 			Text = "Выберите папку";
+			FormClosing += Form_Выбор_Папки_FormClosing;
 			Load += Form_Выбор_Папки_Load;
 			SplitContainer_Главный.Panel1.ResumeLayout(false);
 			SplitContainer_Главный.Panel2.ResumeLayout(false);

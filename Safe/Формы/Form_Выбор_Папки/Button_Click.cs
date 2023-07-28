@@ -25,11 +25,6 @@
 		void
 		Button_OK_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
-
-
-
-
 			if (TreeView_Папки.SelectedNode == null)
 			{
 				return;
@@ -49,11 +44,6 @@
 		void
 		Button_Отмена_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
-
-
-
-
 			DialogResult =
 			DialogResult.Cancel;
 		}

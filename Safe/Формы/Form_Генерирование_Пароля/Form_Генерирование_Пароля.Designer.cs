@@ -207,6 +207,7 @@
 			ShowInTaskbar = false;
 			StartPosition = FormStartPosition.CenterParent;
 			Text = "Генерирование пароля";
+			FormClosing += Form_Генерирование_Пароля_FormClosing;
 			GroupBox_Алфавит.ResumeLayout(false);
 			GroupBox_Алфавит.PerformLayout();
 			ResumeLayout(false);

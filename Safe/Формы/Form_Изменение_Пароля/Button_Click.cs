@@ -9,11 +9,6 @@
 		void
 		Button_Изменить_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
-
-
-
-
 			if (TextBox_Текущий_Пароль.Text != Safe.Пароль.Изменяемый)
 			{
 				Form_Сообщение.Показать
@@ -77,11 +72,6 @@
 
 
 
-			Close();
-
-
-
-
 			Form_Сообщение.Показать
 			(
 				Текст:			"Пароль изменён!",
@@ -89,6 +79,11 @@
 				Кнопки:			Кнопки.OK,
 				Иконка:			Properties.Resources.Информация_50
 			);
+
+
+
+
+			Close();
 		}
 
 
@@ -98,11 +93,6 @@
 		void
 		Button_Отмена_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание();
-
-
-
-
 			Close();
 		}
 	}
