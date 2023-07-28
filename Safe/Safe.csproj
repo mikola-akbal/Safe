@@ -36,6 +36,18 @@
     <Compile Update="Формы\Form_Выбор_Папки\Form_FormClosing.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Выбор_Папки\SplitContainer_Panel_SizeChanged.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Выбор_Папки\Form_Load.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Выбор_Папки\Установить_Положение_Button_OK_И_Button_Отмена.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Выбор_Папки\Конструктор.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Выбор_Папки\TreeView_BeforeSelect.cs">
       <SubType>Form</SubType>
     </Compile>
