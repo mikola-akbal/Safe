@@ -17,6 +17,7 @@
 		public
 		Form_Сообщение
 		(
+			object Родительский_Объект,
 			string Текст,
 			string Заголовок,
 			Кнопки Кнопки,
@@ -25,6 +26,11 @@
 		)
 		{
 			InitializeComponent();
+
+
+
+
+			Определить_StartPosition(Родительский_Объект);
 
 
 

@@ -135,6 +135,9 @@
     <Compile Update="Формы\Form_Свойства\Form_FormClosing.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Сообщение\Определить_StartPosition.cs">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
 
 
