@@ -173,6 +173,16 @@ namespace Safe.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Лицензия_16 {
+            get {
+                object obj = ResourceManager.GetObject("Лицензия_16", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Отменить_Изменения_16 {
             get {
                 object obj = ResourceManager.GetObject("Отменить_Изменения_16", resourceCulture);

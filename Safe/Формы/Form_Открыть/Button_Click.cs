@@ -99,11 +99,28 @@ namespace Safe.Формы
 
 		private
 		void
+		Button_Лицензия_Click(object sender, EventArgs e)
+		{
+			var
+			Form_Лицензия =
+			new Form_Лицензия();
+
+
+
+
+			Form_Лицензия.ShowDialog();
+		}
+
+
+
+
+		private
+		void
 		Button_О_Программе_Click(object sender, EventArgs e)
 		{
 			var
 			Form_О_Программе =
-			new Формы.Form_О_Программе();
+			new Form_О_Программе();
 
 
 

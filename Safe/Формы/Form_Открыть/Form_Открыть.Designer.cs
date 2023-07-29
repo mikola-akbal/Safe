@@ -34,6 +34,7 @@
 			Button_Отмена = new Button();
 			Button_О_Программе = new Button();
 			PictureBox_Картинка_Приложения = new PictureBox();
+			Button_Лицензия = new Button();
 			((System.ComponentModel.ISupportInitialize)PictureBox_Картинка_Приложения).BeginInit();
 			SuspendLayout();
 			// 
@@ -52,7 +53,7 @@
 			TextBox_Пароль.Location = new Point(111, 29);
 			TextBox_Пароль.Name = "TextBox_Пароль";
 			TextBox_Пароль.PasswordChar = '●';
-			TextBox_Пароль.Size = new Size(354, 24);
+			TextBox_Пароль.Size = new Size(400, 24);
 			TextBox_Пароль.TabIndex = 1;
 			TextBox_Пароль.TextAlign = HorizontalAlignment.Center;
 			// 
@@ -80,10 +81,10 @@
 			// Button_О_Программе
 			// 
 			Button_О_Программе.Image = Properties.Resources.Помощь_16;
-			Button_О_Программе.Location = new Point(430, 64);
+			Button_О_Программе.Location = new Point(476, 64);
 			Button_О_Программе.Name = "Button_О_Программе";
 			Button_О_Программе.Size = new Size(36, 36);
-			Button_О_Программе.TabIndex = 4;
+			Button_О_Программе.TabIndex = 5;
 			Button_О_Программе.UseVisualStyleBackColor = true;
 			Button_О_Программе.Click += Button_О_Программе_Click;
 			// 
@@ -96,13 +97,24 @@
 			PictureBox_Картинка_Приложения.TabIndex = 5;
 			PictureBox_Картинка_Приложения.TabStop = false;
 			// 
+			// Button_Лицензия
+			// 
+			Button_Лицензия.Image = Properties.Resources.Лицензия_16;
+			Button_Лицензия.Location = new Point(430, 64);
+			Button_Лицензия.Name = "Button_Лицензия";
+			Button_Лицензия.Size = new Size(36, 36);
+			Button_Лицензия.TabIndex = 4;
+			Button_Лицензия.UseVisualStyleBackColor = true;
+			Button_Лицензия.Click += Button_Лицензия_Click;
+			// 
 			// Form_Открыть
 			// 
 			AcceptButton = Button_Открыть;
 			AutoScaleDimensions = new SizeF(9F, 17F);
 			AutoScaleMode = AutoScaleMode.Font;
 			CancelButton = Button_Отмена;
-			ClientSize = new Size(477, 111);
+			ClientSize = new Size(523, 111);
+			Controls.Add(Button_Лицензия);
 			Controls.Add(PictureBox_Картинка_Приложения);
 			Controls.Add(Button_О_Программе);
 			Controls.Add(Button_Открыть);
@@ -129,5 +141,6 @@
 		private Button Button_Отмена;
 		private Button Button_О_Программе;
 		private PictureBox PictureBox_Картинка_Приложения;
+		private Button Button_Лицензия;
 	}
 }
