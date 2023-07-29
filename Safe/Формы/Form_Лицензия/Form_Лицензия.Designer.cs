@@ -36,10 +36,13 @@
 			TabPage_Приобретение = new TabPage();
 			Button_Отправить_Письмо = new Button();
 			Button_Скопировать_Mailto = new Button();
+			TabPage_Действительна = new TabPage();
+			Label_Действительна = new Label();
 			TabControl_Лицензия.SuspendLayout();
 			TabPage_Условия.SuspendLayout();
 			TabPage_Хэш_Компьютера.SuspendLayout();
 			TabPage_Приобретение.SuspendLayout();
+			TabPage_Действительна.SuspendLayout();
 			SuspendLayout();
 			// 
 			// TextBox_Хэш_Компьютера
@@ -50,7 +53,7 @@
 			TextBox_Хэш_Компьютера.Name = "TextBox_Хэш_Компьютера";
 			TextBox_Хэш_Компьютера.ReadOnly = true;
 			TextBox_Хэш_Компьютера.ScrollBars = ScrollBars.Both;
-			TextBox_Хэш_Компьютера.Size = new Size(480, 198);
+			TextBox_Хэш_Компьютера.Size = new Size(480, 200);
 			TextBox_Хэш_Компьютера.TabIndex = 1;
 			// 
 			// TabControl_Лицензия
@@ -58,6 +61,7 @@
 			TabControl_Лицензия.Controls.Add(TabPage_Условия);
 			TabControl_Лицензия.Controls.Add(TabPage_Хэш_Компьютера);
 			TabControl_Лицензия.Controls.Add(TabPage_Приобретение);
+			TabControl_Лицензия.Controls.Add(TabPage_Действительна);
 			TabControl_Лицензия.Dock = DockStyle.Fill;
 			TabControl_Лицензия.Location = new Point(5, 5);
 			TabControl_Лицензия.Name = "TabControl_Лицензия";
@@ -91,10 +95,10 @@
 			// 
 			TabPage_Хэш_Компьютера.BackColor = SystemColors.Control;
 			TabPage_Хэш_Компьютера.Controls.Add(TextBox_Хэш_Компьютера);
-			TabPage_Хэш_Компьютера.Location = new Point(4, 26);
+			TabPage_Хэш_Компьютера.Location = new Point(4, 24);
 			TabPage_Хэш_Компьютера.Name = "TabPage_Хэш_Компьютера";
 			TabPage_Хэш_Компьютера.Padding = new Padding(5);
-			TabPage_Хэш_Компьютера.Size = new Size(490, 208);
+			TabPage_Хэш_Компьютера.Size = new Size(490, 210);
 			TabPage_Хэш_Компьютера.TabIndex = 1;
 			TabPage_Хэш_Компьютера.Text = "Хэш компьютера";
 			// 
@@ -103,10 +107,10 @@
 			TabPage_Приобретение.BackColor = SystemColors.Control;
 			TabPage_Приобретение.Controls.Add(Button_Отправить_Письмо);
 			TabPage_Приобретение.Controls.Add(Button_Скопировать_Mailto);
-			TabPage_Приобретение.Location = new Point(4, 26);
+			TabPage_Приобретение.Location = new Point(4, 24);
 			TabPage_Приобретение.Name = "TabPage_Приобретение";
 			TabPage_Приобретение.Padding = new Padding(3);
-			TabPage_Приобретение.Size = new Size(490, 208);
+			TabPage_Приобретение.Size = new Size(490, 210);
 			TabPage_Приобретение.TabIndex = 2;
 			TabPage_Приобретение.Text = "Приобретение";
 			// 
@@ -130,6 +134,26 @@
 			Button_Скопировать_Mailto.UseVisualStyleBackColor = true;
 			Button_Скопировать_Mailto.Click += Button_Скопировать_Mailto_Click;
 			// 
+			// TabPage_Действительна
+			// 
+			TabPage_Действительна.BackColor = SystemColors.Control;
+			TabPage_Действительна.Controls.Add(Label_Действительна);
+			TabPage_Действительна.Location = new Point(4, 26);
+			TabPage_Действительна.Name = "TabPage_Действительна";
+			TabPage_Действительна.Padding = new Padding(3);
+			TabPage_Действительна.Size = new Size(490, 208);
+			TabPage_Действительна.TabIndex = 3;
+			TabPage_Действительна.Text = "Действительна";
+			// 
+			// Label_Действительна
+			// 
+			Label_Действительна.Location = new Point(6, 93);
+			Label_Действительна.Name = "Label_Действительна";
+			Label_Действительна.Size = new Size(478, 21);
+			Label_Действительна.TabIndex = 0;
+			Label_Действительна.Text = "Лицензия для этого компьютера действительна";
+			Label_Действительна.TextAlign = ContentAlignment.MiddleCenter;
+			// 
 			// Form_Лицензия
 			// 
 			AutoScaleDimensions = new SizeF(9F, 17F);
@@ -152,6 +176,7 @@
 			TabPage_Хэш_Компьютера.ResumeLayout(false);
 			TabPage_Хэш_Компьютера.PerformLayout();
 			TabPage_Приобретение.ResumeLayout(false);
+			TabPage_Действительна.ResumeLayout(false);
 			ResumeLayout(false);
 		}
 
@@ -164,5 +189,7 @@
 		private TabPage TabPage_Приобретение;
 		private Button Button_Скопировать_Mailto;
 		private Button Button_Отправить_Письмо;
+		private TabPage TabPage_Действительна;
+		private Label Label_Действительна;
 	}
 }
