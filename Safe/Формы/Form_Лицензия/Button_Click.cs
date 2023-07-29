@@ -40,7 +40,7 @@ namespace Safe.Формы
 
 		private
 		void
-		Button_Mailto_Скопировать_Click(object sender, EventArgs e)
+		Button_Скопировать_Mailto_Click(object sender, EventArgs e)
 		{
 			if (Mailto == null ||
 				Mailto == String.Empty)
@@ -61,7 +61,7 @@ namespace Safe.Формы
 
 		private
 		void
-		Button_Mailto_Отправить_Письмо_Click(object sender, EventArgs e)
+		Button_Отправить_Письмо_Click(object sender, EventArgs e)
 		{
 			Process.Start(new ProcessStartInfo(Mailto) { UseShellExecute = true });
 		}

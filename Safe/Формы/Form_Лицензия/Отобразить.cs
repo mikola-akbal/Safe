@@ -22,20 +22,6 @@ namespace Safe.Формы
 
 			TextBox_Хэш_Компьютера.Text =
 			Лицензия.Хэш_Компьютера.В_Строку();
-
-
-
-
-			TextBox_Mailto.Text =
-			Mailto;
-
-
-
-
-			LinkLabel_Mailto.Links.Add
-			(
-				new LinkLabel.Link(
-			);
 		}
 	}
 }
