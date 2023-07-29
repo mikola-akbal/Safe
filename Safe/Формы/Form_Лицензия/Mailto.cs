@@ -1,6 +1,9 @@
 ﻿using System.Text;
 using Утилиты;
 
+
+
+
 namespace Safe.Формы
 {
 	public
@@ -26,26 +29,13 @@ namespace Safe.Формы
 			{
 				if (mailto == null)
 				{
-					const
-					string
-					Пробел =
-					"%20";
+					const string Пробел = "%20";
 
+					const string Равно = "%3d";
 
+					const string Двоеточие = "%3a";
 
-
-					const
-					string
-					Равно =
-					"%3D";
-
-
-
-
-					const
-					string
-					Новая_Строка =
-					"%0A";
+					const string Новая_Строка = "%0a";
 
 
 
@@ -65,11 +55,9 @@ namespace Safe.Формы
 
 					Строитель_Строки.Append("&");
 
-					Строитель_Строки.Append($"body=ComputerHash{Равно}{Лицензия.Хэш_Компьютера.В_Строку()}");
+					Строитель_Строки.Append($"body=ComputerHash{Двоеточие}{Новая_Строка}{Лицензия.Хэш_Компьютера.В_Строку()}{Новая_Строка}");
 
-					Строитель_Строки.Append(Новая_Строка);
-
-					for (int Индекс = 0; Индекс < 77; Индекс++)
+					for (int Индекс = 0; Индекс < 64; Индекс++)
 					{
 						Строитель_Строки.Append(Равно);
 					}
