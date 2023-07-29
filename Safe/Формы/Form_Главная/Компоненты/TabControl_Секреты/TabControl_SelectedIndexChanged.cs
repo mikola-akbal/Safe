@@ -20,7 +20,7 @@
 				void
 				TabControl_SelectedIndexChanged(object sender, EventArgs e)
 				{
-					Выбранная_Закладка =
+					Индекс_Выбранной_Закладки =
 					SelectedIndex;
 				}
 
@@ -28,12 +28,12 @@
 
 
 				/// <summary>
-				/// Закладка, выбранная в TabControl "Секреты"
+				/// Индекс закладки, выбранной в TabControl "Секреты"
 				/// </summary>
 				public
 				static
 				int
-				Выбранная_Закладка
+				Индекс_Выбранной_Закладки
 				{ get; set; } =
 				0;
 			}

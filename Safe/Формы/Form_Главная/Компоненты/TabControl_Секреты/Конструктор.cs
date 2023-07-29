@@ -36,7 +36,7 @@
 
 
 
-					SelectedIndex = Выбранная_Закладка;
+					SelectedIndex = Индекс_Выбранной_Закладки;
 
 					SelectedIndexChanged += TabControl_SelectedIndexChanged;
 
