@@ -114,6 +114,15 @@
     <Compile Update="Формы\Form_Лицензия\Mailto.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Лицензия\Form_FormClosed.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Лицензия\Восстановить_Индекс_Выбранной_Закладки.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Лицензия\Сохранить_Индекс_Выбранной_Закладки.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Лицензия\Условия.cs">
       <SubType>Form</SubType>
     </Compile>

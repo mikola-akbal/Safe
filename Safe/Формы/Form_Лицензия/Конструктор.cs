@@ -10,12 +10,15 @@
 		{
 			InitializeComponent();
 
-			Icon = Properties.Resources.Иконка_Приложения;
-
 
 
 
 			SuspendLayout();
+
+
+
+
+			Icon = Properties.Resources.Иконка_Приложения;
 
 
 
@@ -32,12 +35,14 @@
 
 
 
-			ResumeLayout();
-
-
-
-
 			Отобразить();
+
+			Восстановить_Индекс_Выбранной_Закладки();
+
+
+
+
+			ResumeLayout();
 		}
 	}
 }

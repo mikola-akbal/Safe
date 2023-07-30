@@ -138,10 +138,10 @@
 			// 
 			TabPage_Действительна.BackColor = SystemColors.Control;
 			TabPage_Действительна.Controls.Add(Label_Действительна);
-			TabPage_Действительна.Location = new Point(4, 26);
+			TabPage_Действительна.Location = new Point(4, 24);
 			TabPage_Действительна.Name = "TabPage_Действительна";
 			TabPage_Действительна.Padding = new Padding(3);
-			TabPage_Действительна.Size = new Size(490, 208);
+			TabPage_Действительна.Size = new Size(490, 210);
 			TabPage_Действительна.TabIndex = 3;
 			TabPage_Действительна.Text = "Действительна";
 			// 
@@ -170,6 +170,7 @@
 			ShowInTaskbar = false;
 			StartPosition = FormStartPosition.CenterParent;
 			Text = "Лицензия";
+			FormClosed += Form_Лицензия_FormClosed;
 			TabControl_Лицензия.ResumeLayout(false);
 			TabPage_Условия.ResumeLayout(false);
 			TabPage_Условия.PerformLayout();

@@ -48,7 +48,7 @@ namespace Safe.Формы
 			TabControl_Секреты_Индекс_Выбранной_Закладки =
 			Настройки.Прочитать_Int32
 			(
-				Относительный_Путь: "Secrets.SelectedPageIndex"
+				Относительный_Путь: "Secrets.SelectedIndex"
 			);
 
 

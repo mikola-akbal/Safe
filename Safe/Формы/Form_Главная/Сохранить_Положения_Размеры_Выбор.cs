@@ -79,7 +79,7 @@ namespace Safe.Формы
 
 			Настройки.Сохранить_Int32
 			(
-				Относительный_Путь:		"Secrets.SelectedPageIndex",
+				Относительный_Путь:		"Secrets.SelectedIndex",
 				Значение:				Компоненты.TabControl_Секреты.Индекс_Выбранной_Закладки
 			);
 
