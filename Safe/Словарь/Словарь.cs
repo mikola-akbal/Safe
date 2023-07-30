@@ -9,11 +9,30 @@
 	Словарь
 	{
 		/// <summary>
+		/// Счётчик
+		/// </summary>
+		private
+		class
+		Счётчик
+		{
+			/// <summary>
+			/// Количество вхождений
+			/// </summary>
+			public
+			Int64
+			Количество_Вхождений =
+			0;
+		}
+
+
+
+
+		/// <summary>
 		/// Dictionary, на основе которого реализован Словарь
 		/// </summary>
 		private
 		readonly
-		Dictionary<string, Int64>
+		Dictionary<string, Счётчик>
 		Dictionary;
 
 
@@ -23,7 +42,7 @@
 		Словарь()
 		{
 			Dictionary =
-			new Dictionary<string, Int64>();
+			new Dictionary<string, Счётчик>();
 		}
 
 
@@ -33,7 +52,7 @@
 		Словарь(int Начальная_Ёмкость)
 		{
 			Dictionary =
-			new Dictionary<string, Int64>
+			new Dictionary<string, Счётчик>
 			(
 				capacity:	Начальная_Ёмкость
 			);
