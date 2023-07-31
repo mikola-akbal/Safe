@@ -12,7 +12,7 @@
 		void
 		Установить_Положение
 		(
-			Вид_Положения Вид_Положения,
+			Угол Угол,
 			Point Положение
 		)
 		{
@@ -23,50 +23,50 @@
 
 
 
-			switch (Вид_Положения)
+			switch (Угол)
 			{
-				case Вид_Положения.Left_Top:
+				case Угол.Левый_Верхний:
 					{
-						X = (int)Left;
+						X = (int)Положение.X;
+
+						Y = (int)Положение.Y;
 
 						break;
 					}
-			}
 
+				case Угол.Левый_Нижний:
+					{
+						X = (int)Положение.X;
 
+						Y = (int)Положение.Y - Height;
 
+						break;
+					}
 
-			if (Left != null && Right == null)
-			{
-				X = (int)Left;
-			}
-			else if (Left == null && Right != null)
-			{
-				X = (int)Right - Width;
-			}
-			else
-			{
-				throw
-				new
-				Exception($"Неправильная пара параметров {{ Left, Right }}. Left = {Left}. Right = {Right}.");
-			}
+				case Угол.Правый_Верхний:
+					{
+						X = (int)Положение.X - Width;
 
+						Y = (int)Положение.Y;
 
+						break;
+					}
 
+				case Угол.Правый_Нижний:
+					{
+						X = (int)Положение.X - Width;
 
-			if (Top != null && Bottom == null)
-			{
-				Y = (int)Top;
-			}
-			else if (Top == null && Bottom != null)
-			{
-				Y = (int)Bottom - Height;
-			}
-			else
-			{
-				throw
-				new
-				Exception($"Неправильная пара параметров {{ Top, Bottom }}. Top = {Top}. Bottom = {Bottom}.");
+						Y = (int)Положение.Y - Height;
+
+						break;
+					}
+
+				default:
+					{
+						throw
+						new
+						ArgumentException($"Неизвестное значение параметра Угол: {Угол}");
+					}
 			}
 
 

@@ -16,7 +16,7 @@
 
 			const
 			int
-			Высота_Строки = 32;
+			Высота_Строки = 24;
 
 
 
@@ -27,15 +27,40 @@
 				Строка =
 				DataGridView_Список_Вхождений.Rows[DataGridView_Список_Вхождений.Rows.Add()];
 
+				Строка.Tag = Вхождение.Строка;
+
 				Строка.Height = Высота_Строки;
 
-				Строка.DefaultCellStyle.ForeColor = Color.Navy;
 
-				Строка.Cells[0].Value = Вхождение.Строка;
 
-				Строка.Cells[1].Value = Вхождение.Количество;
 
-				Строка.Cells[2].Value = Вхождение.Частота;
+				var
+				Ячейка =
+				Строка.Cells[0];
+
+				Ячейка.Value = Вхождение.Строка;
+
+				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleLeft;
+
+
+
+
+				Ячейка =
+				Строка.Cells[1];
+
+				Ячейка.Value = Вхождение.Количество;
+
+				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleRight;
+
+
+
+
+				Ячейка =
+				Строка.Cells[2];
+
+				Ячейка.Value = Вхождение.Частота;
+
+				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 			}
 
 

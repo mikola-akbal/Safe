@@ -37,35 +37,52 @@
 			// 
 			// DataGridView_Список_Вхождений
 			// 
+			DataGridView_Список_Вхождений.AllowUserToAddRows = false;
+			DataGridView_Список_Вхождений.AllowUserToDeleteRows = false;
+			DataGridView_Список_Вхождений.AllowUserToOrderColumns = true;
+			DataGridView_Список_Вхождений.AllowUserToResizeColumns = false;
+			DataGridView_Список_Вхождений.AllowUserToResizeRows = false;
 			DataGridView_Список_Вхождений.BackgroundColor = SystemColors.Window;
-			DataGridView_Список_Вхождений.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+			DataGridView_Список_Вхождений.ClipboardCopyMode = DataGridViewClipboardCopyMode.EnableWithoutHeaderText;
+			DataGridView_Список_Вхождений.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
 			DataGridView_Список_Вхождений.ColumnHeadersVisible = false;
 			DataGridView_Список_Вхождений.Columns.AddRange(new DataGridViewColumn[] { Column_Строка, Column_Количество, Column_Частота });
 			DataGridView_Список_Вхождений.Dock = DockStyle.Fill;
+			DataGridView_Список_Вхождений.EditMode = DataGridViewEditMode.EditProgrammatically;
+			DataGridView_Список_Вхождений.EnableHeadersVisualStyles = false;
+			DataGridView_Список_Вхождений.GridColor = Color.PaleGreen;
 			DataGridView_Список_Вхождений.Location = new Point(0, 0);
+			DataGridView_Список_Вхождений.MultiSelect = false;
 			DataGridView_Список_Вхождений.Name = "DataGridView_Список_Вхождений";
+			DataGridView_Список_Вхождений.ReadOnly = true;
 			DataGridView_Список_Вхождений.RowHeadersVisible = false;
+			DataGridView_Список_Вхождений.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
 			DataGridView_Список_Вхождений.RowTemplate.Height = 25;
+			DataGridView_Список_Вхождений.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
 			DataGridView_Список_Вхождений.ShowCellErrors = false;
 			DataGridView_Список_Вхождений.ShowEditingIcon = false;
 			DataGridView_Список_Вхождений.ShowRowErrors = false;
 			DataGridView_Список_Вхождений.Size = new Size(197, 212);
 			DataGridView_Список_Вхождений.TabIndex = 1;
+			DataGridView_Список_Вхождений.CellClick += DataGridView_Список_Вхождений_CellClick;
 			// 
 			// Column_Строка
 			// 
 			Column_Строка.HeaderText = "Строка";
 			Column_Строка.Name = "Column_Строка";
+			Column_Строка.ReadOnly = true;
 			// 
 			// Column_Количество
 			// 
 			Column_Количество.HeaderText = "Количество";
 			Column_Количество.Name = "Column_Количество";
+			Column_Количество.ReadOnly = true;
 			// 
 			// Column_Частота
 			// 
 			Column_Частота.HeaderText = "Частота";
 			Column_Частота.Name = "Column_Частота";
+			Column_Частота.ReadOnly = true;
 			// 
 			// Form_Список_Вхождений
 			// 
@@ -82,6 +99,7 @@
 			Name = "Form_Список_Вхождений";
 			ShowIcon = false;
 			ShowInTaskbar = false;
+			Deactivate += Form_Список_Вхождений_Deactivate;
 			((System.ComponentModel.ISupportInitialize)DataGridView_Список_Вхождений).EndInit();
 			ResumeLayout(false);
 		}
