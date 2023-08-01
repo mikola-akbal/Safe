@@ -59,7 +59,7 @@
 												(
 													new Point
 													(
-														x:		Button_Имя_Выбор.Right,
+														x:		Button_Имя_Выбор.Right - 1,
 														y:		Button_Имя_Выбор.Bottom
 													)
 												)

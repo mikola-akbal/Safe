@@ -1,4 +1,6 @@
-﻿namespace Safe.Формы
+﻿using System.Globalization;
+
+namespace Safe.Формы
 {
 	public
 	partial
@@ -16,7 +18,7 @@
 
 			const
 			int
-			Высота_Строки = 24;
+			Высота_Строки = 22;
 
 
 
@@ -48,9 +50,9 @@
 				Ячейка =
 				Строка.Cells[1];
 
-				Ячейка.Value = Вхождение.Количество;
+				Ячейка.Value = "-";
 
-				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleRight;
+				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 
 
 
@@ -58,7 +60,27 @@
 				Ячейка =
 				Строка.Cells[2];
 
-				Ячейка.Value = Вхождение.Частота;
+				Ячейка.Value = Вхождение.Количество;
+
+				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
+
+
+
+
+				Ячейка =
+				Строка.Cells[3];
+
+				Ячейка.Value = "-";
+
+				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
+
+
+
+
+				Ячейка =
+				Строка.Cells[4];
+
+				Ячейка.Value = Округлить_До_3_Значащих_Цифр(Вхождение.Частота * 100).ToString(CultureInfo.InvariantCulture) + " %";
 
 				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 			}
@@ -67,6 +89,51 @@
 
 
 			DataGridView_Список_Вхождений.ResumeLayout();
+		}
+
+
+
+
+		private
+		static
+		double
+		Округлить_До_3_Значащих_Цифр(double Число)
+		{
+			if (Число < 0)
+			{
+				throw
+				new
+				ArgumentOutOfRangeException($"Число ({Число}) < 0");
+			}
+
+
+
+
+			int
+			Количество_Дробных_Цифр;
+
+			if (Число < 10)
+			{
+				Количество_Дробных_Цифр = 2;
+			}
+			else if (Число < 100)
+			{
+				Количество_Дробных_Цифр = 1;
+			}
+			else
+			{
+				Количество_Дробных_Цифр = 0;
+			}
+
+
+
+
+			return
+			Math.Round
+			(
+				value:		Число,
+				digits:		Количество_Дробных_Цифр
+			);
 		}
 	}
 }

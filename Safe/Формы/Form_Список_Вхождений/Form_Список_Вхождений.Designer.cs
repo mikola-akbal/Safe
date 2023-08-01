@@ -28,9 +28,12 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
+			DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
 			DataGridView_Список_Вхождений = new DataGridView();
 			Column_Строка = new DataGridViewTextBoxColumn();
+			Column_Дефис_0 = new DataGridViewTextBoxColumn();
 			Column_Количество = new DataGridViewTextBoxColumn();
+			Column_Дефис_1 = new DataGridViewTextBoxColumn();
 			Column_Частота = new DataGridViewTextBoxColumn();
 			((System.ComponentModel.ISupportInitialize)DataGridView_Список_Вхождений).BeginInit();
 			SuspendLayout();
@@ -42,15 +45,25 @@
 			DataGridView_Список_Вхождений.AllowUserToOrderColumns = true;
 			DataGridView_Список_Вхождений.AllowUserToResizeColumns = false;
 			DataGridView_Список_Вхождений.AllowUserToResizeRows = false;
-			DataGridView_Список_Вхождений.BackgroundColor = SystemColors.Window;
+			DataGridView_Список_Вхождений.BackgroundColor = Color.FromArgb(253, 253, 253);
+			DataGridView_Список_Вхождений.CellBorderStyle = DataGridViewCellBorderStyle.None;
 			DataGridView_Список_Вхождений.ClipboardCopyMode = DataGridViewClipboardCopyMode.EnableWithoutHeaderText;
+			DataGridView_Список_Вхождений.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
 			DataGridView_Список_Вхождений.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
 			DataGridView_Список_Вхождений.ColumnHeadersVisible = false;
-			DataGridView_Список_Вхождений.Columns.AddRange(new DataGridViewColumn[] { Column_Строка, Column_Количество, Column_Частота });
+			DataGridView_Список_Вхождений.Columns.AddRange(new DataGridViewColumn[] { Column_Строка, Column_Дефис_0, Column_Количество, Column_Дефис_1, Column_Частота });
+			dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+			dataGridViewCellStyle1.BackColor = Color.FromArgb(253, 253, 253);
+			dataGridViewCellStyle1.Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
+			dataGridViewCellStyle1.ForeColor = SystemColors.ControlText;
+			dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(179, 215, 243);
+			dataGridViewCellStyle1.SelectionForeColor = SystemColors.HighlightText;
+			dataGridViewCellStyle1.WrapMode = DataGridViewTriState.False;
+			DataGridView_Список_Вхождений.DefaultCellStyle = dataGridViewCellStyle1;
 			DataGridView_Список_Вхождений.Dock = DockStyle.Fill;
 			DataGridView_Список_Вхождений.EditMode = DataGridViewEditMode.EditProgrammatically;
 			DataGridView_Список_Вхождений.EnableHeadersVisualStyles = false;
-			DataGridView_Список_Вхождений.GridColor = Color.PaleGreen;
+			DataGridView_Список_Вхождений.GridColor = Color.FromArgb(253, 253, 253);
 			DataGridView_Список_Вхождений.Location = new Point(0, 0);
 			DataGridView_Список_Вхождений.MultiSelect = false;
 			DataGridView_Список_Вхождений.Name = "DataGridView_Список_Вхождений";
@@ -65,6 +78,7 @@
 			DataGridView_Список_Вхождений.Size = new Size(197, 212);
 			DataGridView_Список_Вхождений.TabIndex = 1;
 			DataGridView_Список_Вхождений.CellClick += DataGridView_Список_Вхождений_CellClick;
+			DataGridView_Список_Вхождений.CellMouseMove += DataGridView_Список_Вхождений_CellMouseMove;
 			// 
 			// Column_Строка
 			// 
@@ -72,11 +86,23 @@
 			Column_Строка.Name = "Column_Строка";
 			Column_Строка.ReadOnly = true;
 			// 
+			// Column_Дефис_0
+			// 
+			Column_Дефис_0.HeaderText = "Дефис 0";
+			Column_Дефис_0.Name = "Column_Дефис_0";
+			Column_Дефис_0.ReadOnly = true;
+			// 
 			// Column_Количество
 			// 
 			Column_Количество.HeaderText = "Количество";
 			Column_Количество.Name = "Column_Количество";
 			Column_Количество.ReadOnly = true;
+			// 
+			// Column_Дефис_1
+			// 
+			Column_Дефис_1.HeaderText = "Дефис 1";
+			Column_Дефис_1.Name = "Column_Дефис_1";
+			Column_Дефис_1.ReadOnly = true;
 			// 
 			// Column_Частота
 			// 
@@ -99,6 +125,7 @@
 			Name = "Form_Список_Вхождений";
 			ShowIcon = false;
 			ShowInTaskbar = false;
+			StartPosition = FormStartPosition.Manual;
 			Deactivate += Form_Список_Вхождений_Deactivate;
 			((System.ComponentModel.ISupportInitialize)DataGridView_Список_Вхождений).EndInit();
 			ResumeLayout(false);
@@ -108,7 +135,9 @@
 
 		private DataGridView DataGridView_Список_Вхождений;
 		private DataGridViewTextBoxColumn Column_Строка;
+		private DataGridViewTextBoxColumn Column_Дефис_0;
 		private DataGridViewTextBoxColumn Column_Количество;
+		private DataGridViewTextBoxColumn Column_Дефис_1;
 		private DataGridViewTextBoxColumn Column_Частота;
 	}
 }
