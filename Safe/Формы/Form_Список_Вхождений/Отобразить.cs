@@ -45,8 +45,6 @@ namespace Safe.Формы
 
 				Ячейка.Value = Строка_Целиком_Или_Начало_Строки(Вхождение.Строка);
 
-				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleLeft;
-
 				if (Строка_Помещается_Целиком(Вхождение.Строка) == true)
 				{
 					Ячейка.ToolTipText = null;
@@ -64,8 +62,6 @@ namespace Safe.Формы
 
 				Ячейка.Value = "-";
 
-				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
-
 				Ячейка.ToolTipText = null;
 
 
@@ -75,8 +71,6 @@ namespace Safe.Формы
 				Строка.Cells[2];
 
 				Ячейка.Value = Вхождение.Количество.ToString();
-
-				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 
 				Ячейка.ToolTipText = null;
 
@@ -88,8 +82,6 @@ namespace Safe.Формы
 
 				Ячейка.Value = "-";
 
-				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
-
 				Ячейка.ToolTipText = null;
 
 
@@ -99,8 +91,6 @@ namespace Safe.Формы
 				Строка.Cells[4];
 
 				Ячейка.Value = Округлить_До_3_Значащих_Цифр(Вхождение.Частота * 100).ToString(CultureInfo.InvariantCulture) + " %";
-
-				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 
 				Ячейка.ToolTipText = null;
 			}

@@ -28,7 +28,12 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
+			DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
 			DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+			DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+			DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+			DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+			DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
 			DataGridView_Список_Вхождений = new DataGridView();
 			Column_Строка = new DataGridViewTextBoxColumn();
 			Column_Дефис_0 = new DataGridViewTextBoxColumn();
@@ -42,7 +47,6 @@
 			// 
 			DataGridView_Список_Вхождений.AllowUserToAddRows = false;
 			DataGridView_Список_Вхождений.AllowUserToDeleteRows = false;
-			DataGridView_Список_Вхождений.AllowUserToOrderColumns = true;
 			DataGridView_Список_Вхождений.AllowUserToResizeColumns = false;
 			DataGridView_Список_Вхождений.AllowUserToResizeRows = false;
 			DataGridView_Список_Вхождений.BackgroundColor = Color.FromArgb(253, 253, 253);
@@ -52,14 +56,14 @@
 			DataGridView_Список_Вхождений.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
 			DataGridView_Список_Вхождений.ColumnHeadersVisible = false;
 			DataGridView_Список_Вхождений.Columns.AddRange(new DataGridViewColumn[] { Column_Строка, Column_Дефис_0, Column_Количество, Column_Дефис_1, Column_Частота });
-			dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
-			dataGridViewCellStyle1.BackColor = Color.FromArgb(253, 253, 253);
-			dataGridViewCellStyle1.Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
-			dataGridViewCellStyle1.ForeColor = SystemColors.ControlText;
-			dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(179, 215, 243);
-			dataGridViewCellStyle1.SelectionForeColor = SystemColors.HighlightText;
-			dataGridViewCellStyle1.WrapMode = DataGridViewTriState.False;
-			DataGridView_Список_Вхождений.DefaultCellStyle = dataGridViewCellStyle1;
+			dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
+			dataGridViewCellStyle6.BackColor = Color.FromArgb(253, 253, 253);
+			dataGridViewCellStyle6.Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
+			dataGridViewCellStyle6.ForeColor = SystemColors.ControlText;
+			dataGridViewCellStyle6.SelectionBackColor = Color.FromArgb(179, 215, 243);
+			dataGridViewCellStyle6.SelectionForeColor = SystemColors.HighlightText;
+			dataGridViewCellStyle6.WrapMode = DataGridViewTriState.False;
+			DataGridView_Список_Вхождений.DefaultCellStyle = dataGridViewCellStyle6;
 			DataGridView_Список_Вхождений.Dock = DockStyle.Fill;
 			DataGridView_Список_Вхождений.EditMode = DataGridViewEditMode.EditProgrammatically;
 			DataGridView_Список_Вхождений.EnableHeadersVisualStyles = false;
@@ -71,6 +75,7 @@
 			DataGridView_Список_Вхождений.RowHeadersVisible = false;
 			DataGridView_Список_Вхождений.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
 			DataGridView_Список_Вхождений.RowTemplate.Height = 25;
+			DataGridView_Список_Вхождений.ScrollBars = ScrollBars.Vertical;
 			DataGridView_Список_Вхождений.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
 			DataGridView_Список_Вхождений.ShowCellErrors = false;
 			DataGridView_Список_Вхождений.ShowEditingIcon = false;
@@ -82,52 +87,62 @@
 			// 
 			// Column_Строка
 			// 
+			dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+			Column_Строка.DefaultCellStyle = dataGridViewCellStyle1;
 			Column_Строка.HeaderText = "Строка";
 			Column_Строка.Name = "Column_Строка";
 			Column_Строка.ReadOnly = true;
 			Column_Строка.Resizable = DataGridViewTriState.False;
 			Column_Строка.SortMode = DataGridViewColumnSortMode.NotSortable;
-			Column_Строка.Width = 10;
+			Column_Строка.Width = 500;
 			// 
 			// Column_Дефис_0
 			// 
+			dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleCenter;
+			dataGridViewCellStyle2.ForeColor = Color.FromArgb(224, 224, 224);
+			Column_Дефис_0.DefaultCellStyle = dataGridViewCellStyle2;
 			Column_Дефис_0.HeaderText = "Дефис 0";
 			Column_Дефис_0.MaxInputLength = 10;
 			Column_Дефис_0.Name = "Column_Дефис_0";
 			Column_Дефис_0.ReadOnly = true;
 			Column_Дефис_0.Resizable = DataGridViewTriState.False;
 			Column_Дефис_0.SortMode = DataGridViewColumnSortMode.NotSortable;
-			Column_Дефис_0.Width = 10;
 			// 
 			// Column_Количество
 			// 
+			dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleCenter;
+			dataGridViewCellStyle3.ForeColor = Color.FromArgb(0, 0, 192);
+			Column_Количество.DefaultCellStyle = dataGridViewCellStyle3;
 			Column_Количество.HeaderText = "Количество";
 			Column_Количество.MaxInputLength = 50;
 			Column_Количество.Name = "Column_Количество";
 			Column_Количество.ReadOnly = true;
 			Column_Количество.Resizable = DataGridViewTriState.False;
 			Column_Количество.SortMode = DataGridViewColumnSortMode.NotSortable;
-			Column_Количество.Width = 10;
 			// 
 			// Column_Дефис_1
 			// 
+			dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleCenter;
+			dataGridViewCellStyle4.ForeColor = Color.FromArgb(224, 224, 224);
+			Column_Дефис_1.DefaultCellStyle = dataGridViewCellStyle4;
 			Column_Дефис_1.HeaderText = "Дефис 1";
 			Column_Дефис_1.MaxInputLength = 10;
 			Column_Дефис_1.Name = "Column_Дефис_1";
 			Column_Дефис_1.ReadOnly = true;
 			Column_Дефис_1.Resizable = DataGridViewTriState.False;
 			Column_Дефис_1.SortMode = DataGridViewColumnSortMode.NotSortable;
-			Column_Дефис_1.Width = 10;
 			// 
 			// Column_Частота
 			// 
+			dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleCenter;
+			dataGridViewCellStyle5.ForeColor = Color.Green;
+			Column_Частота.DefaultCellStyle = dataGridViewCellStyle5;
 			Column_Частота.HeaderText = "Частота";
 			Column_Частота.MaxInputLength = 50;
 			Column_Частота.Name = "Column_Частота";
 			Column_Частота.ReadOnly = true;
 			Column_Частота.Resizable = DataGridViewTriState.False;
 			Column_Частота.SortMode = DataGridViewColumnSortMode.NotSortable;
-			Column_Частота.Width = 10;
 			// 
 			// Form_Список_Вхождений
 			// 

@@ -160,28 +160,25 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Список_Вхождений\Обработчик_Выбора.cs">
-      <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Список_Вхождений\Form_Deactivate.cs">
-      <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Список_Вхождений\DataGridView_CellClick.cs">
-      <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Список_Вхождений\DataGridView_CellMouseMove.cs">
-      <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Список_Вхождений\Установить_Размер.cs">
-      <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Список_Вхождений\Угол.cs">
-      <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Список_Вхождений\Установить_Положение.cs">
-      <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Список_Вхождений\Отобразить.cs">
+    </Compile>
+    <Compile Update="Формы\Form_Список_Вхождений\Form_Список_Вхождений.cs">
       <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Список_Вхождений\Конструктор.cs">
     </Compile>
   </ItemGroup>
 
