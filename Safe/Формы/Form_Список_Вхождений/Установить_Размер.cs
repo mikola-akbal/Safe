@@ -93,11 +93,18 @@
 
 			foreach (var Объект in DataGridView_Список_Вхождений.Columns)
 			{
+				if (Объект == null)
+				{
+					throw
+					new
+					Exception("Объект == null");
+				}
+
 				if ((Объект is DataGridViewColumn) == false)
 				{
 					throw
 					new
-					Exception("(Объект is DataGridViewColumn) == false");
+					Exception($"(Объект is DataGridViewColumn) == false. Тип Объекта = {Объект.GetType().FullName}.");
 				}
 
 
@@ -137,11 +144,18 @@
 
 			foreach (var Объект in DataGridView_Список_Вхождений.Rows)
 			{
+				if (Объект == null)
+				{
+					throw
+					new
+					Exception("Объект == null");
+				}
+
 				if ((Объект is DataGridViewRow) == false)
 				{
 					throw
 					new
-					Exception("(Объект is DataGridViewRow) == false");
+					Exception($"(Объект is DataGridViewRow) == false. Тип Объекта = {Объект.GetType().FullName}.");
 				}
 
 
