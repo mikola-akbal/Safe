@@ -1,5 +1,8 @@
 ﻿using System.Globalization;
 
+
+
+
 namespace Safe.Формы
 {
 	public
@@ -40,11 +43,18 @@ namespace Safe.Формы
 				Ячейка =
 				Строка.Cells[0];
 
-				Ячейка.Value = Вхождение.Строка;
+				Ячейка.Value = Строка_Целиком_Или_Начало_Строки(Вхождение.Строка);
 
 				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleLeft;
 
-				Ячейка.ToolTipText = Вхождение.Строка;
+				if (Строка_Помещается_Целиком(Вхождение.Строка) == true)
+				{
+					Ячейка.ToolTipText = null;
+				}
+				else
+				{
+					Ячейка.ToolTipText = Вхождение.Строка;
+				}
 
 
 
@@ -99,6 +109,84 @@ namespace Safe.Формы
 
 
 			DataGridView_Список_Вхождений.ResumeLayout();
+		}
+
+
+
+
+		private
+		const
+		int
+		Максимальная_Длина_Строки =
+		40;
+
+
+
+
+		private
+		static
+		string
+		Строка_Целиком_Или_Начало_Строки(string Строка)
+		{
+			if (Строка == null)
+			{
+				throw
+				new
+				ArgumentNullException("Строка == null");
+			}
+
+
+
+
+			if (Строка.Length <= Максимальная_Длина_Строки)
+			{
+				return
+				Строка;
+			}
+
+
+
+
+			string
+			Начало_Строки =
+			Строка.Substring
+			(
+				startIndex:		0,
+				length:			Максимальная_Длина_Строки - 3
+			);
+
+
+
+
+			Начало_Строки += "...";
+
+
+
+
+			return
+			Начало_Строки;
+		}
+
+
+
+
+		private
+		static
+		bool
+		Строка_Помещается_Целиком(string Строка)
+		{
+			if (Строка == null)
+			{
+				throw
+				new
+				ArgumentNullException("Строка == null");
+			}
+
+
+
+
+			return
+			Строка.Length <= Максимальная_Длина_Строки;
 		}
 
 
