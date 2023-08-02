@@ -171,7 +171,7 @@
     <Compile Update="Формы\Form_Список_Вхождений\DataGridView_CellMouseMove.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Формы\Form_Список_Вхождений\Установить_Ширины_Колонок.cs">
+    <Compile Update="Формы\Form_Список_Вхождений\Установить_Размер.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Список_Вхождений\Угол.cs">

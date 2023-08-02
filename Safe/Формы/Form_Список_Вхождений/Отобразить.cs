@@ -60,7 +60,7 @@ namespace Safe.Формы
 				Ячейка =
 				Строка.Cells[2];
 
-				Ячейка.Value = Вхождение.Количество;
+				Ячейка.Value = Вхождение.Количество.ToString();
 
 				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 
