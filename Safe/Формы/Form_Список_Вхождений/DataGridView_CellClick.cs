@@ -59,24 +59,24 @@
 				Exception("Tag == null");
 			}
 
-			if ((Tag is string) == false)
+			if ((Tag is Вхождение) == false)
 			{
 				throw
 				new
-				Exception("(Tag is string) == false");
+				Exception($"(Tag is Вхождение) == false. Тип Tag = {Tag.GetType().FullName}.");
 			}
 
 
 
 
-			string
-			Выбранная_Строка =
-			Tag as string;
+			var
+			Вхождение =
+			Tag as Вхождение;
 
 
 
 
-			Обработчик_Выбора_(Выбранная_Строка);
+			Обработчик_Выбора_(Вхождение.Строка);
 
 
 

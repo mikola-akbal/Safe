@@ -85,30 +85,49 @@
 			Column_Строка.HeaderText = "Строка";
 			Column_Строка.Name = "Column_Строка";
 			Column_Строка.ReadOnly = true;
+			Column_Строка.Resizable = DataGridViewTriState.False;
+			Column_Строка.SortMode = DataGridViewColumnSortMode.NotSortable;
+			Column_Строка.Width = 10;
 			// 
 			// Column_Дефис_0
 			// 
 			Column_Дефис_0.HeaderText = "Дефис 0";
+			Column_Дефис_0.MaxInputLength = 10;
 			Column_Дефис_0.Name = "Column_Дефис_0";
 			Column_Дефис_0.ReadOnly = true;
+			Column_Дефис_0.Resizable = DataGridViewTriState.False;
+			Column_Дефис_0.SortMode = DataGridViewColumnSortMode.NotSortable;
+			Column_Дефис_0.Width = 10;
 			// 
 			// Column_Количество
 			// 
 			Column_Количество.HeaderText = "Количество";
+			Column_Количество.MaxInputLength = 50;
 			Column_Количество.Name = "Column_Количество";
 			Column_Количество.ReadOnly = true;
+			Column_Количество.Resizable = DataGridViewTriState.False;
+			Column_Количество.SortMode = DataGridViewColumnSortMode.NotSortable;
+			Column_Количество.Width = 10;
 			// 
 			// Column_Дефис_1
 			// 
 			Column_Дефис_1.HeaderText = "Дефис 1";
+			Column_Дефис_1.MaxInputLength = 10;
 			Column_Дефис_1.Name = "Column_Дефис_1";
 			Column_Дефис_1.ReadOnly = true;
+			Column_Дефис_1.Resizable = DataGridViewTriState.False;
+			Column_Дефис_1.SortMode = DataGridViewColumnSortMode.NotSortable;
+			Column_Дефис_1.Width = 10;
 			// 
 			// Column_Частота
 			// 
 			Column_Частота.HeaderText = "Частота";
+			Column_Частота.MaxInputLength = 50;
 			Column_Частота.Name = "Column_Частота";
 			Column_Частота.ReadOnly = true;
+			Column_Частота.Resizable = DataGridViewTriState.False;
+			Column_Частота.SortMode = DataGridViewColumnSortMode.NotSortable;
+			Column_Частота.Width = 10;
 			// 
 			// Form_Список_Вхождений
 			// 

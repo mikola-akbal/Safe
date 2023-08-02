@@ -29,7 +29,7 @@ namespace Safe.Формы
 				Строка =
 				DataGridView_Список_Вхождений.Rows[DataGridView_Список_Вхождений.Rows.Add()];
 
-				Строка.Tag = Вхождение.Строка;
+				Строка.Tag = Вхождение;
 
 				Строка.Height = Высота_Строки;
 
@@ -44,6 +44,8 @@ namespace Safe.Формы
 
 				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleLeft;
 
+				Ячейка.ToolTipText = Вхождение.Строка;
+
 
 
 
@@ -53,6 +55,8 @@ namespace Safe.Формы
 				Ячейка.Value = "-";
 
 				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
+
+				Ячейка.ToolTipText = null;
 
 
 
@@ -64,6 +68,8 @@ namespace Safe.Формы
 
 				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 
+				Ячейка.ToolTipText = null;
+
 
 
 
@@ -74,6 +80,8 @@ namespace Safe.Формы
 
 				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
 
+				Ячейка.ToolTipText = null;
+
 
 
 
@@ -83,6 +91,8 @@ namespace Safe.Формы
 				Ячейка.Value = Округлить_До_3_Значащих_Цифр(Вхождение.Частота * 100).ToString(CultureInfo.InvariantCulture) + " %";
 
 				Ячейка.Style.Alignment = DataGridViewContentAlignment.MiddleCenter;
+
+				Ячейка.ToolTipText = null;
 			}
 
 
