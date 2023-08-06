@@ -28,13 +28,13 @@
 
 
 					var
-					Список =
-					Словарь.Список_Наиболее_Частых(20);
+					Список_Вхождений =
+					Словарь.В_Список_Вхождений();
 
 
 
 
-					if (Список.Count == 0)
+					if (Список_Вхождений.Count == 0)
 					{
 						return;
 					}
@@ -43,44 +43,32 @@
 
 
 					var
-					Контекстное_Меню =
-					new ContextMenuStrip();
-
-
-
-
-					foreach (string Имя in Список)
-					{
-						var
-						Пункт_Меню =
-						new ToolStripMenuItem();
-
-						Пункт_Меню.Text = Имя;
-
-						Пункт_Меню.Click += delegate (object sender_2, EventArgs e_2) { TextBox_Имя.Text = Имя; };
-
-						Контекстное_Меню.Items.Add(Пункт_Меню);
-					}
-
-
-
-
-					Контекстное_Меню.Font = Font;
-
-					Контекстное_Меню.ShowImageMargin = false;
-
-
-
-
-					Контекстное_Меню.Show
+					Form_Список_Вхождений =
+					new Form_Список_Вхождений
 					(
-						control:	Button_Имя_Выбор,
-						position:	new Point
-										(
-											x: (-1) * Контекстное_Меню.Width + Button_Имя_Выбор.Width - 1,
-											y: Button_Имя_Выбор.Height
-										)
+						Список_Вхождений:		Список_Вхождений,
+
+						Обработчик_Выбора:		delegate (string Выбранная_Строка)
+												{
+													TextBox_Имя.Text = Выбранная_Строка;
+												},
+
+						Угол:					Формы.Form_Список_Вхождений.Угол.Правый_Верхний,
+
+						Положение:				PointToScreen
+												(
+													new Point
+													(
+														x:		Button_Имя_Выбор.Right - 1,
+														y:		Button_Имя_Выбор.Bottom
+													)
+												)
 					);
+
+
+
+
+					Form_Список_Вхождений.Show();
 				}
 			}
 		}
