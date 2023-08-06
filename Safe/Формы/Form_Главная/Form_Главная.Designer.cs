@@ -168,7 +168,7 @@
 			ToolStripMenuItem_Добавить_Корневую_Папку_2.Image = Properties.Resources.Папка_16;
 			ToolStripMenuItem_Добавить_Корневую_Папку_2.Name = "ToolStripMenuItem_Добавить_Корневую_Папку_2";
 			ToolStripMenuItem_Добавить_Корневую_Папку_2.Size = new Size(226, 22);
-			ToolStripMenuItem_Добавить_Корневую_Папку_2.Text = "Добавить корневую Папку";
+			ToolStripMenuItem_Добавить_Корневую_Папку_2.Text = "Добавить Корневую Папку";
 			ToolStripMenuItem_Добавить_Корневую_Папку_2.Click += ToolStripMenuItem_Добавить_Корневую_Папку_2_Click;
 			// 
 			// ToolStripMenuItem_Добавить_Корневую_Запись_2
@@ -176,7 +176,7 @@
 			ToolStripMenuItem_Добавить_Корневую_Запись_2.Image = Properties.Resources.Запись_16;
 			ToolStripMenuItem_Добавить_Корневую_Запись_2.Name = "ToolStripMenuItem_Добавить_Корневую_Запись_2";
 			ToolStripMenuItem_Добавить_Корневую_Запись_2.Size = new Size(226, 22);
-			ToolStripMenuItem_Добавить_Корневую_Запись_2.Text = "Добавить корневую Запись";
+			ToolStripMenuItem_Добавить_Корневую_Запись_2.Text = "Добавить Корневую Запись";
 			ToolStripMenuItem_Добавить_Корневую_Запись_2.Click += ToolStripMenuItem_Добавить_Корневую_Запись_2_Click;
 			// 
 			// MenuStrip_Главное
@@ -240,7 +240,7 @@
 			ToolStripMenuItem_Добавить_Корневую_Папку.Image = Properties.Resources.Папка_16;
 			ToolStripMenuItem_Добавить_Корневую_Папку.Name = "ToolStripMenuItem_Добавить_Корневую_Папку";
 			ToolStripMenuItem_Добавить_Корневую_Папку.Size = new Size(226, 22);
-			ToolStripMenuItem_Добавить_Корневую_Папку.Text = "Добавить корневую Папку";
+			ToolStripMenuItem_Добавить_Корневую_Папку.Text = "Добавить Корневую Папку";
 			ToolStripMenuItem_Добавить_Корневую_Папку.Click += ToolStripMenuItem_Добавить_Корневую_Папку_Click;
 			// 
 			// ToolStripMenuItem_Добавить_Корневую_Запись
@@ -248,7 +248,7 @@
 			ToolStripMenuItem_Добавить_Корневую_Запись.Image = Properties.Resources.Запись_16;
 			ToolStripMenuItem_Добавить_Корневую_Запись.Name = "ToolStripMenuItem_Добавить_Корневую_Запись";
 			ToolStripMenuItem_Добавить_Корневую_Запись.Size = new Size(226, 22);
-			ToolStripMenuItem_Добавить_Корневую_Запись.Text = "Добавить корневую Запись";
+			ToolStripMenuItem_Добавить_Корневую_Запись.Text = "Добавить Корневую Запись";
 			ToolStripMenuItem_Добавить_Корневую_Запись.Click += ToolStripMenuItem_Добавить_Корневую_Запись_Click;
 			// 
 			// toolStripMenuItem2
