@@ -178,7 +178,7 @@
 			MinimumSize = new Size(341, 200);
 			Name = "Form_Выбор_Папки";
 			StartPosition = FormStartPosition.CenterParent;
-			Text = "Выберите папку";
+			Text = "Выберите Папку";
 			FormClosing += Form_Выбор_Папки_FormClosing;
 			Load += Form_Выбор_Папки_Load;
 			SplitContainer_Главный.Panel1.ResumeLayout(false);

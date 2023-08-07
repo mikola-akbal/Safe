@@ -28,7 +28,7 @@
 
 
 				/// <summary>
-				/// Label "Имя папки"
+				/// Label "Имя Папки"
 				/// </summary>
 				private
 				Label
