@@ -69,7 +69,9 @@
 
 
 
-			ClientSize =
+			MinimumSize =
+			MaximumSize =
+			Size =
 			new Size
 			(
 				width:		Ширина,
