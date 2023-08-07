@@ -119,6 +119,31 @@
 
 					Form_Генерирование_Пароля.ShowDialog();
 				}
+
+
+
+
+				private
+				void
+				Button_Значение_Вставить_Click(object sender, EventArgs e)
+				{
+					Form_Напоминание.Напоминание(this);
+
+
+
+
+					if (Clipboard.ContainsText())
+					{
+						string
+						Текст =
+						Clipboard.GetText(format: TextDataFormat.UnicodeText);
+
+
+
+
+						TextBox_Значение.Text = Текст;
+					}
+				}
 			}
 		}
 	}

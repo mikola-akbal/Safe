@@ -71,7 +71,7 @@
 
 
 				/// <summary>
-				/// Button "Значение.Копировать"
+				/// Button "Значение->Копировать"
 				/// </summary>
 				private
 				Button
@@ -81,7 +81,7 @@
 
 
 				/// <summary>
-				/// Button "Значение.Выбор"
+				/// Button "Значение->Выбор"
 				/// </summary>
 				private
 				Button
@@ -101,7 +101,7 @@
 
 
 				/// <summary>
-				/// Button "Значение.Видимость"
+				/// Button "Значение->Видимость"
 				/// </summary>
 				private
 				Button
@@ -116,6 +116,16 @@
 				private
 				Button
 				Button_Генерирование_Пароля;
+
+
+
+
+				/// <summary>
+				/// Button "Значение->Вставить"
+				/// </summary>
+				private
+				Button
+				Button_Значение_Вставить;
 
 
 

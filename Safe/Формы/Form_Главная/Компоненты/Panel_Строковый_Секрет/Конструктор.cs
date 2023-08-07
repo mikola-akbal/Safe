@@ -46,6 +46,8 @@
 
 					Button_Генерирование_Пароля = new Button();
 
+					Button_Значение_Вставить = new Button();
+
 					Label_Комментарий = new Label();
 
 					TextBox_Комментарий = new TextBox();
@@ -281,6 +283,28 @@
 
 
 
+					Button_Значение_Вставить.Text = String.Empty;
+
+					Button_Значение_Вставить.Top = Button_Значение_Выбор.Top + (Button_Генерирование_Пароля.Top - Button_Значение_Выбор.Top) / 2;
+
+					Button_Значение_Вставить.Size =
+					new Size
+					(
+						width:		26,
+						height:		26
+					);
+
+					Button_Значение_Вставить.UseVisualStyleBackColor = true;
+
+					Button_Значение_Вставить.Image = Properties.Resources.Вставить_16;
+
+					Button_Значение_Вставить.Click += Button_Значение_Вставить_Click;
+
+					Button_Значение_Вставить.TabIndex = TabIndex++;
+
+
+
+
 					Label_Комментарий.Text = "Комментарий Строкового Секрета:";
 
 					Label_Комментарий.Location =
@@ -341,6 +365,8 @@
 					Controls.Add(Button_Значение_Видимость);
 
 					Controls.Add(Button_Генерирование_Пароля);
+
+					Controls.Add(Button_Значение_Вставить);
 
 					Controls.Add(Label_Комментарий);
 
