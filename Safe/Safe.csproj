@@ -7,7 +7,7 @@
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
     <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
-    <Version>8.8</Version>
+    <Version>8.9</Version>
     <Copyright>Copyright © Mikola Akbal 2023</Copyright>
     <Authors>Mikola Akbal</Authors>
     <ApplicationIcon>Ресурсы\Иконка_Приложения.ico</ApplicationIcon>
@@ -63,10 +63,13 @@
     <Compile Update="Формы\Form_Главная\TextBox_KeyPress.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\Button_Click.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\TextBox_KeyPress.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\Установить_Размеры_Элементов.cs">
+    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\Установить_Положения_И_Размеры_Элементов.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Папка\TextBox_KeyPress.cs">

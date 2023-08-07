@@ -41,11 +41,31 @@
 
 
 				/// <summary>
+				/// Button "Имя->Копировать"
+				/// </summary>
+				private
+				Button
+				Button_Имя_Копировать;
+
+
+
+
+				/// <summary>
 				/// TextBox с именем Записи
 				/// </summary>
 				private
 				TextBox
 				TextBox_Имя;
+
+
+
+
+				/// <summary>
+				/// Button "Имя->Вставить"
+				/// </summary>
+				private
+				Button
+				Button_Имя_Вставить;
 
 
 
