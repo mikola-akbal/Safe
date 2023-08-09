@@ -37,52 +37,6 @@
 
 
 
-					bool
-					Встречается_Пароль =
-					Строковый_Секрет.Имя.IndexOf
-					(
-						value:				"Пароль",
-						comparisonType:		StringComparison.InvariantCultureIgnoreCase
-					) >= 0;
-
-
-
-
-					bool
-					Встречается_Password =
-					Строковый_Секрет.Имя.IndexOf
-					(
-						value:				"Password",
-						comparisonType:		StringComparison.InvariantCultureIgnoreCase
-					) >= 0;
-
-
-
-
-					bool
-					Встречается_CVC =
-					Строковый_Секрет.Имя.IndexOf
-					(
-						value:				"CVC",
-						comparisonType:		StringComparison.InvariantCultureIgnoreCase
-					) >= 0;
-
-
-
-
-					if
-					(
-						Встречается_Пароль ||
-						Встречается_Password ||
-						Встречается_CVC
-					)
-					{
-						return;
-					}
-
-
-
-
 					var
 					Словарь =
 					Safe.Данные.Изменяемые.Получить_Значения_Строковых_Секретов(Строковый_Секрет.Имя);
