@@ -83,9 +83,9 @@ namespace Safe.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Глаз_16 {
+        internal static System.Drawing.Bitmap Загрузить_С_Диска_16 {
             get {
-                object obj = ResourceManager.GetObject("Глаз_16", resourceCulture);
+                object obj = ResourceManager.GetObject("Загрузить_С_Диска_16", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -93,9 +93,9 @@ namespace Safe.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Загрузить_С_Диска_16 {
+        internal static System.Drawing.Bitmap Закрытый_Глаз_16 {
             get {
-                object obj = ResourceManager.GetObject("Загрузить_С_Диска_16", resourceCulture);
+                object obj = ResourceManager.GetObject("Закрытый_Глаз_16", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -186,6 +186,16 @@ namespace Safe.Properties {
         internal static System.Drawing.Bitmap Лицензия_16 {
             get {
                 object obj = ResourceManager.GetObject("Лицензия_16", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Открытый_Глаз_16 {
+            get {
+                object obj = ResourceManager.GetObject("Открытый_Глаз_16", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

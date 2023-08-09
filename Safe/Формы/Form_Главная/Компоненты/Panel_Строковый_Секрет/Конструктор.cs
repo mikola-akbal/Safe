@@ -254,7 +254,7 @@
 
 					Button_Значение_Видимость.UseVisualStyleBackColor = true;
 
-					Button_Значение_Видимость.Image = Properties.Resources.Глаз_16;
+					Button_Значение_Видимость.Image = Properties.Resources.Открытый_Глаз_16;
 
 					Button_Значение_Видимость.Click += Button_Значение_Видимость_Click;
 
