@@ -209,4 +209,8 @@
     </None>
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Миграция_8_В_9\Версия_8\" />
+  </ItemGroup>
+
 </Project>

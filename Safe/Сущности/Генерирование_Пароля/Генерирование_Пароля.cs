@@ -29,7 +29,8 @@
 		/// </remarks>
 		public
 		Int32
-		Длина { get; set; } = 80;
+		Длина { get; set; } =
+		80;
 
 
 
