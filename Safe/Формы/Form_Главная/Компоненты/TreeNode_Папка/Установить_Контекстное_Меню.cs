@@ -63,6 +63,26 @@
 
 
 					var
+					Пункт_Меню_Создать_Копию_Папки =
+					new ToolStripMenuItem();
+
+					Пункт_Меню_Создать_Копию_Папки.Text = $"Создать копию Папки";
+
+					Пункт_Меню_Создать_Копию_Папки.Image = Properties.Resources.Копировать_16;
+
+					Пункт_Меню_Создать_Копию_Папки.Click += delegate (object sender, EventArgs e) { Создать_Копию_Папки(); };
+
+					Контекстное_Меню.Items.Add(Пункт_Меню_Создать_Копию_Папки);
+
+
+
+
+					Контекстное_Меню.Items.Add(new ToolStripSeparator());
+
+
+
+
+					var
 					Пункт_Меню_Переместить_Папку =
 					new ToolStripMenuItem();
 
