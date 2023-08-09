@@ -99,52 +99,108 @@
 
 
 
-					TextBox_Имя.Text = Строковый_Секрет.Имя.Полная_Копия();
+					if (TextBox_Имя.Text != Строковый_Секрет.Имя)
+					{
+						TextBox_Имя.Text = Строковый_Секрет.Имя.Полная_Копия();
+					}
 
-					TextBox_Значение.Text = Строковый_Секрет.Значение.Полная_Копия();
 
-					TextBox_Комментарий.Text = Строковый_Секрет.Комментарий.Полная_Копия();
+
+
+					if (Строковый_Секрет.Видимость == true)
+					{
+						if (Button_Значение_Видимость.Image != Properties.Resources.Открытый_Глаз_16)
+						{
+							Button_Значение_Видимость.Image = Properties.Resources.Открытый_Глаз_16;
+						}
+
+						if (TextBox_Значение.PasswordChar != (Char)0)
+						{
+							TextBox_Значение.PasswordChar = (Char)0;
+						}
+					}
+					else
+					{
+						if (Button_Значение_Видимость.Image != Properties.Resources.Закрытый_Глаз_16)
+						{
+							Button_Значение_Видимость.Image = Properties.Resources.Закрытый_Глаз_16;
+						}
+
+						if (TextBox_Значение.PasswordChar != Char_Скрытый_Символ)
+						{
+							TextBox_Значение.PasswordChar = Char_Скрытый_Символ;
+						}
+					}
+
+
+
+
+					if (TextBox_Значение.Text != Строковый_Секрет.Значение)
+					{
+						TextBox_Значение.Text = Строковый_Секрет.Значение.Полная_Копия();
+					}
+
+
+
+
+					if (TextBox_Комментарий.Text != Строковый_Секрет.Комментарий)
+					{
+						TextBox_Комментарий.Text = Строковый_Секрет.Комментарий.Полная_Копия();
+					}
 
 
 
 
 					if (Строковый_Секрет.Генерирование_Пароля != null)
 					{
-						Button_Генерирование_Пароля.Image = Properties.Resources.Зелёные_Нули_И_Единицы_16;
+						if (Button_Генерирование_Пароля.Image != Properties.Resources.Зелёные_Нули_И_Единицы_16)
+						{
+							Button_Генерирование_Пароля.Image = Properties.Resources.Зелёные_Нули_И_Единицы_16;
+						}
 
 
 
 
-						var
-						Контекстное_Меню =
-						new ContextMenuStrip();
+						if (Button_Генерирование_Пароля.ContextMenuStrip == null)
+						{
+							var
+							Контекстное_Меню =
+							new ContextMenuStrip();
 
 
 
 
-						var
-						Пункт_Меню_Удалить_Генерирование_Пароля =
-						new ToolStripMenuItem();
+							var
+							Пункт_Меню_Удалить_Генерирование_Пароля =
+							new ToolStripMenuItem();
 
-						Пункт_Меню_Удалить_Генерирование_Пароля.Text = $"Удалить генерирование пароля";
+							Пункт_Меню_Удалить_Генерирование_Пароля.Text = $"Удалить генерирование пароля";
 
-						Пункт_Меню_Удалить_Генерирование_Пароля.Image = Properties.Resources.Удалить_16;
+							Пункт_Меню_Удалить_Генерирование_Пароля.Image = Properties.Resources.Удалить_16;
 
-						Пункт_Меню_Удалить_Генерирование_Пароля.Click += delegate (object sender, EventArgs e) { Удалить_Генерирование_Пароля(); };
+							Пункт_Меню_Удалить_Генерирование_Пароля.Click += delegate (object sender, EventArgs e) { Удалить_Генерирование_Пароля(); };
 
-						Контекстное_Меню.Items.Add(Пункт_Меню_Удалить_Генерирование_Пароля);
-
-
+							Контекстное_Меню.Items.Add(Пункт_Меню_Удалить_Генерирование_Пароля);
 
 
-						Button_Генерирование_Пароля.ContextMenuStrip =
-						Контекстное_Меню;
+
+
+							Button_Генерирование_Пароля.ContextMenuStrip =
+							Контекстное_Меню;
+						}
 					}
+					// Строковый_Секрет.Генерирование_Пароля == null
 					else
 					{
-						Button_Генерирование_Пароля.Image = Properties.Resources.Серые_Нули_И_Единицы_16;
+						if (Button_Генерирование_Пароля.Image != Properties.Resources.Серые_Нули_И_Единицы_16)
+						{
+							Button_Генерирование_Пароля.Image = Properties.Resources.Серые_Нули_И_Единицы_16;
+						}
 
-						Button_Генерирование_Пароля.ContextMenuStrip = null;
+						if (Button_Генерирование_Пароля.ContextMenuStrip != null)
+						{
+							Button_Генерирование_Пароля.ContextMenuStrip = null;
+						}
 					}
 
 
@@ -166,7 +222,8 @@
 				/// </summary>
 				private
 				bool
-				Отображение = false;
+				Отображение =
+				false;
 			}
 		}
 	}

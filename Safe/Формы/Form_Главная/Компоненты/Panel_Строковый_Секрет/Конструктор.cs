@@ -229,8 +229,6 @@
 
 					TextBox_Значение.KeyPress += TextBox_Значение_KeyPress;
 
-					TextBox_Значение.PasswordChar = Char_Скрытый_Символ;
-
 					TextBox_Значение.TabIndex = TabIndex++;
 
 
@@ -253,8 +251,6 @@
 					);
 
 					Button_Значение_Видимость.UseVisualStyleBackColor = true;
-
-					Button_Значение_Видимость.Image = Properties.Resources.Открытый_Глаз_16;
 
 					Button_Значение_Видимость.Click += Button_Значение_Видимость_Click;
 
