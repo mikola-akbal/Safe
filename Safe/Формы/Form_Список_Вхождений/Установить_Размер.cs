@@ -53,6 +53,12 @@
 			{
 				Высота =
 				Максимальная_Высота;
+
+
+
+
+				Ширина +=
+				SystemInformation.VerticalScrollBarWidth;
 			}
 			else
 			{
