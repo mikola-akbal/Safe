@@ -91,9 +91,6 @@
 
 					Отображение = true;
 
-
-
-
 					SuspendLayout();
 
 
@@ -207,9 +204,6 @@
 
 
 					ResumeLayout();
-
-
-
 
 					Отображение = false;
 				}

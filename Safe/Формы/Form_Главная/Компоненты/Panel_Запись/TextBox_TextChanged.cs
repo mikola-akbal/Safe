@@ -20,6 +20,14 @@
 				void
 				TextBox_Имя_TextChanged(object sender, EventArgs e)
 				{
+					if (Отображение)
+					{
+						return;
+					}
+
+
+
+
 					var
 					Запись =
 					Safe.Данные.Изменяемые.Найти_Запись(Id_Записи);
@@ -67,6 +75,14 @@
 				void
 				TextBox_Комментарий_TextChanged(object sender, EventArgs e)
 				{
+					if (Отображение)
+					{
+						return;
+					}
+
+
+
+
 					var
 					Запись =
 					Safe.Данные.Изменяемые.Найти_Запись(Id_Записи);
