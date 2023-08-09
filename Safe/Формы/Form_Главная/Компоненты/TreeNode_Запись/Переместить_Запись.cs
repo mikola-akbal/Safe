@@ -65,7 +65,7 @@ namespace Safe.Формы
 					{
 						throw
 						new
-						Exception($"Запись == null - так быть не должно");
+						Exception("Запись == null - так быть не должно");
 					}
 
 
