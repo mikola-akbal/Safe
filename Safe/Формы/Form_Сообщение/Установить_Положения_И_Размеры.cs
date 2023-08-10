@@ -1,10 +1,42 @@
-﻿namespace Safe.Формы
+﻿using Утилиты;
+
+namespace Safe.Формы
 {
 	public
 	partial
 	class
 	Form_Сообщение
 	{
+		private
+		void
+		Установить_Положения_И_Размеры(object Родительский_Объект)
+		{
+			Установить_Размеры_PictureBox();
+
+			Установить_Положения_PictureBox();
+
+			Установить_Положение_TextBox();
+
+			Установить_Размер_TextBox_На_Основе_Текста();
+
+			Сместить_TextBox_До_Середины_Иконок_Если_Высота_Меньше();
+
+			Установить_Размеры_Button();
+
+			Установить_Ширину_Form();
+
+			Установить_Положения_Button();
+
+			Растянуть_Ширину_TextBox_До_Границы_Последней_Кнопки_Если_Она_Меньше();
+
+			Установить_Высоту_Form();
+
+			Установить_Положение_Form(Родительский_Объект);
+		}
+
+
+
+
 		private
 		void
 		Установить_Размеры_PictureBox()
@@ -685,27 +717,153 @@
 
 		private
 		void
-		Установить_Положения_И_Размеры()
+		Установить_Положение_Form(object Родительский_Объект)
 		{
-			Установить_Размеры_PictureBox();
+			if (Родительский_Объект == null)
+			{
+				StartPosition =
+				FormStartPosition.CenterScreen;
 
-			Установить_Положения_PictureBox();
+				return;
+			}
 
-			Установить_Положение_TextBox();
 
-			Установить_Размер_TextBox_На_Основе_Текста();
 
-			Сместить_TextBox_До_Середины_Иконок_Если_Высота_Меньше();
 
-			Установить_Размеры_Button();
+			Form
+			Родительская_Форма;
 
-			Установить_Ширину_Form();
 
-			Установить_Положения_Button();
 
-			Растянуть_Ширину_TextBox_До_Границы_Последней_Кнопки_Если_Она_Меньше();
 
-			Установить_Высоту_Form();
+			if (Родительский_Объект is Form)
+			{
+				Родительская_Форма =
+				Родительский_Объект as Form;
+			}
+			else if (Родительский_Объект is Control)
+			{
+				var
+				Родительский_Control =
+				Родительский_Объект as Control;
+
+
+
+
+				Родительская_Форма =
+				Родительский_Control.FindForm();
+			}
+			else if (Родительский_Объект is TreeNode)
+			{
+				var
+				Родительский_TreeNode =
+				Родительский_Объект as TreeNode;
+
+
+
+
+				Родительская_Форма =
+				Родительский_TreeNode.TreeView?.FindForm();
+			}
+			else
+			{
+				StartPosition =
+				FormStartPosition.CenterScreen;
+
+				return;
+			}
+
+
+
+
+			if (Родительская_Форма == null)
+			{
+				StartPosition =
+				FormStartPosition.CenterScreen;
+
+				return;
+			}
+
+
+
+
+			if (Родительская_Форма.WindowState == FormWindowState.Maximized ||
+				Родительская_Форма.WindowState == FormWindowState.Minimized)
+			{
+				StartPosition =
+				FormStartPosition.CenterScreen;
+
+				return;
+			}
+			else if (Родительская_Форма.WindowState == FormWindowState.Normal)
+			{
+				StartPosition =
+				FormStartPosition.Manual;
+
+
+
+
+				Установить_Положение_Form_По_Центру_Родительской_Формы(Родительская_Форма);
+			}
+			else
+			{
+				StartPosition =
+				FormStartPosition.CenterScreen;
+
+				return;
+			}
+		}
+
+
+
+
+		private
+		void
+		Установить_Положение_Form_По_Центру_Родительской_Формы(Form Родительская_Форма)
+		{
+			int
+			Слева =
+			Родительская_Форма.Left + (Родительская_Форма.Width - Width) / 2;
+
+
+
+
+			int
+			Сверху =
+			Родительская_Форма.Top + (Родительская_Форма.Height - Height) / 2;
+
+
+
+
+			if (Слева < 0)
+			{
+				Слева = 0;
+			}
+
+			if (Сверху < 0)
+			{
+				Сверху = 0;
+			}
+
+			if (Слева + Width > Screen.PrimaryScreen.WorkingArea.Width)
+			{
+				Слева = Screen.PrimaryScreen.WorkingArea.Width - Width;
+			}
+
+			if (Сверху + Height > Screen.PrimaryScreen.WorkingArea.Height)
+			{
+				Сверху = Screen.PrimaryScreen.WorkingArea.Height - Height;
+			}
+
+
+
+
+			Location =
+			new Point
+			(
+				x:		Слева,
+				y:		Сверху
+			);
 		}
 	}
 }

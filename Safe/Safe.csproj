@@ -168,9 +168,6 @@
     <Compile Update="Формы\Form_Свойства\Form_FormClosing.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Формы\Form_Сообщение\Установить_StartPosition.cs">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Update="Формы\Form_Список_Вхождений\Обработчик_Выбора.cs">
     </Compile>
     <Compile Update="Формы\Form_Список_Вхождений\Form_Deactivate.cs">
