@@ -7,17 +7,23 @@
 	{
 		private
 		void
+		Установить_StartPosition(object Родительский_Объект)
+		{
+			StartPosition =
+			Определить_StartPosition(Родительский_Объект);
+		}
+
+
+
+
+		private
+		FormStartPosition
 		Определить_StartPosition(object Родительский_Объект)
 		{
 			if (Родительский_Объект == null)
 			{
-				StartPosition =
+				return
 				FormStartPosition.CenterScreen;
-
-
-
-
-				return;
 			}
 
 
@@ -45,20 +51,6 @@
 
 				Родительская_Форма =
 				Родительский_Control.FindForm();
-
-
-
-
-				if (Родительская_Форма == null)
-				{
-					StartPosition =
-					FormStartPosition.CenterScreen;
-
-
-
-
-					return;
-				}
 			}
 			else if (Родительский_Объект is TreeNode)
 			{
@@ -71,30 +63,20 @@
 
 				Родительская_Форма =
 				Родительский_TreeNode.TreeView?.FindForm();
-
-
-
-
-				if (Родительская_Форма == null)
-				{
-					StartPosition =
-					FormStartPosition.CenterScreen;
-
-
-
-
-					return;
-				}
 			}
 			else
 			{
-				StartPosition =
+				return
 				FormStartPosition.CenterScreen;
+			}
 
 
 
 
-				return;
+			if (Родительская_Форма == null)
+			{
+				return
+				FormStartPosition.CenterScreen;
 			}
 
 
@@ -103,33 +85,18 @@
 			if (Родительская_Форма.WindowState == FormWindowState.Normal ||
 				Родительская_Форма.WindowState == FormWindowState.Maximized)
 			{
-				StartPosition =
+				return
 				FormStartPosition.CenterParent;
-
-
-
-
-				return;
 			}
 			else if (Родительская_Форма.WindowState == FormWindowState.Minimized)
 			{
-				StartPosition =
+				return
 				FormStartPosition.CenterScreen;
-
-
-
-
-				return;
 			}
 			else
 			{
-				StartPosition =
+				return
 				FormStartPosition.CenterScreen;
-
-
-
-
-				return;
 			}
 		}
 	}
