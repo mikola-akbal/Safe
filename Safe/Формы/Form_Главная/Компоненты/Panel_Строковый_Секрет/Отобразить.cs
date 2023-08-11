@@ -106,9 +106,9 @@
 
 					if (Строковый_Секрет.Видимость == true)
 					{
-						if (Button_Значение_Видимость.Image != Properties.Resources.Открытый_Глаз_16)
+						if (PictureBox_Значение_Видимость.Image != Properties.Resources.Открытый_Глаз_16)
 						{
-							Button_Значение_Видимость.Image = Properties.Resources.Открытый_Глаз_16;
+							PictureBox_Значение_Видимость.Image = Properties.Resources.Открытый_Глаз_16;
 						}
 
 						if (TextBox_Значение.PasswordChar != (Char)0)
@@ -118,9 +118,9 @@
 					}
 					else
 					{
-						if (Button_Значение_Видимость.Image != Properties.Resources.Закрытый_Глаз_16)
+						if (PictureBox_Значение_Видимость.Image != Properties.Resources.Закрытый_Глаз_16)
 						{
-							Button_Значение_Видимость.Image = Properties.Resources.Закрытый_Глаз_16;
+							PictureBox_Значение_Видимость.Image = Properties.Resources.Закрытый_Глаз_16;
 						}
 
 						if (TextBox_Значение.PasswordChar != Char_Скрытый_Символ)

@@ -101,11 +101,11 @@
 
 
 				/// <summary>
-				/// Button "Значение->Видимость"
+				/// PictureBox "Значение->Видимость"
 				/// </summary>
 				private
-				Button
-				Button_Значение_Видимость;
+				PictureBox
+				PictureBox_Значение_Видимость;
 
 
 

@@ -42,7 +42,7 @@
 
 					TextBox_Значение = new TextBox();
 
-					Button_Значение_Видимость = new Button();
+					PictureBox_Значение_Видимость = new PictureBox();
 
 					Button_Генерирование_Пароля = new Button();
 
@@ -234,34 +234,32 @@
 
 
 
-					Button_Значение_Видимость.Text = String.Empty;
-
-					Button_Значение_Видимость.Size =
+					PictureBox_Значение_Видимость.Size =
 					new Size
 					(
 						width:		26,
 						height:		26
 					);
 
-					Button_Значение_Видимость.Location =
+					PictureBox_Значение_Видимость.Location =
 					new Point
 					(
-						x: Button_Значение_Копировать.Left,
-						y: TextBox_Значение.Bottom - Button_Значение_Видимость.Height + 1
+						x:		Button_Значение_Копировать.Left,
+						y:		TextBox_Значение.Bottom - PictureBox_Значение_Видимость.Height + 1
 					);
 
-					Button_Значение_Видимость.UseVisualStyleBackColor = true;
+					PictureBox_Значение_Видимость.SizeMode = PictureBoxSizeMode.CenterImage;
 
-					Button_Значение_Видимость.Click += Button_Значение_Видимость_Click;
+					PictureBox_Значение_Видимость.Click += PictureBox_Значение_Видимость_Click;
 
-					Button_Значение_Видимость.TabIndex = TabIndex++;
+					PictureBox_Значение_Видимость.TabIndex = TabIndex++;
 
 
 
 
 					Button_Генерирование_Пароля.Text = String.Empty;
 
-					Button_Генерирование_Пароля.Top = Button_Значение_Видимость.Top;
+					Button_Генерирование_Пароля.Top = PictureBox_Значение_Видимость.Top;
 
 					Button_Генерирование_Пароля.Size =
 					new Size
@@ -358,7 +356,7 @@
 
 					Controls.Add(TextBox_Значение);
 
-					Controls.Add(Button_Значение_Видимость);
+					Controls.Add(PictureBox_Значение_Видимость);
 
 					Controls.Add(Button_Генерирование_Пароля);
 
