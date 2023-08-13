@@ -1,4 +1,5 @@
-﻿using Утилиты;
+﻿using Криптография;
+using Утилиты;
 
 
 
@@ -26,9 +27,9 @@ namespace Safe.Licensing
 				MessageBox.Show
 				(
 					text:		$"Файл \"{Путь}\" не существует!",
-					caption:	"Внимание",
+					caption:	"Ошибка",
 					buttons:	MessageBoxButtons.OK,
-					icon:		MessageBoxIcon.Exclamation
+					icon:		MessageBoxIcon.Error
 				);
 
 
@@ -47,40 +48,21 @@ namespace Safe.Licensing
 
 
 
-			if (Пароль.Length == 0)
-			{
-				MessageBox.Show
-				(
-					text:		"Укажите пароль",
-					caption:	"Внимание",
-					buttons:	MessageBoxButtons.OK,
-					icon:		MessageBoxIcon.Exclamation
-				);
-
-
-
-
-				return;
-			}
-
-
-
-
 			string
-			Хэш_В_Виде_Строки =
-			TextBox_Хэш.Text;
+			Хэш_Компьютера_В_Виде_Строки =
+			TextBox_Хэш_Компьютера.Text;
 
 
 
 
-			if (Хэш_В_Виде_Строки.Length == 0)
+			if (Хэш_Компьютера_В_Виде_Строки.Length == 0)
 			{
 				MessageBox.Show
 				(
-					text:		"Укажите Хэш",
-					caption:	"Внимание",
+					text:		"Укажите Хэш компьютера",
+					caption:	"Ошибка",
 					buttons:	MessageBoxButtons.OK,
-					icon:		MessageBoxIcon.Exclamation
+					icon:		MessageBoxIcon.Error
 				);
 
 
@@ -92,14 +74,14 @@ namespace Safe.Licensing
 
 
 
-			if (Хэш_В_Виде_Строки.Содержит_Только_Шестнадцатеричные_Цифры() == false)
+			if (Хэш_Компьютера_В_Виде_Строки.Содержит_Только_Шестнадцатеричные_Цифры() == false)
 			{
 				MessageBox.Show
 				(
-					text:		"Хэш должен содержать только шестнадцатеричные цифры",
-					caption:	"Внимание",
+					text:		"Хэш компьютера должен содержать только шестнадцатеричные цифры",
+					caption:	"Ошибка",
 					buttons:	MessageBoxButtons.OK,
-					icon:		MessageBoxIcon.Exclamation
+					icon:		MessageBoxIcon.Error
 				);
 
 
@@ -111,14 +93,14 @@ namespace Safe.Licensing
 
 
 
-			if (Хэш_В_Виде_Строки.Length % 2 != 0)
+			if (Хэш_Компьютера_В_Виде_Строки.Length % 2 != 0)
 			{
 				MessageBox.Show
 				(
-					text:		"Хэш должен содержать чётное количество шестнадцатеричных цифр",
-					caption:	"Внимание",
+					text:		"Хэш компьютера должен содержать чётное количество шестнадцатеричных цифр",
+					caption:	"Ошибка",
 					buttons:	MessageBoxButtons.OK,
-					icon:		MessageBoxIcon.Exclamation
+					icon:		MessageBoxIcon.Error
 				);
 
 
@@ -126,6 +108,53 @@ namespace Safe.Licensing
 
 				return;
 			}
+
+
+
+
+			byte[]
+			Хэш_Компьютера =
+			Массив_Байтов.Из_Строки(Хэш_Компьютера_В_Виде_Строки);
+
+
+
+
+			if (Хэш_Компьютера.Length != Криптография.SHA256.Длина)
+			{
+				MessageBox.Show
+				(
+					text:		$"Хэш компьютера должен быть хэшем SHA256 (длина {Криптография.SHA256.Длина} байта), а указан хэш с длиной {Хэш_Компьютера.Length}",
+					caption:	"Ошибка",
+					buttons:	MessageBoxButtons.OK,
+					icon:		MessageBoxIcon.Error
+				);
+
+
+
+
+				return;
+			}
+
+
+
+
+			var
+			Сертификат =
+			new
+			Сертификат();
+
+
+
+
+			Сертификат.Атрибуты.Добавить
+			(
+				new
+				Сертификат.Атрибут()
+				{
+					Имя = "ComputerHash",
+					Значение = Хэш_Компьютера
+				}
+			);
 
 
 
@@ -138,34 +167,19 @@ namespace Safe.Licensing
 
 
 			var
-			Ключи =
+			RSA_Ключи =
 			Криптография.RSA_Ключи_В_Зашифрованном_Пакете.Дешифровать
 			(
-				RSA_Ключи_В_Зашифрованном_Пакете:		RSA_Ключи_В_Зашифрованном_Пакете,
-				Пароль:									Пароль
+				RSA_Ключи_В_Зашифрованном_Пакете,
+				Пароль
 			);
 
 
 
 
 			byte[]
-			Хэш =
-			Массив_Байтов.Из_Строки(Хэш_В_Виде_Строки);
-
-
-
-
-			byte[]
-			Подпись;
-
-
-
-
-			using (var RSA = new Криптография.RSA(Ключи))
-			{
-				Подпись =
-				RSA.Подписать_Хэш(Хэш);
-			}
+			Сертификат_В_Виде_Массива_Байтов =
+			Сертификат.Подписать(RSA_Ключи);
 
 
 
@@ -197,19 +211,12 @@ namespace Safe.Licensing
 
 
 
-			const
-			Int32
-			Версия_Файла_Лицензии =
-			1;
-
-
-
-
 			using
 			(
 				var
 				Файловый_Поток =
-				new FileStream
+				new
+				FileStream
 				(
 					path:			SaveFileDialog.FileName,
 					mode:			FileMode.Create,
@@ -219,11 +226,7 @@ namespace Safe.Licensing
 				)
 			)
 			{
-				Файловый_Поток.Записать(Идентификатор.ToByteArray());
-
-				Файловый_Поток.Записать(BitConverter.GetBytes(Версия_Файла_Лицензии));
-
-				Файловый_Поток.Записать(Подпись);
+				Файловый_Поток.Записать(Сертификат_В_Виде_Массива_Байтов);
 			}
 		}
 	}

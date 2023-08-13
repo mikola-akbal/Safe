@@ -29,19 +29,24 @@
 		private void InitializeComponent()
 		{
 			Button_Подписать = new Button();
-			Button_Хэш_Вставить = new Button();
-			TextBox_Хэш = new TextBox();
-			Label_Хэш = new Label();
+			Button_Хэш_Компьютера_Вставить = new Button();
+			TextBox_Хэш_Компьютера = new TextBox();
 			TextBox_Пароль = new TextBox();
 			Label_Пароль = new Label();
 			Button_Путь_Выбрать = new Button();
 			TextBox_Путь = new TextBox();
 			Label_Путь = new Label();
+			TabControl_Главный = new TabControl();
+			TabPage_Ключи_Лицензирования = new TabPage();
+			TabPage_Хэш_Компьютера = new TabPage();
+			TabControl_Главный.SuspendLayout();
+			TabPage_Ключи_Лицензирования.SuspendLayout();
+			TabPage_Хэш_Компьютера.SuspendLayout();
 			SuspendLayout();
 			// 
 			// Button_Подписать
 			// 
-			Button_Подписать.Location = new Point(208, 281);
+			Button_Подписать.Location = new Point(218, 193);
 			Button_Подписать.Margin = new Padding(4, 3, 4, 3);
 			Button_Подписать.Name = "Button_Подписать";
 			Button_Подписать.Size = new Size(173, 36);
@@ -50,41 +55,31 @@
 			Button_Подписать.UseVisualStyleBackColor = true;
 			Button_Подписать.Click += Button_Подписать_Click;
 			// 
-			// Button_Хэш_Вставить
+			// Button_Хэш_Компьютера_Вставить
 			// 
-			Button_Хэш_Вставить.Image = Properties.Resources.Вставить_16;
-			Button_Хэш_Вставить.Location = new Point(590, 158);
-			Button_Хэш_Вставить.Margin = new Padding(4, 3, 4, 3);
-			Button_Хэш_Вставить.Name = "Button_Хэш_Вставить";
-			Button_Хэш_Вставить.Size = new Size(26, 26);
-			Button_Хэш_Вставить.TabIndex = 16;
-			Button_Хэш_Вставить.UseVisualStyleBackColor = true;
-			Button_Хэш_Вставить.Click += Button_Хэш_Вставить_Click;
+			Button_Хэш_Компьютера_Вставить.Image = Properties.Resources.Вставить_16;
+			Button_Хэш_Компьютера_Вставить.Location = new Point(595, 15);
+			Button_Хэш_Компьютера_Вставить.Margin = new Padding(4, 3, 4, 3);
+			Button_Хэш_Компьютера_Вставить.Name = "Button_Хэш_Компьютера_Вставить";
+			Button_Хэш_Компьютера_Вставить.Size = new Size(26, 26);
+			Button_Хэш_Компьютера_Вставить.TabIndex = 16;
+			Button_Хэш_Компьютера_Вставить.UseVisualStyleBackColor = true;
+			Button_Хэш_Компьютера_Вставить.Click += Button_Хэш_Компьютера_Вставить_Click;
 			// 
-			// TextBox_Хэш
+			// TextBox_Хэш_Компьютера
 			// 
-			TextBox_Хэш.Location = new Point(13, 159);
-			TextBox_Хэш.Margin = new Padding(4, 3, 4, 3);
-			TextBox_Хэш.Multiline = true;
-			TextBox_Хэш.Name = "TextBox_Хэш";
-			TextBox_Хэш.ScrollBars = ScrollBars.Vertical;
-			TextBox_Хэш.Size = new Size(569, 106);
-			TextBox_Хэш.TabIndex = 15;
-			// 
-			// Label_Хэш
-			// 
-			Label_Хэш.AutoSize = true;
-			Label_Хэш.Location = new Point(13, 137);
-			Label_Хэш.Margin = new Padding(4, 0, 4, 0);
-			Label_Хэш.Name = "Label_Хэш";
-			Label_Хэш.Size = new Size(44, 17);
-			Label_Хэш.TabIndex = 14;
-			Label_Хэш.Text = "Хэш:";
+			TextBox_Хэш_Компьютера.Location = new Point(18, 16);
+			TextBox_Хэш_Компьютера.Margin = new Padding(4, 3, 4, 3);
+			TextBox_Хэш_Компьютера.Multiline = true;
+			TextBox_Хэш_Компьютера.Name = "TextBox_Хэш_Компьютера";
+			TextBox_Хэш_Компьютера.ScrollBars = ScrollBars.Vertical;
+			TextBox_Хэш_Компьютера.Size = new Size(569, 106);
+			TextBox_Хэш_Компьютера.TabIndex = 15;
 			// 
 			// TextBox_Пароль
 			// 
 			TextBox_Пароль.ForeColor = Color.Navy;
-			TextBox_Пароль.Location = new Point(13, 97);
+			TextBox_Пароль.Location = new Point(21, 102);
 			TextBox_Пароль.Margin = new Padding(4, 3, 4, 3);
 			TextBox_Пароль.Name = "TextBox_Пароль";
 			TextBox_Пароль.PasswordChar = '●';
@@ -95,7 +90,7 @@
 			// Label_Пароль
 			// 
 			Label_Пароль.AutoSize = true;
-			Label_Пароль.Location = new Point(13, 75);
+			Label_Пароль.Location = new Point(21, 80);
 			Label_Пароль.Margin = new Padding(4, 0, 4, 0);
 			Label_Пароль.Name = "Label_Пароль";
 			Label_Пароль.Size = new Size(269, 17);
@@ -105,7 +100,7 @@
 			// Button_Путь_Выбрать
 			// 
 			Button_Путь_Выбрать.Image = Properties.Resources.Папка_16;
-			Button_Путь_Выбрать.Location = new Point(590, 32);
+			Button_Путь_Выбрать.Location = new Point(598, 37);
 			Button_Путь_Выбрать.Margin = new Padding(4, 3, 4, 3);
 			Button_Путь_Выбрать.Name = "Button_Путь_Выбрать";
 			Button_Путь_Выбрать.Size = new Size(26, 26);
@@ -115,7 +110,7 @@
 			// 
 			// TextBox_Путь
 			// 
-			TextBox_Путь.Location = new Point(13, 33);
+			TextBox_Путь.Location = new Point(21, 38);
 			TextBox_Путь.Margin = new Padding(4, 3, 4, 3);
 			TextBox_Путь.Name = "TextBox_Путь";
 			TextBox_Путь.Size = new Size(569, 24);
@@ -124,27 +119,57 @@
 			// Label_Путь
 			// 
 			Label_Путь.AutoSize = true;
-			Label_Путь.Location = new Point(13, 13);
+			Label_Путь.Location = new Point(21, 18);
 			Label_Путь.Margin = new Padding(4, 0, 4, 0);
 			Label_Путь.Name = "Label_Путь";
 			Label_Путь.Size = new Size(377, 17);
 			Label_Путь.TabIndex = 9;
 			Label_Путь.Text = "Путь к RSA Ключам в Зашифрованном Пакете:";
 			// 
+			// TabControl_Главный
+			// 
+			TabControl_Главный.Controls.Add(TabPage_Ключи_Лицензирования);
+			TabControl_Главный.Controls.Add(TabPage_Хэш_Компьютера);
+			TabControl_Главный.Location = new Point(0, 0);
+			TabControl_Главный.Name = "TabControl_Главный";
+			TabControl_Главный.SelectedIndex = 0;
+			TabControl_Главный.Size = new Size(640, 178);
+			TabControl_Главный.TabIndex = 18;
+			// 
+			// TabPage_Ключи_Лицензирования
+			// 
+			TabPage_Ключи_Лицензирования.BackColor = SystemColors.Control;
+			TabPage_Ключи_Лицензирования.Controls.Add(Label_Путь);
+			TabPage_Ключи_Лицензирования.Controls.Add(TextBox_Путь);
+			TabPage_Ключи_Лицензирования.Controls.Add(Button_Путь_Выбрать);
+			TabPage_Ключи_Лицензирования.Controls.Add(Label_Пароль);
+			TabPage_Ключи_Лицензирования.Controls.Add(TextBox_Пароль);
+			TabPage_Ключи_Лицензирования.Location = new Point(4, 26);
+			TabPage_Ключи_Лицензирования.Name = "TabPage_Ключи_Лицензирования";
+			TabPage_Ключи_Лицензирования.Padding = new Padding(3);
+			TabPage_Ключи_Лицензирования.Size = new Size(632, 148);
+			TabPage_Ключи_Лицензирования.TabIndex = 0;
+			TabPage_Ключи_Лицензирования.Text = "Ключи Лицензирования";
+			// 
+			// TabPage_Хэш_Компьютера
+			// 
+			TabPage_Хэш_Компьютера.BackColor = SystemColors.Control;
+			TabPage_Хэш_Компьютера.Controls.Add(TextBox_Хэш_Компьютера);
+			TabPage_Хэш_Компьютера.Controls.Add(Button_Хэш_Компьютера_Вставить);
+			TabPage_Хэш_Компьютера.Location = new Point(4, 26);
+			TabPage_Хэш_Компьютера.Name = "TabPage_Хэш_Компьютера";
+			TabPage_Хэш_Компьютера.Padding = new Padding(3);
+			TabPage_Хэш_Компьютера.Size = new Size(632, 148);
+			TabPage_Хэш_Компьютера.TabIndex = 1;
+			TabPage_Хэш_Компьютера.Text = "Хэш компьютера";
+			// 
 			// Form_Главная
 			// 
 			AutoScaleDimensions = new SizeF(9F, 17F);
 			AutoScaleMode = AutoScaleMode.Font;
-			ClientSize = new Size(625, 336);
+			ClientSize = new Size(640, 250);
+			Controls.Add(TabControl_Главный);
 			Controls.Add(Button_Подписать);
-			Controls.Add(Button_Хэш_Вставить);
-			Controls.Add(TextBox_Хэш);
-			Controls.Add(Label_Хэш);
-			Controls.Add(TextBox_Пароль);
-			Controls.Add(Label_Пароль);
-			Controls.Add(Button_Путь_Выбрать);
-			Controls.Add(TextBox_Путь);
-			Controls.Add(Label_Путь);
 			Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
 			FormBorderStyle = FormBorderStyle.FixedSingle;
 			Margin = new Padding(4, 3, 4, 3);
@@ -153,20 +178,26 @@
 			StartPosition = FormStartPosition.CenterScreen;
 			Text = "Safe.Licensing";
 			FormClosed += Form_Главная_FormClosed;
+			TabControl_Главный.ResumeLayout(false);
+			TabPage_Ключи_Лицензирования.ResumeLayout(false);
+			TabPage_Ключи_Лицензирования.PerformLayout();
+			TabPage_Хэш_Компьютера.ResumeLayout(false);
+			TabPage_Хэш_Компьютера.PerformLayout();
 			ResumeLayout(false);
-			PerformLayout();
 		}
 
 		#endregion
 
 		private Button Button_Подписать;
-		private Button Button_Хэш_Вставить;
-		private TextBox TextBox_Хэш;
-		private Label Label_Хэш;
+		private Button Button_Хэш_Компьютера_Вставить;
+		private TextBox TextBox_Хэш_Компьютера;
 		private TextBox TextBox_Пароль;
 		private Label Label_Пароль;
 		private Button Button_Путь_Выбрать;
 		private TextBox TextBox_Путь;
 		private Label Label_Путь;
+		private TabControl TabControl_Главный;
+		private TabPage TabPage_Ключи_Лицензирования;
+		private TabPage TabPage_Хэш_Компьютера;
 	}
 }

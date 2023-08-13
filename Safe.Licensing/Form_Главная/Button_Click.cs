@@ -45,7 +45,7 @@
 
 		private
 		void
-		Button_Хэш_Вставить_Click(object sender, EventArgs e)
+		Button_Хэш_Компьютера_Вставить_Click(object sender, EventArgs e)
 		{
 			if (Clipboard.ContainsText())
 			{
@@ -56,7 +56,7 @@
 
 
 
-				TextBox_Хэш.Text = Текст;
+				TextBox_Хэш_Компьютера.Text = Текст;
 			}
 		}
 
