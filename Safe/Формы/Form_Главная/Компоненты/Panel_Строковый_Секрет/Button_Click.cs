@@ -40,25 +40,18 @@
 
 
 
-					string
-					Значение =
-					TextBox_Значение.Text;
-
-
-
-
-					if (Значение == null ||
-						Значение == String.Empty)
+					if (TextBox_Значение.PasswordChar == Char_Скрытый_Символ)
 					{
-						Clipboard.Clear();
-
-						return;
+						Буфер_Обмена.Поместить_Текст_На_Время
+						(
+							Текст:				TextBox_Значение.Text,
+							Миллисекунды:		15 * 1000
+						);
 					}
-
-
-
-
-					Clipboard.SetText(Значение);
+					else
+					{
+						Буфер_Обмена.Поместить_Текст(TextBox_Значение.Text);
+					}
 				}
 
 

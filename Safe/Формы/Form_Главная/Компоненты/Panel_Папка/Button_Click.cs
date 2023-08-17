@@ -25,25 +25,7 @@
 
 
 
-					string
-					Имя =
-					TextBox_Имя.Text;
-
-
-
-
-					if (Имя == null ||
-						Имя == String.Empty)
-					{
-						Clipboard.Clear();
-
-						return;
-					}
-
-
-
-
-					Clipboard.SetText(Имя);
+					Буфер_Обмена.Поместить_Текст(TextBox_Имя.Text);
 				}
 
 
