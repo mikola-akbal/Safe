@@ -1,4 +1,5 @@
-﻿using Утилиты;
+﻿using Safe.Формы;
+using Утилиты;
 
 
 
@@ -96,31 +97,82 @@ namespace Safe
 
 
 
-				// В Буфере Обмена уже нет текста
+				var
+				Form_Главная =
+				Формы.Form_Главная.Найти();
 
-				if (Clipboard.ContainsText() == false)
+
+
+
+				if (Form_Главная != null)
 				{
-					return;
-				}
-
-
-
-
-				string
-				Текст_В_Буфере_Обмена =
-				Clipboard.GetText(format: TextDataFormat.UnicodeText);
-
-
-
-
-				if (Текст_В_Буфере_Обмена == Текст)
-				{
-					Clipboard.Clear();
+					if (Form_Главная.InvokeRequired)
+					{
+						Form_Главная.Invoke
+						(
+							new Action
+							(
+								()
+								=>
+								Удалить_Текст_Спустя_Время
+								(
+									Текст,
+									Миллисекунды
+								)
+							)
+						);
+					}
+					else
+					{
+						Удалить_Текст_Спустя_Время
+						(
+							Текст,
+							Миллисекунды
+						);
+					}
 				}
 			}
 			catch (Exception Исключение)
 			{
 				Журнал.Исключение(Исключение);
+			}
+		}
+
+
+
+
+		/// <remarks>
+		/// Нужно вызвать основным потоком
+		/// </remarks>
+		private
+		static
+		void
+		Удалить_Текст_Спустя_Время
+		(
+			string Текст,
+			Int32 Миллисекунды
+		)
+		{
+			// В Буфере Обмена уже нет текста
+
+			if (Clipboard.ContainsText() == false)
+			{
+				return;
+			}
+
+
+
+
+			string
+			Текст_В_Буфере_Обмена =
+			Clipboard.GetText(format: TextDataFormat.UnicodeText);
+
+
+
+
+			if (Текст_В_Буфере_Обмена == Текст)
+			{
+				Clipboard.Clear();
 			}
 		}
 	}
