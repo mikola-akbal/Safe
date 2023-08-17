@@ -24,18 +24,7 @@ namespace Safe.Формы
 		void
 		Button_Скопировать_Mailto_Click(object sender, EventArgs e)
 		{
-			if (Mailto == null ||
-				Mailto == String.Empty)
-			{
-				Clipboard.Clear();
-
-				return;
-			}
-
-
-
-
-			Clipboard.SetText(Mailto);
+			Буфер_Обмена.Поместить_Текст(Mailto);
 		}
 	}
 }

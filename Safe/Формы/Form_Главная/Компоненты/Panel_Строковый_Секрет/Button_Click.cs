@@ -40,25 +40,7 @@
 
 
 
-					string
-					Значение =
-					TextBox_Значение.Text;
-
-
-
-
-					if (Значение == null ||
-						Значение == String.Empty)
-					{
-						Clipboard.Clear();
-
-						return;
-					}
-
-
-
-
-					Clipboard.SetText(Значение);
+					Буфер_Обмена.Поместить_Текст(TextBox_Значение.Text);
 				}
 
 
