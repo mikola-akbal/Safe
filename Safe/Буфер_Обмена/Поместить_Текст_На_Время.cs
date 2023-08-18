@@ -1,4 +1,5 @@
 ﻿using Safe.Формы;
+using Потоки;
 using Утилиты;
 
 
@@ -15,14 +16,6 @@ namespace Safe
 		/// <summary>
 		/// Помещает текст в Буфер Обмена на время
 		/// </summary>
-		/// 
-		/// <remarks>
-		/// TODO: сделать, чтобы отсчёт времени удаления был для последнего помещения текста в буфер,
-		/// а не для первого. Сейчас, задача удаления запускается после каждого помещения текста в буфер,
-		/// но удалит первая из них, остальные не обнаружат текст в буфере. Из-за этого сокращается
-		/// эффективное время пребывания. Если подождать и кликнуть "Скопировать" снова -
-		/// с точки зрения пользователя получится, что текст будет в буфере недолго.
-		/// </remarks>
 		public
 		static
 		void
@@ -51,6 +44,74 @@ namespace Safe
 
 
 
+			Отменить_Все_Task_Удаления();
+
+			Создать_Task_Удаления
+			(
+				Текст,
+				Миллисекунды
+			);
+		}
+
+
+
+
+		private
+		static
+		Конкурентный_Пул<CancellationTokenSource>
+		токены_отмены =
+		null;
+
+
+
+
+		private
+		static
+		Конкурентный_Пул<CancellationTokenSource>
+		Токены_Отмены
+		{
+			get
+			{
+				if (токены_отмены == null)
+				{
+					токены_отмены =
+					new
+					Конкурентный_Пул<CancellationTokenSource>();
+				}
+
+
+
+
+				return
+				токены_отмены;
+			}
+		}
+
+
+
+
+		private
+		static
+		void
+		Создать_Task_Удаления
+		(
+			string Текст,
+			Int32 Миллисекунды
+		)
+		{
+			var
+			CancellationTokenSource =
+			new
+			CancellationTokenSource();
+
+
+
+
+			Токены_Отмены.Поместить(CancellationTokenSource);
+
+
+
+
 			Task.Run
 			(
 				new
@@ -63,10 +124,31 @@ namespace Safe
 					Удалить_Текст_Спустя_Время_Async
 					(
 						Текст,
-						Миллисекунды
+						Миллисекунды,
+						CancellationTokenSource.Token
 					)
 				)
 			);
+		}
+
+
+
+
+		private
+		static
+		void
+		Отменить_Все_Task_Удаления()
+		{
+			CancellationTokenSource
+			CancellationTokenSource;
+
+
+
+
+			while (Токены_Отмены.Получить(out CancellationTokenSource) == true)
+			{
+				CancellationTokenSource.Cancel();
+			}
 		}
 
 
@@ -79,7 +161,8 @@ namespace Safe
 		Удалить_Текст_Спустя_Время_Async
 		(
 			string Текст,
-			Int32 Миллисекунды
+			Int32 Миллисекунды,
+			CancellationToken CancellationToken
 		)
 		{
 			try
@@ -99,46 +182,32 @@ namespace Safe
 
 
 
-				await
-				Task.Delay(Миллисекунды);
-
-
-
-
-				var
-				Form_Главная =
-				Формы.Form_Главная.Найти();
-
-
-
-
-				if (Form_Главная != null)
+				try
 				{
-					if (Form_Главная.InvokeRequired)
-					{
-						Form_Главная.Invoke
-						(
-							new Action
-							(
-								()
-								=>
-								Удалить_Текст_Спустя_Время
-								(
-									Текст,
-									Миллисекунды
-								)
-							)
-						);
-					}
-					else
-					{
-						Удалить_Текст_Спустя_Время
-						(
-							Текст,
-							Миллисекунды
-						);
-					}
+					await
+					Task.Delay
+					(
+						millisecondsDelay:		Миллисекунды,
+						cancellationToken:		CancellationToken
+					);
 				}
+				catch (TaskCanceledException)
+				{
+					return;
+				}
+
+
+
+
+				if (CancellationToken.IsCancellationRequested == true)
+				{
+					return;
+				}
+
+
+
+
+				Удалить_Текст_Главным_Потоком(Текст);
 			}
 			catch (Exception Исключение)
 			{
@@ -149,17 +218,49 @@ namespace Safe
 
 
 
+		private
+		static
+		void
+		Удалить_Текст_Главным_Потоком(string Текст)
+		{
+			var
+			Form_Главная =
+			Формы.Form_Главная.Найти();
+
+
+
+
+			if (Form_Главная != null)
+			{
+				if (Form_Главная.InvokeRequired)
+				{
+					Form_Главная.Invoke
+					(
+						new Action
+						(
+							()
+							=>
+							Удалить_Текст(Текст)
+						)
+					);
+				}
+				else
+				{
+					Удалить_Текст(Текст);
+				}
+			}
+		}
+
+
+
+
 		/// <remarks>
-		/// Нужно вызвать основным потоком
+		/// Метод должен быть вызван главным потоком
 		/// </remarks>
 		private
 		static
 		void
-		Удалить_Текст_Спустя_Время
-		(
-			string Текст,
-			Int32 Миллисекунды
-		)
+		Удалить_Текст(string Текст)
 		{
 			// В Буфере Обмена уже нет текста
 
