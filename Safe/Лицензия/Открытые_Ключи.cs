@@ -40,7 +40,8 @@ namespace Safe
 
 
 				return
-				(RSAParameters)открытые_ключи;
+				(RSAParameters)
+				открытые_ключи;
 			}
 		}
 
@@ -54,7 +55,8 @@ namespace Safe
 		{
 			var
 			RSAParameters =
-			new RSAParameters();
+			new
+			RSAParameters();
 
 
 
