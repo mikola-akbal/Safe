@@ -178,16 +178,22 @@ Safe.Licensing
 
 
 
+			Сертификат.Подписать(RSA_Ключи);
+
+
+
+
 			byte[]
 			Сертификат_В_Виде_Массива_Байтов =
-			Сертификат.Подписать(RSA_Ключи);
+			Сертификат.В_Массив_Байтов();
 
 
 
 
 			var
 			SaveFileDialog =
-			new SaveFileDialog();
+			new
+			SaveFileDialog();
 
 
 

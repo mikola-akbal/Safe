@@ -12,7 +12,8 @@ Safe.Licensing
 		{
 			var
 			OpenFileDialog =
-			new OpenFileDialog();
+			new
+			OpenFileDialog();
 
 
 
