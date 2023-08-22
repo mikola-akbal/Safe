@@ -8,7 +8,11 @@
 	Настройки
 	{
 		/// <summary>
+<<<<<<<< HEAD:Safe.Licensing/Библиотеки/Утилиты/Настройки/Типы/Int16/Прочитать_Int16.cs
 		/// Синхронно читает настройку Int16, и возвращает её значение.
+========
+		/// Синхронно читает настройку Single, и возвращает её значение.
+>>>>>>>> Continue:Safe/Библиотеки/Утилиты/Настройки/Типы/Single/Прочитать_Single.cs
 		/// Если Настройка отсутствует, возвращает null.
 		/// </summary>
 		/// 
@@ -19,8 +23,13 @@
 		/// </param>
 		public
 		static
+<<<<<<<< HEAD:Safe.Licensing/Библиотеки/Утилиты/Настройки/Типы/Int16/Прочитать_Int16.cs
 		Int16?
 		Прочитать_Int16(string Относительный_Путь)
+========
+		Single?
+		Прочитать_Single(string Относительный_Путь)
+>>>>>>>> Continue:Safe/Библиотеки/Утилиты/Настройки/Типы/Single/Прочитать_Single.cs
 		{
 			if (string.IsNullOrWhiteSpace(Относительный_Путь))
 			{
@@ -58,11 +67,19 @@
 					)
 				)
 				{
+<<<<<<<< HEAD:Safe.Licensing/Библиотеки/Утилиты/Настройки/Типы/Int16/Прочитать_Int16.cs
 					if (Файловый_Поток.Length != sizeof(Int16))
 					{
 						throw
 						new
 						Exception($"Файловый_Поток.Length ({Файловый_Поток.Length}) != sizeof(Int16)");
+========
+					if (Файловый_Поток.Length != sizeof(Single))
+					{
+						throw
+						new
+						Exception($"Файловый_Поток.Length ({Файловый_Поток.Length}) != sizeof(Single) ({sizeof(Single)})");
+>>>>>>>> Continue:Safe/Библиотеки/Утилиты/Настройки/Типы/Single/Прочитать_Single.cs
 					}
 
 
@@ -71,7 +88,11 @@
 					byte[]
 					Байты_Значения =
 					new
+<<<<<<<< HEAD:Safe.Licensing/Библиотеки/Утилиты/Настройки/Типы/Int16/Прочитать_Int16.cs
 					byte[sizeof(Int16)];
+========
+					byte[sizeof(Single)];
+>>>>>>>> Continue:Safe/Библиотеки/Утилиты/Настройки/Типы/Single/Прочитать_Single.cs
 
 
 
@@ -105,7 +126,11 @@
 
 
 		/// <summary>
+<<<<<<<< HEAD:Safe.Licensing/Библиотеки/Утилиты/Настройки/Типы/Int16/Прочитать_Int16.cs
 		/// Асинхронно читает настройку Int16, и возвращает её значение.
+========
+		/// Асинхронно читает настройку Single, и возвращает её значение.
+>>>>>>>> Continue:Safe/Библиотеки/Утилиты/Настройки/Типы/Single/Прочитать_Single.cs
 		/// Если Настройка отсутствует, возвращает null.
 		/// </summary>
 		/// 
@@ -117,8 +142,13 @@
 		public
 		static
 		async
+<<<<<<<< HEAD:Safe.Licensing/Библиотеки/Утилиты/Настройки/Типы/Int16/Прочитать_Int16.cs
 		Task<Int16?>
 		Прочитать_Int16_Async(string Относительный_Путь)
+========
+		Task<Single?>
+		Прочитать_Single_Async(string Относительный_Путь)
+>>>>>>>> Continue:Safe/Библиотеки/Утилиты/Настройки/Типы/Single/Прочитать_Single.cs
 		{
 			if (string.IsNullOrWhiteSpace(Относительный_Путь))
 			{
@@ -156,11 +186,19 @@
 					)
 				)
 				{
+<<<<<<<< HEAD:Safe.Licensing/Библиотеки/Утилиты/Настройки/Типы/Int16/Прочитать_Int16.cs
 					if (Файловый_Поток.Length != sizeof(Int16))
 					{
 						throw
 						new
 						Exception($"Файловый_Поток.Length ({Файловый_Поток.Length}) != sizeof(Int16)");
+========
+					if (Файловый_Поток.Length != sizeof(Single))
+					{
+						throw
+						new
+						Exception($"Файловый_Поток.Length ({Файловый_Поток.Length}) != sizeof(Single) ({sizeof(Single)})");
+>>>>>>>> Continue:Safe/Библиотеки/Утилиты/Настройки/Типы/Single/Прочитать_Single.cs
 					}
 
 
@@ -168,7 +206,11 @@
 
 					byte[]
 					Байты_Значения =
+<<<<<<<< HEAD:Safe.Licensing/Библиотеки/Утилиты/Настройки/Типы/Int16/Прочитать_Int16.cs
 					new byte[sizeof(Int16)];
+========
+					new byte[sizeof(Single)];
+>>>>>>>> Continue:Safe/Библиотеки/Утилиты/Настройки/Типы/Single/Прочитать_Single.cs
 
 
 

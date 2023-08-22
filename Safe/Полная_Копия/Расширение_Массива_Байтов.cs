@@ -3,7 +3,7 @@
 	public
 	static
 	class
-	Расширение_ByteArray
+	Расширение_Массива_Байтов
 	{
 		/// <summary>
 		/// Создаёт и возвращает полную копию массива байтов
@@ -19,7 +19,7 @@
 			{
 				throw
 				new
-				ArgumentNullException("Массив_Байтов == null");
+				ArgumentNullException("Массив == null");
 			}
 
 
