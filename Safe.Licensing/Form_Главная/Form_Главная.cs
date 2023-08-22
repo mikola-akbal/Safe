@@ -1,4 +1,5 @@
-namespace Safe.Licensing
+namespace
+Safe.Licensing
 {
 	public
 	partial
