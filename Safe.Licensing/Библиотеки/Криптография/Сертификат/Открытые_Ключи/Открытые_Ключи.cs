@@ -1,4 +1,5 @@
-﻿namespace Криптография
+﻿namespace
+Криптография
 {
 	public
 	partial
@@ -24,7 +25,8 @@
 			byte[]
 			Exponent
 			{ get; set; } =
-			new byte[0];
+			new
+			byte[0];
 
 
 
@@ -40,7 +42,8 @@
 			byte[]
 			Modulus
 			{ get; set; } =
-			new byte[0];
+			new
+			byte[0];
 		}
 	}
 }

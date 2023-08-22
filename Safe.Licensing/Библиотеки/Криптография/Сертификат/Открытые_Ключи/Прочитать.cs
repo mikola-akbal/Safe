@@ -1,4 +1,5 @@
-﻿namespace Криптография
+﻿namespace
+Криптография
 {
 	public
 	partial
@@ -25,7 +26,7 @@
 			{
 				byte[]
 				Exponent =
-				Утилиты.Сериализация.Массив_Байтов.Прочитать
+				Утилиты.Сериализация.Массив_Байтов_Не_Равный_Null.Прочитать
 				(
 					Массив_Байтов,
 					ref Смещение
@@ -36,7 +37,7 @@
 
 				byte[]
 				Modulus =
-				Утилиты.Сериализация.Массив_Байтов.Прочитать
+				Утилиты.Сериализация.Массив_Байтов_Не_Равный_Null.Прочитать
 				(
 					Массив_Байтов,
 					ref Смещение
@@ -45,25 +46,9 @@
 
 
 
-				if (Exponent == null)
-				{
-					throw
-					new
-					Exception("Exponent == null");
-				}
-
-				if (Modulus == null)
-				{
-					throw
-					new
-					Exception("Modulus == null");
-				}
-
-
-
-
 				return
-				new Открытые_Ключи_()
+				new
+				Открытые_Ключи_()
 				{
 					Exponent = Exponent,
 					Modulus = Modulus

@@ -1,4 +1,5 @@
-﻿namespace Криптография
+﻿namespace
+Криптография
 {
 	public
 	partial
@@ -24,7 +25,8 @@
 			byte[]
 			Тело
 			{ get; set; } =
-			new byte[0];
+			new
+			byte[0];
 		}
 	}
 }
