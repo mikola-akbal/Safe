@@ -7,7 +7,7 @@
 	Настройки
 	{
 		/// <summary>
-		/// Синхронно читает настройку Float, и возвращает её значение.
+		/// Синхронно читает настройку Single, и возвращает её значение.
 		/// Если Настройка отсутствует, возвращает null.
 		/// </summary>
 		/// 
@@ -18,8 +18,8 @@
 		/// </param>
 		public
 		static
-		float?
-		Прочитать_Float(string Относительный_Путь)
+		Single?
+		Прочитать_Single(string Относительный_Путь)
 		{
 			if (string.IsNullOrWhiteSpace(Относительный_Путь))
 			{
@@ -57,11 +57,11 @@
 					)
 				)
 				{
-					if (Файловый_Поток.Length != sizeof(float))
+					if (Файловый_Поток.Length != sizeof(Single))
 					{
 						throw
 						new
-						Exception($"Файловый_Поток.Length ({Файловый_Поток.Length}) != sizeof(float)");
+						Exception($"Файловый_Поток.Length ({Файловый_Поток.Length}) != sizeof(Single) ({sizeof(Single)})");
 					}
 
 
@@ -69,7 +69,8 @@
 
 					byte[]
 					Байты_Значения =
-					new byte[sizeof(float)];
+					new
+					byte[sizeof(Single)];
 
 
 
@@ -103,7 +104,7 @@
 
 
 		/// <summary>
-		/// Асинхронно читает настройку Float, и возвращает её значение.
+		/// Асинхронно читает настройку Single, и возвращает её значение.
 		/// Если Настройка отсутствует, возвращает null.
 		/// </summary>
 		/// 
@@ -115,8 +116,8 @@
 		public
 		static
 		async
-		Task<float?>
-		Прочитать_Float_Async(string Относительный_Путь)
+		Task<Single?>
+		Прочитать_Single_Async(string Относительный_Путь)
 		{
 			if (string.IsNullOrWhiteSpace(Относительный_Путь))
 			{
@@ -154,11 +155,11 @@
 					)
 				)
 				{
-					if (Файловый_Поток.Length != sizeof(float))
+					if (Файловый_Поток.Length != sizeof(Single))
 					{
 						throw
 						new
-						Exception($"Файловый_Поток.Length ({Файловый_Поток.Length}) != sizeof(float)");
+						Exception($"Файловый_Поток.Length ({Файловый_Поток.Length}) != sizeof(Single) ({sizeof(Single)})");
 					}
 
 
@@ -166,7 +167,7 @@
 
 					byte[]
 					Байты_Значения =
-					new byte[sizeof(float)];
+					new byte[sizeof(Single)];
 
 
 
