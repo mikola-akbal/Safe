@@ -12,6 +12,8 @@ cd "C:\Users\Mikola\Desktop\Projects\Safe\Safe\bin\Release\net7.0-windows"
 
 signtool.exe sign /fd sha256 /t http://timestamp.digicert.com /sha1 64d13774017119755f227b61b2d6aa657a51da99 "Safe.exe"
 
+signtool.exe sign /fd sha256 /t http://timestamp.digicert.com /sha1 64d13774017119755f227b61b2d6aa657a51da99 "Safe.dll"
+
 
 
 
