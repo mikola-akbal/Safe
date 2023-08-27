@@ -19,7 +19,7 @@
 				/// <summary>
 				/// Выбирает TreeNode - или последний явно выбранный или первый в списке
 				/// </summary>
-				public
+				private
 				void
 				Выбрать_TreeNode()
 				{
