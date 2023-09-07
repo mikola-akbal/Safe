@@ -90,11 +90,11 @@ Safe.Формы
 
 					int
 					Button_Загрузить_С_Диска_Слева =
-					Button_Удалить.Left - Button_Загрузить_С_Диска.Width - 3;
+					Button_Удалить.Left - Button_Загрузить_В_Safe.Width - 3;
 
-					if (Button_Загрузить_С_Диска.Left != Button_Загрузить_С_Диска_Слева)
+					if (Button_Загрузить_В_Safe.Left != Button_Загрузить_С_Диска_Слева)
 					{
-						Button_Загрузить_С_Диска.Left = Button_Загрузить_С_Диска_Слева;
+						Button_Загрузить_В_Safe.Left = Button_Загрузить_С_Диска_Слева;
 					}
 
 
@@ -102,7 +102,7 @@ Safe.Формы
 
 					int
 					TextBox_Имя_Файла_Ширина =
-					Button_Загрузить_С_Диска.Left - TextBox_Имя_Файла.Left - 4;
+					Button_Загрузить_В_Safe.Left - TextBox_Имя_Файла.Left - 4;
 
 					if (TextBox_Имя_Файла.Width != TextBox_Имя_Файла_Ширина)
 					{

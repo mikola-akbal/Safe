@@ -116,7 +116,7 @@ Safe.Формы
 				/// </summary>
 				private
 				Button
-				Button_Загрузить_С_Диска;
+				Button_Загрузить_В_Safe;
 
 
 

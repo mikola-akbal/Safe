@@ -50,7 +50,7 @@ Safe.Формы
 
 					TextBox_Имя_Файла = new TextBox();
 
-					Button_Загрузить_С_Диска = new Button();
+					Button_Загрузить_В_Safe = new Button();
 
 					Button_Удалить = new Button();
 
@@ -269,24 +269,24 @@ Safe.Формы
 
 
 
-					Button_Загрузить_С_Диска.Text = String.Empty;
+					Button_Загрузить_В_Safe.Text = String.Empty;
 
-					Button_Загрузить_С_Диска.Size =
+					Button_Загрузить_В_Safe.Size =
 					new Size
 					(
 						width:		26,
 						height:		26
 					);
 
-					Button_Загрузить_С_Диска.Top = Button_Сохранить_На_Диск.Top;
+					Button_Загрузить_В_Safe.Top = Button_Сохранить_На_Диск.Top;
 
-					Button_Загрузить_С_Диска.UseVisualStyleBackColor = true;
+					Button_Загрузить_В_Safe.UseVisualStyleBackColor = true;
 
-					Button_Загрузить_С_Диска.Image = Properties.Resources.Загрузить_С_Диска_16;
+					Button_Загрузить_В_Safe.Image = Properties.Resources.Загрузить_В_Safe_16;
 
-					Button_Загрузить_С_Диска.Click += Button_Загрузить_С_Диска_Click;
+					Button_Загрузить_В_Safe.Click += Button_Загрузить_С_Диска_Click;
 
-					Button_Загрузить_С_Диска.TabIndex = TabIndex++;
+					Button_Загрузить_В_Safe.TabIndex = TabIndex++;
 
 
 
@@ -405,7 +405,7 @@ Safe.Формы
 
 					Controls.Add(TextBox_Имя_Файла);
 
-					Controls.Add(Button_Загрузить_С_Диска);
+					Controls.Add(Button_Загрузить_В_Safe);
 
 					Controls.Add(Button_Удалить);
 
