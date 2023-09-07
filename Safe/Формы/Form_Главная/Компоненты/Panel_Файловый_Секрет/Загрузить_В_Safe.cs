@@ -24,7 +24,7 @@ Safe.Формы
 			{
 				private
 				void
-				Загрузить_С_Диска()
+				Загрузить_В_Safe()
 				{
 					var
 					OpenFileDialog =
@@ -33,7 +33,7 @@ Safe.Формы
 
 
 
-					OpenFileDialog.Title = "Загрузить с диска";
+					OpenFileDialog.Title = "Загрузить в Safe";
 
 
 
