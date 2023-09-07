@@ -36,6 +36,8 @@ Safe.Формы
 
 					Label_Имя = new Label();
 
+					Button_Имя_Копировать = new Button();
+
 					TextBox_Имя = new TextBox();
 
 					Button_Имя_Выбор = new Button();
@@ -111,11 +113,38 @@ Safe.Формы
 
 
 
+					Button_Имя_Копировать.Text = String.Empty;
+
+					Button_Имя_Копировать.Location =
+					new Point
+					(
+						x:		4,
+						y:		Label_Имя.Bottom - 4
+					);
+
+					Button_Имя_Копировать.Size =
+					new Size
+					(
+						width:		26,
+						height:		26
+					);
+
+					Button_Имя_Копировать.UseVisualStyleBackColor = true;
+
+					Button_Имя_Копировать.Image = Properties.Resources.Копировать_16;
+
+					Button_Имя_Копировать.Click += Button_Имя_Копировать_Click;
+
+					Button_Имя_Копировать.TabIndex = TabIndex++;
+
+
+
+
 					TextBox_Имя.Location =
 					new Point
 					(
-						x:		5,
-						y:		Label_Имя.Bottom - 3
+						x:		Button_Имя_Копировать.Right + 4,
+						y:		Button_Имя_Копировать.Top + 1
 					);
 
 					TextBox_Имя.Height = 24;
@@ -174,7 +203,7 @@ Safe.Формы
 					Button_Сохранить_На_Диск.Location =
 					new Point
 					(
-						x:		4,
+						x:		Button_Имя_Копировать.Left,
 						y:		Label_Имя_Файла.Bottom - 4
 					);
 
@@ -337,6 +366,8 @@ Safe.Формы
 
 
 					Controls.Add(Label_Имя);
+
+					Controls.Add(Button_Имя_Копировать);
 
 					Controls.Add(TextBox_Имя);
 

@@ -42,6 +42,16 @@ Safe.Формы
 
 
 				/// <summary>
+				/// Button "Имя->Копировать"
+				/// </summary>
+				private
+				Button
+				Button_Имя_Копировать;
+
+
+
+
+				/// <summary>
 				/// TextBox с именем Файлового Секрета
 				/// </summary>
 				private
