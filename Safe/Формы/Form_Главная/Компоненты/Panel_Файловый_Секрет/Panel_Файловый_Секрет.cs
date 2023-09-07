@@ -62,6 +62,16 @@ Safe.Формы
 
 
 				/// <summary>
+				/// Button "Имя->Вставить"
+				/// </summary>
+				private
+				Button
+				Button_Имя_Вставить;
+
+
+
+
+				/// <summary>
 				/// Button "Имя->Выбор"
 				/// </summary>
 				private
