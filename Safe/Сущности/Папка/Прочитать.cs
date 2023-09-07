@@ -3,7 +3,8 @@
 
 
 
-namespace Safe.Сущности
+namespace
+Safe.Сущности
 {
 	public
 	partial

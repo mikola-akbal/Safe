@@ -5,7 +5,8 @@ using Утилиты;
 
 
 
-namespace Safe
+namespace
+Safe
 {
 	public
 	static

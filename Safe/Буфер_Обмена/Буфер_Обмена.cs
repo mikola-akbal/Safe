@@ -1,4 +1,5 @@
-﻿namespace Safe
+﻿namespace
+Safe
 {
 	/// <summary>
 	/// Буфер Обмена

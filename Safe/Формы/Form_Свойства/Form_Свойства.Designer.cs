@@ -1,4 +1,5 @@
-﻿namespace Safe.Формы
+﻿namespace
+Safe.Формы
 {
 	partial class Form_Свойства
 	{

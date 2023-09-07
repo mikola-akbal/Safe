@@ -4,7 +4,8 @@ using Формы;
 
 
 
-namespace Safe
+namespace
+Safe
 {
 	public
 	static
