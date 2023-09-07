@@ -162,7 +162,7 @@ Safe.Формы
 
 					Button_Имя_Выбор.Text = String.Empty;
 
-					Button_Имя_Выбор.Top = TextBox_Имя.Top - 1;
+					Button_Имя_Выбор.Top = Button_Имя_Копировать.Top;
 
 					Button_Имя_Выбор.Size =
 					new Size

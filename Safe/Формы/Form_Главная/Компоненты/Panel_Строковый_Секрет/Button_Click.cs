@@ -34,6 +34,31 @@ Safe.Формы
 
 				private
 				void
+				Button_Имя_Вставить_Click(object sender, EventArgs e)
+				{
+					Form_Напоминание.Напоминание(this);
+
+
+
+
+					if (Clipboard.ContainsText())
+					{
+						string
+						Текст =
+						Clipboard.GetText(format: TextDataFormat.UnicodeText);
+
+
+
+
+						TextBox_Имя.Text = Текст;
+					}
+				}
+
+
+
+
+				private
+				void
 				Button_Имя_Выбор_Click(object sender, EventArgs e)
 				{
 					Form_Напоминание.Напоминание(this);
