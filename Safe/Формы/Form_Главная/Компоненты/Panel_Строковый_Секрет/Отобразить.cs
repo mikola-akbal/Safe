@@ -38,58 +38,6 @@ Safe.Формы
 
 
 
-					bool
-					Строковый_Секрет_Соответствует_Фильтру =
-					Строковый_Секрет.Соответствует_Фильтру(Form_Главная.Фильтр);
-
-
-
-
-					if (Строковый_Секрет_Соответствует_Фильтру == false)
-					{
-						// Panel_Строковый_Секрет ещё не добавлена в форму
-						// Этот вызов Отобразить() производится конструктором
-
-						if (Parent == null)
-						{
-							return;
-						}
-
-
-
-
-						if ((Parent is SplitterPanel) == false)
-						{
-							throw
-							new
-							Exception($"Родителем Panel_Строковый_Секрет должна быть SplitterPanel. Тип = {Parent.GetType().FullName}.");
-						}
-
-
-
-
-						var
-						SplitterPanel =
-						Parent as SplitterPanel;
-
-
-
-
-						SplitterPanel.SuspendLayout();
-
-						SplitterPanel.Controls.Clear();
-
-						SplitterPanel.ResumeLayout();
-
-
-
-
-						return;
-					}
-
-
-
-
 					Отображение = true;
 
 					SuspendLayout();
@@ -163,14 +111,16 @@ Safe.Формы
 						{
 							var
 							Контекстное_Меню =
-							new ContextMenuStrip();
+							new
+							ContextMenuStrip();
 
 
 
 
 							var
 							Пункт_Меню_Удалить_Генерирование_Пароля =
-							new ToolStripMenuItem();
+							new
+							ToolStripMenuItem();
 
 							Пункт_Меню_Удалить_Генерирование_Пароля.Text = $"Удалить генерирование пароля";
 

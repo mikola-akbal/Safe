@@ -38,58 +38,6 @@ Safe.Формы
 
 
 
-					bool
-					Папка_Соответствует_Фильтру =
-					Папка.Соответствует_Фильтру(Form_Главная.Фильтр);
-
-
-
-
-					if (Папка_Соответствует_Фильтру == false)
-					{
-						// Panel_Папка ещё не добавлена в форму
-						// Этот вызов Отобразить() производится конструктором
-
-						if (Parent == null)
-						{
-							return;
-						}
-
-
-
-
-						if ((Parent is SplitterPanel) == false)
-						{
-							throw
-							new
-							Exception($"Родителем Panel_Папка должна быть SplitterPanel. Тип = {Parent.GetType().FullName}.");
-						}
-
-
-
-
-						var
-						SplitterPanel =
-						Parent as SplitterPanel;
-
-
-
-
-						SplitterPanel.SuspendLayout();
-
-						SplitterPanel.Controls.Clear();
-
-						SplitterPanel.ResumeLayout();
-
-
-
-
-						return;
-					}
-
-
-
-
 					Отображение = true;
 
 					SuspendLayout();

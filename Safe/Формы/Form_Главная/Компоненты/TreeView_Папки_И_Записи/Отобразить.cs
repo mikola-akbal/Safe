@@ -191,6 +191,30 @@ Safe.Формы
 
 
 					ResumeLayout();
+
+
+
+
+					// События потери или изменения выбора в TreeView нет, поэтому здесь
+
+					if (Nodes.Count == 0)
+					{
+						var
+						Form_Главная =
+						Формы.Form_Главная.Найти();
+
+
+
+
+						if (Form_Главная != null)
+						{
+							Form_Главная.SplitContainer_Главный.Panel2.SuspendLayout();
+
+							Form_Главная.SplitContainer_Главный.Panel2.Controls.Clear();
+
+							Form_Главная.SplitContainer_Главный.Panel2.ResumeLayout();
+						}
+					}
 				}
 			}
 		}

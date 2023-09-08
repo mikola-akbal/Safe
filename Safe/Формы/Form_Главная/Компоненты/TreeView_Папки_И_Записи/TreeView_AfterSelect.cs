@@ -77,7 +77,8 @@ Safe.Формы
 						{
 							var
 							Panel_Папка =
-							new Panel_Папка
+							new
+							Panel_Папка
 							(
 								Id_Папки:		Выбранный_TreeNode_Папки.Id_Папки,
 								Размер:			Form_Главная.SplitContainer_Главный.Panel2.ClientSize
@@ -121,7 +122,8 @@ Safe.Формы
 						{
 							var
 							Panel_Запись =
-							new Panel_Запись
+							new
+							Panel_Запись
 							(
 								Id_Записи:		Выбранный_TreeNode_Записи.Id_Записи,
 								Размер:			Form_Главная.SplitContainer_Главный.Panel2.ClientSize
