@@ -1,4 +1,5 @@
-﻿namespace Safe
+﻿namespace
+Safe
 {
 	public
 	static
@@ -29,6 +30,11 @@
 
 
 			Clipboard.SetText(Текст);
+
+
+
+
+			Отменить_Все_Task_Удаления();
 		}
 	}
 }

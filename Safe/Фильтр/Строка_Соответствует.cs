@@ -3,7 +3,8 @@
 
 
 
-namespace Safe
+namespace
+Safe
 {
 	/// <summary>
 	/// Фильтр

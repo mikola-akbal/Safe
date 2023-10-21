@@ -3,7 +3,8 @@
 
 
 
-namespace Safe.Формы
+namespace
+Safe.Формы
 {
 	public
 	partial
@@ -23,7 +24,7 @@ namespace Safe.Формы
 			{
 				private
 				void
-				Загрузить_С_Диска()
+				Загрузить_В_Safe()
 				{
 					var
 					OpenFileDialog =
@@ -32,7 +33,7 @@ namespace Safe.Формы
 
 
 
-					OpenFileDialog.Title = "Загрузить с диска";
+					OpenFileDialog.Title = "Загрузить в Safe";
 
 
 

@@ -1,4 +1,5 @@
-﻿namespace Safe.Формы
+﻿namespace
+Safe.Формы
 {
 	/// <summary>
 	/// Кнопки в Form "Сообщение"

@@ -3,7 +3,8 @@
 
 
 
-namespace Safe.Формы
+namespace
+Safe.Формы
 {
 	public
 	partial
@@ -49,7 +50,8 @@ namespace Safe.Формы
 
 					var
 					Строковый_Секрет =
-					new Строковый_Секрет();
+					new
+					Строковый_Секрет();
 
 
 
@@ -69,7 +71,8 @@ namespace Safe.Формы
 
 					var
 					TreeNode_Строкового_Секрета =
-					new TreeNode_Строковый_Секрет(Строковый_Секрет.Id);
+					new
+					TreeNode_Строковый_Секрет(Строковый_Секрет.Id);
 
 
 

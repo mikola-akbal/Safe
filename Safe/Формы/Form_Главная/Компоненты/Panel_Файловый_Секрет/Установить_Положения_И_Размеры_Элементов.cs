@@ -1,4 +1,5 @@
-﻿namespace Safe.Формы
+﻿namespace
+Safe.Формы
 {
 	public
 	partial
@@ -52,8 +53,20 @@
 
 
 					int
+					Button_Имя_Вставить_Слева =
+					Button_Имя_Выбор.Left - Button_Имя_Вставить.Width - 3;
+
+					if (Button_Имя_Вставить.Left != Button_Имя_Вставить_Слева)
+					{
+						Button_Имя_Вставить.Left = Button_Имя_Вставить_Слева;
+					}
+
+
+
+
+					int
 					TextBox_Имя_Ширина =
-					Button_Имя_Выбор.Left - TextBox_Имя.Left - 4;
+					Button_Имя_Вставить.Left - TextBox_Имя.Left - 4;
 
 					if (TextBox_Имя.Width != TextBox_Имя_Ширина)
 					{
@@ -77,11 +90,11 @@
 
 					int
 					Button_Загрузить_С_Диска_Слева =
-					Button_Удалить.Left - Button_Загрузить_С_Диска.Width - 3;
+					Button_Удалить.Left - Button_Загрузить_В_Safe.Width - 3;
 
-					if (Button_Загрузить_С_Диска.Left != Button_Загрузить_С_Диска_Слева)
+					if (Button_Загрузить_В_Safe.Left != Button_Загрузить_С_Диска_Слева)
 					{
-						Button_Загрузить_С_Диска.Left = Button_Загрузить_С_Диска_Слева;
+						Button_Загрузить_В_Safe.Left = Button_Загрузить_С_Диска_Слева;
 					}
 
 
@@ -89,7 +102,7 @@
 
 					int
 					TextBox_Имя_Файла_Ширина =
-					Button_Загрузить_С_Диска.Left - TextBox_Имя_Файла.Left - 4;
+					Button_Загрузить_В_Safe.Left - TextBox_Имя_Файла.Left - 4;
 
 					if (TextBox_Имя_Файла.Width != TextBox_Имя_Файла_Ширина)
 					{

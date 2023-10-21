@@ -1,4 +1,5 @@
-﻿namespace Safe.Формы
+﻿namespace
+Safe.Формы
 {
 	public
 	partial
@@ -37,62 +38,7 @@
 
 
 
-					bool
-					Файловый_Секрет_Соответствует_Фильтру =
-					Файловый_Секрет.Соответствует_Фильтру(Form_Главная.Фильтр);
-
-
-
-
-					if (Файловый_Секрет_Соответствует_Фильтру == false)
-					{
-						// Panel_Файловый_Секрет ещё не добавлена в форму
-						// Этот вызов Отобразить() производится конструктором
-
-						if (Parent == null)
-						{
-							return;
-						}
-
-
-
-
-						if ((Parent is SplitterPanel) == false)
-						{
-							throw
-							new
-							Exception($"Родителем Panel_Файловый_Секрет должна быть SplitterPanel. Тип = {Parent.GetType().FullName}.");
-						}
-
-
-
-
-						var
-						SplitterPanel =
-						Parent as SplitterPanel;
-
-
-
-
-						SplitterPanel.SuspendLayout();
-
-						SplitterPanel.Controls.Clear();
-
-						SplitterPanel.ResumeLayout();
-
-
-
-
-						return;
-					}
-
-
-
-
 					Отображение = true;
-
-
-
 
 					SuspendLayout();
 
@@ -139,9 +85,6 @@
 
 					ResumeLayout();
 
-
-
-
 					Отображение = false;
 				}
 
@@ -153,7 +96,8 @@
 				/// </summary>
 				private
 				bool
-				Отображение = false;
+				Отображение =
+				false;
 			}
 		}
 	}

@@ -1,4 +1,5 @@
-﻿namespace Safe.Компоненты
+﻿namespace
+Safe.Компоненты
 {
 	public
 	class

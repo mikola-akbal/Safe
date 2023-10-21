@@ -1,4 +1,5 @@
-﻿namespace Safe.Сущности
+﻿namespace
+Safe.Сущности
 {
 	/// <summary>
 	/// Генерирование Пароля

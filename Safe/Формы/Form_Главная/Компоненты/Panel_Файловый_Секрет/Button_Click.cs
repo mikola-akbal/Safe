@@ -1,4 +1,5 @@
-﻿namespace Safe.Формы
+﻿namespace
+Safe.Формы
 {
 	public
 	partial
@@ -16,6 +17,46 @@
 			class
 			Panel_Файловый_Секрет
 			{
+				private
+				void
+				Button_Имя_Копировать_Click(object sender, EventArgs e)
+				{
+					Form_Напоминание.Напоминание(this);
+
+
+
+
+					Буфер_Обмена.Поместить_Текст(TextBox_Имя.Text);
+				}
+
+
+
+
+				private
+				void
+				Button_Имя_Вставить_Click(object sender, EventArgs e)
+				{
+					Form_Напоминание.Напоминание(this);
+
+
+
+
+					if (Clipboard.ContainsText())
+					{
+						string
+						Текст =
+						Clipboard.GetText(format: TextDataFormat.UnicodeText);
+
+
+
+
+						TextBox_Имя.Text = Текст;
+					}
+				}
+
+
+
+
 				private
 				void
 				Button_Имя_Выбор_Click(object sender, EventArgs e)
@@ -55,7 +96,7 @@
 
 
 
-					Загрузить_С_Диска();
+					Загрузить_В_Safe();
 				}
 
 

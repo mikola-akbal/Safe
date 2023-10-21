@@ -1,4 +1,5 @@
-﻿namespace Safe.Формы
+﻿namespace
+Safe.Формы
 {
 	public
 	partial
@@ -41,6 +42,16 @@
 
 
 				/// <summary>
+				/// Button "Имя->Копировать"
+				/// </summary>
+				private
+				Button
+				Button_Имя_Копировать;
+
+
+
+
+				/// <summary>
 				/// TextBox с именем Строкового Секрета
 				/// </summary>
 				private
@@ -51,7 +62,17 @@
 
 
 				/// <summary>
-				/// Button "Имя.Выбор"
+				/// Button "Имя->Вставить"
+				/// </summary>
+				private
+				Button
+				Button_Имя_Вставить;
+
+
+
+
+				/// <summary>
+				/// Button "Имя->Выбор"
 				/// </summary>
 				private
 				Button

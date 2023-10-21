@@ -83,9 +83,9 @@ namespace Safe.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Загрузить_С_Диска_16 {
+        internal static System.Drawing.Bitmap Загрузить_В_Safe_16 {
             get {
-                object obj = ResourceManager.GetObject("Загрузить_С_Диска_16", resourceCulture);
+                object obj = ResourceManager.GetObject("Загрузить_В_Safe_16", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

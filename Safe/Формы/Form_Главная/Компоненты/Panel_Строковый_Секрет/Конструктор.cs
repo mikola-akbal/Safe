@@ -1,4 +1,5 @@
-﻿namespace Safe.Формы
+﻿namespace
+Safe.Формы
 {
 	public
 	partial
@@ -30,7 +31,11 @@
 
 					Label_Имя = new Label();
 
+					Button_Имя_Копировать = new Button();
+
 					TextBox_Имя = new TextBox();
+
+					Button_Имя_Вставить = new Button();
 
 					Button_Имя_Выбор = new Button();
 
@@ -105,11 +110,38 @@
 
 
 
+					Button_Имя_Копировать.Text = String.Empty;
+
+					Button_Имя_Копировать.Location =
+					new Point
+					(
+						x:		4,
+						y:		Label_Имя.Bottom - 4
+					);
+
+					Button_Имя_Копировать.Size =
+					new Size
+					(
+						width:		26,
+						height:		26
+					);
+
+					Button_Имя_Копировать.UseVisualStyleBackColor = true;
+
+					Button_Имя_Копировать.Image = Properties.Resources.Копировать_16;
+
+					Button_Имя_Копировать.Click += Button_Имя_Копировать_Click;
+
+					Button_Имя_Копировать.TabIndex = TabIndex++;
+
+
+
+
 					TextBox_Имя.Location =
 					new Point
 					(
-						x:		5,
-						y:		Label_Имя.Bottom - 3
+						x:		Button_Имя_Копировать.Right + 4,
+						y:		Button_Имя_Копировать.Top + 1
 					);
 
 					TextBox_Имя.Height = 24;
@@ -125,9 +157,31 @@
 
 
 
+					Button_Имя_Вставить.Text = String.Empty;
+
+					Button_Имя_Вставить.Top = Button_Имя_Копировать.Top;
+
+					Button_Имя_Вставить.Size =
+					new Size
+					(
+						width:		26,
+						height:		26
+					);
+
+					Button_Имя_Вставить.UseVisualStyleBackColor = true;
+
+					Button_Имя_Вставить.Image = Properties.Resources.Вставить_16;
+
+					Button_Имя_Вставить.Click += Button_Имя_Вставить_Click;
+
+					Button_Имя_Вставить.TabIndex = TabIndex++;
+
+
+
+
 					Button_Имя_Выбор.Text = String.Empty;
 
-					Button_Имя_Выбор.Top = TextBox_Имя.Top - 1;
+					Button_Имя_Выбор.Top = Button_Имя_Копировать.Top;
 
 					Button_Имя_Выбор.Size =
 					new Size
@@ -168,7 +222,7 @@
 					Button_Значение_Копировать.Location =
 					new Point
 					(
-						x:		4,
+						x:		Button_Имя_Копировать.Left,
 						y:		Label_Значение.Bottom - 4
 					);
 
@@ -344,7 +398,11 @@
 
 					Controls.Add(Label_Имя);
 
+					Controls.Add(Button_Имя_Копировать);
+
 					Controls.Add(TextBox_Имя);
+
+					Controls.Add(Button_Имя_Вставить);
 
 					Controls.Add(Button_Имя_Выбор);
 

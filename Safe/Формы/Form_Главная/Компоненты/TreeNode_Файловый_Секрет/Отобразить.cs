@@ -1,4 +1,5 @@
-﻿namespace Safe.Формы
+﻿namespace
+Safe.Формы
 {
 	public
 	partial
@@ -32,16 +33,6 @@
 						throw
 						new
 						Exception($"Файловый_Секрет == null - так быть не должно. Id_Файлового_Секрета = {Id_Файлового_Секрета}.");
-					}
-
-
-
-
-					if (Файловый_Секрет.Соответствует_Фильтру(Form_Главная.Фильтр) == false)
-					{
-						Remove();
-
-						return;
 					}
 
 

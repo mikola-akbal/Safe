@@ -3,7 +3,8 @@
 
 
 
-namespace Safe.Формы
+namespace
+Safe.Формы
 {
 	public
 	partial
@@ -35,7 +36,11 @@ namespace Safe.Формы
 
 					Label_Имя = new Label();
 
+					Button_Имя_Копировать = new Button();
+
 					TextBox_Имя = new TextBox();
+
+					Button_Имя_Вставить = new Button();
 
 					Button_Имя_Выбор = new Button();
 
@@ -45,7 +50,7 @@ namespace Safe.Формы
 
 					TextBox_Имя_Файла = new TextBox();
 
-					Button_Загрузить_С_Диска = new Button();
+					Button_Загрузить_В_Safe = new Button();
 
 					Button_Удалить = new Button();
 
@@ -110,11 +115,38 @@ namespace Safe.Формы
 
 
 
+					Button_Имя_Копировать.Text = String.Empty;
+
+					Button_Имя_Копировать.Location =
+					new Point
+					(
+						x:		4,
+						y:		Label_Имя.Bottom - 4
+					);
+
+					Button_Имя_Копировать.Size =
+					new Size
+					(
+						width:		26,
+						height:		26
+					);
+
+					Button_Имя_Копировать.UseVisualStyleBackColor = true;
+
+					Button_Имя_Копировать.Image = Properties.Resources.Копировать_16;
+
+					Button_Имя_Копировать.Click += Button_Имя_Копировать_Click;
+
+					Button_Имя_Копировать.TabIndex = TabIndex++;
+
+
+
+
 					TextBox_Имя.Location =
 					new Point
 					(
-						x:		5,
-						y:		Label_Имя.Bottom - 3
+						x:		Button_Имя_Копировать.Right + 4,
+						y:		Button_Имя_Копировать.Top + 1
 					);
 
 					TextBox_Имя.Height = 24;
@@ -130,9 +162,31 @@ namespace Safe.Формы
 
 
 
+					Button_Имя_Вставить.Text = String.Empty;
+
+					Button_Имя_Вставить.Top = Button_Имя_Копировать.Top;
+
+					Button_Имя_Вставить.Size =
+					new Size
+					(
+						width:		26,
+						height:		26
+					);
+
+					Button_Имя_Вставить.UseVisualStyleBackColor = true;
+
+					Button_Имя_Вставить.Image = Properties.Resources.Вставить_16;
+
+					Button_Имя_Вставить.Click += Button_Имя_Вставить_Click;
+
+					Button_Имя_Вставить.TabIndex = TabIndex++;
+
+
+
+
 					Button_Имя_Выбор.Text = String.Empty;
 
-					Button_Имя_Выбор.Top = TextBox_Имя.Top - 1;
+					Button_Имя_Выбор.Top = Button_Имя_Копировать.Top;
 
 					Button_Имя_Выбор.Size =
 					new Size
@@ -173,7 +227,7 @@ namespace Safe.Формы
 					Button_Сохранить_На_Диск.Location =
 					new Point
 					(
-						x:		4,
+						x:		Button_Имя_Копировать.Left,
 						y:		Label_Имя_Файла.Bottom - 4
 					);
 
@@ -215,24 +269,24 @@ namespace Safe.Формы
 
 
 
-					Button_Загрузить_С_Диска.Text = String.Empty;
+					Button_Загрузить_В_Safe.Text = String.Empty;
 
-					Button_Загрузить_С_Диска.Size =
+					Button_Загрузить_В_Safe.Size =
 					new Size
 					(
 						width:		26,
 						height:		26
 					);
 
-					Button_Загрузить_С_Диска.Top = Button_Сохранить_На_Диск.Top;
+					Button_Загрузить_В_Safe.Top = Button_Сохранить_На_Диск.Top;
 
-					Button_Загрузить_С_Диска.UseVisualStyleBackColor = true;
+					Button_Загрузить_В_Safe.UseVisualStyleBackColor = true;
 
-					Button_Загрузить_С_Диска.Image = Properties.Resources.Загрузить_С_Диска_16;
+					Button_Загрузить_В_Safe.Image = Properties.Resources.Загрузить_В_Safe_16;
 
-					Button_Загрузить_С_Диска.Click += Button_Загрузить_С_Диска_Click;
+					Button_Загрузить_В_Safe.Click += Button_Загрузить_С_Диска_Click;
 
-					Button_Загрузить_С_Диска.TabIndex = TabIndex++;
+					Button_Загрузить_В_Safe.TabIndex = TabIndex++;
 
 
 
@@ -337,7 +391,11 @@ namespace Safe.Формы
 
 					Controls.Add(Label_Имя);
 
+					Controls.Add(Button_Имя_Копировать);
+
 					Controls.Add(TextBox_Имя);
+
+					Controls.Add(Button_Имя_Вставить);
 
 					Controls.Add(Button_Имя_Выбор);
 
@@ -347,7 +405,7 @@ namespace Safe.Формы
 
 					Controls.Add(TextBox_Имя_Файла);
 
-					Controls.Add(Button_Загрузить_С_Диска);
+					Controls.Add(Button_Загрузить_В_Safe);
 
 					Controls.Add(Button_Удалить);
 

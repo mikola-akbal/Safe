@@ -1,4 +1,5 @@
-﻿namespace Safe.Формы
+﻿namespace
+Safe.Формы
 {
 	public
 	partial
@@ -52,8 +53,20 @@
 
 
 					int
+					Button_Имя_Вставить_Слева =
+					Button_Имя_Выбор.Left - Button_Имя_Вставить.Width - 3;
+
+					if (Button_Имя_Вставить.Left != Button_Имя_Вставить_Слева)
+					{
+						Button_Имя_Вставить.Left = Button_Имя_Вставить_Слева;
+					}
+
+
+
+
+					int
 					TextBox_Имя_Ширина =
-					Button_Имя_Выбор.Left - TextBox_Имя.Left - 4;
+					Button_Имя_Вставить.Left - TextBox_Имя.Left - 4;
 
 					if (TextBox_Имя.Width != TextBox_Имя_Ширина)
 					{

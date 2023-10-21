@@ -4,7 +4,8 @@ using System.Text;
 
 
 
-namespace Safe.Формы
+namespace
+Safe.Формы
 {
 	public
 	partial
