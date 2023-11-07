@@ -22,20 +22,8 @@ Safe.Формы
 				Установить_Положения_И_Размеры_Элементов()
 				{
 					int
-					Button_Имя_Вставить_Слева =
-					Width - Button_Имя_Вставить.Width - 4;
-
-					if (Button_Имя_Вставить.Left != Button_Имя_Вставить_Слева)
-					{
-						Button_Имя_Вставить.Left = Button_Имя_Вставить_Слева;
-					}
-
-
-
-
-					int
 					TextBox_Имя_Ширина =
-					Button_Имя_Вставить.Left - TextBox_Имя.Left - 4;
+					Width - TextBox_Имя.Left - 5;
 
 					if (TextBox_Имя.Width != TextBox_Имя_Ширина)
 					{

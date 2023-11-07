@@ -35,8 +35,6 @@ Safe.Формы
 
 					TextBox_Имя = new TextBox();
 
-					Button_Имя_Вставить = new Button();
-
 					Label_Комментарий = new Label();
 
 					TextBox_Комментарий = new TextBox();
@@ -132,28 +130,6 @@ Safe.Формы
 
 
 
-					Button_Имя_Вставить.Text = String.Empty;
-
-					Button_Имя_Вставить.Top = Button_Имя_Копировать.Top;
-
-					Button_Имя_Вставить.Size =
-					new Size
-					(
-						width:		26,
-						height:		26
-					);
-
-					Button_Имя_Вставить.UseVisualStyleBackColor = true;
-
-					Button_Имя_Вставить.Image = Properties.Resources.Вставить_16;
-
-					Button_Имя_Вставить.Click += Button_Имя_Вставить_Click;
-
-					Button_Имя_Вставить.TabIndex = TabIndex++;
-
-
-
-
 					Label_Комментарий.Text = "Комментарий Папки:";
 
 					Label_Комментарий.Location =
@@ -202,8 +178,6 @@ Safe.Формы
 					Controls.Add(Button_Имя_Копировать);
 
 					Controls.Add(TextBox_Имя);
-
-					Controls.Add(Button_Имя_Вставить);
 
 					Controls.Add(Label_Комментарий);
 
