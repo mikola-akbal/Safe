@@ -153,8 +153,6 @@ Safe.Формы
 
 					TextBox_Имя.TextChanged += TextBox_Имя_TextChanged;
 
-					TextBox_Имя.KeyPress += TextBox_Имя_KeyPress;
-
 					TextBox_Имя.TabIndex = TabIndex++;
 
 
@@ -238,8 +236,6 @@ Safe.Формы
 					TextBox_Имя_Файла.TextAlign = HorizontalAlignment.Center;
 
 					TextBox_Имя_Файла.TextChanged += TextBox_Имя_Файла_TextChanged;
-
-					TextBox_Имя_Файла.KeyPress += TextBox_Имя_Файла_KeyPress;
 
 					TextBox_Имя_Файла.TabIndex = TabIndex++;
 
@@ -353,8 +349,6 @@ Safe.Формы
 					TextBox_Комментарий.ScrollBars = ScrollBars.Both;
 
 					TextBox_Комментарий.TextChanged += TextBox_Комментарий_TextChanged;
-
-					TextBox_Комментарий.KeyPress += TextBox_Комментарий_KeyPress;
 
 					TextBox_Комментарий.TabIndex = TabIndex++;
 

@@ -92,7 +92,6 @@ Safe.Формы
 			ShowInTaskbar = false;
 			StartPosition = FormStartPosition.CenterParent;
 			Text = "Свойства";
-			FormClosing += Form_Свойства_FormClosing;
 			((System.ComponentModel.ISupportInitialize)DataGridView_Свойства).EndInit();
 			ResumeLayout(false);
 		}

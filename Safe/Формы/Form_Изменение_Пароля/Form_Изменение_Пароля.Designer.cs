@@ -139,7 +139,6 @@ Safe.Формы
 			ShowInTaskbar = false;
 			StartPosition = FormStartPosition.CenterParent;
 			Text = "Изменение пароля";
-			FormClosing += Form_Изменение_Пароля_FormClosing;
 			ResumeLayout(false);
 			PerformLayout();
 		}

@@ -53,8 +53,6 @@ Safe.Формы
 
 					KeyUp += TreeView_KeyUp;
 
-					BeforeSelect += TreeView_BeforeSelect;
-
 					TabIndex = 0;
 
 

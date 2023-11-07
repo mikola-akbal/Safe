@@ -21,11 +21,6 @@ Safe.Формы
 				void
 				Button_Имя_Копировать_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание(this);
-
-
-
-
 					Буфер_Обмена.Поместить_Текст(TextBox_Имя.Text);
 				}
 			}

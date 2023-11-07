@@ -17,10 +17,6 @@
     <Content Include="Ресурсы\Иконка_Приложения.ico" />
   </ItemGroup>
 
-  <ItemGroup>
-    <PackageReference Include="System.Management" Version="7.0.2" />
-  </ItemGroup>
-
 
   <ItemGroup>
     <Compile Update="Properties\Resources.Designer.cs">
@@ -32,9 +28,6 @@
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
       <AutoGen>True</AutoGen>
       <DependentUpon>Settings.settings</DependentUpon>
-    </Compile>
-    <Compile Update="Формы\Form_Выбор_Папки\Form_FormClosing.cs">
-      <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Выбор_Папки\SplitContainer_Panel_SizeChanged.cs">
       <SubType>Form</SubType>
@@ -48,25 +41,7 @@
     <Compile Update="Формы\Form_Выбор_Папки\Конструктор.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Формы\Form_Выбор_Папки\TreeView_BeforeSelect.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Выбор_Папки\TextBox_KeyPress.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Генерирование_Пароля\Form_FormClosing.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Генерирование_Пароля\CheckBox_Click.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Главная\TextBox_KeyPress.cs">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\Button_Click.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\TextBox_KeyPress.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\Установить_Положения_И_Размеры_Элементов.cs">
@@ -75,28 +50,16 @@
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Папка\Button_Click.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Папка\TextBox_KeyPress.cs">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Папка\Установить_Положения_И_Размеры_Элементов.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Строковый_Секрет\PictureBox_Click.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Строковый_Секрет\TextBox_KeyPress.cs">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Строковый_Секрет\Установить_Положения_И_Размеры_Элементов.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\TextBox_KeyPress.cs">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\Установить_Положения_И_Размеры_Элементов.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Главная\Компоненты\TabControl_Секреты\TabControl_Selecting.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\TabPage_Строковые_Секреты\Отобразить.cs">
@@ -109,66 +72,6 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\TreeNode_Папка\Создать_Копию_Папки.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Главная\Компоненты\TreeView_Папки_И_Записи\TreeView_BeforeSelect.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Главная\Компоненты\TreeView_Строковые_Секреты\TreeView_BeforeSelect.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Главная\Компоненты\TreeView_Файловые_Секреты\TreeView_BeforeSelect.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Изменение_Пароля\Form_FormClosing.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Лицензия\Button_Click.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Лицензия\Mailto.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Лицензия\Form_FormClosed.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Лицензия\Восстановить_Индекс_Выбранной_Закладки.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Лицензия\Сохранить_Индекс_Выбранной_Закладки.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Лицензия\Условия.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Лицензия\Отобразить.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Напоминание\Button_Click.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Напоминание\Определить_StartPosition.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Напоминание\Показ.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Напоминание\Количество_Элементов.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Напоминание\Form_FormClosing.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Напоминание\Обратный_Отсчёт.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Напоминание\Появление.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Напоминание\Напоминание.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Формы\Form_Свойства\Form_FormClosing.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Список_Вхождений\Обработчик_Выбора.cs">

@@ -93,7 +93,6 @@ Safe.Формы
 			CheckBox_Большие_Латинские.TabIndex = 5;
 			CheckBox_Большие_Латинские.Text = "A...Z";
 			CheckBox_Большие_Латинские.UseVisualStyleBackColor = true;
-			CheckBox_Большие_Латинские.Click += CheckBox_Большие_Латинские_Click;
 			// 
 			// GroupBox_Алфавит
 			// 
@@ -121,7 +120,6 @@ Safe.Формы
 			CheckBox_Обратный_Слэш.TabIndex = 13;
 			CheckBox_Обратный_Слэш.Text = "\\";
 			CheckBox_Обратный_Слэш.UseVisualStyleBackColor = true;
-			CheckBox_Обратный_Слэш.Click += CheckBox_Обратный_Слэш_Click;
 			// 
 			// CheckBox_Одинарная_Кавычка
 			// 
@@ -132,7 +130,6 @@ Safe.Формы
 			CheckBox_Одинарная_Кавычка.TabIndex = 12;
 			CheckBox_Одинарная_Кавычка.Text = "'";
 			CheckBox_Одинарная_Кавычка.UseVisualStyleBackColor = true;
-			CheckBox_Одинарная_Кавычка.Click += CheckBox_Одинарная_Кавычка_Click;
 			// 
 			// CheckBox_Двойная_Кавычка
 			// 
@@ -143,7 +140,6 @@ Safe.Формы
 			CheckBox_Двойная_Кавычка.TabIndex = 11;
 			CheckBox_Двойная_Кавычка.Text = "\"";
 			CheckBox_Двойная_Кавычка.UseVisualStyleBackColor = true;
-			CheckBox_Двойная_Кавычка.Click += CheckBox_Двойная_Кавычка_Click;
 			// 
 			// CheckBox_Числа
 			// 
@@ -154,7 +150,6 @@ Safe.Формы
 			CheckBox_Числа.TabIndex = 9;
 			CheckBox_Числа.Text = "0...9";
 			CheckBox_Числа.UseVisualStyleBackColor = true;
-			CheckBox_Числа.Click += CheckBox_Числа_Click;
 			// 
 			// CheckBox_Специальные
 			// 
@@ -165,7 +160,6 @@ Safe.Формы
 			CheckBox_Специальные.TabIndex = 8;
 			CheckBox_Специальные.Text = "!@#$...&&*()+";
 			CheckBox_Специальные.UseVisualStyleBackColor = true;
-			CheckBox_Специальные.Click += CheckBox_Специальные_Click;
 			// 
 			// CheckBox_Маленькие_Латинские
 			// 
@@ -176,7 +170,6 @@ Safe.Формы
 			CheckBox_Маленькие_Латинские.TabIndex = 7;
 			CheckBox_Маленькие_Латинские.Text = "a...z";
 			CheckBox_Маленькие_Латинские.UseVisualStyleBackColor = true;
-			CheckBox_Маленькие_Латинские.Click += CheckBox_Маленькие_Латинские_Click;
 			// 
 			// CheckBox_Подчёркивание
 			// 
@@ -187,7 +180,6 @@ Safe.Формы
 			CheckBox_Подчёркивание.TabIndex = 6;
 			CheckBox_Подчёркивание.Text = "_";
 			CheckBox_Подчёркивание.UseVisualStyleBackColor = true;
-			CheckBox_Подчёркивание.Click += CheckBox_Подчёркивание_Click;
 			// 
 			// Form_Генерирование_Пароля
 			// 
@@ -208,7 +200,6 @@ Safe.Формы
 			ShowInTaskbar = false;
 			StartPosition = FormStartPosition.CenterParent;
 			Text = "Генерирование пароля";
-			FormClosing += Form_Генерирование_Пароля_FormClosing;
 			GroupBox_Алфавит.ResumeLayout(false);
 			GroupBox_Алфавит.PerformLayout();
 			ResumeLayout(false);

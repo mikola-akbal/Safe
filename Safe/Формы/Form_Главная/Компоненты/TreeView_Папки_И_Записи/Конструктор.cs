@@ -29,8 +29,6 @@ Safe.Формы
 					NodeMouseClick += TreeView_NodeMouseClick;
 
 					KeyUp += TreeView_KeyUp;
-
-					BeforeSelect += TreeView_BeforeSelect;
 				}
 			}
 		}

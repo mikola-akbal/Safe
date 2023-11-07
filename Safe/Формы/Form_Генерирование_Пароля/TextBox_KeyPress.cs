@@ -14,11 +14,6 @@ Safe.Формы
 			KeyPressEventArgs KeyPressEventArgs
 		)
 		{
-			Form_Напоминание.Напоминание(this);
-
-
-
-
 			// Разрешаем ввод цифр
 			if (KeyPressEventArgs.KeyChar >= '0' &&
 				KeyPressEventArgs.KeyChar <= '9')

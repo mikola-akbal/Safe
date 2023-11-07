@@ -10,11 +10,6 @@ Safe.Формы
 		void
 		Button_Очистить_Фильтр_Click(object sender, EventArgs e)
 		{
-			Form_Напоминание.Напоминание(this);
-
-
-
-
 			TextBox_Фильтр.Text =
 			String.Empty;
 		}

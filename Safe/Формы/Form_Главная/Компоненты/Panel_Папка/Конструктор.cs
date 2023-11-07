@@ -123,8 +123,6 @@ Safe.Формы
 
 					TextBox_Имя.TextChanged += TextBox_Имя_TextChanged;
 
-					TextBox_Имя.KeyPress += TextBox_Имя_KeyPress;
-
 					TextBox_Имя.TabIndex = TabIndex++;
 
 
@@ -160,8 +158,6 @@ Safe.Формы
 					TextBox_Комментарий.ScrollBars = ScrollBars.Both;
 
 					TextBox_Комментарий.TextChanged += TextBox_Комментарий_TextChanged;
-
-					TextBox_Комментарий.KeyPress += TextBox_Комментарий_KeyPress;
 
 					TextBox_Комментарий.TabIndex = TabIndex++;
 

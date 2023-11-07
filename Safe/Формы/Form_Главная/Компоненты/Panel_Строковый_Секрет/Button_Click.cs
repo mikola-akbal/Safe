@@ -21,11 +21,6 @@ Safe.Формы
 				void
 				Button_Имя_Копировать_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание(this);
-
-
-
-
 					Буфер_Обмена.Поместить_Текст(TextBox_Имя.Text);
 				}
 
@@ -36,11 +31,6 @@ Safe.Формы
 				void
 				Button_Имя_Выбор_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание(this);
-
-
-
-
 					Имя_Выбор();
 				}
 
@@ -51,11 +41,6 @@ Safe.Формы
 				void
 				Button_Значение_Копировать_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание(this);
-
-
-
-
 					if (TextBox_Значение.PasswordChar == Char_Скрытый_Символ)
 					{
 						Буфер_Обмена.Поместить_Текст_На_Время
@@ -77,11 +62,6 @@ Safe.Формы
 				void
 				Button_Значение_Выбор_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание(this);
-
-
-
-
 					Значение_Выбор();
 				}
 
@@ -92,14 +72,10 @@ Safe.Формы
 				void
 				Button_Генерирование_Пароля_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание(this);
-
-
-
-
 					var
 					Form_Генерирование_Пароля =
-					new Form_Генерирование_Пароля(Id_Строкового_Секрета);
+					new
+					Form_Генерирование_Пароля(Id_Строкового_Секрета);
 
 
 
@@ -114,11 +90,6 @@ Safe.Формы
 				void
 				Button_Значение_Вставить_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание(this);
-
-
-
-
 					if (Clipboard.ContainsText())
 					{
 						string
