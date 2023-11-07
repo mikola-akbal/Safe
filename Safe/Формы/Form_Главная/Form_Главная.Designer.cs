@@ -54,8 +54,6 @@ Safe.Формы
 			ToolStripMenuItem_Пароль = new ToolStripMenuItem();
 			ToolStripMenuItem_Изменить_Пароль = new ToolStripMenuItem();
 			ToolStripMenuItem_Справка = new ToolStripMenuItem();
-			ToolStripMenuItem_Лицензия = new ToolStripMenuItem();
-			toolStripMenuItem4 = new ToolStripSeparator();
 			ToolStripMenuItem_О_Программе = new ToolStripMenuItem();
 			((System.ComponentModel.ISupportInitialize)SplitContainer_Главный).BeginInit();
 			SplitContainer_Главный.Panel1.SuspendLayout();
@@ -134,7 +132,6 @@ Safe.Формы
 			TextBox_Фильтр.TabIndex = 0;
 			TextBox_Фильтр.TextAlign = HorizontalAlignment.Center;
 			TextBox_Фильтр.TextChanged += TextBox_Фильтр_TextChanged;
-			TextBox_Фильтр.KeyPress += TextBox_Фильтр_KeyPress;
 			// 
 			// Button_Очистить_Фильтр
 			// 
@@ -162,13 +159,13 @@ Safe.Формы
 			// 
 			ContextMenuStrip_Папки_И_Записи.Items.AddRange(new ToolStripItem[] { ToolStripMenuItem_Добавить_Корневую_Папку_2, ToolStripMenuItem_Добавить_Корневую_Запись_2 });
 			ContextMenuStrip_Папки_И_Записи.Name = "ContextMenuStrip_Папки_И_Записи";
-			ContextMenuStrip_Папки_И_Записи.Size = new Size(227, 48);
+			ContextMenuStrip_Папки_И_Записи.Size = new Size(228, 48);
 			// 
 			// ToolStripMenuItem_Добавить_Корневую_Папку_2
 			// 
 			ToolStripMenuItem_Добавить_Корневую_Папку_2.Image = Properties.Resources.Папка_16;
 			ToolStripMenuItem_Добавить_Корневую_Папку_2.Name = "ToolStripMenuItem_Добавить_Корневую_Папку_2";
-			ToolStripMenuItem_Добавить_Корневую_Папку_2.Size = new Size(226, 22);
+			ToolStripMenuItem_Добавить_Корневую_Папку_2.Size = new Size(227, 22);
 			ToolStripMenuItem_Добавить_Корневую_Папку_2.Text = "Добавить Корневую Папку";
 			ToolStripMenuItem_Добавить_Корневую_Папку_2.Click += ToolStripMenuItem_Добавить_Корневую_Папку_2_Click;
 			// 
@@ -176,7 +173,7 @@ Safe.Формы
 			// 
 			ToolStripMenuItem_Добавить_Корневую_Запись_2.Image = Properties.Resources.Запись_16;
 			ToolStripMenuItem_Добавить_Корневую_Запись_2.Name = "ToolStripMenuItem_Добавить_Корневую_Запись_2";
-			ToolStripMenuItem_Добавить_Корневую_Запись_2.Size = new Size(226, 22);
+			ToolStripMenuItem_Добавить_Корневую_Запись_2.Size = new Size(227, 22);
 			ToolStripMenuItem_Добавить_Корневую_Запись_2.Text = "Добавить Корневую Запись";
 			ToolStripMenuItem_Добавить_Корневую_Запись_2.Click += ToolStripMenuItem_Добавить_Корневую_Запись_2_Click;
 			// 
@@ -240,7 +237,7 @@ Safe.Формы
 			// 
 			ToolStripMenuItem_Добавить_Корневую_Папку.Image = Properties.Resources.Папка_16;
 			ToolStripMenuItem_Добавить_Корневую_Папку.Name = "ToolStripMenuItem_Добавить_Корневую_Папку";
-			ToolStripMenuItem_Добавить_Корневую_Папку.Size = new Size(226, 22);
+			ToolStripMenuItem_Добавить_Корневую_Папку.Size = new Size(227, 22);
 			ToolStripMenuItem_Добавить_Корневую_Папку.Text = "Добавить Корневую Папку";
 			ToolStripMenuItem_Добавить_Корневую_Папку.Click += ToolStripMenuItem_Добавить_Корневую_Папку_Click;
 			// 
@@ -248,20 +245,20 @@ Safe.Формы
 			// 
 			ToolStripMenuItem_Добавить_Корневую_Запись.Image = Properties.Resources.Запись_16;
 			ToolStripMenuItem_Добавить_Корневую_Запись.Name = "ToolStripMenuItem_Добавить_Корневую_Запись";
-			ToolStripMenuItem_Добавить_Корневую_Запись.Size = new Size(226, 22);
+			ToolStripMenuItem_Добавить_Корневую_Запись.Size = new Size(227, 22);
 			ToolStripMenuItem_Добавить_Корневую_Запись.Text = "Добавить Корневую Запись";
 			ToolStripMenuItem_Добавить_Корневую_Запись.Click += ToolStripMenuItem_Добавить_Корневую_Запись_Click;
 			// 
 			// toolStripMenuItem2
 			// 
 			toolStripMenuItem2.Name = "toolStripMenuItem2";
-			toolStripMenuItem2.Size = new Size(223, 6);
+			toolStripMenuItem2.Size = new Size(224, 6);
 			// 
 			// ToolStripMenuItem_Свойства
 			// 
 			ToolStripMenuItem_Свойства.Image = Properties.Resources.Свойства_16;
 			ToolStripMenuItem_Свойства.Name = "ToolStripMenuItem_Свойства";
-			ToolStripMenuItem_Свойства.Size = new Size(226, 22);
+			ToolStripMenuItem_Свойства.Size = new Size(227, 22);
 			ToolStripMenuItem_Свойства.Text = "Свойства";
 			ToolStripMenuItem_Свойства.Click += ToolStripMenuItem_Свойства_Click;
 			// 
@@ -281,23 +278,10 @@ Safe.Формы
 			// 
 			// ToolStripMenuItem_Справка
 			// 
-			ToolStripMenuItem_Справка.DropDownItems.AddRange(new ToolStripItem[] { ToolStripMenuItem_Лицензия, toolStripMenuItem4, ToolStripMenuItem_О_Программе });
+			ToolStripMenuItem_Справка.DropDownItems.AddRange(new ToolStripItem[] { ToolStripMenuItem_О_Программе });
 			ToolStripMenuItem_Справка.Name = "ToolStripMenuItem_Справка";
 			ToolStripMenuItem_Справка.Size = new Size(65, 20);
 			ToolStripMenuItem_Справка.Text = "Справка";
-			// 
-			// ToolStripMenuItem_Лицензия
-			// 
-			ToolStripMenuItem_Лицензия.Image = Properties.Resources.Лицензия_16;
-			ToolStripMenuItem_Лицензия.Name = "ToolStripMenuItem_Лицензия";
-			ToolStripMenuItem_Лицензия.Size = new Size(180, 22);
-			ToolStripMenuItem_Лицензия.Text = "Лицензия";
-			ToolStripMenuItem_Лицензия.Click += ToolStripMenuItem_Лицензия_Click;
-			// 
-			// toolStripMenuItem4
-			// 
-			toolStripMenuItem4.Name = "toolStripMenuItem4";
-			toolStripMenuItem4.Size = new Size(177, 6);
 			// 
 			// ToolStripMenuItem_О_Программе
 			// 
@@ -368,7 +352,5 @@ Safe.Формы
 		private ToolStripMenuItem ToolStripMenuItem_Изменить_Пароль;
 		private ToolStripMenuItem ToolStripMenuItem_Отменить_Изменения;
 		private ToolStripSeparator toolStripMenuItem3;
-		private ToolStripMenuItem ToolStripMenuItem_Лицензия;
-		private ToolStripSeparator toolStripMenuItem4;
 	}
 }

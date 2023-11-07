@@ -21,37 +21,7 @@ Safe.Формы
 				void
 				Button_Имя_Копировать_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание(this);
-
-
-
-
 					Буфер_Обмена.Поместить_Текст(TextBox_Имя.Text);
-				}
-
-
-
-
-				private
-				void
-				Button_Имя_Вставить_Click(object sender, EventArgs e)
-				{
-					Form_Напоминание.Напоминание(this);
-
-
-
-
-					if (Clipboard.ContainsText())
-					{
-						string
-						Текст =
-						Clipboard.GetText(format: TextDataFormat.UnicodeText);
-
-
-
-
-						TextBox_Имя.Text = Текст;
-					}
 				}
 
 
@@ -61,11 +31,6 @@ Safe.Формы
 				void
 				Button_Имя_Выбор_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание(this);
-
-
-
-
 					Имя_Выбор();
 				}
 
@@ -76,11 +41,6 @@ Safe.Формы
 				void
 				Button_Сохранить_На_Диск_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание(this);
-
-
-
-
 					Сохранить_На_Диск();
 				}
 
@@ -91,11 +51,6 @@ Safe.Формы
 				void
 				Button_Загрузить_С_Диска_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание(this);
-
-
-
-
 					Загрузить_В_Safe();
 				}
 
@@ -106,11 +61,6 @@ Safe.Формы
 				void
 				Button_Удалить_Click(object sender, EventArgs e)
 				{
-					Form_Напоминание.Напоминание(this);
-
-
-
-
 					Удалить_Файл();
 				}
 			}

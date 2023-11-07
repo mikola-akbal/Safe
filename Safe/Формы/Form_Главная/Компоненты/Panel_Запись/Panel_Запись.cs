@@ -62,16 +62,6 @@ Safe.Формы
 
 
 				/// <summary>
-				/// Button "Имя->Вставить"
-				/// </summary>
-				private
-				Button
-				Button_Имя_Вставить;
-
-
-
-
-				/// <summary>
 				/// Label "Комментарий записи"
 				/// </summary>
 				private

@@ -35,8 +35,6 @@ Safe.Формы
 
 					TextBox_Имя = new TextBox();
 
-					Button_Имя_Вставить = new Button();
-
 					Button_Имя_Выбор = new Button();
 
 					Label_Значение = new Label();
@@ -150,31 +148,7 @@ Safe.Формы
 
 					TextBox_Имя.TextChanged += TextBox_Имя_TextChanged;
 
-					TextBox_Имя.KeyPress += TextBox_Имя_KeyPress;
-
 					TextBox_Имя.TabIndex = TabIndex++;
-
-
-
-
-					Button_Имя_Вставить.Text = String.Empty;
-
-					Button_Имя_Вставить.Top = Button_Имя_Копировать.Top;
-
-					Button_Имя_Вставить.Size =
-					new Size
-					(
-						width:		26,
-						height:		26
-					);
-
-					Button_Имя_Вставить.UseVisualStyleBackColor = true;
-
-					Button_Имя_Вставить.Image = Properties.Resources.Вставить_16;
-
-					Button_Имя_Вставить.Click += Button_Имя_Вставить_Click;
-
-					Button_Имя_Вставить.TabIndex = TabIndex++;
 
 
 
@@ -184,7 +158,8 @@ Safe.Формы
 					Button_Имя_Выбор.Top = Button_Имя_Копировать.Top;
 
 					Button_Имя_Выбор.Size =
-					new Size
+					new
+					Size
 					(
 						width:		26,
 						height:		26
@@ -280,8 +255,6 @@ Safe.Формы
 					TextBox_Значение.ScrollBars = ScrollBars.Both;
 
 					TextBox_Значение.TextChanged += TextBox_Значение_TextChanged;
-
-					TextBox_Значение.KeyPress += TextBox_Значение_KeyPress;
 
 					TextBox_Значение.TabIndex = TabIndex++;
 
@@ -384,8 +357,6 @@ Safe.Формы
 
 					TextBox_Комментарий.TextChanged += TextBox_Комментарий_TextChanged;
 
-					TextBox_Комментарий.KeyPress += TextBox_Комментарий_KeyPress;
-
 					TextBox_Комментарий.TabIndex = TabIndex++;
 
 
@@ -401,8 +372,6 @@ Safe.Формы
 					Controls.Add(Button_Имя_Копировать);
 
 					Controls.Add(TextBox_Имя);
-
-					Controls.Add(Button_Имя_Вставить);
 
 					Controls.Add(Button_Имя_Выбор);
 

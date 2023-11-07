@@ -123,7 +123,6 @@ Safe.Формы
 			TextBox_Фильтр.TabIndex = 0;
 			TextBox_Фильтр.TextAlign = HorizontalAlignment.Center;
 			TextBox_Фильтр.TextChanged += TextBox_Фильтр_TextChanged;
-			TextBox_Фильтр.KeyPress += TextBox_Фильтр_KeyPress;
 			// 
 			// Button_Очистить_Фильтр
 			// 
@@ -145,7 +144,6 @@ Safe.Формы
 			TreeView_Папки.Size = new Size(364, 306);
 			TreeView_Папки.Sorted = true;
 			TreeView_Папки.TabIndex = 0;
-			TreeView_Папки.BeforeSelect += TreeView_Папки_BeforeSelect;
 			// 
 			// Button_Отмена
 			// 
@@ -180,7 +178,6 @@ Safe.Формы
 			Name = "Form_Выбор_Папки";
 			StartPosition = FormStartPosition.CenterParent;
 			Text = "Выберите Папку";
-			FormClosing += Form_Выбор_Папки_FormClosing;
 			Load += Form_Выбор_Папки_Load;
 			SplitContainer_Главный.Panel1.ResumeLayout(false);
 			SplitContainer_Главный.Panel2.ResumeLayout(false);

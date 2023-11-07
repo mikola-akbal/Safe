@@ -41,8 +41,6 @@ Safe.Формы
 
 					SelectedIndexChanged += TabControl_SelectedIndexChanged;
 
-					Selecting += TabControl_Selecting;
-
 
 
 
