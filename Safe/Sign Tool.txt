@@ -1,6 +1,6 @@
 ﻿# В Visual Studio открыть пункт меню "Вид->Терминал". Откроется PowerShell для разработчиков.
 
-cd "C:\Users\Mikola\Desktop\Projects\Safe\Safe\bin\Release\net7.0-windows"
+cd "D:\Projects\Safe\Safe\bin\Release\net7.0-windows"
 
 
 
