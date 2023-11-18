@@ -10,7 +10,7 @@ Safe.Формы
 		void
 		Button_Изменить_Click(object sender, EventArgs e)
 		{
-			if (TextBox_Текущий_Пароль.Text != Safe.Пароль.Изменяемый)
+			if (TextBox_Текущий_Пароль.Text != Safe.Workset.Пароль.Изменяемый)
 			{
 				Form_Сообщение.Показать_Диалог
 				(
@@ -50,7 +50,7 @@ Safe.Формы
 
 
 
-			if (TextBox_Новый_Пароль.Text == Safe.Пароль.Изменяемый)
+			if (TextBox_Новый_Пароль.Text == Safe.Workset.Пароль.Изменяемый)
 			{
 				Form_Сообщение.Показать_Диалог
 				(
@@ -70,7 +70,7 @@ Safe.Формы
 
 
 
-			Safe.Пароль.Изменяемый =
+			Safe.Workset.Пароль.Изменяемый =
 			TextBox_Новый_Пароль.Text.Полная_Копия();
 
 
