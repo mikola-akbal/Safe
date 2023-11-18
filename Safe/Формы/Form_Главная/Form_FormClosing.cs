@@ -10,8 +10,8 @@ Safe.Формы
 		void
 		Form_FormClosing(object sender, FormClosingEventArgs FormClosingEventArgs)
 		{
-			if (Safe.Workset.Данные.Изменены == false &&
-				Safe.Workset.Пароль.Изменён  == false)
+			if (Workset.Данные.Изменены == false &&
+				Workset.Пароль.Изменён  == false)
 			{
 				Единственный_Экземпляр = null;
 
@@ -50,8 +50,8 @@ Safe.Формы
 			{
 				Файл.Сохранить
 				(
-					Данные:		Safe.Workset.Данные.Изменяемые,
-					Пароль:		Safe.Workset.Пароль.Изменяемый
+					Данные:		Workset.Данные.Изменяемые,
+					Пароль:		Workset.Пароль.Изменяемый
 				);
 			}
 
