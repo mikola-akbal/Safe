@@ -84,5 +84,94 @@ Safe
 				SystemColors.Window;
 			}
 		}
+
+
+
+
+		/// <summary>
+		/// Цвета TextBox
+		/// </summary>
+		public
+		static
+		class
+		TextBox
+		{
+			/// <summary>
+			/// Цвета изменённого TextBox
+			/// </summary>
+			public
+			static
+			class
+			Изменённый
+			{
+				/// <summary>
+				/// Цвет текста изменённого TextBox
+				/// </summary>
+				public
+				static
+				readonly
+				Color
+				Текст =
+				SystemColors.WindowText;
+
+
+
+
+				/// <summary>
+				/// Цвет фона изменённого TextBox
+				/// </summary>
+				public
+				static
+				readonly
+				Color
+				Фон =
+				Color.FromArgb
+				(
+					red:	255,
+					green:	210,
+					blue:	210
+				);
+			}
+
+
+
+
+			/// <summary>
+			/// Цвета неизменённого TextBox
+			/// </summary>
+			public
+			static
+			class
+			Неизменённый
+			{
+				/// <summary>
+				/// Цвет текста неизменённого TextBox
+				/// </summary>
+				public
+				static
+				readonly
+				Color
+				Текст =
+				SystemColors.WindowText;
+
+
+
+
+				/// <summary>
+				/// Цвет фона неизменённого TextBox
+				/// </summary>
+				public
+				static
+				readonly
+				Color
+				Фон =
+				Color.FromArgb
+				(
+					red:	221,
+					green:	255,
+					blue:	221
+				);
+			}
+		}
 	}
 }
