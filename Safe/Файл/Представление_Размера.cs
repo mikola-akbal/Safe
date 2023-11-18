@@ -14,7 +14,7 @@ Safe
 	{
 		/// <summary>
 		/// Возвращает строковое представление размера файла
-		/// с использованием двоичных префиксов кратности B, KiB, MiB, GiB, и т.д.
+		/// с использованием двоичных префиксов кратности B, KB, MB, GB, и т.д.
 		/// </summary>
 		public
 		static
@@ -48,80 +48,80 @@ Safe
 
 
 			double
-			Размер_KiB =
+			Размер_KB =
 			Размер_Double / 1024;
 
 
 
 
-			if (Размер_KiB < 1024)
+			if (Размер_KB < 1024)
 			{
 				return
-				$"{Округлить_До_3_Значащих_Цифр(Размер_KiB).ToString(CultureInfo.InvariantCulture)} KiB";
+				$"{Округлить_До_3_Значащих_Цифр(Размер_KB).ToString(CultureInfo.InvariantCulture)} KB";
 			}
 
 
 
 
 			double
-			Размер_MiB =
-			Размер_KiB / 1024;
+			Размер_MB =
+			Размер_KB / 1024;
 
 
 
 
-			if (Размер_MiB < 1024)
+			if (Размер_MB < 1024)
 			{
 				return
-				$"{Округлить_До_3_Значащих_Цифр(Размер_MiB).ToString(CultureInfo.InvariantCulture)} MiB";
+				$"{Округлить_До_3_Значащих_Цифр(Размер_MB).ToString(CultureInfo.InvariantCulture)} MB";
 			}
 
 
 
 
 			double
-			Размер_GiB =
-			Размер_MiB / 1024;
+			Размер_GB =
+			Размер_MB / 1024;
 
 
 
 
-			if (Размер_GiB < 1024)
+			if (Размер_GB < 1024)
 			{
 				return
-				$"{Округлить_До_3_Значащих_Цифр(Размер_GiB).ToString(CultureInfo.InvariantCulture)} GiB";
+				$"{Округлить_До_3_Значащих_Цифр(Размер_GB).ToString(CultureInfo.InvariantCulture)} GB";
 			}
 
 
 
 
 			double
-			Размер_TiB =
-			Размер_GiB / 1024;
+			Размер_TB =
+			Размер_GB / 1024;
 
 
 
 
-			if (Размер_TiB < 1024)
+			if (Размер_TB < 1024)
 			{
 				return
-				$"{Округлить_До_3_Значащих_Цифр(Размер_TiB).ToString(CultureInfo.InvariantCulture)} TiB";
+				$"{Округлить_До_3_Значащих_Цифр(Размер_TB).ToString(CultureInfo.InvariantCulture)} TB";
 			}
 
 
 
 
 			double
-			Размер_PiB =
-			Размер_TiB / 1024;
+			Размер_PB =
+			Размер_TB / 1024;
 
 
 
 
-			if (Размер_PiB < 1024)
+			if (Размер_PB < 1024)
 			{
 				return
-				$"{Округлить_До_3_Значащих_Цифр(Размер_PiB).ToString(CultureInfo.InvariantCulture)} PiB";
+				$"{Округлить_До_3_Значащих_Цифр(Размер_PB).ToString(CultureInfo.InvariantCulture)} PB";
 			}
 
 
