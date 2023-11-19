@@ -54,7 +54,7 @@ Safe.Формы
 
 					Label_Тело_Файла = new Label();
 
-					TextBox_Длина = new TextBox();
+					Label_Длина = new Label();
 
 					Label_Комментарий = new Label();
 
@@ -304,7 +304,7 @@ Safe.Формы
 					Point
 					(
 						x:		TextBox_Имя_Файла.Left,
-						y:		TextBox_Имя_Файла.Bottom + 8
+						y:		TextBox_Имя_Файла.Bottom + 5
 					);
 
 					Label_Тело_Файла.AutoSize = false;
@@ -318,21 +318,15 @@ Safe.Формы
 
 
 
-					TextBox_Длина.Top = Label_Тело_Файла.Top - 3;
+					Label_Длина.Top = Label_Тело_Файла.Top;
 
-					TextBox_Длина.Size =
-					new
-					Size
-					(
-						width:		120,
-						height:		24
-					);
+					Label_Длина.AutoSize = false;
 
-					TextBox_Длина.ReadOnly = true;
+					Label_Длина.Font = Шрифт.Стандартный;
 
-					TextBox_Длина.TextAlign = HorizontalAlignment.Center;
+					Label_Длина.TextAlign = ContentAlignment.MiddleRight;
 
-					TextBox_Длина.TabIndex = TabIndex++;
+					Label_Длина.TabIndex = TabIndex++;
 
 
 
@@ -344,7 +338,7 @@ Safe.Формы
 					Point
 					(
 						x:		5,
-						y:		TextBox_Длина.Bottom + 11
+						y:		Label_Длина.Bottom + 11
 					);
 
 					Label_Комментарий.AutoSize = true;
@@ -400,7 +394,7 @@ Safe.Формы
 
 					Controls.Add(Label_Тело_Файла);
 
-					Controls.Add(TextBox_Длина);
+					Controls.Add(Label_Длина);
 
 					Controls.Add(Label_Комментарий);
 

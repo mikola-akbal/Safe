@@ -101,12 +101,12 @@ Safe.Формы
 
 
 					int
-					TextBox_Длина_Слева =
-					TextBox_Имя_Файла.Right - TextBox_Длина.Width;
+					Label_Длина_Слева =
+					TextBox_Имя_Файла.Right - Label_Длина.Width;
 
-					if (TextBox_Длина.Left != TextBox_Длина_Слева)
+					if (Label_Длина.Left != Label_Длина_Слева)
 					{
-						TextBox_Длина.Left = TextBox_Длина_Слева;
+						Label_Длина.Left = Label_Длина_Слева;
 					}
 
 

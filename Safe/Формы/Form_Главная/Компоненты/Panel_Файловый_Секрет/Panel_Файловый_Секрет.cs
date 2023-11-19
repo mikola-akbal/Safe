@@ -132,11 +132,11 @@ Safe.Формы
 
 
 				/// <summary>
-				/// TextBox с длиной Тела Файла
+				/// Label с длиной Тела Файла
 				/// </summary>
 				private
-				TextBox
-				TextBox_Длина;
+				Label
+				Label_Длина;
 
 
 
