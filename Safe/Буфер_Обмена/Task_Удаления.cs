@@ -14,232 +14,423 @@ Safe
 	class
 	Буфер_Обмена
 	{
+		/// <summary>
+		/// Task удаления
+		/// </summary>
 		private
 		static
-		Конкурентный_Пул<CancellationTokenSource>
-		токены_отмены =
-		null;
-
-
-
-
-		private
-		static
-		Конкурентный_Пул<CancellationTokenSource>
-		Токены_Отмены
+		class
+		Task_Удаления
 		{
-			get
+			private
+			static
+			Конкурентный_Пул<CancellationTokenSource>
+			токены_отмены =
+			null;
+
+
+
+
+			private
+			static
+			Конкурентный_Пул<CancellationTokenSource>
+			Токены_Отмены
 			{
-				if (токены_отмены == null)
+				get
 				{
-					токены_отмены =
-					new
-					Конкурентный_Пул<CancellationTokenSource>();
+					if (токены_отмены == null)
+					{
+						токены_отмены =
+						new
+						Конкурентный_Пул<CancellationTokenSource>();
+					}
+
+
+
+
+					return
+					токены_отмены;
 				}
-
-
-
-
-				return
-				токены_отмены;
 			}
-		}
 
 
 
 
-		private
-		static
-		void
-		Создать_Task_Удаления
-		(
-			string Текст,
-			Int32 Миллисекунды
-		)
-		{
-			var
-			CancellationTokenSource =
-			new
-			CancellationTokenSource();
-
-
-
-
-			Токены_Отмены.Поместить(CancellationTokenSource);
-
-
-
-
-			Task.Run
+			public
+			static
+			void
+			Создать
 			(
+				string Текст,
+				Int32 Миллисекунды
+			)
+			{
+				var
+				CancellationTokenSource =
 				new
-				Action
+				CancellationTokenSource();
+
+
+
+
+				Токены_Отмены.Поместить(CancellationTokenSource);
+
+
+
+
+				Task.Run
 				(
-					async
-					()
-					=>
-					await
-					Удалить_Текст_Спустя_Время_Async
-					(
-						Текст,
-						Миллисекунды,
-						CancellationTokenSource.Token
-					)
-				)
-			);
-		}
-
-
-
-
-		private
-		static
-		void
-		Отменить_Все_Task_Удаления()
-		{
-			CancellationTokenSource
-			CancellationTokenSource;
-
-
-
-
-			while (Токены_Отмены.Получить(out CancellationTokenSource) == true)
-			{
-				CancellationTokenSource.Cancel();
-			}
-		}
-
-
-
-
-		private
-		static
-		async
-		Task
-		Удалить_Текст_Спустя_Время_Async
-		(
-			string Текст,
-			Int32 Миллисекунды,
-			CancellationToken CancellationToken
-		)
-		{
-			try
-			{
-				if (Миллисекунды == Timeout.Infinite)
-				{
-					return;
-				}
-
-				if (Миллисекунды < Timeout.Infinite)
-				{
-					throw
 					new
-					ArgumentOutOfRangeException($"Миллисекунды ({Миллисекунды}) < Timeout.Infinite ({Timeout.Infinite})");
+					Action
+					(
+						async
+						()
+						=>
+						await
+						Удалить_Текст_Спустя_Время_Async
+						(
+							Текст,
+							Миллисекунды,
+							CancellationTokenSource.Token
+						)
+					)
+				);
+			}
+
+
+
+
+			public
+			static
+			void
+			Отменить_Все()
+			{
+				CancellationTokenSource
+				CancellationTokenSource;
+
+
+
+
+				while (Токены_Отмены.Получить(out CancellationTokenSource) == true)
+				{
+					CancellationTokenSource.Cancel();
 				}
+			}
 
 
 
 
+			private
+			static
+			async
+			Task
+			Удалить_Текст_Спустя_Время_Async
+			(
+				string Текст,
+				Int32 Миллисекунды,
+				CancellationToken CancellationToken
+			)
+			{
 				try
 				{
-					await
-					Task.Delay
-					(
-						millisecondsDelay:		Миллисекунды,
-						cancellationToken:		CancellationToken
-					);
-				}
-				catch (TaskCanceledException)
-				{
-					return;
-				}
+					if (Миллисекунды == Timeout.Infinite)
+					{
+						return;
+					}
+
+					if (Миллисекунды < Timeout.Infinite)
+					{
+						throw
+						new
+						ArgumentOutOfRangeException($"Миллисекунды ({Миллисекунды}) < Timeout.Infinite ({Timeout.Infinite})");
+					}
 
 
 
 
-				if (CancellationToken.IsCancellationRequested == true)
-				{
-					return;
-				}
-
-
-
-
-				Удалить_Текст_Главным_Потоком(Текст);
-			}
-			catch (Exception Исключение)
-			{
-				Журнал.Исключение(Исключение);
-			}
-		}
-
-
-
-
-		private
-		static
-		void
-		Удалить_Текст_Главным_Потоком(string Текст)
-		{
-			var
-			Form_Главная =
-			Формы.Form_Главная.Найти();
-
-
-
-
-			if (Form_Главная != null)
-			{
-				if (Form_Главная.InvokeRequired)
-				{
-					Form_Главная.Invoke
-					(
-						new Action
+					try
+					{
+						await
+						Task.Delay
 						(
+							millisecondsDelay: Миллисекунды,
+							cancellationToken: CancellationToken
+						);
+					}
+					catch (TaskCanceledException)
+					{
+						return;
+					}
+
+
+
+
+					if (CancellationToken.IsCancellationRequested == true)
+					{
+						return;
+					}
+
+
+
+
+					Удалить_Текст_Главным_Потоком(Текст);
+				}
+				catch (Exception Исключение)
+				{
+					Журнал.Исключение(Исключение);
+				}
+			}
+
+
+
+
+			private
+			static
+			void
+			Удалить_Текст_Главным_Потоком(string Текст)
+			{
+				var
+				Form_Главная =
+				Формы.Form_Главная.Найти();
+
+
+
+
+				if (Form_Главная != null)
+				{
+					if (Form_Главная.InvokeRequired)
+					{
+						Form_Главная.Invoke
+						(
+							new
+							Action
+							(
+								()
+								=>
+								Удалить_Текст(Текст)
+							)
+						);
+					}
+					else
+					{
+						Удалить_Текст(Текст);
+					}
+				}
+			}
+
+
+
+
+			/// <remarks>
+			/// Метод должен быть вызван главным потоком
+			/// </remarks>
+			private
+			static
+			void
+			Удалить_Текст(string Текст)
+			{
+				// В Буфере Обмена уже нет текста
+
+				if (Clipboard.ContainsText() == false)
+				{
+					return;
+				}
+
+
+
+
+				string
+				Текст_В_Буфере_Обмена =
+				Clipboard.GetText(format: TextDataFormat.UnicodeText);
+
+
+
+
+				if (Текст_В_Буфере_Обмена == Текст)
+				{
+					Clipboard.Clear();
+
+					Уведомление.Отобразить();
+				}
+			}
+
+
+
+
+			/// <summary>
+			/// Уведомление
+			/// </summary>
+			private
+			static
+			class
+			Уведомление
+			{
+				/// <remarks>
+				/// Метод должен быть вызван главным потоком
+				/// </remarks>
+				public
+				static
+				void
+				Отобразить()
+				{
+					var
+					NotifyIcon =
+					new
+					NotifyIcon();
+
+
+
+
+					NotifyIcon.Text = "Safe";
+
+					NotifyIcon.Icon = Properties.Resources.Иконка_Приложения;
+
+					NotifyIcon.Visible = true;
+
+					int
+					Миллисекунды =
+					15 * 1000;
+
+					NotifyIcon.ShowBalloonTip
+					(
+						timeout:	Миллисекунды,
+						tipTitle:	"Буфер обмена",
+						tipText:	"Текст удалён из буфера обмена",
+						tipIcon:	ToolTipIcon.Info
+					);
+
+
+
+
+					Task.Run
+					(
+						new
+						Action
+						(
+							async
 							()
 							=>
-							Удалить_Текст(Текст)
+							await
+							Закрыть_NotifyIcon_Спустя_Время_Async
+							(
+								NotifyIcon,
+								Миллисекунды + 500
+							)
 						)
 					);
 				}
-				else
+
+
+
+
+				private
+				static
+				async
+				Task
+				Закрыть_NotifyIcon_Спустя_Время_Async
+				(
+					NotifyIcon NotifyIcon,
+					Int32 Миллисекунды
+				)
 				{
-					Удалить_Текст(Текст);
+					try
+					{
+						if (NotifyIcon == null)
+						{
+							throw
+							new
+							ArgumentNullException("NotifyIcon == null");
+						}
+
+						if (Миллисекунды == Timeout.Infinite)
+						{
+							return;
+						}
+
+						if (Миллисекунды < Timeout.Infinite)
+						{
+							throw
+							new
+							ArgumentOutOfRangeException($"Миллисекунды ({Миллисекунды}) < Timeout.Infinite ({Timeout.Infinite})");
+						}
+
+
+
+
+						try
+						{
+							await
+							Task.Delay
+							(
+								millisecondsDelay: Миллисекунды
+							);
+						}
+						catch (TaskCanceledException)
+						{
+							return;
+						}
+
+
+
+
+						Закрыть_NotifyIcon_Главным_Потоком(NotifyIcon);
+					}
+					catch (Exception Исключение)
+					{
+						Журнал.Исключение(Исключение);
+					}
 				}
-			}
-		}
 
 
 
 
-		/// <remarks>
-		/// Метод должен быть вызван главным потоком
-		/// </remarks>
-		private
-		static
-		void
-		Удалить_Текст(string Текст)
-		{
-			// В Буфере Обмена уже нет текста
-
-			if (Clipboard.ContainsText() == false)
-			{
-				return;
-			}
+				private
+				static
+				void
+				Закрыть_NotifyIcon_Главным_Потоком(NotifyIcon NotifyIcon)
+				{
+					var
+					Form_Главная =
+					Формы.Form_Главная.Найти();
 
 
 
 
-			string
-			Текст_В_Буфере_Обмена =
-			Clipboard.GetText(format: TextDataFormat.UnicodeText);
+					if (Form_Главная != null)
+					{
+						if (Form_Главная.InvokeRequired)
+						{
+							Form_Главная.Invoke
+							(
+								new
+								Action
+								(
+									()
+									=>
+									Закрыть_NotifyIcon(NotifyIcon)
+								)
+							);
+						}
+						else
+						{
+							Закрыть_NotifyIcon(NotifyIcon);
+						}
+					}
+				}
 
 
 
 
-			if (Текст_В_Буфере_Обмена == Текст)
-			{
-				Clipboard.Clear();
+				/// <remarks>
+				/// Метод должен быть вызван главным потоком
+				/// </remarks>
+				private
+				static
+				void
+				Закрыть_NotifyIcon(NotifyIcon NotifyIcon)
+				{
+					NotifyIcon.Dispose();
+				}
 			}
 		}
 	}
