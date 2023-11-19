@@ -122,11 +122,11 @@ Safe.Формы
 
 
 				/// <summary>
-				/// Label "Длина Тела Файла"
+				/// Label "Тело Файла"
 				/// </summary>
 				private
 				Label
-				Label_Длина_Тела;
+				Label_Тело_Файла;
 
 
 
@@ -136,7 +136,7 @@ Safe.Формы
 				/// </summary>
 				private
 				TextBox
-				TextBox_Длина_Тела;
+				TextBox_Длина;
 
 
 

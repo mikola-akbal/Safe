@@ -52,9 +52,9 @@ Safe.Формы
 
 					Button_Удалить = new Button();
 
-					Label_Длина_Тела = new Label();
+					Label_Тело_Файла = new Label();
 
-					TextBox_Длина_Тела = new TextBox();
+					TextBox_Длина = new TextBox();
 
 					Label_Комментарий = new Label();
 
@@ -80,7 +80,8 @@ Safe.Формы
 					AutoScroll = true;
 
 					AutoScrollMargin =
-					new Size
+					new
+					Size
 					(
 						width:		0,
 						height:		5
@@ -100,7 +101,8 @@ Safe.Формы
 					Label_Имя.Text = "Имя Файлового Секрета:";
 
 					Label_Имя.Location =
-					new Point
+					new
+					Point
 					(
 						x:		5,
 						y:		8
@@ -116,14 +118,16 @@ Safe.Формы
 					Button_Имя_Копировать.Text = String.Empty;
 
 					Button_Имя_Копировать.Location =
-					new Point
+					new
+					Point
 					(
 						x:		4,
 						y:		Label_Имя.Bottom - 4
 					);
 
 					Button_Имя_Копировать.Size =
-					new Size
+					new
+					Size
 					(
 						width:		26,
 						height:		26
@@ -141,7 +145,8 @@ Safe.Формы
 
 
 					TextBox_Имя.Location =
-					new Point
+					new
+					Point
 					(
 						x:		Button_Имя_Копировать.Right + 4,
 						y:		Button_Имя_Копировать.Top + 1
@@ -184,7 +189,8 @@ Safe.Формы
 					Label_Имя_Файла.Text = "Имя Файла:";
 
 					Label_Имя_Файла.Location =
-					new Point
+					new
+					Point
 					(
 						x:		5,
 						y:		TextBox_Имя.Bottom + 11
@@ -200,14 +206,16 @@ Safe.Формы
 					Button_Сохранить_На_Диск.Text = String.Empty;
 
 					Button_Сохранить_На_Диск.Location =
-					new Point
+					new
+					Point
 					(
 						x:		Button_Имя_Копировать.Left,
 						y:		Label_Имя_Файла.Bottom - 4
 					);
 
 					Button_Сохранить_На_Диск.Size =
-					new Size
+					new
+					Size
 					(
 						width:		26,
 						height:		26
@@ -225,7 +233,8 @@ Safe.Формы
 
 
 					TextBox_Имя_Файла.Location =
-					new Point
+					new
+					Point
 					(
 						x:		Button_Сохранить_На_Диск.Right + 4,
 						y:		Button_Сохранить_На_Диск.Top + 1
@@ -245,7 +254,8 @@ Safe.Формы
 					Button_Загрузить_В_Safe.Text = String.Empty;
 
 					Button_Загрузить_В_Safe.Size =
-					new Size
+					new
+					Size
 					(
 						width:		26,
 						height:		26
@@ -269,7 +279,8 @@ Safe.Формы
 					Button_Удалить.Top = Button_Сохранить_На_Диск.Top;
 
 					Button_Удалить.Size =
-					new Size
+					new
+					Size
 					(
 						width:		26,
 						height:		26
@@ -286,35 +297,42 @@ Safe.Формы
 
 
 
-					Label_Длина_Тела.Text = "Длина Тела:";
+					Label_Тело_Файла.Text = "[Тело Файла]";
 
-					Label_Длина_Тела.Top = TextBox_Имя_Файла.Bottom + 12;
+					Label_Тело_Файла.Location =
+					new
+					Point
+					(
+						x:		TextBox_Имя_Файла.Left,
+						y:		TextBox_Имя_Файла.Bottom + 8
+					);
 
-					Label_Длина_Тела.AutoSize = false;
+					Label_Тело_Файла.AutoSize = false;
 
-					Label_Длина_Тела.Font = Шрифт.Стандартный;
+					Label_Тело_Файла.Font = Шрифт.Стандартный;
 
-					Label_Длина_Тела.Установить_Размер_На_Основе_Текста_И_Шрифта();
+					Label_Тело_Файла.Установить_Размер_На_Основе_Текста_И_Шрифта();
 
-					Label_Длина_Тела.TabIndex = TabIndex++;
-
-
+					Label_Тело_Файла.TabIndex = TabIndex++;
 
 
-					TextBox_Длина_Тела.Top = Label_Длина_Тела.Top - 3;
 
-					TextBox_Длина_Тела.Size =
-					new Size
+
+					TextBox_Длина.Top = Label_Тело_Файла.Top - 3;
+
+					TextBox_Длина.Size =
+					new
+					Size
 					(
 						width:		120,
 						height:		24
 					);
 
-					TextBox_Длина_Тела.ReadOnly = true;
+					TextBox_Длина.ReadOnly = true;
 
-					TextBox_Длина_Тела.TextAlign = HorizontalAlignment.Center;
+					TextBox_Длина.TextAlign = HorizontalAlignment.Center;
 
-					TextBox_Длина_Тела.TabIndex = TabIndex++;
+					TextBox_Длина.TabIndex = TabIndex++;
 
 
 
@@ -322,10 +340,11 @@ Safe.Формы
 					Label_Комментарий.Text = "Комментарий Файлового Секрета:";
 
 					Label_Комментарий.Location =
-					new Point
+					new
+					Point
 					(
 						x:		5,
-						y:		TextBox_Длина_Тела.Bottom + 11
+						y:		TextBox_Длина.Bottom + 11
 					);
 
 					Label_Комментарий.AutoSize = true;
@@ -336,7 +355,8 @@ Safe.Формы
 
 
 					TextBox_Комментарий.Location =
-					new Point
+					new
+					Point
 					(
 						x:		5,
 						y:		Label_Комментарий.Bottom - 3
@@ -378,9 +398,9 @@ Safe.Формы
 
 					Controls.Add(Button_Удалить);
 
-					Controls.Add(Label_Длина_Тела);
+					Controls.Add(Label_Тело_Файла);
 
-					Controls.Add(TextBox_Длина_Тела);
+					Controls.Add(TextBox_Длина);
 
 					Controls.Add(Label_Комментарий);
 

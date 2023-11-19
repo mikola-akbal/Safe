@@ -67,9 +67,9 @@ Safe.Формы
 
 
 
-					if (TextBox_Длина_Тела.Text != Представление_Размера)
+					if (TextBox_Длина.Text != Представление_Размера)
 					{
-						TextBox_Длина_Тела.Text = Представление_Размера;
+						TextBox_Длина.Text = Представление_Размера;
 					}
 
 
@@ -78,6 +78,122 @@ Safe.Формы
 					if (TextBox_Комментарий.Text != Файловый_Секрет.Комментарий)
 					{
 						TextBox_Комментарий.Text = Файловый_Секрет.Комментарий.Полная_Копия();
+					}
+
+
+
+
+					if (Workset.Файловый_Секрет.Имя_Изменено(Id_Файлового_Секрета))
+					{
+						if (TextBox_Имя.ForeColor != Цвета.TextBox.Изменённый.Текст)
+						{
+							TextBox_Имя.ForeColor = Цвета.TextBox.Изменённый.Текст;
+						}
+
+						if (TextBox_Имя.BackColor != Цвета.TextBox.Изменённый.Фон)
+						{
+							TextBox_Имя.BackColor = Цвета.TextBox.Изменённый.Фон;
+						}
+					}
+					// Имя не изменено
+					else
+					{
+						if (TextBox_Имя.ForeColor != Цвета.TextBox.Неизменённый.Текст)
+						{
+							TextBox_Имя.ForeColor = Цвета.TextBox.Неизменённый.Текст;
+						}
+
+						if (TextBox_Имя.BackColor != Цвета.TextBox.Неизменённый.Фон)
+						{
+							TextBox_Имя.BackColor = Цвета.TextBox.Неизменённый.Фон;
+						}
+					}
+
+
+
+
+					if (Workset.Файловый_Секрет.Имя_Файла_Изменено(Id_Файлового_Секрета))
+					{
+						if (TextBox_Имя_Файла.ForeColor != Цвета.TextBox.Изменённый.Текст)
+						{
+							TextBox_Имя_Файла.ForeColor = Цвета.TextBox.Изменённый.Текст;
+						}
+
+						if (TextBox_Имя_Файла.BackColor != Цвета.TextBox.Изменённый.Фон)
+						{
+							TextBox_Имя_Файла.BackColor = Цвета.TextBox.Изменённый.Фон;
+						}
+					}
+					// Имя Файла не изменено
+					else
+					{
+						if (TextBox_Имя_Файла.ForeColor != Цвета.TextBox.Неизменённый.Текст)
+						{
+							TextBox_Имя_Файла.ForeColor = Цвета.TextBox.Неизменённый.Текст;
+						}
+
+						if (TextBox_Имя_Файла.BackColor != Цвета.TextBox.Неизменённый.Фон)
+						{
+							TextBox_Имя_Файла.BackColor = Цвета.TextBox.Неизменённый.Фон;
+						}
+					}
+
+
+
+
+					if (Workset.Файловый_Секрет.Тело_Файла_Изменено(Id_Файлового_Секрета))
+					{
+						if (Label_Тело_Файла.ForeColor != Цвета.Label.Изменённый.Текст)
+						{
+							Label_Тело_Файла.ForeColor = Цвета.Label.Изменённый.Текст;
+						}
+
+						if (Label_Тело_Файла.BackColor != Цвета.Label.Изменённый.Фон)
+						{
+							Label_Тело_Файла.BackColor = Цвета.Label.Изменённый.Фон;
+						}
+					}
+					// Тело Файла не изменено
+					else
+					{
+						if (Label_Тело_Файла.ForeColor != Цвета.Label.Неизменённый.Текст)
+						{
+							Label_Тело_Файла.ForeColor = Цвета.Label.Неизменённый.Текст;
+						}
+
+						if (Label_Тело_Файла.BackColor != Цвета.Label.Неизменённый.Фон)
+						{
+							Label_Тело_Файла.BackColor = Цвета.Label.Неизменённый.Фон;
+						}
+					}
+
+
+
+
+					if (Workset.Файловый_Секрет.Комментарий_Изменён(Id_Файлового_Секрета))
+					{
+						if (TextBox_Комментарий.ForeColor != Цвета.TextBox.Изменённый.Текст)
+						{
+							TextBox_Комментарий.ForeColor = Цвета.TextBox.Изменённый.Текст;
+						}
+
+						if (TextBox_Комментарий.BackColor != Цвета.TextBox.Изменённый.Фон)
+						{
+							TextBox_Комментарий.BackColor = Цвета.TextBox.Изменённый.Фон;
+						}
+					}
+					// Комментарий не изменён
+					else
+					{
+						if (TextBox_Комментарий.ForeColor != Цвета.TextBox.Неизменённый.Текст)
+						{
+							TextBox_Комментарий.ForeColor = Цвета.TextBox.Неизменённый.Текст;
+						}
+
+						if (TextBox_Комментарий.BackColor != Цвета.TextBox.Неизменённый.Фон)
+						{
+							TextBox_Комментарий.BackColor = Цвета.TextBox.Неизменённый.Фон;
+						}
 					}
 
 

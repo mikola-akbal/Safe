@@ -100,32 +100,13 @@ Safe.Формы
 
 
 
-					const
 					int
-					Расстояние_Между_Label_И_TextBox_Длина_Тела = 6;
+					TextBox_Длина_Слева =
+					TextBox_Имя_Файла.Right - TextBox_Длина.Width;
 
-
-
-
-					int
-					Label_Длина_Тела_Слева =
-					(Правая_Граница - Label_Длина_Тела.Width - TextBox_Длина_Тела.Width - Расстояние_Между_Label_И_TextBox_Длина_Тела) / 2;
-
-					if (Label_Длина_Тела.Left != Label_Длина_Тела_Слева)
+					if (TextBox_Длина.Left != TextBox_Длина_Слева)
 					{
-						Label_Длина_Тела.Left = Label_Длина_Тела_Слева;
-					}
-
-
-
-
-					int
-					TextBox_Длина_Тела_Слева =
-					Label_Длина_Тела.Right + Расстояние_Между_Label_И_TextBox_Длина_Тела;
-
-					if (TextBox_Длина_Тела.Left != TextBox_Длина_Тела_Слева)
-					{
-						TextBox_Длина_Тела.Left = TextBox_Длина_Тела_Слева;
+						TextBox_Длина.Left = TextBox_Длина_Слева;
 					}
 
 

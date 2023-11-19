@@ -173,5 +173,94 @@ Safe
 				);
 			}
 		}
+
+
+
+
+		/// <summary>
+		/// Цвета Label
+		/// </summary>
+		public
+		static
+		class
+		Label
+		{
+			/// <summary>
+			/// Цвета изменённого Label
+			/// </summary>
+			public
+			static
+			class
+			Изменённый
+			{
+				/// <summary>
+				/// Цвет текста изменённого Label
+				/// </summary>
+				public
+				static
+				readonly
+				Color
+				Текст =
+				SystemColors.WindowText;
+
+
+
+
+				/// <summary>
+				/// Цвет фона изменённого Label
+				/// </summary>
+				public
+				static
+				readonly
+				Color
+				Фон =
+				Color.FromArgb
+				(
+					red:	255,
+					green:	210,
+					blue:	210
+				);
+			}
+
+
+
+
+			/// <summary>
+			/// Цвета неизменённого Label
+			/// </summary>
+			public
+			static
+			class
+			Неизменённый
+			{
+				/// <summary>
+				/// Цвет текста неизменённого Label
+				/// </summary>
+				public
+				static
+				readonly
+				Color
+				Текст =
+				SystemColors.WindowText;
+
+
+
+
+				/// <summary>
+				/// Цвет фона неизменённого Label
+				/// </summary>
+				public
+				static
+				readonly
+				Color
+				Фон =
+				Color.FromArgb
+				(
+					red:	221,
+					green:	255,
+					blue:	221
+				);
+			}
+		}
 	}
 }

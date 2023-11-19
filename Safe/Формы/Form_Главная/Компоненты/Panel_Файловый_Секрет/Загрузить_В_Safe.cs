@@ -28,7 +28,8 @@ Safe.Формы
 				{
 					var
 					OpenFileDialog =
-					new OpenFileDialog();
+					new
+					OpenFileDialog();
 
 
 
@@ -79,7 +80,8 @@ Safe.Формы
 					(
 						var
 						Файловый_Поток =
-						new FileStream
+						new
+						FileStream
 						(
 							path:			OpenFileDialog.FileName,
 							mode:			FileMode.Open,
@@ -107,7 +109,8 @@ Safe.Формы
 
 
 						Файловый_Секрет.Тело_Файла =
-						new byte[Длина_Файла];
+						new
+						byte[Длина_Файла];
 
 
 
