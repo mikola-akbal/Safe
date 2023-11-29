@@ -76,11 +76,37 @@ Safe.Формы
 
 					if (MouseEventArgs.Button == MouseButtons.Left)
 					{
-						Имя_Выбор();
+						Имя_Выбор
+						(
+							Фильтр:		null
+						);
 					}
 					else if (MouseEventArgs.Button == MouseButtons.Right)
 					{
-						Имя_Выбор();
+						string
+						Текст =
+						TextBox_Имя.Text;
+
+						string
+						Фильтр =
+						null;
+
+						if (Текст != null)
+						{
+							if (Текст.Length > 0)
+							{
+								Фильтр =
+								Текст;
+							}
+						}
+
+
+
+
+						Имя_Выбор
+						(
+							Фильтр:		Фильтр
+						);
 					}
 				}
 			}
