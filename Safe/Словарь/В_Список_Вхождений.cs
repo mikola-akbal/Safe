@@ -15,7 +15,8 @@ Safe
 		{
 			var
 			Список_Вхождений =
-			new List<Вхождение>
+			new
+			List<Вхождение>
 			(
 				capacity:	Dictionary.Count
 			);
@@ -55,7 +56,8 @@ Safe
 			{
 				var
 				Пара_С_Наибольшим_Количеством_Вхождений =
-				new KeyValuePair<string, Счётчик>
+				new
+				KeyValuePair<string, Счётчик>
 				(
 					key:		null,
 					value:		null
@@ -140,7 +142,8 @@ Safe
 
 				var
 				Вхождение =
-				new Вхождение();
+				new
+				Вхождение();
 
 
 

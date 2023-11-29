@@ -1,0 +1,89 @@
+﻿using Утилиты;
+
+namespace
+Safe.Формы
+{
+	public
+	partial
+	class
+	Form_Главная
+	{
+		public
+		static
+		partial
+		class
+		Компоненты
+		{
+			public
+			partial
+			class
+			Panel_Строковый_Секрет
+			{
+				private
+				void
+				Кнопка_Имя_Выбор_MouseDown(object sender, MouseEventArgs MouseEventArgs)
+				{
+					if (MouseEventArgs.Button == MouseButtons.Right)
+					{
+						var
+						Вложенный_MouseEventArgs =
+						new
+						MouseEventArgs
+						(
+							button:		MouseButtons.Left,
+							clicks:		MouseEventArgs.Clicks,
+							x:			MouseEventArgs.X,
+							y:			MouseEventArgs.Y,
+							delta:		MouseEventArgs.Delta
+						);
+
+
+
+
+						Кнопка_Имя_Выбор.Вызвать_Mouse_Down(Вложенный_MouseEventArgs);
+					}
+				}
+
+
+
+
+				private
+				void
+				Кнопка_Имя_Выбор_MouseUp(object sender, MouseEventArgs MouseEventArgs)
+				{
+					if (MouseEventArgs.Button == MouseButtons.Right)
+					{
+						var
+						Вложенный_MouseEventArgs =
+						new
+						MouseEventArgs
+						(
+							button:		MouseButtons.Left,
+							clicks:		MouseEventArgs.Clicks,
+							x:			MouseEventArgs.X,
+							y:			MouseEventArgs.Y,
+							delta:		MouseEventArgs.Delta
+						);
+
+
+
+
+						Кнопка_Имя_Выбор.Вызвать_Mouse_Up(Вложенный_MouseEventArgs);
+					}
+
+
+
+
+					if (MouseEventArgs.Button == MouseButtons.Left)
+					{
+						Имя_Выбор();
+					}
+					else if (MouseEventArgs.Button == MouseButtons.Right)
+					{
+						Имя_Выбор();
+					}
+				}
+			}
+		}
+	}
+}

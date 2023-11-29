@@ -29,16 +29,6 @@ Safe.Формы
 
 				private
 				void
-				Button_Имя_Выбор_Click(object sender, EventArgs e)
-				{
-					Имя_Выбор();
-				}
-
-
-
-
-				private
-				void
 				Button_Значение_Копировать_Click(object sender, EventArgs e)
 				{
 					if (TextBox_Значение.PasswordChar == Char_Скрытый_Символ)

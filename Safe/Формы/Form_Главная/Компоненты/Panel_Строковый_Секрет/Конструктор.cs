@@ -35,7 +35,7 @@ Safe.Формы
 
 					TextBox_Имя = new TextBox();
 
-					Button_Имя_Выбор = new Button();
+					Кнопка_Имя_Выбор = new global::Формы.Кнопка();
 
 					Label_Значение = new Label();
 
@@ -158,11 +158,11 @@ Safe.Формы
 
 
 
-					Button_Имя_Выбор.Text = String.Empty;
+					Кнопка_Имя_Выбор.Text = String.Empty;
 
-					Button_Имя_Выбор.Top = Button_Имя_Копировать.Top;
+					Кнопка_Имя_Выбор.Top = Button_Имя_Копировать.Top;
 
-					Button_Имя_Выбор.Size =
+					Кнопка_Имя_Выбор.Size =
 					new
 					Size
 					(
@@ -170,13 +170,15 @@ Safe.Формы
 						height:		26
 					);
 
-					Button_Имя_Выбор.UseVisualStyleBackColor = true;
+					Кнопка_Имя_Выбор.UseVisualStyleBackColor = true;
 
-					Button_Имя_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
+					Кнопка_Имя_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
 
-					Button_Имя_Выбор.Click += Button_Имя_Выбор_Click;
+					Кнопка_Имя_Выбор.MouseDown += Кнопка_Имя_Выбор_MouseDown;
 
-					Button_Имя_Выбор.TabIndex = TabIndex++;
+					Кнопка_Имя_Выбор.MouseUp += Кнопка_Имя_Выбор_MouseUp;
+
+					Кнопка_Имя_Выбор.TabIndex = TabIndex++;
 
 
 
@@ -389,7 +391,7 @@ Safe.Формы
 
 					Controls.Add(TextBox_Имя);
 
-					Controls.Add(Button_Имя_Выбор);
+					Controls.Add(Кнопка_Имя_Выбор);
 
 					Controls.Add(Label_Значение);
 

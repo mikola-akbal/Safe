@@ -62,8 +62,8 @@ Safe.Формы
 													new
 													Point
 													(
-														x:		Button_Имя_Выбор.Right - 1,
-														y:		Button_Имя_Выбор.Bottom
+														x:		Кнопка_Имя_Выбор.Right - 1,
+														y:		Кнопка_Имя_Выбор.Bottom
 													)
 												)
 					);
