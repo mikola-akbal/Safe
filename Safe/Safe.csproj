@@ -62,6 +62,9 @@
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Строковый_Секрет\Установить_Положения_И_Размеры_Элементов.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\Кнопка_Mouse.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\Установить_Положения_И_Размеры_Элементов.cs">
       <SubType>Form</SubType>
     </Compile>

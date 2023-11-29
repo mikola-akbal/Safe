@@ -29,16 +29,6 @@ Safe.Формы
 
 				private
 				void
-				Button_Имя_Выбор_Click(object sender, EventArgs e)
-				{
-					Имя_Выбор();
-				}
-
-
-
-
-				private
-				void
 				Button_Сохранить_На_Диск_Click(object sender, EventArgs e)
 				{
 					Сохранить_На_Диск();
