@@ -50,16 +50,6 @@ Safe.Формы
 
 				private
 				void
-				Button_Значение_Выбор_Click(object sender, EventArgs e)
-				{
-					Значение_Выбор();
-				}
-
-
-
-
-				private
-				void
 				Button_Генерирование_Пароля_Click(object sender, EventArgs e)
 				{
 					var

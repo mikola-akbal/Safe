@@ -41,7 +41,7 @@ Safe.Формы
 
 					Button_Значение_Копировать = new Button();
 
-					Button_Значение_Выбор = new Button();
+					Кнопка_Значение_Выбор = new global::Формы.Кнопка();
 
 					TextBox_Значение = new TextBox();
 
@@ -229,11 +229,11 @@ Safe.Формы
 
 
 
-					Button_Значение_Выбор.Text = String.Empty;
+					Кнопка_Значение_Выбор.Text = String.Empty;
 
-					Button_Значение_Выбор.Top = Button_Значение_Копировать.Top;
+					Кнопка_Значение_Выбор.Top = Button_Значение_Копировать.Top;
 
-					Button_Значение_Выбор.Size =
+					Кнопка_Значение_Выбор.Size =
 					new
 					Size
 					(
@@ -241,13 +241,15 @@ Safe.Формы
 						height:		26
 					);
 
-					Button_Значение_Выбор.UseVisualStyleBackColor = true;
+					Кнопка_Значение_Выбор.UseVisualStyleBackColor = true;
 
-					Button_Значение_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
+					Кнопка_Значение_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
 
-					Button_Значение_Выбор.Click += Button_Значение_Выбор_Click;
+					Кнопка_Значение_Выбор.MouseDown += Кнопка_Значение_Выбор_MouseDown;
 
-					Button_Значение_Выбор.TabIndex = TabIndex++;
+					Кнопка_Значение_Выбор.MouseUp += Кнопка_Значение_Выбор_MouseUp;
+
+					Кнопка_Значение_Выбор.TabIndex = TabIndex++;
 
 
 
@@ -321,7 +323,7 @@ Safe.Формы
 
 					Button_Значение_Вставить.Text = String.Empty;
 
-					Button_Значение_Вставить.Top = Button_Значение_Выбор.Top + (Button_Генерирование_Пароля.Top - Button_Значение_Выбор.Top) / 2;
+					Button_Значение_Вставить.Top = Кнопка_Значение_Выбор.Top + (Button_Генерирование_Пароля.Top - Кнопка_Значение_Выбор.Top) / 2;
 
 					Button_Значение_Вставить.Size =
 					new
@@ -397,7 +399,7 @@ Safe.Формы
 
 					Controls.Add(Button_Значение_Копировать);
 
-					Controls.Add(Button_Значение_Выбор);
+					Controls.Add(Кнопка_Значение_Выбор);
 
 					Controls.Add(TextBox_Значение);
 
