@@ -343,6 +343,16 @@ namespace Safe.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Треугольник_Вниз_L_R_16 {
+            get {
+                object obj = ResourceManager.GetObject("Треугольник_Вниз_L_R_16", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Удалить_16 {
             get {
                 object obj = ResourceManager.GetObject("Удалить_16", resourceCulture);

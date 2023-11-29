@@ -177,7 +177,7 @@ Safe.Формы
 
 					Кнопка_Имя_Выбор.UseVisualStyleBackColor = true;
 
-					Кнопка_Имя_Выбор.Image = Properties.Resources.Треугольник_Вниз_16;
+					Кнопка_Имя_Выбор.Image = Properties.Resources.Треугольник_Вниз_L_R_16;
 
 					Кнопка_Имя_Выбор.MouseDown += Кнопка_Имя_Выбор_MouseDown;
 
