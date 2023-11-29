@@ -75,7 +75,8 @@ Safe.Формы
 					AutoScroll = true;
 
 					AutoScrollMargin =
-					new Size
+					new
+					Size
 					(
 						width:		0,
 						height:		5
@@ -95,7 +96,8 @@ Safe.Формы
 					Label_Имя.Text = "Имя Строкового Секрета:";
 
 					Label_Имя.Location =
-					new Point
+					new
+					Point
 					(
 						x:		5,
 						y:		8
@@ -111,14 +113,16 @@ Safe.Формы
 					Button_Имя_Копировать.Text = String.Empty;
 
 					Button_Имя_Копировать.Location =
-					new Point
+					new
+					Point
 					(
 						x:		4,
 						y:		Label_Имя.Bottom - 4
 					);
 
 					Button_Имя_Копировать.Size =
-					new Size
+					new
+					Size
 					(
 						width:		26,
 						height:		26
@@ -136,7 +140,8 @@ Safe.Формы
 
 
 					TextBox_Имя.Location =
-					new Point
+					new
+					Point
 					(
 						x:		Button_Имя_Копировать.Right + 4,
 						y:		Button_Имя_Копировать.Top + 1
@@ -179,7 +184,8 @@ Safe.Формы
 					Label_Значение.Text = "Значение Строкового Секрета:";
 
 					Label_Значение.Location =
-					new Point
+					new
+					Point
 					(
 						x:		5,
 						y:		TextBox_Имя.Bottom + 11
@@ -195,14 +201,16 @@ Safe.Формы
 					Button_Значение_Копировать.Text = String.Empty;
 
 					Button_Значение_Копировать.Location =
-					new Point
+					new
+					Point
 					(
 						x:		Button_Имя_Копировать.Left,
 						y:		Label_Значение.Bottom - 4
 					);
 
 					Button_Значение_Копировать.Size =
-					new Size
+					new
+					Size
 					(
 						width:		26,
 						height:		26
@@ -224,7 +232,8 @@ Safe.Формы
 					Button_Значение_Выбор.Top = Button_Значение_Копировать.Top;
 
 					Button_Значение_Выбор.Size =
-					new Size
+					new
+					Size
 					(
 						width:		26,
 						height:		26
@@ -242,7 +251,8 @@ Safe.Формы
 
 
 					TextBox_Значение.Location =
-					new Point
+					new
+					Point
 					(
 						x:		Button_Значение_Копировать.Right + 4,
 						y:		Button_Значение_Копировать.Top + 1
@@ -262,14 +272,16 @@ Safe.Формы
 
 
 					PictureBox_Значение_Видимость.Size =
-					new Size
+					new
+					Size
 					(
 						width:		26,
 						height:		26
 					);
 
 					PictureBox_Значение_Видимость.Location =
-					new Point
+					new
+					Point
 					(
 						x:		Button_Значение_Копировать.Left,
 						y:		TextBox_Значение.Bottom - PictureBox_Значение_Видимость.Height + 1
@@ -289,7 +301,8 @@ Safe.Формы
 					Button_Генерирование_Пароля.Top = PictureBox_Значение_Видимость.Top;
 
 					Button_Генерирование_Пароля.Size =
-					new Size
+					new
+					Size
 					(
 						width:		26,
 						height:		26
@@ -309,7 +322,8 @@ Safe.Формы
 					Button_Значение_Вставить.Top = Button_Значение_Выбор.Top + (Button_Генерирование_Пароля.Top - Button_Значение_Выбор.Top) / 2;
 
 					Button_Значение_Вставить.Size =
-					new Size
+					new
+					Size
 					(
 						width:		26,
 						height:		26
@@ -329,7 +343,8 @@ Safe.Формы
 					Label_Комментарий.Text = "Комментарий Строкового Секрета:";
 
 					Label_Комментарий.Location =
-					new Point
+					new
+					Point
 					(
 						x:		5,
 						y:		TextBox_Значение.Bottom + 11
@@ -343,7 +358,8 @@ Safe.Формы
 
 
 					TextBox_Комментарий.Location =
-					new Point
+					new
+					Point
 					(
 						x:		5,
 						y:		Label_Комментарий.Bottom - 3

@@ -45,7 +45,8 @@ Safe.Формы
 
 					var
 					Form_Список_Вхождений =
-					new Form_Список_Вхождений
+					new
+					Form_Список_Вхождений
 					(
 						Список_Вхождений:		Список_Вхождений,
 
@@ -58,7 +59,8 @@ Safe.Формы
 
 						Положение:				PointToScreen
 												(
-													new Point
+													new
+													Point
 													(
 														x:		Button_Имя_Выбор.Right - 1,
 														y:		Button_Имя_Выбор.Bottom
