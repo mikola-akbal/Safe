@@ -7,7 +7,7 @@
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
     <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
-    <Version>9.15</Version>
+    <Version>9.16</Version>
     <Copyright>Copyright © Mikola Akbal 2023</Copyright>
     <Authors>Mikola Akbal</Authors>
     <ApplicationIcon>Ресурсы\Иконка_Приложения.ico</ApplicationIcon>

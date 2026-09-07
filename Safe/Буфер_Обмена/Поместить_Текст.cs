@@ -21,7 +21,7 @@ Safe
 				Текст == String.Empty
 			)
 			{
-				Clipboard.Clear();
+				Буфер_Обмена.Очистить();
 
 				return;
 			}
@@ -29,7 +29,7 @@ Safe
 
 
 
-			Clipboard.SetText(Текст);
+			Буфер_Обмена.Установить_Текст(Текст);
 
 
 

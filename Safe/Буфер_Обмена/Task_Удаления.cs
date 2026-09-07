@@ -231,7 +231,7 @@ Safe
 			{
 				// В Буфере Обмена уже нет текста
 
-				if (Clipboard.ContainsText() == false)
+				if (Буфер_Обмена.Содержит_Текст() == false)
 				{
 					return;
 				}
@@ -241,14 +241,14 @@ Safe
 
 				string
 				Текст_В_Буфере_Обмена =
-				Clipboard.GetText(format: TextDataFormat.UnicodeText);
+				Буфер_Обмена.Получить_Текст();
 
 
 
 
 				if (Текст_В_Буфере_Обмена == Текст)
 				{
-					Clipboard.Clear();
+					Буфер_Обмена.Очистить();
 
 					Уведомление.Отобразить();
 				}
