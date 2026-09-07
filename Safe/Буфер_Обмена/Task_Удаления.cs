@@ -287,16 +287,21 @@ Safe
 
 					NotifyIcon.Visible = true;
 
+					NotifyIcon.BalloonTipIcon = ToolTipIcon.Info;
+
+					NotifyIcon.BalloonTipTitle = "Буфер обмена";
+
+					NotifyIcon.BalloonTipText = "Текст удалён из буфера обмена";
+
+					NotifyIcon.Text = "Текст удалён из буфера обмена";
+
 					int
 					Миллисекунды =
 					15 * 1000;
 
 					NotifyIcon.ShowBalloonTip
 					(
-						timeout:	Миллисекунды,
-						tipTitle:	"Буфер обмена",
-						tipText:	"Текст удалён из буфера обмена",
-						tipIcon:	ToolTipIcon.Info
+						timeout:	Миллисекунды
 					);
 
 
