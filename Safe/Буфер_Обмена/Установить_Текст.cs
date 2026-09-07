@@ -15,51 +15,17 @@ Safe
 		void
 		Установить_Текст(string Текст)
 		{
-			const
-			Int32
-			Количество_Попыток = 3;
-
-			const
-			Int32
-			Миллисекунд_Между_Попытками = 20;
-
-			for (Int32 Попытка = 0; Попытка < Количество_Попыток; Попытка++)
-			{
-				bool
-				Результат =
-				Попытка_Установки_Текста(Текст);
-
-				if (Результат == true)
-				{
-					return;
-				}
-				else
-				{
-					Thread.Sleep(Миллисекунд_Между_Попытками);
-				}
-			}
-
-			throw new Exception($"Не удалось установить текст в Буфере Обмена после {Количество_Попыток} попыток");
-		}
-
-		private
-		static
-		bool
-		Попытка_Установки_Текста(string Текст)
-		{
 			try
 			{
 				Clipboard.SetText(Текст);
-
-				return
-				true;
 			}
+			// Погашаем исключение,
+			// которое возникает при попытке установить текст в Буфер Обмена, если другой процесс заблокировал его
 			catch (System.Runtime.InteropServices.ExternalException ExternalException)
 			{
 				if ((UInt32)ExternalException.ErrorCode == 0x800401D0)
 				{
-					return
-					false;
+					return;
 				}
 				else
 				{
