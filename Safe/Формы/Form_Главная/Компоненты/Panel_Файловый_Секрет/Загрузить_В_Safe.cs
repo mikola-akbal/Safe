@@ -34,7 +34,7 @@ Safe.Формы
 
 
 
-					OpenFileDialog.Title = "Загрузить в Safe";
+					OpenFileDialog.Title = Перевод.Получить("Загрузить в Safe");
 
 
 

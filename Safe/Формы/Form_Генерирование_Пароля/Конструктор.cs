@@ -18,6 +18,8 @@ Safe.Формы
 
 			Icon = Properties.Resources.Иконка_Приложения;
 
+			Перевести();
+
 
 
 

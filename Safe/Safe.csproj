@@ -53,6 +53,9 @@
     <Compile Update="Формы\Form_Выбрать_Язык\Конструктор.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Генерирование_Пароля\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\Button_Click.cs">
       <SubType>Form</SubType>
     </Compile>

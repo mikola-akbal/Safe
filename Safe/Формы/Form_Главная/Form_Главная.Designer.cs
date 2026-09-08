@@ -289,20 +289,20 @@ Safe.Формы
 			// 
 			ToolStripMenuItem_Language.Image = Properties.Resources.Language_16;
 			ToolStripMenuItem_Language.Name = "ToolStripMenuItem_Language";
-			ToolStripMenuItem_Language.Size = new Size(180, 22);
+			ToolStripMenuItem_Language.Size = new Size(149, 22);
 			ToolStripMenuItem_Language.Text = "Language";
 			ToolStripMenuItem_Language.Click += ToolStripMenuItem_Language_Click;
 			// 
 			// toolStripMenuItem4
 			// 
 			toolStripMenuItem4.Name = "toolStripMenuItem4";
-			toolStripMenuItem4.Size = new Size(177, 6);
+			toolStripMenuItem4.Size = new Size(146, 6);
 			// 
 			// ToolStripMenuItem_О_Программе
 			// 
 			ToolStripMenuItem_О_Программе.Image = Properties.Resources.Помощь_16;
 			ToolStripMenuItem_О_Программе.Name = "ToolStripMenuItem_О_Программе";
-			ToolStripMenuItem_О_Программе.Size = new Size(180, 22);
+			ToolStripMenuItem_О_Программе.Size = new Size(149, 22);
 			ToolStripMenuItem_О_Программе.Text = "О программе";
 			ToolStripMenuItem_О_Программе.Click += ToolStripMenuItem_О_Программе_Click;
 			// 

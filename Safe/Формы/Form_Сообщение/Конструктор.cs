@@ -125,7 +125,7 @@ Safe.Формы
 			}
 			else
 			{
-				Text = "Safe";
+				Text = Перевод.Получить("Safe");
 			}
 
 
@@ -170,7 +170,7 @@ Safe.Формы
 
 			if (Button_OK != null)
 			{
-				Button_OK.Text = "OK";
+				Button_OK.Text = Перевод.Получить("OK");
 
 				Button_OK.Click += Button_OK_Click;
 
@@ -181,7 +181,7 @@ Safe.Формы
 
 			if (Button_Да != null)
 			{
-				Button_Да.Text = "Да";
+				Button_Да.Text = Перевод.Получить("Да");
 
 				Button_Да.Click += Button_Да_Click;
 
@@ -192,7 +192,7 @@ Safe.Формы
 
 			if (Button_Нет != null)
 			{
-				Button_Нет.Text = "Нет";
+				Button_Нет.Text = Перевод.Получить("Нет");
 
 				Button_Нет.Click += Button_Нет_Click;
 
@@ -203,7 +203,7 @@ Safe.Формы
 
 			if (Button_Отмена != null)
 			{
-				Button_Отмена.Text = "Отмена";
+				Button_Отмена.Text = Перевод.Получить("Отмена");
 
 				Button_Отмена.Click += Button_Отмена_Click;
 

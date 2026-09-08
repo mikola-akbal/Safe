@@ -191,7 +191,7 @@ Safe.Формы
 			Controls.Add(TextBox_Длина);
 			Controls.Add(Button_Отмена);
 			Controls.Add(Button_OK);
-			Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
+			Font = new Font("Courier New", 11.25F, FontStyle.Bold);
 			FormBorderStyle = FormBorderStyle.FixedSingle;
 			Margin = new Padding(4);
 			MaximizeBox = false;
