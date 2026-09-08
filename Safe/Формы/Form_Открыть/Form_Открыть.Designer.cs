@@ -35,6 +35,7 @@ Safe.Формы
 			Button_Отмена = new Button();
 			Button_О_Программе = new Button();
 			PictureBox_Картинка_Приложения = new PictureBox();
+			Button_Language = new Button();
 			((System.ComponentModel.ISupportInitialize)PictureBox_Картинка_Приложения).BeginInit();
 			SuspendLayout();
 			// 
@@ -53,7 +54,7 @@ Safe.Формы
 			TextBox_Пароль.Location = new Point(111, 29);
 			TextBox_Пароль.Name = "TextBox_Пароль";
 			TextBox_Пароль.PasswordChar = '●';
-			TextBox_Пароль.Size = new Size(354, 24);
+			TextBox_Пароль.Size = new Size(400, 24);
 			TextBox_Пароль.TabIndex = 1;
 			TextBox_Пароль.TextAlign = HorizontalAlignment.Center;
 			// 
@@ -80,7 +81,7 @@ Safe.Формы
 			// 
 			// Button_О_Программе
 			// 
-			Button_О_Программе.Image = Properties.Resources.Помощь_16;
+			Button_О_Программе.Image = Properties.Resources.Помощь_24;
 			Button_О_Программе.Location = new Point(430, 64);
 			Button_О_Программе.Name = "Button_О_Программе";
 			Button_О_Программе.Size = new Size(36, 36);
@@ -97,20 +98,31 @@ Safe.Формы
 			PictureBox_Картинка_Приложения.TabIndex = 5;
 			PictureBox_Картинка_Приложения.TabStop = false;
 			// 
+			// Button_Language
+			// 
+			Button_Language.Image = Properties.Resources.Language_24;
+			Button_Language.Location = new Point(476, 64);
+			Button_Language.Name = "Button_Language";
+			Button_Language.Size = new Size(36, 36);
+			Button_Language.TabIndex = 6;
+			Button_Language.UseVisualStyleBackColor = true;
+			Button_Language.Click += Button_Language_Click;
+			// 
 			// Form_Открыть
 			// 
 			AcceptButton = Button_Открыть;
 			AutoScaleDimensions = new SizeF(9F, 17F);
 			AutoScaleMode = AutoScaleMode.Font;
 			CancelButton = Button_Отмена;
-			ClientSize = new Size(477, 111);
+			ClientSize = new Size(523, 111);
+			Controls.Add(Button_Language);
 			Controls.Add(PictureBox_Картинка_Приложения);
 			Controls.Add(Button_О_Программе);
 			Controls.Add(Button_Открыть);
 			Controls.Add(TextBox_Пароль);
 			Controls.Add(Label_Введите_Пароль);
 			Controls.Add(Button_Отмена);
-			Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
+			Font = new Font("Courier New", 11.25F, FontStyle.Bold);
 			FormBorderStyle = FormBorderStyle.FixedSingle;
 			MaximizeBox = false;
 			Name = "Form_Открыть";
@@ -130,5 +142,6 @@ Safe.Формы
 		private Button Button_Отмена;
 		private Button Button_О_Программе;
 		private PictureBox PictureBox_Картинка_Приложения;
+		private Button Button_Language;
 	}
 }

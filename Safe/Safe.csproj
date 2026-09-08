@@ -7,8 +7,8 @@
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
     <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
-    <Version>9.16</Version>
-    <Copyright>Copyright © Mikola Akbal 2023</Copyright>
+    <Version>9.18</Version>
+    <Copyright>Copyright © Mikola Akbal 2026</Copyright>
     <Authors>Mikola Akbal</Authors>
     <ApplicationIcon>Ресурсы\Иконка_Приложения.ico</ApplicationIcon>
   </PropertyGroup>
@@ -39,6 +39,18 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Выбор_Папки\Конструктор.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Выбрать_Язык\Выбрать_Язык.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Выбрать_Язык\Button_Click.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Выбрать_Язык\Сформировать_Список_Языков.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Выбрать_Язык\Конструктор.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\Button_Click.cs">
@@ -78,6 +90,12 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\TreeNode_Папка\Создать_Копию_Папки.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Открыть\Перевести.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Список_Вхождений\Обработчик_Выбора.cs">

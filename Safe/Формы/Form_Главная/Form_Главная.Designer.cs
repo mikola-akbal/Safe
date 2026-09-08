@@ -35,7 +35,7 @@ Safe.Формы
 			SplitContainer_Поле_Фильтра_И_Кнопка_Очищения = new SplitContainer();
 			TextBox_Фильтр = new TextBox();
 			Button_Очистить_Фильтр = new Button();
-			TreeView_Папки_И_Записи = new Компоненты.TreeView_Папки_И_Записи();
+			TreeView_Папки_И_Записи = new Safe.Формы.Form_Главная.Компоненты.TreeView_Папки_И_Записи();
 			ContextMenuStrip_Папки_И_Записи = new ContextMenuStrip(components);
 			ToolStripMenuItem_Добавить_Корневую_Папку_2 = new ToolStripMenuItem();
 			ToolStripMenuItem_Добавить_Корневую_Запись_2 = new ToolStripMenuItem();
@@ -54,6 +54,8 @@ Safe.Формы
 			ToolStripMenuItem_Пароль = new ToolStripMenuItem();
 			ToolStripMenuItem_Изменить_Пароль = new ToolStripMenuItem();
 			ToolStripMenuItem_Справка = new ToolStripMenuItem();
+			ToolStripMenuItem_Language = new ToolStripMenuItem();
+			toolStripMenuItem4 = new ToolStripSeparator();
 			ToolStripMenuItem_О_Программе = new ToolStripMenuItem();
 			((System.ComponentModel.ISupportInitialize)SplitContainer_Главный).BeginInit();
 			SplitContainer_Главный.Panel1.SuspendLayout();
@@ -278,10 +280,23 @@ Safe.Формы
 			// 
 			// ToolStripMenuItem_Справка
 			// 
-			ToolStripMenuItem_Справка.DropDownItems.AddRange(new ToolStripItem[] { ToolStripMenuItem_О_Программе });
+			ToolStripMenuItem_Справка.DropDownItems.AddRange(new ToolStripItem[] { ToolStripMenuItem_Language, toolStripMenuItem4, ToolStripMenuItem_О_Программе });
 			ToolStripMenuItem_Справка.Name = "ToolStripMenuItem_Справка";
 			ToolStripMenuItem_Справка.Size = new Size(65, 20);
 			ToolStripMenuItem_Справка.Text = "Справка";
+			// 
+			// ToolStripMenuItem_Language
+			// 
+			ToolStripMenuItem_Language.Image = Properties.Resources.Language_16;
+			ToolStripMenuItem_Language.Name = "ToolStripMenuItem_Language";
+			ToolStripMenuItem_Language.Size = new Size(180, 22);
+			ToolStripMenuItem_Language.Text = "Language";
+			ToolStripMenuItem_Language.Click += ToolStripMenuItem_Language_Click;
+			// 
+			// toolStripMenuItem4
+			// 
+			toolStripMenuItem4.Name = "toolStripMenuItem4";
+			toolStripMenuItem4.Size = new Size(177, 6);
 			// 
 			// ToolStripMenuItem_О_Программе
 			// 
@@ -298,7 +313,7 @@ Safe.Формы
 			ClientSize = new Size(740, 490);
 			Controls.Add(SplitContainer_Главный);
 			Controls.Add(MenuStrip_Главное);
-			Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
+			Font = new Font("Courier New", 11.25F, FontStyle.Bold);
 			MainMenuStrip = MenuStrip_Главное;
 			Margin = new Padding(4);
 			Name = "Form_Главная";
@@ -352,5 +367,7 @@ Safe.Формы
 		private ToolStripMenuItem ToolStripMenuItem_Изменить_Пароль;
 		private ToolStripMenuItem ToolStripMenuItem_Отменить_Изменения;
 		private ToolStripSeparator toolStripMenuItem3;
+		private ToolStripMenuItem ToolStripMenuItem_Language;
+		private ToolStripSeparator toolStripMenuItem4;
 	}
 }

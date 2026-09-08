@@ -113,5 +113,23 @@ Safe.Формы
 
 			Form_О_Программе.ShowDialog();
 		}
+
+
+
+
+		private
+		void
+		Button_Language_Click(object sender, EventArgs e)
+		{
+			var
+			Form_Выбрать_Язык =
+			new
+			Form_Выбрать_Язык();
+
+
+
+
+			Form_Выбрать_Язык.ShowDialog();
+		}
 	}
 }

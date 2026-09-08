@@ -114,6 +114,24 @@ Safe.Формы
 
 		private
 		void
+		ToolStripMenuItem_Language_Click(object sender, EventArgs e)
+		{
+			var
+			Form_Выбрать_Язык =
+			new
+			Safe.Формы.Form_Выбрать_Язык();
+
+
+
+
+			Form_Выбрать_Язык.ShowDialog();
+		}
+
+
+
+
+		private
+		void
 		ToolStripMenuItem_О_Программе_Click(object sender, EventArgs e)
 		{
 			var
