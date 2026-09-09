@@ -23,14 +23,16 @@ Safe.Формы
 				{
 					var
 					Контекстное_Меню =
-					new ContextMenuStrip();
+					new
+					ContextMenuStrip();
 
 
 
 
 					var
 					Пункт_Меню_Удалить_Строковый_Секрет =
-					new ToolStripMenuItem();
+					new
+					ToolStripMenuItem();
 
 					Пункт_Меню_Удалить_Строковый_Секрет.Text = Перевод.Получить("Удалить Строковый Секрет");
 

@@ -44,6 +44,11 @@ Safe.Формы
 
 
 
+					Перевести();
+
+
+
+
 					SuspendLayout();
 
 
@@ -61,7 +66,8 @@ Safe.Формы
 					SizeChanged += Panel_SizeChanged;
 
 					Padding =
-					new Padding
+					new
+					Padding
 					(
 						left:		5,
 						top:		5,
@@ -78,10 +84,9 @@ Safe.Формы
 
 
 
-					Label_Имя.Text = Перевод.Получить("Имя Записи:");
-
 					Label_Имя.Location =
-					new Point
+					new
+					Point
 					(
 						x:		5,
 						y:		8
@@ -97,14 +102,16 @@ Safe.Формы
 					Button_Имя_Копировать.Text = String.Empty;
 
 					Button_Имя_Копировать.Location =
-					new Point
+					new
+					Point
 					(
 						x:		Label_Имя.Left - 1,
 						y:		Label_Имя.Bottom - 4
 					);
 
 					Button_Имя_Копировать.Size =
-					new Size
+					new
+					Size
 					(
 						width:		26,
 						height:		26
@@ -122,7 +129,8 @@ Safe.Формы
 
 
 					TextBox_Имя.Location =
-					new Point
+					new
+					Point
 					(
 						x:		Button_Имя_Копировать.Right + 4,
 						y:		Button_Имя_Копировать.Top + 1
@@ -139,10 +147,9 @@ Safe.Формы
 
 
 
-					Label_Комментарий.Text = Перевод.Получить("Комментарий Записи:");
-
 					Label_Комментарий.Location =
-					new Point
+					new
+					Point
 					(
 						x:		5,
 						y:		TextBox_Имя.Bottom + 11
@@ -156,7 +163,8 @@ Safe.Формы
 
 
 					TextBox_Комментарий.Location =
-					new Point
+					new
+					Point
 					(
 						x:		5,
 						y:		Label_Комментарий.Bottom - 3
@@ -176,7 +184,8 @@ Safe.Формы
 
 
 					TabControl_Секреты.Location =
-					new Point
+					new
+					Point
 					(
 						x:		5,
 						y:		TextBox_Комментарий.Bottom + 14

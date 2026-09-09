@@ -1,0 +1,35 @@
+﻿namespace
+Safe.Формы
+{
+	public
+	partial
+	class
+	Form_Главная
+	{
+		public
+		static
+		partial
+		class
+		Компоненты
+		{
+			public
+			partial
+			class
+			TabControl_Секреты
+			{
+				public
+				void
+				Перевести()
+				{
+					SuspendLayout();
+
+					TabPage_Строковые_Секреты.Перевести();
+					TabPage_Файловые_Секреты.Перевести();
+
+					ResumeLayout(false);
+					PerformLayout();
+				}
+			}
+		}
+	}
+}

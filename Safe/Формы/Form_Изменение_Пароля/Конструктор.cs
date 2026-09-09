@@ -12,6 +12,8 @@ Safe.Формы
 			InitializeComponent();
 
 			Icon = Properties.Resources.Иконка_Приложения;
+
+			Перевести();
 		}
 	}
 }

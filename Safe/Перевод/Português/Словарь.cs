@@ -34,18 +34,7 @@ Safe
 				{
 					if (словарь == null)
 					{
-						словарь =
-						new
-						ConcurrentDictionary<string, string>
-						(
-							concurrencyLevel: -1,
-							capacity: 1000
-						);
-
-
-
-
-						Заполнить();
+						словарь = Создать_И_Заполнить();
 					}
 
 					return

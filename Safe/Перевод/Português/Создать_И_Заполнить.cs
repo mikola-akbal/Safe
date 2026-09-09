@@ -1,4 +1,6 @@
-﻿namespace
+﻿using System.Collections.Concurrent;
+
+namespace
 Safe
 {
 	public
@@ -18,9 +20,21 @@ Safe
 		{
 			private
 			static
-			void
-			Заполнить()
+			ConcurrentDictionary<string, string>
+			Создать_И_Заполнить()
 			{
+				var
+				Словарь =
+				new
+				ConcurrentDictionary<string, string>
+				(
+					concurrencyLevel: -1,
+					capacity: 1000
+				);
+
+
+
+
 				Словарь.TryAdd("Safe", "Safe");
 
 				// Form_Выбор_Языка
@@ -111,6 +125,37 @@ Safe
 				Словарь.TryAdd("OK", "OK");
 				Словарь.TryAdd("Отмена", "Cancelar");
 
+				// TreeNode_Запись
+				Словарь.TryAdd("Создать копию Записи", "Criar Cópia da Entrada");
+				Словарь.TryAdd("Переместить Запись", "Mover Entrada");
+				Словарь.TryAdd("Удалить Запись", "Remover Entrada");
+
+				// TreeNode_Папка
+				Словарь.TryAdd("Добавить Вложенную Папку", "Adicionar Pasta Filha");
+				Словарь.TryAdd("Добавить Вложенную Запись", "Adicionar Entrada Filha");
+				Словарь.TryAdd("Создать копию Папки", "Criar Cópia da Pasta");
+				Словарь.TryAdd("Переместить Папку", "Mover Pasta");
+				Словарь.TryAdd("Удалить Папку", "Remover Pasta");
+
+				// Form_Изменение_Пароля
+				Словарь.TryAdd("Изменение пароля", "Alterar Senha");
+				Словарь.TryAdd("Текущий пароль:", "Senha Atual:");
+				Словарь.TryAdd("Новый пароль:", "Nova Senha:");
+				Словарь.TryAdd("Подтверждение:", "Confirmação:");
+				Словарь.TryAdd("Изменить", "Alterar");
+				Словарь.TryAdd("Отмена", "Cancelar");
+				Словарь.TryAdd("Неправильный текущий пароль", "Senha Atual Incorreta");
+				Словарь.TryAdd("Ошибка", "Erro");
+				Словарь.TryAdd("Новый пароль и подтверждение не совпадают", "Nova Senha e Confirmação não coincidem");
+				Словарь.TryAdd("Новый пароль совпадает с текущим", "Nova Senha é igual à Senha Atual");
+				Словарь.TryAdd("Пароль изменён!", "Senha Alterada!");
+				Словарь.TryAdd("Информация", "Informação");
+
+
+
+
+				return
+				Словарь;
 			}
 		}
 	}

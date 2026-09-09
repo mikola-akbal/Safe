@@ -59,10 +59,16 @@
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\Button_Click.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Запись\Установить_Положения_И_Размеры_Элементов.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Папка\Button_Click.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Папка\Перевести.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Папка\Установить_Положения_И_Размеры_Элементов.cs">
@@ -74,28 +80,67 @@
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Строковый_Секрет\PictureBox_Click.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Строковый_Секрет\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Строковый_Секрет\Установить_Положения_И_Размеры_Элементов.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\Кнопка_Mouse.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\Panel_Файловый_Секрет\Установить_Положения_И_Размеры_Элементов.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\TabControl_Секреты\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\TabPage_Строковые_Секреты\Перевести.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\TabPage_Строковые_Секреты\Отобразить.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\TabPage_Файловые_Секреты\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\TabPage_Файловые_Секреты\Отобразить.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\TreeNode_Запись\Перевести.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\TreeNode_Запись\Создать_Копию_Записи.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\TreeNode_Папка\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Главная\Компоненты\TreeNode_Папка\Создать_Копию_Папки.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\TreeNode_Строковый_Секрет\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\TreeNode_Файловый_Секрет\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\TreeView_Папки_И_Записи\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\TreeView_Строковые_Секреты\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Главная\Компоненты\TreeView_Файловые_Секреты\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Формы\Form_Главная\Перевести.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Формы\Form_Изменение_Пароля\Перевести.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Формы\Form_Открыть\Перевести.cs">

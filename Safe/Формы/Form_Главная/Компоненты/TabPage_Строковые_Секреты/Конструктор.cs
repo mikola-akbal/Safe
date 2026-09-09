@@ -32,6 +32,11 @@ Safe.Формы
 
 
 
+					Перевести();
+
+
+
+
 					SuspendLayout();
 
 
@@ -67,7 +72,8 @@ Safe.Формы
 
 
 					SplitContainer_Строковые_Секреты.Panel1.Padding =
-					new Padding(all: 5);
+					new
+					Padding(all: 5);
 
 
 
