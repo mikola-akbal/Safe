@@ -28,6 +28,11 @@ Safe
 			/// Українська
 			/// </summary>
 			Українська = 2,
+
+			/// <summary>
+			/// English
+			/// </summary>
+			English = 3,
 		}
 	}
 }
