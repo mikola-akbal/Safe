@@ -7,9 +7,6 @@ Safe
 	class
 	Перевод
 	{
-		/// <summary>
-		/// Português
-		/// </summary>
 		private
 		static
 		partial

@@ -16,6 +16,7 @@ Safe.Формы
 
 			ComboBox_Языки.Items.Add(Перевод.Язык.Русский.ToString());
 			ComboBox_Языки.Items.Add(Перевод.Язык.Português.ToString());
+			ComboBox_Языки.Items.Add(Перевод.Язык.Українська.ToString());
 
 			ComboBox_Языки.ResumeLayout(false);
 			ComboBox_Языки.PerformLayout();

@@ -30,7 +30,8 @@ Safe
 			}
 
 			if (Selected_Language != (Int32)Язык.Русский &&
-				Selected_Language != (Int32)Язык.Português)
+				Selected_Language != (Int32)Язык.Português &&
+				Selected_Language != (Int32)Язык.Українська)
 			{
 				Настройки.Удалить("Selected_Language");
 

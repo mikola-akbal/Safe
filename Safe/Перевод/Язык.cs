@@ -23,6 +23,11 @@ Safe
 			/// Português
 			/// </summary>
 			Português = 1,
+
+			/// <summary>
+			/// Українська
+			/// </summary>
+			Українська = 2,
 		}
 	}
 }
