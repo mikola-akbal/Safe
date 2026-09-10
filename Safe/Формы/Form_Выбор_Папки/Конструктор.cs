@@ -14,6 +14,8 @@ Safe.Формы
 			Icon = Properties.Resources.Иконка_Приложения;
 
 			Установить_Положение_Button_OK_И_Button_Отмена();
+
+			Перевести();
 		}
 	}
 }

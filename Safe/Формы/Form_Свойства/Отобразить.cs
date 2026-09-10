@@ -41,7 +41,7 @@ Safe.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.Navy;
 
-			Строка.Cells[0].Value = "Время сохранения:";
+			Строка.Cells[0].Value = Перевод.Получить("Время сохранения:");
 
 			Строка.Cells[1].Value = Workset.Данные.Неизменённые.Время_Сохранения.ToLocalTime().В_Строку();
 
@@ -57,7 +57,7 @@ Safe.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.DarkGreen;
 
-			Строка.Cells[0].Value = "Размер Файла:";
+			Строка.Cells[0].Value = Перевод.Получить("Размер Файла:");
 
 			Строка.Cells[1].Value = Файл.Представление_Размера(Файл.Размер());
 
@@ -73,7 +73,7 @@ Safe.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.Black;
 
-			Строка.Cells[0].Value = "Версия Файла:";
+			Строка.Cells[0].Value = Перевод.Получить("Версия Файла:");
 
 			Строка.Cells[1].Value = Файл.Версия_Major().ToString();
 
@@ -89,7 +89,7 @@ Safe.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.Goldenrod;
 
-			Строка.Cells[0].Value = "Количество Папок:";
+			Строка.Cells[0].Value = Перевод.Получить("Количество Папок:");
 
 			Строка.Cells[1].Value = Workset.Данные.Неизменённые.Количество_Папок().ToString();
 
@@ -105,7 +105,7 @@ Safe.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.CornflowerBlue;
 
-			Строка.Cells[0].Value = "Количество Записей:";
+			Строка.Cells[0].Value = Перевод.Получить("Количество Записей:");
 
 			Строка.Cells[1].Value = Workset.Данные.Неизменённые.Количество_Записей().ToString();
 
@@ -121,7 +121,7 @@ Safe.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.Green;
 
-			Строка.Cells[0].Value = "Количество Строковых Секретов:";
+			Строка.Cells[0].Value = Перевод.Получить("Количество Строковых Секретов:");
 
 			Строка.Cells[1].Value = Workset.Данные.Неизменённые.Количество_Строковых_Секретов().ToString();
 
@@ -137,7 +137,7 @@ Safe.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.MediumSlateBlue;
 
-			Строка.Cells[0].Value = "Количество Файловых Секретов:";
+			Строка.Cells[0].Value = Перевод.Получить("Количество Файловых Секретов:");
 
 			Строка.Cells[1].Value = Workset.Данные.Неизменённые.Количество_Файловых_Секретов().ToString();
 
@@ -153,9 +153,9 @@ Safe.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.DarkMagenta;
 
-			Строка.Cells[0].Value = "Размер строк:";
+			Строка.Cells[0].Value = Перевод.Получить("Размер строк:");
 
-			Строка.Cells[0].ToolTipText = "Суммарный размер всех строк";
+			Строка.Cells[0].ToolTipText = Перевод.Получить("Суммарный размер всех строк");
 
 			Строка.Cells[1].Value = Файл.Представление_Размера(Workset.Данные.Неизменённые.Размер_Строк());
 
@@ -171,9 +171,9 @@ Safe.Формы
 
 			Строка.DefaultCellStyle.ForeColor = Color.Olive;
 
-			Строка.Cells[0].Value = "Размер файлов:";
+			Строка.Cells[0].Value = Перевод.Получить("Размер файлов:");
 
-			Строка.Cells[0].ToolTipText = "Суммарный размер всех файлов";
+			Строка.Cells[0].ToolTipText = Перевод.Получить("Суммарный размер всех файлов");
 
 			Строка.Cells[1].Value = Файл.Представление_Размера(Workset.Данные.Неизменённые.Размер_Файлов());
 

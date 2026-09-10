@@ -35,7 +35,7 @@ Safe.Формы
 			SplitContainer_Поле_Фильтра_И_Кнопка_Очищения = new SplitContainer();
 			TextBox_Фильтр = new TextBox();
 			Button_Очистить_Фильтр = new Button();
-			TreeView_Папки = new Компоненты.TreeView_Папки();
+			TreeView_Папки = new Safe.Формы.Form_Выбор_Папки.Компоненты.TreeView_Папки();
 			Button_Отмена = new Button();
 			Button_OK = new Button();
 			((System.ComponentModel.ISupportInitialize)SplitContainer_Главный).BeginInit();
@@ -171,7 +171,7 @@ Safe.Формы
 			AutoScaleMode = AutoScaleMode.Font;
 			ClientSize = new Size(374, 400);
 			Controls.Add(SplitContainer_Главный);
-			Font = new Font("Courier New", 11.25F, FontStyle.Bold, GraphicsUnit.Point);
+			Font = new Font("Courier New", 11.25F, FontStyle.Bold);
 			Margin = new Padding(4);
 			MinimizeBox = false;
 			MinimumSize = new Size(341, 200);

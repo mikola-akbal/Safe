@@ -151,6 +151,40 @@ Safe
 				Словарь.TryAdd("Пароль изменён!", "Senha Alterada!");
 				Словарь.TryAdd("Информация", "Informação");
 
+				// Form_Выбор_Папки
+				Словарь.TryAdd("Выберите Папку", "Escolher Pasta");
+				Словарь.TryAdd("OK", "OK");
+				Словарь.TryAdd("Отмена", "Cancelar");
+
+				// Form_О_Программе
+				Словарь.TryAdd("О программе Safe", "Sobre o Safe");
+				Словарь.TryAdd("ОК", "OK");
+				Словарь.TryAdd("Версия Программы:", "Versão do Programa:");
+				Словарь.TryAdd("Версия Файла:", "Versão do Arquivo:");
+				Словарь.TryAdd("Хэш пароля:", "Hash da Senha:");
+				Словарь.TryAdd("Шифрование:", "Criptografia:");
+
+				// Form_Свойства
+				Словарь.TryAdd("Свойства", "Propriedades");
+				Словарь.TryAdd("OK", "OK");
+				Словарь.TryAdd("Метрика", "Métrica");
+				Словарь.TryAdd("Значение", "Valor");
+				Словарь.TryAdd("Время сохранения:", "Tempo de Salvamento:");
+				Словарь.TryAdd("Размер Файла:", "Tamanho do Arquivo:");
+				Словарь.TryAdd("Версия Файла:", "Versão do Arquivo:");
+				Словарь.TryAdd("Количество Папок:", "Número de Pastas:");
+				Словарь.TryAdd("Количество Записей:", "Número de Entradas:");
+				Словарь.TryAdd("Количество Строковых Секретов:", "Número de Segredos de Cadeia:");
+				Словарь.TryAdd("Количество Файловых Секретов:", "Número de Segredos de Arquivo:");
+				Словарь.TryAdd("Размер строк:", "Tamanho das Cadeias:");
+				Словарь.TryAdd("Суммарный размер всех строк", "Tamanho Total das Cadeias");
+				Словарь.TryAdd("Размер файлов:", "Tamanho dos Arquivos:");
+				Словарь.TryAdd("Суммарный размер всех файлов", "Tamanho Total dos Arquivos");
+
+				// TreeView_Папки_И_Записи
+				Словарь.TryAdd("Новая Корневая Запись", "Nova Entrada Raiz");
+				Словарь.TryAdd("Новая Корневая Папка", "Nova Pasta Raiz");
+
 
 
 
