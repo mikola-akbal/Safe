@@ -22,7 +22,7 @@ Safe
 		{
 			Int32?
 			Selected_Language =
-			Настройки.Прочитать_Int32("Selected_Language");
+			Настройки.Прочитать_Int32("Selected.Language");
 
 			if (Selected_Language == null)
 			{
@@ -34,7 +34,7 @@ Safe
 				Selected_Language != (Int32)Язык.Українська &&
 				Selected_Language != (Int32)Язык.English)
 			{
-				Настройки.Удалить("Selected_Language");
+				Настройки.Удалить("Selected.Language");
 
 				return;
 			}
