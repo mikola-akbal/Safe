@@ -24,8 +24,14 @@ Safe
 			LCID =
 			CultureInfo.InstalledUICulture.LCID;
 
-			if (LCID == 2070 || // Portuguese - Portugal
-				LCID == 1046)   // Portuguese - Brazil
+			if (LCID == 1049 || // Russian
+				LCID == 2073)   // Russian - Moldova
+			{
+				Выбранный_Язык =
+				Язык.Русский;
+			}
+			else if (LCID == 2070 ||	// Portuguese - Portugal
+					 LCID == 1046)		// Portuguese - Brazil
 			{
 				Выбранный_Язык =
 				Язык.Português;
@@ -60,7 +66,7 @@ Safe
 			else
 			{
 				Выбранный_Язык =
-				Язык.Русский;
+				Язык.English;
 			}
 		}
 	}
