@@ -1,6 +1,16 @@
-﻿# В Visual Studio открыть пункт меню "Вид->Терминал". Откроется PowerShell для разработчиков.
+﻿# Меню "Пуск" правой кнопкой мыши -> Windows PowerShell
+# 
+# Следующий метод использовался ранее, но начал глючить:
+# Окно "Developer PowerShell" в Visual Studio начало глючить - не удаётся корректно вставить текст.
+# В Visual Studio открыть пункт меню "Вид->Терминал". Откроется PowerShell для разработчиков.
 
 cd "D:\Projects\Safe\Safe\bin\Release\net10.0-windows7.0"
+
+
+
+
+# Только для текущего сеанса PowerShell:
+$env:Path += ";C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64"
 
 
 
