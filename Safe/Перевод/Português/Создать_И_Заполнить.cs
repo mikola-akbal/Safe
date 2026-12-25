@@ -89,6 +89,11 @@ Safe
 				Словарь.TryAdd("Имя Строкового Секрета:", "Nome do Segredo de Cadeia:");
 				Словарь.TryAdd("Значение Строкового Секрета:", "Valor do Segredo de Cadeia:");
 				Словарь.TryAdd("Комментарий Строкового Секрета:", "Comentário do Segredo de Cadeia:");
+				Словарь.TryAdd("Сгенерировать пароль", "Gerar palavra-passe");
+				Словарь.TryAdd("Удалить параметры генерирования пароля", "Remover opções de geração de senha");
+				Словарь.TryAdd("Создать TOTP", "Criar TOTP");
+				Словарь.TryAdd("Подтверждение", "Confirmação");
+				Словарь.TryAdd("Возникло следующее исключение", "Apareceu seguinte excepção");
 
 				// Panel_Файловый_Секрет
 				Словарь.TryAdd("Имя Файлового Секрета:", "Nome do Segredo de Arquivo:");
@@ -121,6 +126,9 @@ Safe
 				Словарь.TryAdd("Алфавит", "Alfabeto");
 				Словарь.TryAdd("OK", "OK");
 				Словарь.TryAdd("Отмена", "Cancelar");
+				Словарь.TryAdd("Укажите длину пароля", "Especifique o comprimento da senha");
+				Словарь.TryAdd("Ошибка", "Erro");
+				Словарь.TryAdd("Укажите непустой алфавит", "Especifique alphabeto");
 
 				// TreeNode_Запись
 				Словарь.TryAdd("Создать копию Записи", "Criar Cópia da Entrada");

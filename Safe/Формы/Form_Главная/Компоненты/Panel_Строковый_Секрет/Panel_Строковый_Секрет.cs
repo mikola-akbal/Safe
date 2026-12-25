@@ -122,11 +122,11 @@ Safe.Формы
 
 
 				/// <summary>
-				/// Button "Генерирование Пароля"
+				/// Button "Меню"
 				/// </summary>
 				private
 				Button
-				Button_Генерирование_Пароля;
+				Button_Меню;
 
 
 

@@ -141,16 +141,6 @@ namespace Safe.Properties {
         }
         
         /// <summary>
-        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap Зелёные_Нули_И_Единицы_16 {
-            get {
-                object obj = ResourceManager.GetObject("Зелёные_Нули_И_Единицы_16", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Icon, аналогичного (Значок).
         /// </summary>
         internal static System.Drawing.Icon Иконка_Приложения {
@@ -216,6 +206,16 @@ namespace Safe.Properties {
         internal static System.Drawing.Bitmap Лицензия_16 {
             get {
                 object obj = ResourceManager.GetObject("Лицензия_16", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Нули_И_Единицы_16 {
+            get {
+                object obj = ResourceManager.GetObject("Нули_И_Единицы_16", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -323,16 +323,6 @@ namespace Safe.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Серые_Нули_И_Единицы_16 {
-            get {
-                object obj = ResourceManager.GetObject("Серые_Нули_И_Единицы_16", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
-        /// </summary>
         internal static System.Drawing.Bitmap Сохранить_16 {
             get {
                 object obj = ResourceManager.GetObject("Сохранить_16", resourceCulture);
@@ -403,9 +393,9 @@ namespace Safe.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Удалить_Генерирование_Пароля_50 {
+        internal static System.Drawing.Bitmap Удалить_Запись_50 {
             get {
-                object obj = ResourceManager.GetObject("Удалить_Генерирование_Пароля_50", resourceCulture);
+                object obj = ResourceManager.GetObject("Удалить_Запись_50", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -413,9 +403,19 @@ namespace Safe.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Удалить_Запись_50 {
+        internal static System.Drawing.Bitmap Удалить_Нули_И_Единицы_16 {
             get {
-                object obj = ResourceManager.GetObject("Удалить_Запись_50", resourceCulture);
+                object obj = ResourceManager.GetObject("Удалить_Нули_И_Единицы_16", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Удалить_Нули_И_Единицы_50 {
+            get {
+                object obj = ResourceManager.GetObject("Удалить_Нули_И_Единицы_50", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

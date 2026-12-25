@@ -47,7 +47,7 @@ Safe.Формы
 
 					PictureBox_Значение_Видимость = new PictureBox();
 
-					Button_Генерирование_Пароля = new Button();
+					Button_Меню = new Button();
 
 					Button_Значение_Вставить = new Button();
 
@@ -301,11 +301,11 @@ Safe.Формы
 
 
 
-					Button_Генерирование_Пароля.Text = String.Empty;
+					Button_Меню.Text = String.Empty;
 
-					Button_Генерирование_Пароля.Top = PictureBox_Значение_Видимость.Top;
+					Button_Меню.Top = PictureBox_Значение_Видимость.Top;
 
-					Button_Генерирование_Пароля.Size =
+					Button_Меню.Size =
 					new
 					Size
 					(
@@ -313,18 +313,20 @@ Safe.Формы
 						height:		26
 					);
 
-					Button_Генерирование_Пароля.UseVisualStyleBackColor = true;
+					Button_Меню.UseVisualStyleBackColor = true;
 
-					Button_Генерирование_Пароля.Click += Button_Генерирование_Пароля_Click;
+					Button_Меню.Image = Properties.Resources.Треугольник_Вниз_16;
 
-					Button_Генерирование_Пароля.TabIndex = TabIndex++;
+					Button_Меню.Click += Button_Меню_Click;
+
+					Button_Меню.TabIndex = TabIndex++;
 
 
 
 
 					Button_Значение_Вставить.Text = String.Empty;
 
-					Button_Значение_Вставить.Top = Кнопка_Значение_Выбор.Top + (Button_Генерирование_Пароля.Top - Кнопка_Значение_Выбор.Top) / 2;
+					Button_Значение_Вставить.Top = Кнопка_Значение_Выбор.Top + (Button_Меню.Top - Кнопка_Значение_Выбор.Top) / 2;
 
 					Button_Значение_Вставить.Size =
 					new
@@ -404,7 +406,7 @@ Safe.Формы
 
 					Controls.Add(PictureBox_Значение_Видимость);
 
-					Controls.Add(Button_Генерирование_Пароля);
+					Controls.Add(Button_Меню);
 
 					Controls.Add(Button_Значение_Вставить);
 

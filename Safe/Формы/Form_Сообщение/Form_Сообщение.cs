@@ -14,7 +14,8 @@ Safe.Формы
 		/// </summary>
 		private
 		PictureBox
-		PictureBox_Первый = null;
+		PictureBox_Первый =
+		null;
 
 
 
@@ -24,7 +25,8 @@ Safe.Формы
 		/// </summary>
 		private
 		PictureBox
-		PictureBox_Второй = null;
+		PictureBox_Второй =
+		null;
 
 
 
@@ -34,7 +36,8 @@ Safe.Формы
 		/// </summary>
 		private
 		TextBox
-		TextBox_Текст = null;
+		TextBox_Текст =
+		null;
 
 
 
@@ -44,7 +47,8 @@ Safe.Формы
 		/// </summary>
 		private
 		Button
-		Button_OK = null;
+		Button_OK =
+		null;
 
 
 
@@ -54,7 +58,8 @@ Safe.Формы
 		/// </summary>
 		private
 		Button
-		Button_Да = null;
+		Button_Да =
+		null;
 
 
 
@@ -64,7 +69,8 @@ Safe.Формы
 		/// </summary>
 		private
 		Button
-		Button_Нет = null;
+		Button_Нет =
+		null;
 
 
 
@@ -74,6 +80,7 @@ Safe.Формы
 		/// </summary>
 		private
 		Button
-		Button_Отмена = null;
+		Button_Отмена =
+		null;
 	}
 }

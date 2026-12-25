@@ -97,63 +97,6 @@ Safe.Формы
 
 
 
-					if (Строковый_Секрет.Генерирование_Пароля != null)
-					{
-						if (Button_Генерирование_Пароля.Image != Properties.Resources.Зелёные_Нули_И_Единицы_16)
-						{
-							Button_Генерирование_Пароля.Image = Properties.Resources.Зелёные_Нули_И_Единицы_16;
-						}
-
-
-
-
-						if (Button_Генерирование_Пароля.ContextMenuStrip == null)
-						{
-							var
-							Контекстное_Меню =
-							new
-							ContextMenuStrip();
-
-
-
-
-							var
-							Пункт_Меню_Удалить_Генерирование_Пароля =
-							new
-							ToolStripMenuItem();
-
-							Пункт_Меню_Удалить_Генерирование_Пароля.Text = $"Удалить генерирование пароля";
-
-							Пункт_Меню_Удалить_Генерирование_Пароля.Image = Properties.Resources.Удалить_16;
-
-							Пункт_Меню_Удалить_Генерирование_Пароля.Click += delegate (object sender, EventArgs e) { Удалить_Генерирование_Пароля(); };
-
-							Контекстное_Меню.Items.Add(Пункт_Меню_Удалить_Генерирование_Пароля);
-
-
-
-
-							Button_Генерирование_Пароля.ContextMenuStrip =
-							Контекстное_Меню;
-						}
-					}
-					// Строковый_Секрет.Генерирование_Пароля == null
-					else
-					{
-						if (Button_Генерирование_Пароля.Image != Properties.Resources.Серые_Нули_И_Единицы_16)
-						{
-							Button_Генерирование_Пароля.Image = Properties.Resources.Серые_Нули_И_Единицы_16;
-						}
-
-						if (Button_Генерирование_Пароля.ContextMenuStrip != null)
-						{
-							Button_Генерирование_Пароля.ContextMenuStrip = null;
-						}
-					}
-
-
-
-
 					if (Workset.Строковый_Секрет.Имя_Изменено(Id_Строкового_Секрета))
 					{
 						if (TextBox_Имя.ForeColor != Цвета.TextBox.Изменённый.Текст)
