@@ -60,9 +60,9 @@ Safe.Формы
 
 						Строитель_Строки.Append(Перевод.Получить("Возникло следующее исключение") + ":\r\n\r\n");
 
-						Строитель_Строки.Append($"Type = {Exception.GetType().Name}\r\n");
+						Строитель_Строки.Append($"Type = {Exception.GetType().Name}\r\n\r\n");
 
-						Строитель_Строки.Append($"Message = {Exception.Message}\r\n");
+						Строитель_Строки.Append($"Message = {Exception.Message}");
 
 
 

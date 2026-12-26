@@ -1,5 +1,4 @@
-﻿using System;
-using System.Buffers.Binary;
+﻿using System.Buffers.Binary;
 using System.Security.Cryptography;
 using System.Text;
 
@@ -274,7 +273,7 @@ namespace
 				{
 					throw
 					new
-					ArgumentOutOfRangeException($"Длина строки ({Строка.Length}) для декодирования в формате Base32 должна быть кратна 8 символам. Каждые 8 символов Base32 определяют 5 байт.");
+					ArgumentOutOfRangeException($"Длина строки ({Строка.Length}) для декодирования формата Base32 должна быть кратна 8 символам. Каждые 8 символов Base32 определяют 5 байтов.");
 				}
 
 
@@ -328,7 +327,7 @@ namespace
 					{
 						throw
 						new
-						FormatException($"В строке встречен символ ({Символ}), не принадлежащий кодировке Base32");
+						FormatException($"Строка содержит символ ({Символ}), который не принадлежит кодировке Base32");
 					}
 
 					if (Значение > 0x000000000000001F)

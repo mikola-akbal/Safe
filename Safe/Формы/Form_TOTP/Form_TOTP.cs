@@ -2,7 +2,7 @@
 Safe.Формы
 {
 	/// <summary>
-	/// Форма "TOTP"
+	/// Form "TOTP"
 	/// </summary>
 	public
 	partial

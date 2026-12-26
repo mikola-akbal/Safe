@@ -20,7 +20,8 @@ Safe
 				Clipboard.SetText(Текст);
 			}
 			// Погашаем исключение,
-			// которое возникает при попытке установить текст в Буфер Обмена, если другой процесс заблокировал его
+			// которое возникает при попытке использовать Буфер Обмена,
+			// если другой процесс заблокировал его
 			catch (System.Runtime.InteropServices.ExternalException ExternalException)
 			{
 				if ((UInt32)ExternalException.ErrorCode == 0x800401D0)

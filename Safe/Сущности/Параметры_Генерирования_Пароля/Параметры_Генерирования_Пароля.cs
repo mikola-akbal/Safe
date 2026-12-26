@@ -2,15 +2,15 @@
 Safe.Сущности
 {
 	/// <summary>
-	/// Генерирование Пароля
+	/// Параметры Генерирования Пароля
 	/// </summary>
 	public
 	partial
 	class
-	Генерирование_Пароля
+	Параметры_Генерирования_Пароля
 	{
 		/// <summary>
-		/// Id Генерирования Пароля
+		/// Id Параметров Генерирования Пароля
 		/// </summary>
 		public
 		Guid
@@ -30,7 +30,8 @@ Safe.Сущности
 		/// </remarks>
 		public
 		Int32
-		Длина { get; set; } =
+		Длина
+		{ get; set; } =
 		80;
 
 
@@ -46,7 +47,9 @@ Safe.Сущности
 		/// </summary>
 		public
 		bool
-		Большие_Латинские { get; set; } = true;
+		Большие_Латинские
+		{ get; set; } =
+		true;
 
 
 
@@ -56,7 +59,9 @@ Safe.Сущности
 		/// </summary>
 		public
 		bool
-		Маленькие_Латинские { get; set; } = true;
+		Маленькие_Латинские
+		{ get; set; } =
+		true;
 
 
 
@@ -66,7 +71,9 @@ Safe.Сущности
 		/// </summary>
 		public
 		bool
-		Числа { get; set; } = true;
+		Числа
+		{ get; set; } =
+		true;
 
 
 
@@ -81,7 +88,9 @@ Safe.Сущности
 		/// </summary>
 		public
 		bool
-		Подчёркивание { get; set; } = false;
+		Подчёркивание
+		{ get; set; } =
+		false;
 
 
 
@@ -91,7 +100,9 @@ Safe.Сущности
 		/// </summary>
 		public
 		bool
-		Специальные { get; set; } = false;
+		Специальные
+		{ get; set; } =
+		false;
 
 
 
@@ -101,7 +112,9 @@ Safe.Сущности
 		/// </summary>
 		public
 		bool
-		Двойная_Кавычка { get; set; } = false;
+		Двойная_Кавычка
+		{ get; set; } =
+		false;
 
 
 
@@ -111,7 +124,9 @@ Safe.Сущности
 		/// </summary>
 		public
 		bool
-		Одинарная_Кавычка { get; set; } = false;
+		Одинарная_Кавычка
+		{ get; set; } =
+		false;
 
 
 
@@ -121,6 +136,8 @@ Safe.Сущности
 		/// </summary>
 		public
 		bool
-		Обратный_Слэш { get; set; } = false;
+		Обратный_Слэш
+		{ get; set; } =
+		false;
 	}
 }
