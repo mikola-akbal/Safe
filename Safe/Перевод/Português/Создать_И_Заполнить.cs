@@ -93,7 +93,11 @@ Safe
 				Словарь.TryAdd("Удалить параметры генерирования пароля", "Remover opções de geração de senha");
 				Словарь.TryAdd("Создать TOTP", "Criar TOTP");
 				Словарь.TryAdd("Подтверждение", "Confirmação");
-				Словарь.TryAdd("Возникло следующее исключение", "Apareceu seguinte excepção");
+				Словарь.TryAdd("Неправильная длина секретного ключа", "Comprimento incoreto de chave segredo");
+				Словарь.TryAdd("Неправильная длина", "Comprimento incoreto");
+				Словарь.TryAdd("Правильная длина", "Comprimento coreto");
+				Словарь.TryAdd("Строка содержит символ не принадлежащий кодировке Base32", "Linha contém símbolo que não pertence á codigo Base32");
+				Словарь.TryAdd("Символ", "Símbolo");
 
 				// Panel_Файловый_Секрет
 				Словарь.TryAdd("Имя Файлового Секрета:", "Nome do Segredo de Arquivo:");
