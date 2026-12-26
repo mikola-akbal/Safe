@@ -123,7 +123,7 @@ Safe.Формы
 
 					Пункт_Меню_Создать_TOTP.Text = Перевод.Получить("Создать TOTP");
 
-					Пункт_Меню_Создать_TOTP.Image = Properties.Resources.Переместить_16;
+					Пункт_Меню_Создать_TOTP.Image = Properties.Resources.Чёрная_Точка_16;
 
 					Пункт_Меню_Создать_TOTP.Click += delegate (object sender, EventArgs e) { Создать_TOTP(); };
 
