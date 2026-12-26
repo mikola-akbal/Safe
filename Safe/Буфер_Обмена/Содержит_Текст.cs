@@ -15,30 +15,53 @@ Safe
 		bool
 		Содержит_Текст()
 		{
-			try
-			{
-				bool
-				Содержит_Текст =
-				Clipboard.ContainsText();
+			const
+			int
+			Количество_Попыток =
+			4 * 10;
 
-				return
-				Содержит_Текст;
-			}
-			// Погашаем исключение,
-			// которое возникает при попытке использовать Буфер Обмена,
-			// если другой процесс заблокировал его
-			catch (System.Runtime.InteropServices.ExternalException ExternalException)
+
+
+
+			for (int Индекс = 0; Индекс < Количество_Попыток; Индекс++)
 			{
-				if ((UInt32)ExternalException.ErrorCode == 0x800401D0)
+				try
 				{
+					bool
+					Содержит_Текст =
+					Clipboard.ContainsText();
+
 					return
-					false;
+					Содержит_Текст;
 				}
-				else
+				// Исключение, которое возникает при попытке использовать Буфер Обмена,
+				// если другой процесс заблокировал его
+				catch (System.Runtime.InteropServices.ExternalException ExternalException)
 				{
-					throw;
+					if ((UInt32)ExternalException.ErrorCode == 0x800401D0)
+					{
+						Thread.Sleep(100);
+
+						// Съедаем исключение
+						// К следующей попытке
+					}
+					else
+					{
+						throw;
+					}
 				}
 			}
+
+
+
+
+			throw
+			new
+			System.Runtime.InteropServices.ExternalException
+			(
+				message:	$"Не удалось выяснить содержит ли буфер обмена текст после {Количество_Попыток} попыток",
+				errorCode:	unchecked((int)0x800401D0)
+			);
 		}
 	}
 }

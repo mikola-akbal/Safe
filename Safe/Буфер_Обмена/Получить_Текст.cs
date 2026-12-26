@@ -15,30 +15,53 @@ Safe
 		string
 		Получить_Текст()
 		{
-			try
-			{
-				string
-				Текст =
-				Clipboard.GetText(format: TextDataFormat.UnicodeText);
+			const
+			int
+			Количество_Попыток =
+			4 * 10;
 
-				return
-				Текст;
-			}
-			// Погашаем исключение,
-			// которое возникает при попытке использовать Буфер Обмена,
-			// если другой процесс заблокировал его
-			catch (System.Runtime.InteropServices.ExternalException ExternalException)
+
+
+
+			for (int Индекс = 0; Индекс < Количество_Попыток; Индекс++)
 			{
-				if ((UInt32)ExternalException.ErrorCode == 0x800401D0)
+				try
 				{
+					string
+					Текст =
+					Clipboard.GetText(format: TextDataFormat.UnicodeText);
+
 					return
-					null;
+					Текст;
 				}
-				else
+				// Исключение, которое возникает при попытке использовать Буфер Обмена,
+				// если другой процесс заблокировал его
+				catch (System.Runtime.InteropServices.ExternalException ExternalException)
 				{
-					throw;
+					if ((UInt32)ExternalException.ErrorCode == 0x800401D0)
+					{
+						Thread.Sleep(100);
+
+						// Съедаем исключение
+						// К следующей попытке
+					}
+					else
+					{
+						throw;
+					}
 				}
 			}
+
+
+
+
+			throw
+			new
+			System.Runtime.InteropServices.ExternalException
+			(
+				message:	$"Не удалось получить текст из буфера обмена после {Количество_Попыток} попыток",
+				errorCode:	unchecked((int)0x800401D0)
+			);
 		}
 	}
 }
