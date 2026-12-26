@@ -32,11 +32,11 @@ Safe.Формы
 
 
 		/// <summary>
-		/// TextBox "Текст"
+		/// Label "Текст"
 		/// </summary>
 		private
-		TextBox
-		TextBox_Текст =
+		Label
+		Label_Текст =
 		null;
 
 

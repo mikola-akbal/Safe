@@ -50,7 +50,7 @@ Safe.Формы
 				PictureBox_Второй = new PictureBox();
 			}
 
-			TextBox_Текст = new TextBox();
+			Label_Текст = new Label();
 
 			switch (Кнопки)
 			{
@@ -153,17 +153,13 @@ Safe.Формы
 
 
 
-			TextBox_Текст.Text = Текст;
+			Label_Текст.AutoSize = false;
 
-			TextBox_Текст.Multiline = true;
+			Label_Текст.Font = Font; // Для правильного вычисления размера - вычисления производятся до (!) добавления в форму
 
-			TextBox_Текст.ReadOnly = true;
+			Label_Текст.Text = Текст;
 
-			TextBox_Текст.BorderStyle = BorderStyle.None;
-
-			TextBox_Текст.Font = Font; // Для правильного вычисления размера TextBox - вычисления производятся до добавления TextBox в форму
-
-			TextBox_Текст.TabIndex = TabIndex++;
+			Label_Текст.TabIndex = TabIndex++;
 
 
 
@@ -230,7 +226,7 @@ Safe.Формы
 				Controls.Add(PictureBox_Второй);
 			}
 
-			Controls.Add(TextBox_Текст);
+			Controls.Add(Label_Текст);
 
 			if (Button_OK != null)
 			{

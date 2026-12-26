@@ -16,11 +16,11 @@ Safe.Формы
 
 			Установить_Положения_PictureBox();
 
-			Установить_Положение_TextBox();
+			Установить_Положение_Label_Текст();
 
-			Установить_Размер_TextBox_На_Основе_Текста();
+			Установить_Размер_Label_Текст_На_Основе_Текста();
 
-			Сместить_TextBox_До_Середины_Иконок_Если_Высота_Меньше();
+			Сместить_Label_Текст_До_Середины_Иконок_Если_Высота_Меньше();
 
 			Установить_Размеры_Button();
 
@@ -28,7 +28,7 @@ Safe.Формы
 
 			Установить_Положения_Button();
 
-			Растянуть_Ширину_TextBox_До_Границы_Последней_Кнопки_Если_Она_Меньше();
+			Растянуть_Ширину_Label_Текст_До_Границы_Последней_Кнопки_Если_Она_Меньше();
 
 			Установить_Высоту_Form();
 
@@ -178,9 +178,9 @@ Safe.Формы
 
 		private
 		void
-		Установить_Положение_TextBox()
+		Установить_Положение_Label_Текст()
 		{
-			TextBox_Текст.Top =
+			Label_Текст.Top =
 			12;
 
 
@@ -188,17 +188,17 @@ Safe.Формы
 
 			if (PictureBox_Второй != null)
 			{
-				TextBox_Текст.Left =
+				Label_Текст.Left =
 				PictureBox_Второй.Right + 12;
 			}
 			else if (PictureBox_Первый != null)
 			{
-				TextBox_Текст.Left =
+				Label_Текст.Left =
 				PictureBox_Первый.Right + 12;
 			}
 			else
 			{
-				TextBox_Текст.Left = 12;
+				Label_Текст.Left = 12;
 			}
 		}
 
@@ -207,14 +207,14 @@ Safe.Формы
 
 		private
 		void
-		Установить_Размер_TextBox_На_Основе_Текста()
+		Установить_Размер_Label_Текст_На_Основе_Текста()
 		{
 			var
 			Размер_Однострочного_Текста =
 			TextRenderer.MeasureText
 			(
-				text:	TextBox_Текст.Text,
-				font:	Font
+				text:	Label_Текст.Text,
+				font:	Label_Текст.Font
 			);
 
 
@@ -226,50 +226,45 @@ Safe.Формы
 
 			if (Размер_Однострочного_Текста.Width > Максимальная_Ширина)
 			{
-				TextBox_Текст.Width = Максимальная_Ширина;
+				Label_Текст.Width =
+				Максимальная_Ширина;
 			}
 			else
 			{
-				TextBox_Текст.Width = Размер_Однострочного_Текста.Width;
+				Label_Текст.Width =
+				Размер_Однострочного_Текста.Width;
 			}
 
 
 
 
-			if (TextBox_Текст.Text.Length > 0)
-			{
-				var
-				Положение_Последнего_Символа =
-				TextBox_Текст.GetPositionFromCharIndex(TextBox_Текст.Text.Length - 1);
+			var
+			Размер_Многострочного_Текста =
+			TextRenderer.MeasureText
+			(
+				Label_Текст.Text,
+				Label_Текст.Font,
+				new Size(Label_Текст.Width, 0),
+				TextFormatFlags.WordBreak
+			);
 
 
 
 
-				TextBox_Текст.Height =
-				Положение_Последнего_Символа.Y + TextBox_Текст.PreferredHeight - 1;
-			}
-			else
-			{
-				TextBox_Текст.Height =
-				TextBox_Текст.PreferredHeight + 4;
-			}
+			Label_Текст.Height =
+			Размер_Многострочного_Текста.Height;
 
 
 
 
 			const
 			int
-			Максимальная_Высота = 300;
+			Максимальная_Высота = 800;
 
-			if (TextBox_Текст.Height > Максимальная_Высота)
+			if (Label_Текст.Height > Максимальная_Высота)
 			{
-				TextBox_Текст.Height =
+				Label_Текст.Height =
 				Максимальная_Высота;
-
-
-
-
-				TextBox_Текст.ScrollBars = ScrollBars.Vertical;
 			}
 		}
 
@@ -278,7 +273,7 @@ Safe.Формы
 
 		private
 		void
-		Сместить_TextBox_До_Середины_Иконок_Если_Высота_Меньше()
+		Сместить_Label_Текст_До_Середины_Иконок_Если_Высота_Меньше()
 		{
 			if
 			(
@@ -310,10 +305,10 @@ Safe.Формы
 
 
 
-				if (TextBox_Текст.Bottom < Bottom)
+				if (Label_Текст.Bottom < Bottom)
 				{
-					TextBox_Текст.Top +=
-					(Bottom - TextBox_Текст.Bottom) / 2;
+					Label_Текст.Top +=
+					(Bottom - Label_Текст.Bottom) / 2;
 				}
 			}
 		}
@@ -366,7 +361,7 @@ Safe.Формы
 		{
 			int
 			Ширина =
-			TextBox_Текст.Right + 12;
+			Label_Текст.Right + 12;
 
 
 
@@ -456,10 +451,10 @@ Safe.Формы
 				}
 			}
 
-			if (TextBox_Текст.Bottom > Bottom)
+			if (Label_Текст.Bottom > Bottom)
 			{
 				Bottom =
-				TextBox_Текст.Bottom;
+				Label_Текст.Bottom;
 			}
 
 
@@ -591,7 +586,7 @@ Safe.Формы
 
 		private
 		void
-		Растянуть_Ширину_TextBox_До_Границы_Последней_Кнопки_Если_Она_Меньше()
+		Растянуть_Ширину_Label_Текст_До_Границы_Последней_Кнопки_Если_Она_Меньше()
 		{
 			Button
 			Последняя_Кнопка;
@@ -642,10 +637,10 @@ Safe.Формы
 
 
 
-			if (TextBox_Текст.Right < Последняя_Кнопка.Right)
+			if (Label_Текст.Right < Последняя_Кнопка.Right)
 			{
-				TextBox_Текст.Width =
-				Последняя_Кнопка.Right - TextBox_Текст.Left - 1;
+				Label_Текст.Width =
+				Последняя_Кнопка.Right - Label_Текст.Left - 1;
 			}
 		}
 
