@@ -93,9 +93,8 @@ Safe
 				Словарь.TryAdd("Удалить параметры генерирования пароля", "Remover opções de geração de senha");
 				Словарь.TryAdd("Создать TOTP", "Criar TOTP");
 				Словарь.TryAdd("Подтверждение", "Confirmação");
-				Словарь.TryAdd("Неправильная длина секретного ключа", "Comprimento incoreto de chave segredo");
+				Словарь.TryAdd("Длина строки в кодировке Base32 должна быть кратна 8 символам", "O comprimento de uma string codificada em Base32 deve ser um múltiplo de 8 caracteres");
 				Словарь.TryAdd("Неправильная длина", "Comprimento incoreto");
-				Словарь.TryAdd("Правильная длина", "Comprimento coreto");
 				Словарь.TryAdd("Строка содержит символ не принадлежащий кодировке Base32", "Linha contém símbolo que não pertence á codigo Base32");
 				Словарь.TryAdd("Символ", "Símbolo");
 
